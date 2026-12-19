@@ -1,0 +1,8 @@
+:root{color-scheme:dark;font-family:"Segoe UI",Arial,sans-serif;background:#070d1f;color:#f2f7ff}
+*{box-sizing:border-box}body{margin:0}main{margin:auto;max-width:1920px}#stage{display:block;width:100%;height:auto}
+#stage text{font-family:"Segoe UI",Arial,sans-serif;user-select:none}
+#stage .mono{font-family:Consolas,"Courier New",monospace}
+#controls{padding:1rem 2rem;display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
+#controls input{flex:1;min-width:10rem;accent-color:#62daf7}#controls button,#controls select{background:#13273f;border:1px solid #527398;border-radius:.5rem;color:#f2f7ff;padding:.6rem .9rem}
+#controls button{cursor:pointer}#time{font-family:Consolas,monospace}
+

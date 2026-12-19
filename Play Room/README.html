@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="mrbits-source" content="1:9c587f0ec8185b74143f1c629e0a425be52e8989585c645ecc834b9091954589">
+<title>README.md</title>
+<style>
+
+body{font-family:Segoe UI,Arial,sans-serif;font-size:15px;line-height:1.65;
+  color:#243247;background:white;max-width:1100px;margin:2rem auto;padding:0 26px;
+  overflow-wrap:break-word}
+h1,h2,h3,h4{line-height:1.3}h1,h2{color:#2354a5}
+a{color:#2563eb}table{border-collapse:collapse;max-width:100%;margin:1em 0}
+th,td{border:1px solid #cbd5e1;padding:.45em .65em;text-align:left;vertical-align:top}
+th{background:#edf3fc}blockquote{border-left:4px solid #60a5fa;margin:1em 0;
+  padding:.2em 1em;background:#eff6ff}pre{padding:1em;overflow:auto;background:#f3f5f8;
+  border-radius:6px;line-height:1.45}code{font-family:Consolas,monospace;font-size:.9em}
+img{max-width:100%}pre code{font-size:inherit}.mermaid{background:transparent}
+@media print{body{max-width:none;margin:0;font-size:10.5pt}h1,h2,h3{break-after:avoid}
+  pre,blockquote{break-inside:avoid}a{color:inherit}}
+
+pre { line-height: 125%; }
+td.linenos .normal { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+span.linenos { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+td.linenos .special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+pre .hll { background-color: #ffffcc }
+pre { background: #f8f8f8; }
+pre .c { color: #3D7B7B; font-style: italic } /* Comment */
+pre .err { border: 1px solid #F00 } /* Error */
+pre .k { color: #008000; font-weight: bold } /* Keyword */
+pre .o { color: #666 } /* Operator */
+pre .ch { color: #3D7B7B; font-style: italic } /* Comment.Hashbang */
+pre .cm { color: #3D7B7B; font-style: italic } /* Comment.Multiline */
+pre .cp { color: #9C6500 } /* Comment.Preproc */
+pre .cpf { color: #3D7B7B; font-style: italic } /* Comment.PreprocFile */
+pre .c1 { color: #3D7B7B; font-style: italic } /* Comment.Single */
+pre .cs { color: #3D7B7B; font-style: italic } /* Comment.Special */
+pre .gd { color: #A00000 } /* Generic.Deleted */
+pre .ge { font-style: italic } /* Generic.Emph */
+pre .ges { font-weight: bold; font-style: italic } /* Generic.EmphStrong */
+pre .gr { color: #E40000 } /* Generic.Error */
+pre .gh { color: #000080; font-weight: bold } /* Generic.Heading */
+pre .gi { color: #008400 } /* Generic.Inserted */
+pre .go { color: #717171 } /* Generic.Output */
+pre .gp { color: #000080; font-weight: bold } /* Generic.Prompt */
+pre .gs { font-weight: bold } /* Generic.Strong */
+pre .gu { color: #800080; font-weight: bold } /* Generic.Subheading */
+pre .gt { color: #04D } /* Generic.Traceback */
+pre .kc { color: #008000; font-weight: bold } /* Keyword.Constant */
+pre .kd { color: #008000; font-weight: bold } /* Keyword.Declaration */
+pre .kn { color: #008000; font-weight: bold } /* Keyword.Namespace */
+pre .kp { color: #008000 } /* Keyword.Pseudo */
+pre .kr { color: #008000; font-weight: bold } /* Keyword.Reserved */
+pre .kt { color: #B00040 } /* Keyword.Type */
+pre .m { color: #666 } /* Literal.Number */
+pre .s { color: #BA2121 } /* Literal.String */
+pre .na { color: #687822 } /* Name.Attribute */
+pre .nb { color: #008000 } /* Name.Builtin */
+pre .nc { color: #00F; font-weight: bold } /* Name.Class */
+pre .no { color: #800 } /* Name.Constant */
+pre .nd { color: #A2F } /* Name.Decorator */
+pre .ni { color: #717171; font-weight: bold } /* Name.Entity */
+pre .ne { color: #CB3F38; font-weight: bold } /* Name.Exception */
+pre .nf { color: #00F } /* Name.Function */
+pre .nl { color: #767600 } /* Name.Label */
+pre .nn { color: #00F; font-weight: bold } /* Name.Namespace */
+pre .nt { color: #008000; font-weight: bold } /* Name.Tag */
+pre .nv { color: #19177C } /* Name.Variable */
+pre .ow { color: #A2F; font-weight: bold } /* Operator.Word */
+pre .w { color: #BBB } /* Text.Whitespace */
+pre .mb { color: #666 } /* Literal.Number.Bin */
+pre .mf { color: #666 } /* Literal.Number.Float */
+pre .mh { color: #666 } /* Literal.Number.Hex */
+pre .mi { color: #666 } /* Literal.Number.Integer */
+pre .mo { color: #666 } /* Literal.Number.Oct */
+pre .sa { color: #BA2121 } /* Literal.String.Affix */
+pre .sb { color: #BA2121 } /* Literal.String.Backtick */
+pre .sc { color: #BA2121 } /* Literal.String.Char */
+pre .dl { color: #BA2121 } /* Literal.String.Delimiter */
+pre .sd { color: #BA2121; font-style: italic } /* Literal.String.Doc */
+pre .s2 { color: #BA2121 } /* Literal.String.Double */
+pre .se { color: #AA5D1F; font-weight: bold } /* Literal.String.Escape */
+pre .sh { color: #BA2121 } /* Literal.String.Heredoc */
+pre .si { color: #A45A77; font-weight: bold } /* Literal.String.Interpol */
+pre .sx { color: #008000 } /* Literal.String.Other */
+pre .sr { color: #A45A77 } /* Literal.String.Regex */
+pre .s1 { color: #BA2121 } /* Literal.String.Single */
+pre .ss { color: #19177C } /* Literal.String.Symbol */
+pre .bp { color: #008000 } /* Name.Builtin.Pseudo */
+pre .fm { color: #00F } /* Name.Function.Magic */
+pre .vc { color: #19177C } /* Name.Variable.Class */
+pre .vg { color: #19177C } /* Name.Variable.Global */
+pre .vi { color: #19177C } /* Name.Variable.Instance */
+pre .vm { color: #19177C } /* Name.Variable.Magic */
+pre .il { color: #666 } /* Literal.Number.Integer.Long */
+</style>
+</head>
+<body>
+<h1 id="mr-bits--play-room">Mr. Bits · Play Room</h1>
+<p><strong>Play a friend on this PC, then give the same position to a different kernel.</strong> The board, both engines and game history stay on the machine. You can leave the Lichess bot running independently.</p>
+<h2 id="-your-first-game">♞ Your first game</h2>
+<ol>
+<li>Double-click <strong>Launch Play Room.bat</strong> in this folder. Leave its console open while you play. The board opens in an Edge app window, with the default browser as a fallback.</li>
+<li>Select <strong>New game</strong>. Enter your friend's name, choose White, Black or Random, and set each clock. Zero minutes makes that side untimed. The increment is added after each move.</li>
+<li>For a clean baseline, use <strong>v3.0</strong> (the former v7), <strong>4 cores</strong>, <strong>3 seconds per move</strong>, <strong>10 + 0</strong> clocks and <strong>0 Stockfish opening moves</strong>. Leave <strong>Stockfish takeover</strong> off. The selected kernel then makes every engine move.</li>
+<li>Click a piece and its destination, or drag it. Move the king two squares to castle. At promotion, choose the new piece. The palette changes the square colors, coordinates, legal targets and last-move highlight. The speaker toggles move sounds.</li>
+</ol>
+<p>The clock starts with the first human move or when the engine begins as White. The room automatically declares a draw on threefold repetition or the fifty-move rule. For a break, press <strong>Pause</strong>. To close, exit the board window. The normal launcher stops the local service after about 75 seconds without a connected board.</p>
+<h3 id="-a-two-game-match-with-a-friend">🏁 A two-game match with a friend</h3>
+<p>Turn on <strong>Hide evaluations until the game ends</strong>, play one game and choose <strong>Swap &amp; play</strong> on the result screen. The second game switches colors and keeps the player's name, time controls and engine settings. The two games each get their own timestamp. For a fair comparison, play with equal clocks and keep the same engine settings throughout.</p>
+<p>Hiding the scores covers the board panel, move tooltips and review chart during play. The previews still run so you can review the game afterward. This is a courtesy setting for local matches. Anyone at the computer can switch it off.</p>
+<h2 id="-try-another-search">🎛 Try another search</h2>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What changes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Kernel</strong> and <strong>Cores</strong></td>
+<td>Stay in effect across turns. The core setting caps Mr. Bits worker processes or sets Stockfish threads. Windows schedules them.</td>
+</tr>
+<tr>
+<td><strong>Game settings → Seconds per move</strong></td>
+<td>Sets the usual thinking budget in whole seconds. It is separate from the engine's game clock.</td>
+</tr>
+<tr>
+<td><strong>Depth → Every engine move</strong></td>
+<td>Choose an even depth from 2 through 30 half-moves. Set 4 once and every reply uses depth 4 until you select <strong>Time</strong>. The depth stays selected through undo, pause, switching kernels and reopening the game.</td>
+</tr>
+<tr>
+<td><strong>Time → Next engine move</strong></td>
+<td>Returns to your usual seconds per move. Changing the seconds here overrides just one reply. <strong>Reset</strong> cancels that override. New games and rematches start in Time mode.</td>
+</tr>
+<tr>
+<td><strong>Stockfish opening moves</strong></td>
+<td>Counts engine turns. With 2 and the human playing White, Stockfish plays Black's first two replies. Mr. Bits takes the third.</td>
+</tr>
+<tr>
+<td><strong>Stockfish takeover</strong></td>
+<td>Keeps Stockfish playing until switched off. The opening rule still applies when takeover ends.</td>
+</tr>
+<tr>
+<td><strong>Wait before each engine reply</strong></td>
+<td>Pauses at each engine turn. Adjust the controls, then click <strong>Play move</strong>.</td>
+</tr>
+</tbody>
+</table>
+<p>Changing the active search cancels its old request. The replacement starts from the same position, with elapsed clock time already spent. Renaming a player or hiding the bars leaves the search running. Fixed depth replaces the move budget. <strong>The game clock still applies</strong>, so choose unlimited engine time for deep tests.</p>
+<p>In time mode, the room reserves a little time for the reply to reach the board. Stockfish can use milliseconds. If less than a whole search second fits after the reserve, Mr. Bits tries a depth-2 reply and marks it <strong>Low clock</strong> in review. This can still lose on time. An explicit depth request always keeps its chosen depth.</p>
+<p><strong>Compare two kernels.</strong> Turn on <strong>Wait before each engine reply</strong>, play a move and ask v3.0 for a depth-6 reply. Click that move in the list to inspect its search. To keep the first line, return to your move in the list and choose <strong>Play from here</strong>. The new branch inherits the active depth. Choose the second kernel and click <strong>Play move</strong>. Keep worker count, clock, position and Stockfish settings constant. For a quick retry that can replace the old line, use <strong>Undo</strong> instead.</p>
+<table>
+<thead>
+<tr>
+<th>Shortcut</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>F</strong></td>
+<td>Flip the view without changing sides</td>
+</tr>
+<tr>
+<td><strong>Ctrl + Z</strong></td>
+<td>Undo one half-move, even during a search. Undo twice to take back a pair.</td>
+</tr>
+<tr>
+<td><strong>Tab</strong> into the board, then <strong>arrows</strong></td>
+<td>Navigate the squares in the current orientation. <strong>Space</strong> or <strong>Enter</strong> chooses the piece and destination.</td>
+</tr>
+<tr>
+<td><strong>Home / End</strong> on the board</td>
+<td>Reach either end of a rank. Hold <strong>Ctrl</strong> for the first or last visible corner.</td>
+</tr>
+<tr>
+<td><strong>← / →</strong> and <strong>Home / End</strong> outside the board</td>
+<td>Inspect a move, the start or the latest position</td>
+</tr>
+<tr>
+<td><strong>Esc</strong></td>
+<td>Clear the selected piece on the board or leave review outside the board. Resume if the clock is paused.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="-read-a-game">📊 Read a game</h2>
+<p>The evaluation bars always use <strong>White's perspective</strong>, even when the board is flipped. +1.00 means about a pawn in White's favor. A negative number favors Black. <strong>M</strong> denotes forced mate. Captures and the material lead sit beside the players. A material advantage can coexist with a losing position.</p>
+<p>Each bar has its own lightweight search. Mr. Bits previews two half-moves with one worker. Stockfish gets about 150 ms on one thread. These run separately from the playing workers. Click the information icon for details. A slow or interrupted preview may be unavailable. Use the move list to inspect the actual search that picked a reply.</p>
+<p><strong>History</strong> orders games by local start time, newest first. Search by player, date or kernel. <strong>By player</strong> and <strong>By kernel</strong> count results from the engine's side. The win rate uses completed games. Games with multiple engines or versions appear under <strong>Mixed</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>History filter</th>
+<th>Games included</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>All games</strong></td>
+<td>Every saved line with a move or a result, including experiments</td>
+</tr>
+<tr>
+<td><strong>Kernel tests</strong></td>
+<td>Original games with a kernel reply, no recorded Stockfish moves, no takebacks, no midgame search adjustments, no user-selected fixed-depth replies and no one-move time overrides used</td>
+</tr>
+<tr>
+<td><strong>Original games</strong></td>
+<td>Games started from New game or a rematch</td>
+</tr>
+<tr>
+<td><strong>Branches only</strong></td>
+<td>Lines created with Play from here. The game they came from stays intact.</td>
+</tr>
+</tbody>
+</table>
+<p>Use <strong>Kernel tests → By player</strong> to compare results against friends. Older journals can only filter events recorded at the time. The filter does not enforce matching clocks or hidden scores. The dashboard measures local results and win rates. It does not assign an Elo rating.</p>
+<p>Click a game to review it. Hover over the chart for each engine's score, then click a point to jump to that position. Gaps indicate missing previews. Use the download button in <strong>Moves</strong> for a PGN with clocks, time controls, branch origin when applicable, engine annotations and the end reason. The SQLite journal is <code>runtime/games.sqlite3</code>. For a backup, close the room, wait for the server to exit and copy the database.</p>
+<h2 id="under-the-board">Under the board</h2>
+<ul>
+<li><strong>Windows and Python.</strong> Keep this folder next to <code>lichess-bot-master</code>. Tested on Windows with Python 3.14. The launcher uses <code>python</code> on PATH and installs <code>chess</code> from <code>requirements.txt</code> only if it is missing. That first installation needs internet. Gameplay uses the local address <code>http://127.0.0.1:8767/</code>.</li>
+<li><strong>Native engines.</strong> <code>engines.py</code> uses Engine UCI's kernel pipe protocol. It distributes legal root moves, sends the complete move history and validates replies. Stockfish uses UCI. The room uses the repository's engine files and neural weights. An out-of-date or missing kernel executable may need the project's C++ compiler on first use. Private builds go under <code>runtime/builds</code>.</li>
+<li><strong>Separation.</strong> <code>game.py</code> owns chess rules, clocks and cancellation. <code>storage.py</code> journals moves and results. <code>server.py</code> serves the desktop interface in <code>static/</code>. The room has its own kernel selection and does not change the bot configuration.</li>
+<li><strong>Checks.</strong> Run <code>python -B -m unittest test_game test_history test_timing</code> and <code>python -B test_engines.py</code> from this folder. The second command starts real local engines. For optional interface tests, install Playwright for Python and run <code>python -B test_desktop.py</code> with Edge installed. The checks use isolated databases.</li>
+</ul>
+</body>
+</html>

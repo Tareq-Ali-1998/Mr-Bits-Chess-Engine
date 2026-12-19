@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mr. Bits — Inside the Search · Episode 01</title>
+  <link rel="stylesheet" href="episode.css">
+</head>
+<body>
+  <main>
+    <div id="frame"><svg id="stage" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" role="img" aria-label="Mr. Bits: Inside the Search, animated technical episode"></svg></div>
+    <div id="controls">
+      <button id="play" type="button">Play visuals</button>
+      <input id="scrubber" type="range" min="0" max="900" step="0.01" value="0" aria-label="Episode position">
+      <output id="time">00:00 / 15:00</output>
+      <select id="chapterSelect" aria-label="Chapter"></select>
+      <span>Deterministic picture master · narration is assembled separately</span>
+    </div>
+  </main>
+  <script src="episode_system.js"></script>
+  <script src="episode.js"></script>
+</body>
+</html>

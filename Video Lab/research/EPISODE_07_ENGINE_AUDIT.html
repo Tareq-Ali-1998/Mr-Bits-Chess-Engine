@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="mrbits-source" content="1:1ced89dbf5ea7823049b24b6ddc24ebe2f6f9415f6997642ce99f6ddfdc41cac">
+<title>EPISODE_07_ENGINE_AUDIT.md</title>
+<style>
+
+body{font-family:Segoe UI,Arial,sans-serif;font-size:15px;line-height:1.65;
+  color:#243247;background:white;max-width:1100px;margin:2rem auto;padding:0 26px;
+  overflow-wrap:break-word}
+h1,h2,h3,h4{line-height:1.3}h1,h2{color:#2354a5}
+a{color:#2563eb}table{border-collapse:collapse;max-width:100%;margin:1em 0}
+th,td{border:1px solid #cbd5e1;padding:.45em .65em;text-align:left;vertical-align:top}
+th{background:#edf3fc}blockquote{border-left:4px solid #60a5fa;margin:1em 0;
+  padding:.2em 1em;background:#eff6ff}pre{padding:1em;overflow:auto;background:#f3f5f8;
+  border-radius:6px;line-height:1.45}code{font-family:Consolas,monospace;font-size:.9em}
+img{max-width:100%}pre code{font-size:inherit}.mermaid{background:transparent}
+@media print{body{max-width:none;margin:0;font-size:10.5pt}h1,h2,h3{break-after:avoid}
+  pre,blockquote{break-inside:avoid}a{color:inherit}}
+
+pre { line-height: 125%; }
+td.linenos .normal { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+span.linenos { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+td.linenos .special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+pre .hll { background-color: #ffffcc }
+pre { background: #f8f8f8; }
+pre .c { color: #3D7B7B; font-style: italic } /* Comment */
+pre .err { border: 1px solid #F00 } /* Error */
+pre .k { color: #008000; font-weight: bold } /* Keyword */
+pre .o { color: #666 } /* Operator */
+pre .ch { color: #3D7B7B; font-style: italic } /* Comment.Hashbang */
+pre .cm { color: #3D7B7B; font-style: italic } /* Comment.Multiline */
+pre .cp { color: #9C6500 } /* Comment.Preproc */
+pre .cpf { color: #3D7B7B; font-style: italic } /* Comment.PreprocFile */
+pre .c1 { color: #3D7B7B; font-style: italic } /* Comment.Single */
+pre .cs { color: #3D7B7B; font-style: italic } /* Comment.Special */
+pre .gd { color: #A00000 } /* Generic.Deleted */
+pre .ge { font-style: italic } /* Generic.Emph */
+pre .ges { font-weight: bold; font-style: italic } /* Generic.EmphStrong */
+pre .gr { color: #E40000 } /* Generic.Error */
+pre .gh { color: #000080; font-weight: bold } /* Generic.Heading */
+pre .gi { color: #008400 } /* Generic.Inserted */
+pre .go { color: #717171 } /* Generic.Output */
+pre .gp { color: #000080; font-weight: bold } /* Generic.Prompt */
+pre .gs { font-weight: bold } /* Generic.Strong */
+pre .gu { color: #800080; font-weight: bold } /* Generic.Subheading */
+pre .gt { color: #04D } /* Generic.Traceback */
+pre .kc { color: #008000; font-weight: bold } /* Keyword.Constant */
+pre .kd { color: #008000; font-weight: bold } /* Keyword.Declaration */
+pre .kn { color: #008000; font-weight: bold } /* Keyword.Namespace */
+pre .kp { color: #008000 } /* Keyword.Pseudo */
+pre .kr { color: #008000; font-weight: bold } /* Keyword.Reserved */
+pre .kt { color: #B00040 } /* Keyword.Type */
+pre .m { color: #666 } /* Literal.Number */
+pre .s { color: #BA2121 } /* Literal.String */
+pre .na { color: #687822 } /* Name.Attribute */
+pre .nb { color: #008000 } /* Name.Builtin */
+pre .nc { color: #00F; font-weight: bold } /* Name.Class */
+pre .no { color: #800 } /* Name.Constant */
+pre .nd { color: #A2F } /* Name.Decorator */
+pre .ni { color: #717171; font-weight: bold } /* Name.Entity */
+pre .ne { color: #CB3F38; font-weight: bold } /* Name.Exception */
+pre .nf { color: #00F } /* Name.Function */
+pre .nl { color: #767600 } /* Name.Label */
+pre .nn { color: #00F; font-weight: bold } /* Name.Namespace */
+pre .nt { color: #008000; font-weight: bold } /* Name.Tag */
+pre .nv { color: #19177C } /* Name.Variable */
+pre .ow { color: #A2F; font-weight: bold } /* Operator.Word */
+pre .w { color: #BBB } /* Text.Whitespace */
+pre .mb { color: #666 } /* Literal.Number.Bin */
+pre .mf { color: #666 } /* Literal.Number.Float */
+pre .mh { color: #666 } /* Literal.Number.Hex */
+pre .mi { color: #666 } /* Literal.Number.Integer */
+pre .mo { color: #666 } /* Literal.Number.Oct */
+pre .sa { color: #BA2121 } /* Literal.String.Affix */
+pre .sb { color: #BA2121 } /* Literal.String.Backtick */
+pre .sc { color: #BA2121 } /* Literal.String.Char */
+pre .dl { color: #BA2121 } /* Literal.String.Delimiter */
+pre .sd { color: #BA2121; font-style: italic } /* Literal.String.Doc */
+pre .s2 { color: #BA2121 } /* Literal.String.Double */
+pre .se { color: #AA5D1F; font-weight: bold } /* Literal.String.Escape */
+pre .sh { color: #BA2121 } /* Literal.String.Heredoc */
+pre .si { color: #A45A77; font-weight: bold } /* Literal.String.Interpol */
+pre .sx { color: #008000 } /* Literal.String.Other */
+pre .sr { color: #A45A77 } /* Literal.String.Regex */
+pre .s1 { color: #BA2121 } /* Literal.String.Single */
+pre .ss { color: #19177C } /* Literal.String.Symbol */
+pre .bp { color: #008000 } /* Name.Builtin.Pseudo */
+pre .fm { color: #00F } /* Name.Function.Magic */
+pre .vc { color: #19177C } /* Name.Variable.Class */
+pre .vg { color: #19177C } /* Name.Variable.Global */
+pre .vi { color: #19177C } /* Name.Variable.Instance */
+pre .vm { color: #19177C } /* Name.Variable.Magic */
+pre .il { color: #666 } /* Literal.Number.Integer.Long */
+</style>
+</head>
+<body>
+<h1 id="episode-07--one-more-depth">Episode 07 · One More Depth?</h1>
+<p>Black's bishop can take White's queen. Black's knight can take a knight instead. On the same board, the v3.0 worker returned the bishop capture after depth two and the knight capture after depth four. Which would it send back if its time ran out partway through depth four? <a href="../WATCH_EPISODE_07.html">Watch the episode</a> · <a href="episode07_clock_trace.json">Recorded C++ answers</a></p>
+<h2 id="-two-answers-from-one-worker">♟️ Two answers from one worker</h2>
+<p>Play <strong>1. e4 e5 2. Nf3 d6 3. Bc4 Bg4 4. Nc3 Nc6 5. Nxe5</strong>. The white knight's last move uncovered the black bishop's route from g4 to the queen on d1. Black's knight on c6 also attacks that white knight on e5. The test supplied all <strong>41 legal Black moves</strong> to a single worker. A live game can distribute those moves among several workers. The scores here use Black's perspective.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:right">Completed depth</th>
+<th>Worker’s best move</th>
+<th style="text-align:right">Evaluation</th>
+<th style="text-align:right">Nodes this pass</th>
+<th style="text-align:right">Leaf nodes this pass</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">2</td>
+<td>Bxd1 · bishop takes queen</td>
+<td style="text-align:right">+363 cp</td>
+<td style="text-align:right">489</td>
+<td style="text-align:right">275</td>
+</tr>
+<tr>
+<td style="text-align:right">4</td>
+<td>Nxe5 · knight takes knight</td>
+<td style="text-align:right">+141 cp</td>
+<td style="text-align:right">15,833</td>
+<td style="text-align:right">10,050</td>
+</tr>
+</tbody>
+</table>
+<p>At depth four the bishop capture itself receives a mate-loss score. White can answer with <strong>Bxf7+</strong>, forcing <strong>…Ke7</strong>, then <strong>Nd5#</strong>. The +141 belongs to the knight capture. Reading +363 and +141 as successive evaluations of the bishop would miss what happened on the board. These are ordinary search depths, with v3.0’s tactical follow-up at the horizon. <a href="episode07_clock_trace.json">Root moves, scores and exactness flags</a> · <a href="episode05_legal_line.json">Independent proof of White's mating continuation</a></p>
+<p>The worker's fixed-depth test mode lets it finish both passes without the online admission forecast. The last pass reports <strong>15,833</strong> nodes. The request reports <strong>16,322 total</strong> because the worker also searched 489 nodes at depth two. Iterative deepening in this kernel revisits the supplied root moves at ordinary depths <strong>2, 4, 6, …</strong>, through at most 30. Every completed pass gets its own best move and score. Root ordering still runs within each pass. <a href="../../lichess-bot-master/engines/Kernels/v3.0/Kernel-v3.0.cpp">Worker loop and reply construction</a></p>
+<h2 id="-is-there-enough-time-to-go-again">🕒 Is there enough time to go again?</h2>
+<p>In timed play the worker measures how long the completed pass took. Suppose an earlier pass took <strong>20 ms</strong> and the most recent pass took <strong>80 ms</strong>. The observed growth is fourfold. At that rate the next pass might take <strong>320 ms</strong>. The kernel multiplies by <strong>1.25</strong> for <strong>400 ms</strong>, then asks for another <strong>5 ms</strong> in reserve. We supplied these illustrative readings directly to the production function <code>ShouldStartNextIteration</code>. They are separate from the node-count experiment above.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:right">Budget</th>
+<th style="text-align:right">Elapsed</th>
+<th style="text-align:right">Time left</th>
+<th style="text-align:right">Required</th>
+<th>C++ decision</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">1,000 ms</td>
+<td style="text-align:right">500 ms</td>
+<td style="text-align:right">500 ms</td>
+<td style="text-align:right">405 ms</td>
+<td>Start the next pass</td>
+</tr>
+<tr>
+<td style="text-align:right">1,000 ms</td>
+<td style="text-align:right">595 ms</td>
+<td style="text-align:right">405 ms</td>
+<td style="text-align:right">405 ms</td>
+<td>Start, exactly at the threshold</td>
+</tr>
+<tr>
+<td style="text-align:right">1,000 ms</td>
+<td style="text-align:right">596 ms</td>
+<td style="text-align:right">404 ms</td>
+<td style="text-align:right">405 ms</td>
+<td>Keep the completed answer</td>
+</tr>
+<tr>
+<td style="text-align:right">1,000 ms</td>
+<td style="text-align:right">600 ms</td>
+<td style="text-align:right">400 ms</td>
+<td style="text-align:right">405 ms</td>
+<td>Keep the completed answer</td>
+</tr>
+</tbody>
+</table>
+<p>With only one duration available, the function initially estimates <strong>16×</strong> growth before applying the margin. Once it has two durations, it clamps their ratio to the range <strong>2× to 64×</strong>, with a floor of 0.25 ms for the duration inputs used in the calculation. A separate condition stops admission once <strong>80%</strong> of the worker budget has elapsed. An admitted search can still run past its estimate. The actual deadline is checked during the search. <a href="../../lichess-bot-master/engines/Kernels/V7%20Search.hpp">Admission formula and in-search deadline checks</a></p>
+<h2 id="-what-survives-an-interruption">⏱️ What survives an interruption?</h2>
+<p>We ran a separate timed-mode fixture and deliberately advanced the clock reading used by the deadline check as soon as the worker had one depth-four root score. Depth two had completed for all 41 roots. The fields below come from the worker's actual reply to this controlled interruption. The chosen interruption point makes the result repeatable.</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>What the worker reported</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Saved answer</td>
+<td><code>status=ok</code>, depth <strong>2</strong>, <strong>Bxd1</strong>, <strong>+363 cp</strong></td>
+</tr>
+<tr>
+<td>Completed pass</td>
+<td>489 nodes, 275 leaf nodes</td>
+</tr>
+<tr>
+<td>Interrupted pass</td>
+<td>Depth <strong>4</strong>, <code>completed=false</code>, 1,749 nodes, 1,485 leaf nodes</td>
+</tr>
+<tr>
+<td>Work across both passes</td>
+<td><strong>2,238 nodes</strong></td>
+</tr>
+<tr>
+<td>Published root scores</td>
+<td>All 41 entries from the completed depth-two pass</td>
+</tr>
+</tbody>
+</table>
+<p>The interrupted pass contributes counters. Its per-depth record omits the move and score. The worker keeps a completed result by copying the search handler, root scores and policy statistics <strong>after</strong> the deadline check for that pass. That lets the reader of the JSON distinguish the answer Black can play from the work spent looking for another one. A separate zero-budget run used the unmodified kernel and reached the deadline on the first pass. It returned <code>no_completed_depth</code>, depth zero and null move and score. <a href="episode07_clock_trace.json">Full replies, including the two deadline cases</a></p>
+<p>The game coordinator accepts an <code>ok</code> worker answer only when its move belongs to that worker's assigned list and its score is an integer. It selects from the accepted answers. If every worker fails to return a usable answer, the current coordinator requests a depth-14 Stockfish move. The episode follows one worker's decision. <a href="../../lichess-bot-master/engines/Chess%20State.hpp">ChessState worker aggregation</a></p>
+<h2 id="reproduce-it">Reproduce it</h2>
+<p>From the repository root on Windows, use MinGW g++ with C++17 and a Python interpreter with the <code>chess</code> module. The verifier replays the legal game, builds the native fixture twice in a temporary directory, loads the shipped Small model and compares the new reports with the saved JSON. One build uses the untouched kernel source. In the test build, the verifier replaces one clock read inside <code>processTimeExceeded()</code>. It compares both builds with the injected clock disarmed before running the interruption test. Wall-clock timings vary by machine, so only timing-independent results are compared. The report includes hashes of the production search inputs.</p>
+<pre><code class="language-powershell"><span class="n">python</span> <span class="s1">&#39;Video Lab/research/episode07_verify.py&#39;</span>
+</code></pre>
+<p><a href="episode07_verify.py">Verification script</a> · <a href="episode07_clock.cpp">C++ fixture</a> · <a href="episode07_clock_trace.json">Saved JSON</a></p>
+</body>
+</html>

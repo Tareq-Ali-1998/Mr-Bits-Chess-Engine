@@ -1,0 +1,1220 @@
+{
+  "state": "pass",
+  "browser": "isolated muted Microsoft Edge / normal local-file restrictions",
+  "episodes": [
+    {
+      "number": 1,
+      "title": "What Makes a Move Good?",
+      "duration": 1065.2,
+      "chapters": 14,
+      "captions": 287,
+      "media": "renders/episode01-v3/Mr_Bits_What_Makes_A_Move_Good_Bella_V3_1080p.mp4",
+      "sha256": "e5555c38ca7b1067d7d9dcaf33e36ed122ba707458f4354a7ac874425257cfe2",
+      "delivery_sha256_match": true
+    },
+    {
+      "number": 2,
+      "title": "The Search That Comes Back",
+      "duration": 967.1333333333333,
+      "chapters": 12,
+      "captions": 265,
+      "media": "renders/episode02-v1/Mr_Bits_Episode02_The_Search_That_Comes_Back_Bella_1080p.mp4",
+      "sha256": "aa1d7144b26a6102fdb4da48c7a7a01546d7ea4f494f114764aad825e911af3e",
+      "delivery_sha256_match": true
+    },
+    {
+      "number": 3,
+      "title": "The Rules Behind Every Move",
+      "duration": 1055.3,
+      "chapters": 13,
+      "captions": 284,
+      "media": "renders/episode03-v1/Mr_Bits_Episode03_The_Rules_Behind_Every_Move_Bella_1080p.mp4",
+      "sha256": "87347618d2bd0e0bba187ec3431c9e97937514e9427e5a94811f7f97fcb02b62",
+      "delivery_sha256_match": true
+    },
+    {
+      "number": 4,
+      "title": "The Branch You Can Stop Searching",
+      "duration": 583.3,
+      "chapters": 8,
+      "captions": 172,
+      "media": "renders/episode04-v1/Mr_Bits_Episode04_The_Branch_You_Can_Stop_Searching_Bella_1080p.mp4",
+      "sha256": "e3e41592029178414b131c449f813ef12688f023d54c141bc28248e19622616a",
+      "delivery_sha256_match": true
+    },
+    {
+      "number": 5,
+      "title": "Which Move Goes First?",
+      "duration": 468.3333333333333,
+      "chapters": 6,
+      "captions": 137,
+      "media": "renders/episode05-v1/Mr_Bits_Episode05_Which_Move_Goes_First_Bella_1080p.mp4",
+      "sha256": "f2211ab3d561b4d15fa91ede8776761b946f66e02fbe7867358ba12bdd366495",
+      "delivery_sha256_match": true
+    },
+    {
+      "number": 6,
+      "title": "The Only Legal Reply",
+      "duration": 308.8666666666667,
+      "chapters": 4,
+      "captions": 92,
+      "media": "renders/episode06-v1/Mr_Bits_Episode06_The_Only_Legal_Reply_Bella_1080p.mp4",
+      "sha256": "ff29c87899d6636d926a61062c4dcc58303c1e738bf7e8011c5cc1719061383f",
+      "delivery_sha256_match": true
+    }
+  ],
+  "initial_paused": true,
+  "initial_auto_next": false,
+  "one_video_element": true,
+  "ordered_queue": [
+    {
+      "index": 0,
+      "text": "\n01What Makes a Move Good?17:45 / 14 chaptersNOW"
+    },
+    {
+      "index": 1,
+      "text": "\n02The Search That Comes Back16:07 / 12 chaptersNOW"
+    },
+    {
+      "index": 2,
+      "text": "\n03The Rules Behind Every Move17:35 / 13 chaptersNOW"
+    },
+    {
+      "index": 3,
+      "text": "\n04The Branch You Can Stop Searching09:43 / 8 chaptersNOW"
+    },
+    {
+      "index": 4,
+      "text": "\n05Which Move Goes First?07:48 / 6 chaptersNOW"
+    },
+    {
+      "index": 5,
+      "text": "\n06The Only Legal Reply05:08 / 4 chaptersNOW"
+    }
+  ],
+  "episode_selections": [
+    {
+      "app": {
+        "activeIndex": 0,
+        "episodeNumber": 1,
+        "paused": true,
+        "time": 0,
+        "captionCount": 287,
+        "chapterCount": 14,
+        "autoNext": false,
+        "source": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode01-v3/Mr_Bits_What_Makes_A_Move_Good_Bella_V3_1080p.mp4",
+        "loading": false
+      },
+      "source": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode01-v3/Mr_Bits_What_Makes_A_Move_Good_Bella_V3_1080p.mp4",
+      "duration": 1065.2,
+      "paused": true,
+      "chapterCount": 14,
+      "active": 0,
+      "autoNext": false
+    },
+    {
+      "app": {
+        "activeIndex": 1,
+        "episodeNumber": 2,
+        "paused": true,
+        "time": 0,
+        "captionCount": 265,
+        "chapterCount": 12,
+        "autoNext": false,
+        "source": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode02-v1/Mr_Bits_Episode02_The_Search_That_Comes_Back_Bella_1080p.mp4",
+        "loading": false
+      },
+      "source": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode02-v1/Mr_Bits_Episode02_The_Search_That_Comes_Back_Bella_1080p.mp4",
+      "duration": 967.133333,
+      "paused": true,
+      "chapterCount": 12,
+      "active": 1,
+      "autoNext": false
+    },
+    {
+      "app": {
+        "activeIndex": 2,
+        "episodeNumber": 3,
+        "paused": true,
+        "time": 0,
+        "captionCount": 284,
+        "chapterCount": 13,
+        "autoNext": false,
+        "source": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode03-v1/Mr_Bits_Episode03_The_Rules_Behind_Every_Move_Bella_1080p.mp4",
+        "loading": false
+      },
+      "source": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode03-v1/Mr_Bits_Episode03_The_Rules_Behind_Every_Move_Bella_1080p.mp4",
+      "duration": 1055.3,
+      "paused": true,
+      "chapterCount": 13,
+      "active": 2,
+      "autoNext": false
+    },
+    {
+      "app": {
+        "activeIndex": 3,
+        "episodeNumber": 4,
+        "paused": true,
+        "time": 0,
+        "captionCount": 172,
+        "chapterCount": 8,
+        "autoNext": false,
+        "source": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode04-v1/Mr_Bits_Episode04_The_Branch_You_Can_Stop_Searching_Bella_1080p.mp4",
+        "loading": false
+      },
+      "source": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode04-v1/Mr_Bits_Episode04_The_Branch_You_Can_Stop_Searching_Bella_1080p.mp4",
+      "duration": 583.3,
+      "paused": true,
+      "chapterCount": 8,
+      "active": 3,
+      "autoNext": false
+    },
+    {
+      "app": {
+        "activeIndex": 4,
+        "episodeNumber": 5,
+        "paused": true,
+        "time": 0,
+        "captionCount": 137,
+        "chapterCount": 6,
+        "autoNext": false,
+        "source": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode05-v1/Mr_Bits_Episode05_Which_Move_Goes_First_Bella_1080p.mp4",
+        "loading": false
+      },
+      "source": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode05-v1/Mr_Bits_Episode05_Which_Move_Goes_First_Bella_1080p.mp4",
+      "duration": 468.333333,
+      "paused": true,
+      "chapterCount": 6,
+      "active": 4,
+      "autoNext": false
+    },
+    {
+      "app": {
+        "activeIndex": 5,
+        "episodeNumber": 6,
+        "paused": true,
+        "time": 0,
+        "captionCount": 92,
+        "chapterCount": 4,
+        "autoNext": false,
+        "source": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode06-v1/Mr_Bits_Episode06_The_Only_Legal_Reply_Bella_1080p.mp4",
+        "loading": false
+      },
+      "source": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode06-v1/Mr_Bits_Episode06_The_Only_Legal_Reply_Bella_1080p.mp4",
+      "duration": 308.867,
+      "paused": true,
+      "chapterCount": 4,
+      "active": 5,
+      "autoNext": false
+    }
+  ],
+  "all_paused_chapter_seeks": [
+    {
+      "episode": 1,
+      "chapter": 1,
+      "expected": 0.0,
+      "actual": 0,
+      "paused": true,
+      "active": 0
+    },
+    {
+      "episode": 1,
+      "chapter": 2,
+      "expected": 71.16666666666667,
+      "actual": 71.166666,
+      "paused": true,
+      "active": 1
+    },
+    {
+      "episode": 1,
+      "chapter": 3,
+      "expected": 144.86666666666667,
+      "actual": 144.866666,
+      "paused": true,
+      "active": 2
+    },
+    {
+      "episode": 1,
+      "chapter": 4,
+      "expected": 221.7,
+      "actual": 221.7,
+      "paused": true,
+      "active": 3
+    },
+    {
+      "episode": 1,
+      "chapter": 5,
+      "expected": 299.6,
+      "actual": 299.6,
+      "paused": true,
+      "active": 4
+    },
+    {
+      "episode": 1,
+      "chapter": 6,
+      "expected": 369.53333333333336,
+      "actual": 369.533333,
+      "paused": true,
+      "active": 5
+    },
+    {
+      "episode": 1,
+      "chapter": 7,
+      "expected": 452.2,
+      "actual": 452.2,
+      "paused": true,
+      "active": 6
+    },
+    {
+      "episode": 1,
+      "chapter": 8,
+      "expected": 528.2666666666667,
+      "actual": 528.266666,
+      "paused": true,
+      "active": 7
+    },
+    {
+      "episode": 1,
+      "chapter": 9,
+      "expected": 609.7666666666667,
+      "actual": 609.766666,
+      "paused": true,
+      "active": 8
+    },
+    {
+      "episode": 1,
+      "chapter": 10,
+      "expected": 685.0666666666667,
+      "actual": 685.066666,
+      "paused": true,
+      "active": 9
+    },
+    {
+      "episode": 1,
+      "chapter": 11,
+      "expected": 757.1333333333333,
+      "actual": 757.133333,
+      "paused": true,
+      "active": 10
+    },
+    {
+      "episode": 1,
+      "chapter": 12,
+      "expected": 833.3333333333334,
+      "actual": 833.333333,
+      "paused": true,
+      "active": 11
+    },
+    {
+      "episode": 1,
+      "chapter": 13,
+      "expected": 903.7,
+      "actual": 903.7,
+      "paused": true,
+      "active": 12
+    },
+    {
+      "episode": 1,
+      "chapter": 14,
+      "expected": 982.8,
+      "actual": 982.8,
+      "paused": true,
+      "active": 13
+    },
+    {
+      "episode": 2,
+      "chapter": 1,
+      "expected": 0.0,
+      "actual": 0,
+      "paused": true,
+      "active": 0
+    },
+    {
+      "episode": 2,
+      "chapter": 2,
+      "expected": 84.9,
+      "actual": 84.9,
+      "paused": true,
+      "active": 1
+    },
+    {
+      "episode": 2,
+      "chapter": 3,
+      "expected": 167.23333333333332,
+      "actual": 167.233333,
+      "paused": true,
+      "active": 2
+    },
+    {
+      "episode": 2,
+      "chapter": 4,
+      "expected": 241.13333333333333,
+      "actual": 241.133333,
+      "paused": true,
+      "active": 3
+    },
+    {
+      "episode": 2,
+      "chapter": 5,
+      "expected": 319.06666666666666,
+      "actual": 319.066666,
+      "paused": true,
+      "active": 4
+    },
+    {
+      "episode": 2,
+      "chapter": 6,
+      "expected": 395.1333333333333,
+      "actual": 395.133333,
+      "paused": true,
+      "active": 5
+    },
+    {
+      "episode": 2,
+      "chapter": 7,
+      "expected": 471.56666666666666,
+      "actual": 471.566666,
+      "paused": true,
+      "active": 6
+    },
+    {
+      "episode": 2,
+      "chapter": 8,
+      "expected": 547.8666666666667,
+      "actual": 547.866666,
+      "paused": true,
+      "active": 7
+    },
+    {
+      "episode": 2,
+      "chapter": 9,
+      "expected": 628.4333333333333,
+      "actual": 628.433333,
+      "paused": true,
+      "active": 8
+    },
+    {
+      "episode": 2,
+      "chapter": 10,
+      "expected": 708.1333333333333,
+      "actual": 708.133333,
+      "paused": true,
+      "active": 9
+    },
+    {
+      "episode": 2,
+      "chapter": 11,
+      "expected": 791.4,
+      "actual": 791.4,
+      "paused": true,
+      "active": 10
+    },
+    {
+      "episode": 2,
+      "chapter": 12,
+      "expected": 870.2,
+      "actual": 870.2,
+      "paused": true,
+      "active": 11
+    },
+    {
+      "episode": 3,
+      "chapter": 1,
+      "expected": 0.0,
+      "actual": 0,
+      "paused": true,
+      "active": 0
+    },
+    {
+      "episode": 3,
+      "chapter": 2,
+      "expected": 79.26666666666667,
+      "actual": 79.266666,
+      "paused": true,
+      "active": 1
+    },
+    {
+      "episode": 3,
+      "chapter": 3,
+      "expected": 163.73333333333332,
+      "actual": 163.733333,
+      "paused": true,
+      "active": 2
+    },
+    {
+      "episode": 3,
+      "chapter": 4,
+      "expected": 234.13333333333333,
+      "actual": 234.133333,
+      "paused": true,
+      "active": 3
+    },
+    {
+      "episode": 3,
+      "chapter": 5,
+      "expected": 309.7,
+      "actual": 309.7,
+      "paused": true,
+      "active": 4
+    },
+    {
+      "episode": 3,
+      "chapter": 6,
+      "expected": 387.9,
+      "actual": 387.9,
+      "paused": true,
+      "active": 5
+    },
+    {
+      "episode": 3,
+      "chapter": 7,
+      "expected": 462.8,
+      "actual": 462.8,
+      "paused": true,
+      "active": 6
+    },
+    {
+      "episode": 3,
+      "chapter": 8,
+      "expected": 545.8333333333334,
+      "actual": 545.833333,
+      "paused": true,
+      "active": 7
+    },
+    {
+      "episode": 3,
+      "chapter": 9,
+      "expected": 621.6333333333333,
+      "actual": 621.633333,
+      "paused": true,
+      "active": 8
+    },
+    {
+      "episode": 3,
+      "chapter": 10,
+      "expected": 699.4666666666667,
+      "actual": 699.466666,
+      "paused": true,
+      "active": 9
+    },
+    {
+      "episode": 3,
+      "chapter": 11,
+      "expected": 779.2,
+      "actual": 779.2,
+      "paused": true,
+      "active": 10
+    },
+    {
+      "episode": 3,
+      "chapter": 12,
+      "expected": 863.4,
+      "actual": 863.4,
+      "paused": true,
+      "active": 11
+    },
+    {
+      "episode": 3,
+      "chapter": 13,
+      "expected": 957.6333333333333,
+      "actual": 957.633333,
+      "paused": true,
+      "active": 12
+    },
+    {
+      "episode": 4,
+      "chapter": 1,
+      "expected": 0.0,
+      "actual": 0,
+      "paused": true,
+      "active": 0
+    },
+    {
+      "episode": 4,
+      "chapter": 2,
+      "expected": 66.76666666666667,
+      "actual": 66.766666,
+      "paused": true,
+      "active": 1
+    },
+    {
+      "episode": 4,
+      "chapter": 3,
+      "expected": 132.5,
+      "actual": 132.5,
+      "paused": true,
+      "active": 2
+    },
+    {
+      "episode": 4,
+      "chapter": 4,
+      "expected": 197.9,
+      "actual": 197.9,
+      "paused": true,
+      "active": 3
+    },
+    {
+      "episode": 4,
+      "chapter": 5,
+      "expected": 267.1,
+      "actual": 267.1,
+      "paused": true,
+      "active": 4
+    },
+    {
+      "episode": 4,
+      "chapter": 6,
+      "expected": 340.76666666666665,
+      "actual": 340.766666,
+      "paused": true,
+      "active": 5
+    },
+    {
+      "episode": 4,
+      "chapter": 7,
+      "expected": 414.3,
+      "actual": 414.3,
+      "paused": true,
+      "active": 6
+    },
+    {
+      "episode": 4,
+      "chapter": 8,
+      "expected": 500.8333333333333,
+      "actual": 500.833333,
+      "paused": true,
+      "active": 7
+    },
+    {
+      "episode": 5,
+      "chapter": 1,
+      "expected": 0.0,
+      "actual": 0,
+      "paused": true,
+      "active": 0
+    },
+    {
+      "episode": 5,
+      "chapter": 2,
+      "expected": 68.43333333333334,
+      "actual": 68.433333,
+      "paused": true,
+      "active": 1
+    },
+    {
+      "episode": 5,
+      "chapter": 3,
+      "expected": 144.46666666666667,
+      "actual": 144.466666,
+      "paused": true,
+      "active": 2
+    },
+    {
+      "episode": 5,
+      "chapter": 4,
+      "expected": 224.06666666666666,
+      "actual": 224.066666,
+      "paused": true,
+      "active": 3
+    },
+    {
+      "episode": 5,
+      "chapter": 5,
+      "expected": 297.6333333333333,
+      "actual": 297.633333,
+      "paused": true,
+      "active": 4
+    },
+    {
+      "episode": 5,
+      "chapter": 6,
+      "expected": 378.8333333333333,
+      "actual": 378.833333,
+      "paused": true,
+      "active": 5
+    },
+    {
+      "episode": 6,
+      "chapter": 1,
+      "expected": 0.0,
+      "actual": 0,
+      "paused": true,
+      "active": 0
+    },
+    {
+      "episode": 6,
+      "chapter": 2,
+      "expected": 70.7,
+      "actual": 70.7,
+      "paused": true,
+      "active": 1
+    },
+    {
+      "episode": 6,
+      "chapter": 3,
+      "expected": 141.03333333333333,
+      "actual": 141.033333,
+      "paused": true,
+      "active": 2
+    },
+    {
+      "episode": 6,
+      "chapter": 4,
+      "expected": 222.73333333333332,
+      "actual": 222.733333,
+      "paused": true,
+      "active": 3
+    }
+  ],
+  "paused_previous": {
+    "app": {
+      "activeIndex": 4,
+      "episodeNumber": 5,
+      "paused": true,
+      "time": 0,
+      "captionCount": 137,
+      "chapterCount": 6,
+      "autoNext": false,
+      "source": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode05-v1/Mr_Bits_Episode05_Which_Move_Goes_First_Bella_1080p.mp4",
+      "loading": false
+    },
+    "source": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode05-v1/Mr_Bits_Episode05_Which_Move_Goes_First_Bella_1080p.mp4",
+    "duration": 468.333333,
+    "paused": true,
+    "chapterCount": 6,
+    "active": 4,
+    "autoNext": false
+  },
+  "paused_next": {
+    "app": {
+      "activeIndex": 5,
+      "episodeNumber": 6,
+      "paused": true,
+      "time": 0,
+      "captionCount": 92,
+      "chapterCount": 4,
+      "autoNext": false,
+      "source": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode06-v1/Mr_Bits_Episode06_The_Only_Legal_Reply_Bella_1080p.mp4",
+      "loading": false
+    },
+    "source": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode06-v1/Mr_Bits_Episode06_The_Only_Legal_Reply_Bella_1080p.mp4",
+    "duration": 308.867,
+    "paused": true,
+    "chapterCount": 4,
+    "active": 5,
+    "autoNext": false
+  },
+  "playing_queue": {
+    "app": {
+      "activeIndex": 1,
+      "episodeNumber": 2,
+      "paused": false,
+      "time": 0.033418,
+      "captionCount": 265,
+      "chapterCount": 12,
+      "autoNext": false,
+      "source": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode02-v1/Mr_Bits_Episode02_The_Search_That_Comes_Back_Bella_1080p.mp4",
+      "loading": false
+    },
+    "source": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode02-v1/Mr_Bits_Episode02_The_Search_That_Comes_Back_Bella_1080p.mp4",
+    "duration": 967.133333,
+    "paused": false,
+    "chapterCount": 12,
+    "active": 1,
+    "autoNext": false
+  },
+  "playing_previous": {
+    "app": {
+      "activeIndex": 1,
+      "episodeNumber": 2,
+      "paused": false,
+      "time": 0.035173,
+      "captionCount": 265,
+      "chapterCount": 12,
+      "autoNext": false,
+      "source": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode02-v1/Mr_Bits_Episode02_The_Search_That_Comes_Back_Bella_1080p.mp4",
+      "loading": false
+    },
+    "source": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode02-v1/Mr_Bits_Episode02_The_Search_That_Comes_Back_Bella_1080p.mp4",
+    "duration": 967.133333,
+    "paused": false,
+    "chapterCount": 12,
+    "active": 1,
+    "autoNext": false
+  },
+  "playing_next": {
+    "app": {
+      "activeIndex": 2,
+      "episodeNumber": 3,
+      "paused": false,
+      "time": 0.027447,
+      "captionCount": 284,
+      "chapterCount": 13,
+      "autoNext": false,
+      "source": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode03-v1/Mr_Bits_Episode03_The_Rules_Behind_Every_Move_Bella_1080p.mp4",
+      "loading": false
+    },
+    "source": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode03-v1/Mr_Bits_Episode03_The_Rules_Behind_Every_Move_Bella_1080p.mp4",
+    "duration": 1055.3,
+    "paused": false,
+    "chapterCount": 13,
+    "active": 2,
+    "autoNext": false
+  },
+  "playing_chapter": {
+    "paused": false,
+    "time": 85.104682,
+    "expected": 84.9
+  },
+  "ended_checks": [
+    {
+      "trigger": "synthetic ended event / unchecked",
+      "activeIndex": 0,
+      "paused": true
+    },
+    {
+      "trigger": "synthetic ended event / opted in",
+      "activeIndex": 1,
+      "paused": false
+    },
+    {
+      "trigger": "synthetic ended event / last episode",
+      "activeIndex": 5,
+      "paused": true
+    },
+    {
+      "trigger": "native ended event / previous MP4 tail",
+      "activeIndex": 5,
+      "paused": false
+    }
+  ],
+  "mobile": {
+    "overflow": false,
+    "videoWidth": 356,
+    "viewport": 390,
+    "queueCount": 6,
+    "visibleChapters": 4
+  },
+  "series_hub": [
+    {
+      "viewport": "desktop",
+      "overflow": false,
+      "cards": [
+        {
+          "title": "What Makes a Move Good?",
+          "page": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE.html",
+          "poster": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode01-v3/final-checks/poster.png",
+          "media": [
+            "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode01-v3/Mr_Bits_What_Makes_A_Move_Good_Bella_V3_1080p.mp4"
+          ]
+        },
+        {
+          "title": "The Search That Comes Back",
+          "page": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_02.html",
+          "poster": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode02-v1/final-checks/poster.png",
+          "media": [
+            "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode02-v1/Mr_Bits_Episode02_The_Search_That_Comes_Back_Bella_1080p.mp4"
+          ]
+        },
+        {
+          "title": "The Rules Behind Every Move",
+          "page": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_03.html",
+          "poster": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode03-v1/final-checks/poster.png",
+          "media": [
+            "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode03-v1/Mr_Bits_Episode03_The_Rules_Behind_Every_Move_Bella_1080p.mp4"
+          ]
+        },
+        {
+          "title": "The Branch You Can Stop Searching",
+          "page": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_04.html",
+          "poster": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode04-v1/final-checks/poster.png",
+          "media": [
+            "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode04-v1/Mr_Bits_Episode04_The_Branch_You_Can_Stop_Searching_Bella_1080p.mp4"
+          ]
+        },
+        {
+          "title": "Which Move Goes First?",
+          "page": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_05.html",
+          "poster": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode05-v1/final-checks/poster.png",
+          "media": [
+            "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode05-v1/Mr_Bits_Episode05_Which_Move_Goes_First_Bella_1080p.mp4"
+          ]
+        },
+        {
+          "title": "The Only Legal Reply",
+          "page": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_06.html",
+          "poster": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode06-v1/final-checks/poster.png",
+          "media": [
+            "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode06-v1/Mr_Bits_Episode06_The_Only_Legal_Reply_Bella_1080p.mp4"
+          ]
+        }
+      ],
+      "playlist": [
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_PLAYLIST.html"
+      ],
+      "links": [
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_PLAYLIST.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode01-v3/Mr_Bits_What_Makes_A_Move_Good_Bella_V3_1080p.mp4",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_02.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_02.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_02.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode02-v1/Mr_Bits_Episode02_The_Search_That_Comes_Back_Bella_1080p.mp4",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_03.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_03.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_03.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode03-v1/Mr_Bits_Episode03_The_Rules_Behind_Every_Move_Bella_1080p.mp4",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_04.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_04.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_04.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode04-v1/Mr_Bits_Episode04_The_Branch_You_Can_Stop_Searching_Bella_1080p.mp4",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_05.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_05.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_05.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode05-v1/Mr_Bits_Episode05_Which_Move_Goes_First_Bella_1080p.mp4",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_06.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_06.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_06.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode06-v1/Mr_Bits_Episode06_The_Only_Legal_Reply_Bella_1080p.mp4",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_V1.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_V2.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_V3.html"
+      ],
+      "images": [
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode01-v3/final-checks/poster.png",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode02-v1/final-checks/poster.png",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode03-v1/final-checks/poster.png",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode04-v1/final-checks/poster.png",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode05-v1/final-checks/poster.png",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode06-v1/final-checks/poster.png"
+      ]
+    },
+    {
+      "viewport": "mobile",
+      "overflow": false,
+      "cards": [
+        {
+          "title": "What Makes a Move Good?",
+          "page": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE.html",
+          "poster": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode01-v3/final-checks/poster.png",
+          "media": [
+            "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode01-v3/Mr_Bits_What_Makes_A_Move_Good_Bella_V3_1080p.mp4"
+          ]
+        },
+        {
+          "title": "The Search That Comes Back",
+          "page": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_02.html",
+          "poster": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode02-v1/final-checks/poster.png",
+          "media": [
+            "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode02-v1/Mr_Bits_Episode02_The_Search_That_Comes_Back_Bella_1080p.mp4"
+          ]
+        },
+        {
+          "title": "The Rules Behind Every Move",
+          "page": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_03.html",
+          "poster": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode03-v1/final-checks/poster.png",
+          "media": [
+            "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode03-v1/Mr_Bits_Episode03_The_Rules_Behind_Every_Move_Bella_1080p.mp4"
+          ]
+        },
+        {
+          "title": "The Branch You Can Stop Searching",
+          "page": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_04.html",
+          "poster": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode04-v1/final-checks/poster.png",
+          "media": [
+            "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode04-v1/Mr_Bits_Episode04_The_Branch_You_Can_Stop_Searching_Bella_1080p.mp4"
+          ]
+        },
+        {
+          "title": "Which Move Goes First?",
+          "page": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_05.html",
+          "poster": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode05-v1/final-checks/poster.png",
+          "media": [
+            "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode05-v1/Mr_Bits_Episode05_Which_Move_Goes_First_Bella_1080p.mp4"
+          ]
+        },
+        {
+          "title": "The Only Legal Reply",
+          "page": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_06.html",
+          "poster": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode06-v1/final-checks/poster.png",
+          "media": [
+            "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode06-v1/Mr_Bits_Episode06_The_Only_Legal_Reply_Bella_1080p.mp4"
+          ]
+        }
+      ],
+      "playlist": [
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_PLAYLIST.html"
+      ],
+      "links": [
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_PLAYLIST.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode01-v3/Mr_Bits_What_Makes_A_Move_Good_Bella_V3_1080p.mp4",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_02.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_02.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_02.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode02-v1/Mr_Bits_Episode02_The_Search_That_Comes_Back_Bella_1080p.mp4",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_03.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_03.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_03.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode03-v1/Mr_Bits_Episode03_The_Rules_Behind_Every_Move_Bella_1080p.mp4",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_04.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_04.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_04.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode04-v1/Mr_Bits_Episode04_The_Branch_You_Can_Stop_Searching_Bella_1080p.mp4",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_05.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_05.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_05.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode05-v1/Mr_Bits_Episode05_Which_Move_Goes_First_Bella_1080p.mp4",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_06.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_06.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_06.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode06-v1/Mr_Bits_Episode06_The_Only_Legal_Reply_Bella_1080p.mp4",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_V1.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_V2.html",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_V3.html"
+      ],
+      "images": [
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode01-v3/final-checks/poster.png",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode02-v1/final-checks/poster.png",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode03-v1/final-checks/poster.png",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode04-v1/final-checks/poster.png",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode05-v1/final-checks/poster.png",
+        "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode06-v1/final-checks/poster.png"
+      ]
+    }
+  ],
+  "page_errors": [],
+  "remote_requests": [],
+  "screenshots": [
+    "reports\\episode06_v1_playlist_desktop.png",
+    "reports\\episode06_v1_playlist_episode06.png",
+    "reports\\episode06_v1_playlist_mobile.png",
+    "reports\\episode06_v1_series_hub_desktop.png",
+    "reports\\episode06_v1_series_hub_mobile.png"
+  ],
+  "capture_layout_proofs": [
+    {
+      "file": "reports\\episode06_v1_playlist_desktop.png",
+      "before": {
+        "innerWidth": 1500,
+        "clientWidth": 1500,
+        "scrollWidth": 1500,
+        "visualViewportWidth": 1500,
+        "smallQuery": false,
+        "narrowQuery": false,
+        "main": {
+          "x": 0,
+          "right": 1500,
+          "width": 1500
+        },
+        "video": {
+          "x": 39,
+          "right": 1089,
+          "width": 1050
+        },
+        "queue": {
+          "x": 1112,
+          "right": 1462,
+          "width": 350
+        }
+      },
+      "after": {
+        "innerWidth": 1500,
+        "clientWidth": 1500,
+        "scrollWidth": 1500,
+        "visualViewportWidth": 1500,
+        "smallQuery": false,
+        "narrowQuery": false,
+        "main": {
+          "x": 0,
+          "right": 1500,
+          "width": 1500
+        },
+        "video": {
+          "x": 39,
+          "right": 1089,
+          "width": 1050
+        },
+        "queue": {
+          "x": 1112,
+          "right": 1462,
+          "width": 350
+        }
+      },
+      "captureHeight": 1120
+    },
+    {
+      "file": "reports\\episode06_v1_playlist_episode06.png",
+      "before": {
+        "innerWidth": 1500,
+        "clientWidth": 1500,
+        "scrollWidth": 1500,
+        "visualViewportWidth": 1500,
+        "smallQuery": false,
+        "narrowQuery": false,
+        "main": {
+          "x": 0,
+          "right": 1500,
+          "width": 1500
+        },
+        "video": {
+          "x": 39,
+          "right": 1089,
+          "width": 1050
+        },
+        "queue": {
+          "x": 1112,
+          "right": 1462,
+          "width": 350
+        }
+      },
+      "after": {
+        "innerWidth": 1500,
+        "clientWidth": 1500,
+        "scrollWidth": 1500,
+        "visualViewportWidth": 1500,
+        "smallQuery": false,
+        "narrowQuery": false,
+        "main": {
+          "x": 0,
+          "right": 1500,
+          "width": 1500
+        },
+        "video": {
+          "x": 39,
+          "right": 1089,
+          "width": 1050
+        },
+        "queue": {
+          "x": 1112,
+          "right": 1462,
+          "width": 350
+        }
+      },
+      "captureHeight": 1120
+    },
+    {
+      "file": "reports\\episode06_v1_playlist_mobile.png",
+      "before": {
+        "innerWidth": 390,
+        "clientWidth": 390,
+        "scrollWidth": 390,
+        "visualViewportWidth": 390,
+        "smallQuery": true,
+        "narrowQuery": true,
+        "main": {
+          "x": 0,
+          "right": 390,
+          "width": 390
+        },
+        "video": {
+          "x": 17,
+          "right": 373,
+          "width": 356
+        },
+        "queue": {
+          "x": 16,
+          "right": 374,
+          "width": 358
+        }
+      },
+      "after": {
+        "innerWidth": 390,
+        "clientWidth": 390,
+        "scrollWidth": 390,
+        "visualViewportWidth": 390,
+        "smallQuery": true,
+        "narrowQuery": true,
+        "main": {
+          "x": 0,
+          "right": 390,
+          "width": 390
+        },
+        "video": {
+          "x": 17,
+          "right": 373,
+          "width": 356
+        },
+        "queue": {
+          "x": 16,
+          "right": 374,
+          "width": 358
+        }
+      },
+      "captureHeight": 1946
+    },
+    {
+      "file": "reports\\episode06_v1_series_hub_desktop.png",
+      "before": {
+        "innerWidth": 1500,
+        "clientWidth": 1500,
+        "scrollWidth": 1500,
+        "visualViewportWidth": 1500,
+        "smallQuery": false,
+        "narrowQuery": false,
+        "main": {
+          "x": 90,
+          "right": 1410,
+          "width": 1320
+        },
+        "video": null,
+        "queue": null
+      },
+      "after": {
+        "innerWidth": 1500,
+        "clientWidth": 1500,
+        "scrollWidth": 1500,
+        "visualViewportWidth": 1500,
+        "smallQuery": false,
+        "narrowQuery": false,
+        "main": {
+          "x": 90,
+          "right": 1410,
+          "width": 1320
+        },
+        "video": null,
+        "queue": null
+      },
+      "captureHeight": 3022
+    },
+    {
+      "file": "reports\\episode06_v1_series_hub_mobile.png",
+      "before": {
+        "innerWidth": 390,
+        "clientWidth": 390,
+        "scrollWidth": 390,
+        "visualViewportWidth": 390,
+        "smallQuery": true,
+        "narrowQuery": true,
+        "main": {
+          "x": 0,
+          "right": 390,
+          "width": 390
+        },
+        "video": null,
+        "queue": null
+      },
+      "after": {
+        "innerWidth": 390,
+        "clientWidth": 390,
+        "scrollWidth": 390,
+        "visualViewportWidth": 390,
+        "smallQuery": true,
+        "narrowQuery": true,
+        "main": {
+          "x": 0,
+          "right": 390,
+          "width": 390
+        },
+        "video": null,
+        "queue": null
+      },
+      "captureHeight": 3848
+    }
+  ],
+  "limits": "Muted browser checks include synthetic ended events and natural playback of the previous episode's tail into the latest episode."
+}

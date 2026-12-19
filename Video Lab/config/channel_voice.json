@@ -1,0 +1,16 @@
+{
+  "choice": "F5",
+  "audition_revision": "usv2",
+  "provider": "ElevenLabs",
+  "name": "Mr. Bits - F5 American Storyteller",
+  "selection_source": "Creator explicitly chose F5 in chat on 2026-12-01",
+  "audition_file": "audio/generated/voice-design/F5/usv2/F51.mp3",
+  "audition_sha256": "f5cb37ad374702d22325ea6a086801fa77482300aba448a10d2c8e167b8f4d28",
+  "voice_design_model": "eleven_ttv_v3",
+  "language": "en",
+  "accent_direction": "General American",
+  "fingerprint": "c7aea19c40f144407794d7cd308fd471420cf00822747708559caa0f990ab1b5",
+  "voice_id": "3svTYt1dIkb8yPzN7FHA",
+  "state": "saved",
+  "saved_utc": "2026-11-30T23:42:45.076440+00:00"
+}

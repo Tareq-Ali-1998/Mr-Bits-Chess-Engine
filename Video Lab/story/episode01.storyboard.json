@@ -1,0 +1,814 @@
+{
+  "schema": "mrbits.video.storyboard.v1",
+  "episode_id": "episode01",
+  "title": "Mr. Bits: One Board, Many Futures",
+  "language": "en",
+  "audience": "Curious programmers; chess concepts are explained when needed.",
+  "narrator_perspective": "Third person, focused on the engine and its engineering.",
+  "status": "Production script: F5 revision-2 voice approved; complete first review cut rendered. Measured delivery timing is in renders/episode01/timeline.json.",
+  "target_duration": 900,
+  "timing_unit": "seconds",
+  "timing_contract": "Chapter windows and visual beats are editorial targets, not measured speech timings. After the voice is chosen, align to full generated utterances and revise holds or text to fit. Never cut a word or phoneme to force a target window.",
+  "audio_contract": {
+    "finish_full_utterance": true,
+    "overlap_narration": false,
+    "minimum_tail_padding_seconds": 0.35,
+    "voice_status": "Creator approved exact F5 usv2 preview; reusable ElevenLabs voice saved and used for all twelve complete chapter recordings."
+  },
+  "chapters": [
+    {
+      "id": "01_decision",
+      "title": "A decision hidden inside a board",
+      "start": 0,
+      "target_duration": 65,
+      "pause_budget": 8,
+      "narration": "A chessboard can look completely still. But ask a computer to choose its next move, and that quiet position opens into a crowd of possible futures. A promising move. An awkward reply. A capture that looks brilliant until something captures back.\n\nThis is Mr. Bits, a chess engine written in C plus plus. Its story is about the engineering inside that decision: how a position is represented, how a future is explored, and how the program returns to try another one.\n\nThe project began around 2022 and 2023, when its creator was doing competitive programming beside a friend who had started playing chess. The friend asked a simple question: could he code a chess engine?\n\nWhat followed became a long-running personal project. And its most revealing idea is surprisingly small: explore another future, without needing another complete world to keep it in.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 15,
+          "action": "Hold a correctly oriented board; one candidate route opens into possible replies.",
+          "onscreen": "ONE POSITION",
+          "notes": "Illustrative candidates, not claimed engine rankings. White at bottom; a1 dark."
+        },
+        {
+          "offset": 15,
+          "duration": 16,
+          "action": "The active route becomes the Mr. Bits coordinate-to-bit motif; reveal the engine title.",
+          "onscreen": "MR. BITS \u00b7 C++ CHESS ENGINE",
+          "notes": "Keep the title compact and the board present."
+        },
+        {
+          "offset": 31,
+          "duration": 19,
+          "action": "Brief abstract split between chess and competitive programming; show the friend's question.",
+          "onscreen": "Can you code a chess engine?",
+          "notes": "No fabricated personal photographs; use an abstract scene unless creator supplies assets."
+        },
+        {
+          "offset": 50,
+          "duration": 15,
+          "action": "Return to one board and several translucent futures; establish the teal parent-state bracket.",
+          "onscreen": "ONE BOARD. MANY FUTURES.",
+          "notes": "Let the last phrase finish before the next chapter."
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "README.md",
+          "note": "Creator-reported origin story, 2022\u20132023 period and original-engine ownership."
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2603,
+          "note": "Original make/search/restore loop."
+        }
+      ],
+      "narration_word_count": 142,
+      "estimated_spoken_wpm": 149.5
+    },
+    {
+      "id": "02_growth",
+      "title": "Why another ply changes the problem",
+      "start": 65,
+      "target_duration": 70,
+      "pause_budget": 8,
+      "narration": "Start with a familiar move: the White pawn goes from e two to e four. Black gets a reply, and White gets another choice after that. One move by one side is called a ply. Searching six plies means looking through six alternating choices, rather than six complete White-and-Black pairs.\n\nNow imagine a simplified tree where every position offers thirty choices. One level has thirty branches. Two levels have nine hundred. After six levels, there are seven hundred and twenty-nine million paths to the leaves. Real chess does not keep a fixed branching factor, and this is not a measured Mr. Bits node count. It is an illustration of the pressure.\n\nEvery operation repeated at a node joins that multiplication. Finding the pieces. Carrying a move. Updating a score. Copying state. Saving a little work once may be unremarkable. Saving it throughout a search can change how much useful thinking fits inside the clock.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 18,
+          "action": "Animate e2e4 and the legal reply c7c5; label alternating levels as plies.",
+          "onscreen": "1 PLY = ONE SIDE'S MOVE",
+          "notes": "Validate this line in the production chess fixture."
+        },
+        {
+          "offset": 18,
+          "duration": 28,
+          "action": "Grow a stylized tree from 30 to 900 to 30^6; expand density without pretending every drawn line is present.",
+          "onscreen": "TOY MODEL: 30 CHOICES AT EVERY PLY",
+          "notes": "Label 729,000,000 leaf paths as illustrative, not benchmark telemetry."
+        },
+        {
+          "offset": 46,
+          "duration": 24,
+          "action": "Zoom into one visited node; show four small work tokens repeating across the tree.",
+          "onscreen": "SMALL COST \u00d7 MANY NODES",
+          "notes": "The camera settles before explaining the four tokens."
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2450,
+          "note": "Recursive search decreases remaining depth per move."
+        },
+        {
+          "file": "Video Lab/research/ENGINE_FACTS.md",
+          "note": "Growth illustration is editorial mathematics, not an engine measurement."
+        }
+      ],
+      "narration_word_count": 154,
+      "estimated_spoken_wpm": 149.0,
+      "chess_fixture": "opening"
+    },
+    {
+      "id": "03_position",
+      "title": "What is there, and where is it?",
+      "start": 135,
+      "target_duration": 85,
+      "pause_budget": 9,
+      "narration": "Mr. Bits keeps two complementary views of the position. The first is a grid: eight rows, eight columns, with a byte-sized cell for each square. A small piece code identifies the type, and another bit distinguishes White. The grid answers a direct question: what is on this square?\n\nTwo more integers answer a different question: where are White's pieces, and where are Black's? Each is a sixty-four-bit occupancy mask. A set bit marks an occupied square for that color.\n\nTo visit the moving side's pieces, the search copies its mask, finds the most significant set bit, and clears that bit from the local copy. Lookup tables translate the bit into a row and column. The loop continues until no occupied bits remain. It does not need to inspect every empty square just to locate pieces.\n\nThe grid still matters: occupancy alone cannot tell a rook from a pawn. Movement counters and the surrounding state also retain information that a board image cannot show. These structures work together; none is a complete chess position by itself.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 22,
+          "action": "Lift a grid square into a byte tile; highlight type and color fields, then return it to the board.",
+          "onscreen": "GRID: WHAT IS ON A SQUARE?",
+          "notes": "Use original low-four-bit piece codes: White knight 1011; Black knight 0011."
+        },
+        {
+          "offset": 22,
+          "duration": 20,
+          "action": "Slide aligned White and Black 64-lamp panels beside the board.",
+          "onscreen": "MASKS: WHERE ARE THE PIECES?",
+          "notes": "Actual engine mapping is a8=bit0 and h1=bit63; do not use library a1-first indexing."
+        },
+        {
+          "offset": 42,
+          "duration": 27,
+          "action": "Highlight the local mask's highest set bit, connect it to its square, clear the local copy and repeat.",
+          "onscreen": "FIND \u00b7 VISIT \u00b7 CLEAR LOCAL BIT",
+          "notes": "Do not clear the live position mask; while(nonzero) protects the MSB operation."
+        },
+        {
+          "offset": 69,
+          "duration": 16,
+          "action": "Connect grid, masks and movement counters into one compact state panel.",
+          "onscreen": "COMPLEMENTARY VIEWS",
+          "notes": "Do not label the small payload as total engine memory."
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 23,
+          "note": "Board, counters and occupancy-mask declarations."
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 533,
+          "note": "Piece codes and board initialization."
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 574,
+          "note": "a8-first bit/square lookup tables."
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2457,
+          "note": "Occupied-piece iteration through the copied mask."
+        }
+      ],
+      "narration_word_count": 175,
+      "estimated_spoken_wpm": 138.2
+    },
+    {
+      "id": "04_move",
+      "title": "A move in sixteen bits",
+      "start": 220,
+      "target_duration": 75,
+      "pause_budget": 7,
+      "narration": "A move does not need to travel through the search as a sentence. Mr. Bits packs it into sixteen bits: two bytes.\n\nA row has eight possible values, so three bits are enough. The same is true of a column. A source row, source column, destination row and destination column therefore take twelve bits altogether. Four more are reserved for the move type, including promotions, castling and en passant.\n\nReturn to e two to e four. In this engine's top-to-bottom row convention, those coordinates are six, four, four, four. With the ordinary-move tag, they become hexadecimal zero nine two six. Each colored section of the ribbon still points back to the coordinate it represents.\n\nShifts and masks recover the fields when the program needs them. That compact token can sit inside a move list, enter a recursive call, and identify the move that must later be reversed. The benefit is not a magical number. It is a consistent representation used throughout the work.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 16,
+          "action": "Pull four coordinate labels from e2e4 into four groups of three cells.",
+          "onscreen": "4 COORDINATES \u00d7 3 BITS = 12 BITS",
+          "notes": "Source row6,col4; destination row4,col4."
+        },
+        {
+          "offset": 16,
+          "duration": 23,
+          "action": "Add the four-bit move tag and resolve the complete ribbon.",
+          "onscreen": "0000 | 100 | 100 | 100 | 110",
+          "notes": "High-to-low: tag, destination column, destination row, source column, source row. Ordinary tag=0."
+        },
+        {
+          "offset": 39,
+          "duration": 20,
+          "action": "Decode the ribbon into e2 and e4, then show decimal and hexadecimal values.",
+          "onscreen": "e2e4 \u2192 2342 \u2192 0x0926",
+          "notes": "No alternate 6-bit-from/6-bit-to encoding."
+        },
+        {
+          "offset": 59,
+          "duration": 16,
+          "action": "Carry the same two-byte token through a move list into the active search path.",
+          "onscreen": "ONE MOVE TOKEN THROUGH THE SEARCH",
+          "notes": "No large code listing; a short verified encoding expression may annotate the final hold."
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 594,
+          "note": "Packed move construction in precomputation."
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 1529,
+          "note": "Move-field decoding and move-tag handling."
+        }
+      ],
+      "narration_word_count": 163,
+      "estimated_spoken_wpm": 143.8
+    },
+    {
+      "id": "05_tables",
+      "title": "Prepare geometry once",
+      "start": 295,
+      "target_duration": 70,
+      "pause_budget": 7,
+      "narration": "Some questions depend on the position. Others depend only on the geometry of the board. A knight's possible jumps from a square do not need to be rediscovered every time a new position reaches that square.\n\nBefore searching, Mr. Bits prepares movement tables. Knights and kings have short step lists. Rooks and bishops have directional rays. Queens combine the two kinds of sliding movement. Pawn candidates account for their direction.\n\nThese are possibilities on an otherwise empty board, not a precalculated chess game. During search, the actual position still decides what a ray can reach. A friendly piece blocks it. An enemy piece can be captured, and then the ray stops. Special moves need their own state-dependent checks.\n\nThe prepared information is reused inside a worker. That is a deliberate memory trade: keep useful geometry available, and remove repeated construction from a much more frequently executed path. Preparing the table once matters just as much as having the table at all.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 18,
+          "action": "Show a knight's fixed jumps from one square; stamp them onto a preparation card.",
+          "onscreen": "BOARD GEOMETRY",
+          "notes": "Potential geometric steps are distinct from legal moves in a full position."
+        },
+        {
+          "offset": 18,
+          "duration": 24,
+          "action": "Build bishop/rook ray cards, then combine them into queen geometry.",
+          "onscreen": "PREPARE ONCE PER WORKER",
+          "notes": "No animation that suggests the entire future game tree is stored."
+        },
+        {
+          "offset": 42,
+          "duration": 18,
+          "action": "Restore occupied pieces; stop a ray at a friendly blocker, then demonstrate capture-and-stop.",
+          "onscreen": "THE POSITION STILL MATTERS",
+          "notes": "Use legal fixture arrangements."
+        },
+        {
+          "offset": 60,
+          "duration": 10,
+          "action": "Show prepared cards being read repeatedly as nodes change.",
+          "onscreen": "REUSE THE ANSWER",
+          "notes": "Avoid invented timing or speedup counters."
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 594,
+          "note": "Empty-board move geometry tables."
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 1229,
+          "note": "Runtime occupancy and special-move logic."
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2863,
+          "note": "One-time table construction guard."
+        }
+      ],
+      "narration_word_count": 161,
+      "estimated_spoken_wpm": 153.3
+    },
+    {
+      "id": "06_restore",
+      "title": "Borrow a future, then return it",
+      "start": 365,
+      "target_duration": 125,
+      "pause_budget": 18,
+      "narration": "Now comes the loop at the heart of the original Kernel. Suppose a candidate move captures a piece. The search needs to see the resulting position, explore replies, and then try a different candidate from exactly the same parent.\n\nOne approach would be to copy a complete board for each child. The original recursive hot path takes another approach. Before changing the current board, it remembers the information needed for the return: the destination's piece and movement counter, the occupancy masks, and the two running scores.\n\nThen Make Changes commits the move. The program calls its recursive search, named Magic, for the other side with one less ply remaining. For a moment, this board belongs to that possible future.\n\nWhen the call returns, the caller restores the saved masks and scores. Return Changes restores the board cells and counters. Those two parts together complete the undo. Calling Return Changes alone is not the whole restoration protocol.\n\nThe next candidate therefore starts from the same parent, rather than from the previous candidate's leftovers. An ordinary move or capture involves two board squares. En passant touches a third square, and castling involves four. Those special cases are why reversible state deserves so much attention.\n\nMemory is still being used for saved values, move lists, tables and the active call stack. The important saving is more precise: this path does not keep a separate complete board for every future it visits.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 18,
+          "action": "Settle on one validated capture position; retain a teal parent bracket throughout.",
+          "onscreen": "THE PARENT POSITION",
+          "notes": "Use the original manual restoration protocol, not the later RAII guard. Fixture: hero_knight_capture (f3d4), prepared by its explicit legal history."
+        },
+        {
+          "offset": 18,
+          "duration": 24,
+          "action": "Save captured piece/counter, masks and scores onto a small state rail; animate commitment.",
+          "onscreen": "REMEMBER \u2192 MAKE",
+          "notes": "The rail represents the actual saved information, not a whole-board snapshot."
+        },
+        {
+          "offset": 42,
+          "duration": 24,
+          "action": "Follow one child reply down the active path; keep siblings faint and waiting.",
+          "onscreen": "Magic(depth \u2212 1, other side, \u2026)",
+          "notes": "A short source-label annotation appears only after the visual mechanism is clear."
+        },
+        {
+          "offset": 66,
+          "duration": 25,
+          "action": "Return from the child, restore masks/scores, then restore cells/counters; compare with the saved parent.",
+          "onscreen": "RESTORE GLOBALS + ReturnChanges",
+          "notes": "Animate data restoration explicitly; do not reverse the entire movie as a substitute."
+        },
+        {
+          "offset": 91,
+          "duration": 20,
+          "action": "Show compact en-passant and castling touched-square examples.",
+          "onscreen": "2 SQUARES \u00b7 3 SQUARES \u00b7 4 SQUARES",
+          "notes": "Use white_en_passant and white_castling fixtures. Promotion uses white_promotion if shown; it retains a two-square footprint. Do not silently use the later Black EP fix as original code."
+        },
+        {
+          "offset": 111,
+          "duration": 14,
+          "action": "Pull back to one board and an active-path stack, while previously visited branches fade away.",
+          "onscreen": "KEEP THE RETURN PATH, NOT EVERY VISITED BOARD",
+          "notes": "Do not display total RAM or claim zero memory."
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2603,
+          "note": "Saved values and make/search/restore sequence in original recursion."
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 1529,
+          "note": "MakeChanges branches."
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2071,
+          "note": "ReturnChanges restores board/counter cells; caller restores masks/scores."
+        }
+      ],
+      "narration_word_count": 238,
+      "estimated_spoken_wpm": 133.5,
+      "chess_fixture": "hero_knight_capture"
+    },
+    {
+      "id": "07_score",
+      "title": "Update what changed",
+      "start": 490,
+      "target_duration": 75,
+      "pause_budget": 8,
+      "narration": "The same principle appears in the original evaluation. A position has material on the board, but it also matters where that material stands. Mr. Bits combines piece values with piece-square contributions, and keeps running totals for the engine and its opponent.\n\nMove a knight from one square to another. Its old square contribution leaves the total, and its new contribution enters. If the move captures something, the captured piece's material and square contribution leave the opponent's total. A promotion changes the material as well.\n\nThe initial totals are calculated when the state is set up. They are then maintained as moves are made. At an ordinary leaf in the original Kernel, the static score is simply the engine's total minus the opponent's. The leaf does not recount every piece just to reconstruct that sum.\n\nThis is an estimate of the position, not a proof of its eventual result. The search still has to discover what each side can do next. Efficient bookkeeping makes those repeated estimates cheaper to obtain.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 18,
+          "action": "Reveal two running balance panels beside the board: engine and opponent.",
+          "onscreen": "MATERIAL + SQUARE CONTRIBUTIONS",
+          "notes": "Use actual table contributions if numbers are displayed."
+        },
+        {
+          "offset": 18,
+          "duration": 25,
+          "action": "Move a knight; subtract the old square tile and add the new one. Follow with a capture adjustment.",
+          "onscreen": "UPDATE THE DELTA",
+          "notes": "Contribution amounts must follow the selected engine color and audited table."
+        },
+        {
+          "offset": 43,
+          "duration": 20,
+          "action": "Resolve the maintained totals into their difference at a leaf.",
+          "onscreen": "engineScore \u2212 opponentScore",
+          "notes": "Original handcrafted score is engine-perspective; do not label it universally White-perspective."
+        },
+        {
+          "offset": 63,
+          "duration": 12,
+          "action": "Return the estimate to a tree leaf; keep the opponent's reply visible beyond it.",
+          "onscreen": "AN ESTIMATE, USED BY SEARCH",
+          "notes": "No win-probability label."
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 497,
+          "note": "Initial running-score construction."
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 1549,
+          "note": "Incremental movement/capture contributions."
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2452,
+          "note": "Original ordinary static leaf expression."
+        }
+      ],
+      "narration_word_count": 169,
+      "estimated_spoken_wpm": 151.3,
+      "chess_fixture": "hero_knight_capture"
+    },
+    {
+      "id": "08_recursion",
+      "title": "The opponent gets a vote",
+      "start": 565,
+      "target_duration": 80,
+      "pause_budget": 8,
+      "narration": "A collection of good-looking positions is not yet a chess decision. The opponent is allowed to choose the reply that causes the most trouble.\n\nThat is the alternating logic inside Magic. On the engine's turn, a larger engine-perspective score is preferred. On the opponent's turn, a smaller one is preferred. Values travel back up the tree through those alternating choices.\n\nTake a small illustrative branch. One move offers outcomes of three and eight, depending on the opponent's reply. The engine cannot count on eight. An opponent minimizing its score can choose three. Another move might reliably offer four. Looking at the largest leaf alone would have selected the wrong branch.\n\nRecursion turns this repeated rule into a reusable procedure. Make one candidate. Ask the same question from the child. Receive a score. Restore the parent. Continue.\n\nThe diagram shows many possibilities at once so the reasoning is visible. The depth-first program follows an active path through them. Its display can look like a whole tree while its working state follows a much narrower route.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 20,
+          "action": "Build a small alternating tree using explicit engine/max and opponent/min labels.",
+          "onscreen": "ENGINE: HIGHER \u00b7 OPPONENT: LOWER",
+          "notes": "Toy search values, not analysis of the visible chess position."
+        },
+        {
+          "offset": 20,
+          "duration": 26,
+          "action": "Back up min(3,8)=3; compare that branch with a branch returning4.",
+          "onscreen": "THE OPPONENT CAN CHOOSE 3",
+          "notes": "Animate the opponent choice before lifting its score toward the root."
+        },
+        {
+          "offset": 46,
+          "duration": 22,
+          "action": "Trace make/call/return/restore through the tree; reveal only the current path at full opacity.",
+          "onscreen": "THE SAME QUESTION, ONE LEVEL DEEPER",
+          "notes": "Keep exact turn alternation."
+        },
+        {
+          "offset": 68,
+          "duration": 12,
+          "action": "Resolve the backed-up choice at the root and retain the alternative branch for the next bounds example.",
+          "onscreen": "VALUES RETURN THROUGH CHOICES",
+          "notes": "Explain this as the minimax model, not a claim that every deployed variant searches every branch."
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2450,
+          "note": "Recursive Magic entry."
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2621,
+          "note": "Max/min score and bound updates."
+        }
+      ],
+      "narration_word_count": 174,
+      "estimated_spoken_wpm": 145.0
+    },
+    {
+      "id": "09_bounds",
+      "title": "A reason to stop",
+      "start": 645,
+      "target_duration": 80,
+      "pause_budget": 9,
+      "narration": "Once useful information has returned from one branch, it can limit how much work another branch deserves. This is the idea behind alpha-beta pruning.\n\nSuppose the root already has a candidate returning four in this illustrative search. Another candidate leads to an opponent's choice. The first reply examined there returns two.\n\nThat branch is a minimum: after seeing two, its final value can only be two or lower. Looking at more opponent replies might make it worse for the engine. It cannot turn that minimum into something above four. The root already has a better option, so the remaining replies in that branch do not need to be examined.\n\nThe visible cutoff is the consequence of a bound. It is not a prediction that the unexplored moves look boring.\n\nMr. Bits updates alpha and beta as values return, and stops a branch when the bounds meet. This reasoning belongs to the tree being searched, with its evaluation and depth limits. It does not turn a finite search into a proof of perfect chess.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 18,
+          "action": "Pin the root's known4 to a brass threshold bar; begin the second branch.",
+          "onscreen": "ROOT ALREADY HAS 4",
+          "notes": "All values explicitly marked illustrative."
+        },
+        {
+          "offset": 18,
+          "duration": 25,
+          "action": "Reveal the minimizing reply2; lower that branch's upper bound to\u22642.",
+          "onscreen": "THIS MINIMUM IS NOW \u2264 2",
+          "notes": "Pause before the cutoff so the viewer can predict it."
+        },
+        {
+          "offset": 43,
+          "duration": 23,
+          "action": "Terminate the remaining sibling edges with dashed rose stops while preserving the proof labels.",
+          "onscreen": "\u2264 2 CANNOT BEAT 4",
+          "notes": "Do not show unknown leaves as measured losing scores."
+        },
+        {
+          "offset": 66,
+          "duration": 14,
+          "action": "Show the alpha/beta interval meeting, then return to the board and its finite horizon.",
+          "onscreen": "A BOUND IN THE SEARCHED TREE",
+          "notes": "No claim that experimental top-K deletion has this guarantee."
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2621,
+          "note": "Alpha/beta updates and beta<=alpha cutoff."
+        },
+        {
+          "file": "Video Lab/research/ENGINE_FACTS.md",
+          "note": "Illustrative4-versus2 bound proof and selective-search distinction."
+        }
+      ],
+      "narration_word_count": 173,
+      "estimated_spoken_wpm": 146.2
+    },
+    {
+      "id": "10_order_clock",
+      "title": "Order the work, respect the clock",
+      "start": 725,
+      "target_duration": 75,
+      "pause_budget": 8,
+      "narration": "A bound is more useful when it arrives early. Examine promising moves first, and a strong result may end later branches sooner. Change only the order of the same search tree, and the amount of work can change substantially.\n\nThe original heuristic uses information such as captures, material differences and piece-square changes. It computes candidate scores and sorts them. Other ordering paths spend shallow searches to learn which moves to try first. Those two approaches have different costs.\n\nSome experimental policies also keep only a short list of candidates. That can reduce the tree, but it can remove a hidden tactical resource. Hard move-count reduction must remain distinct from a cutoff justified by alpha-beta bounds.\n\nThe clock adds another constraint. Mr. Bits tries successive even depths, retaining completed work. If a deeper attempt runs out of time, its incomplete result is discarded. The aim is useful search finished before the deadline, rather than an impressive depth label attached to an unfinished decision.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 22,
+          "action": "Reorder the same toy leaves and replay the proof; reveal earlier cutoffs without changing leaf values.",
+          "onscreen": "SAME TREE \u00b7 EARLIER INFORMATION",
+          "notes": "Toy visited-node counts may be shown only if derived from this exact replay."
+        },
+        {
+          "offset": 22,
+          "duration": 20,
+          "action": "Show cheap heuristic tokens, then a separate shallow-search ordering pass.",
+          "onscreen": "ORDERING ALSO HAS A COST",
+          "notes": "No neural inference attributed to the original cheap heuristic."
+        },
+        {
+          "offset": 42,
+          "duration": 16,
+          "action": "Introduce a visibly separate experimental shortlist card with a dotted omitted branch.",
+          "onscreen": "TOP-K IS A TRADEOFF",
+          "notes": "The original currently has top-four deletions at selected depths; do not depict all original pruning as safe bounds."
+        },
+        {
+          "offset": 58,
+          "duration": 17,
+          "action": "Complete depths2,4,6; stop an unfinished later attempt and return to the last completed result.",
+          "onscreen": "KEEP THE LAST COMPLETED ITERATION",
+          "notes": "Do not use the later v3.0 measured-growth policy as original code."
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 1434,
+          "note": "Original cheap move heuristic."
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2388,
+          "note": "Shallow-search ordering."
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2517,
+          "note": "Experimental ordinary top-four candidate reduction."
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2939,
+          "note": "Even-depth iterative deepening and incomplete-iteration handling."
+        }
+      ],
+      "narration_word_count": 162,
+      "estimated_spoken_wpm": 145.1
+    },
+    {
+      "id": "11_system",
+      "title": "One search unit in a larger system",
+      "start": 800,
+      "target_duration": 65,
+      "pause_budget": 7,
+      "narration": "So far, the explanation has followed one search unit. Around it sits an application that connects the engine to real games.\n\nAn upstream Lichess bridge handles communication with the chess platform. The C plus plus UCI controller coordinates the custom Kernel workers and configured Stockfish support. A local database records game and search information for a browser dashboard. Each has a distinct job.\n\nPersistent Kernel processes exchange requests through pipes. Each worker owns its own board and search state. It is not a collection of threads all changing one shared board.\n\nThe current configuration allows up to twenty-eight workers, with actual assignments limited by available workers and root moves. Splitting that root work introduces coordination, deadlines and uneven branches. More workers do not automatically mean a matching multiple of speed. That is the next layer of engineering, built around the search already explored here.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 19,
+          "action": "Pull outward from the single Kernel to the controller, upstream Lichess adapter and platform.",
+          "onscreen": "KERNEL \u2192 CONTROLLER \u2192 LICHESS BRIDGE",
+          "notes": "Use actual direction arrows for bidirectional protocol; credit the upstream bridge."
+        },
+        {
+          "offset": 19,
+          "duration": 16,
+          "action": "Add configured Stockfish support and SQLite/dashboard paths as separate labeled components.",
+          "onscreen": "DISTINCT RESPONSIBILITIES",
+          "notes": "No six-opening-move or rating claim; assistance settings remain outside this conceptual benchmark-free story."
+        },
+        {
+          "offset": 35,
+          "duration": 18,
+          "action": "Replicate the understood search unit into independent process panels connected by pipes.",
+          "onscreen": "EACH WORKER HAS ITS OWN STATE",
+          "notes": "Show root buckets, not one globally shared mutable board or shared alpha/beta bound."
+        },
+        {
+          "offset": 53,
+          "duration": 12,
+          "action": "Show a configuration card with up-to28 and a smaller actual assignment example.",
+          "onscreen": "CONFIGURATION: UP TO 28 WORKERS",
+          "notes": "Not a measured speedup or a requirement to use28 active workers."
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Engine UCI.cpp",
+          "line": 42,
+          "note": "Current configured worker count."
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel Workers.hpp",
+          "line": 16,
+          "note": "Persistent worker processes and pipe I/O."
+        },
+        {
+          "file": "lichess-bot-master/engines/Chess State.hpp",
+          "line": 319,
+          "note": "Root work assignment and available-worker limits."
+        },
+        {
+          "file": "README.md",
+          "note": "Outer architecture and upstream component credits."
+        }
+      ],
+      "narration_word_count": 144,
+      "estimated_spoken_wpm": 149.0
+    },
+    {
+      "id": "12_next",
+      "title": "The next questions",
+      "start": 865,
+      "target_duration": 35,
+      "pause_budget": 5,
+      "narration": "Later versions add another chapter: legal-search refinements, tactical extensions, and experiments with trained neural evaluation. Those later additions should stay distinguishable from the creator's original engine.\n\nFor now, the board returns to where this story began. A position. A choice. Many possible futures.\n\nMr. Bits makes that choice through representations, prepared work, reversible changes and carefully ordered search. The next chapter can follow those same ideas outward: from one worker thinking, to a system coordinating many.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 12,
+          "action": "Show a compact timeline: original custom engine, then later search/neural/tooling experiments.",
+          "onscreen": "LATER CHAPTERS: PARALLEL WORK \u00b7 NEURAL EXPERIMENTS",
+          "notes": "Respect authorship boundaries; do not imply later assisted code was part of the2022\u20132023 original."
+        },
+        {
+          "offset": 12,
+          "duration": 18,
+          "action": "Resolve all panels back into the original board and the coordinate-to-bit motif.",
+          "onscreen": "ONE BOARD. MANY FUTURES.",
+          "notes": "Make the ending feel like a completed explanation, not a sudden interruption."
+        },
+        {
+          "offset": 30,
+          "duration": 5,
+          "action": "Hold Mr. Bits title with concise source/component credits and next-chapter line.",
+          "onscreen": "MR. BITS \u00b7 INSIDE THE SEARCH",
+          "notes": "Preserve the complete final utterance and measured audio tail; never fade or cut the last phoneme."
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "README.md",
+          "note": "Original versus later-assisted layers and component authorship."
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernels/v3.0/HOW_V3_0_WORKS.md",
+          "note": "Later legal/quiescence/neural foundation, distinct from original Kernel."
+        }
+      ],
+      "narration_word_count": 76,
+      "estimated_spoken_wpm": 152.0
+    }
+  ],
+  "narration_word_count": 1931,
+  "pause_budget_total": 102,
+  "timing_status": "Editorial estimates only; no selected-voice audio has been measured.",
+  "chess_fixtures": {
+    "opening": {
+      "history": [],
+      "moves": [
+        "e2e4",
+        "c7c5"
+      ],
+      "purpose": "Opening ply illustration; legal choices, not engine-ranked output.",
+      "parent_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "validated_with": "python-chess 1.10.0",
+      "special_move_checks": [
+        {
+          "move": "e2e4",
+          "capture": false,
+          "en_passant": false,
+          "castling": false,
+          "promotion": false
+        },
+        {
+          "move": "c7c5",
+          "capture": false,
+          "en_passant": false,
+          "castling": false,
+          "promotion": false
+        }
+      ],
+      "result_fen": "rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPP1PPP/RNBQKBNR w KQkq c6 0 2"
+    },
+    "hero_knight_capture": {
+      "history": [
+        "e2e4",
+        "c7c5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "c5d4"
+      ],
+      "moves": [
+        "f3d4"
+      ],
+      "purpose": "White knight captures a pawn; use this same parent for make/search/restore and incremental score explanation.",
+      "parent_fen": "rnbqkbnr/pp2pppp/3p4/8/3pP3/5N2/PPP2PPP/RNBQKB1R w KQkq - 0 4",
+      "validated_with": "python-chess 1.10.0",
+      "special_move_checks": [
+        {
+          "move": "f3d4",
+          "capture": true,
+          "en_passant": false,
+          "castling": false,
+          "promotion": false
+        }
+      ],
+      "result_fen": "rnbqkbnr/pp2pppp/3p4/8/3NP3/8/PPP2PPP/RNBQKB1R b KQkq - 0 4"
+    },
+    "white_en_passant": {
+      "history": [
+        "e2e4",
+        "a7a6",
+        "e4e5",
+        "d7d5"
+      ],
+      "moves": [
+        "e5d6"
+      ],
+      "purpose": "Three touched squares; White en passant avoids borrowing the later fix to the original Black EP score update.",
+      "parent_fen": "rnbqkbnr/1pp1pppp/p7/3pP3/8/8/PPPP1PPP/RNBQKBNR w KQkq d6 0 3",
+      "validated_with": "python-chess 1.10.0",
+      "special_move_checks": [
+        {
+          "move": "e5d6",
+          "capture": true,
+          "en_passant": true,
+          "castling": false,
+          "promotion": false
+        }
+      ],
+      "result_fen": "rnbqkbnr/1pp1pppp/p2P4/8/8/8/PPPP1PPP/RNBQKBNR b KQkq - 0 3"
+    },
+    "white_castling": {
+      "history": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "f1c4",
+        "g8f6"
+      ],
+      "moves": [
+        "e1g1"
+      ],
+      "purpose": "Four touched squares; both king and rook must be restored.",
+      "parent_fen": "r1bqkb1r/pppp1ppp/2n2n2/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4",
+      "validated_with": "python-chess 1.10.0",
+      "special_move_checks": [
+        {
+          "move": "e1g1",
+          "capture": false,
+          "en_passant": false,
+          "castling": true,
+          "promotion": false
+        }
+      ],
+      "result_fen": "r1bqkb1r/pppp1ppp/2n2n2/4p3/2B1P3/5N2/PPPP1PPP/RNBQ1RK1 b kq - 5 4"
+    },
+    "white_promotion": {
+      "initial_fen": "7k/P7/8/8/8/8/8/K7 w - - 0 1",
+      "history": [],
+      "moves": [
+        "a7a8q"
+      ],
+      "purpose": "Two touched squares, with a changed piece type.",
+      "parent_fen": "7k/P7/8/8/8/8/8/K7 w - - 0 1",
+      "validated_with": "python-chess 1.10.0",
+      "special_move_checks": [
+        {
+          "move": "a7a8q",
+          "capture": false,
+          "en_passant": false,
+          "castling": false,
+          "promotion": true
+        }
+      ],
+      "result_fen": "Q6k/8/8/8/8/8/8/K7 b - - 0 1"
+    }
+  }
+}

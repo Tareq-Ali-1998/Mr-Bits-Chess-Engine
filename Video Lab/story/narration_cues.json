@@ -1,0 +1,371 @@
+{
+  "schema": "mrbits.video.narration-cues.v1",
+  "source": "episode01.storyboard.json",
+  "contract": "Match start_phrase exactly in actual synthesis text and map its first character using returned ElevenLabs alignment. First beat begins at narration start. Treat after_narration explicitly; it must not use the phrase timestamp. Include actual measured lead/tail and never cut utterances.",
+  "substitutions_supported": [
+    "UCI -> U C I (no cue contains the token UCI)"
+  ],
+  "chapters": [
+    {
+      "id": "01_decision",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "A chessboard can look completely still.",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "This is Mr. Bits, a chess engine written in C plus plus.",
+          "original_character_index": 247,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "The project began around 2022 and 2023,",
+          "original_character_index": 467,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "What followed became a long-running personal project.",
+          "original_character_index": 672,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "02_growth",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Start with a familiar move:",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Now imagine a simplified tree",
+          "original_character_index": 286,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "Every operation repeated at a node joins that multiplication.",
+          "original_character_index": 647,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "03_position",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Mr. Bits keeps two complementary views of the position.",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Two more integers answer a different question:",
+          "original_character_index": 282,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "To visit the moving side's pieces,",
+          "original_character_index": 471,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "The grid still matters:",
+          "original_character_index": 787,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "04_move",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "A move does not need to travel through the search as a sentence.",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Four more are reserved for the move type,",
+          "original_character_index": 310,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "Return to e two to e four.",
+          "original_character_index": 400,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "Shifts and masks recover the fields",
+          "original_character_index": 677,
+          "trigger": "phrase_start"
+        }
+      ],
+      "production_note": "The first beat spans the two-byte opening and coordinate explanation; the four-bit tag joins at its exact sentence. Decimal/hex decoding begins at the e2e4 paragraph, then token-carrying at Shifts and masks."
+    },
+    {
+      "id": "05_tables",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Some questions depend on the position.",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Before searching, Mr. Bits prepares movement tables.",
+          "original_character_index": 207,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "These are possibilities on an otherwise empty board,",
+          "original_character_index": 438,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "The prepared information is reused inside a worker.",
+          "original_character_index": 732,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "06_restore",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Now comes the loop at the heart of the original Kernel.",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "One approach would be to copy a complete board for each child.",
+          "original_character_index": 230,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "Then Make Changes commits the move.",
+          "original_character_index": 532,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "When the call returns,",
+          "original_character_index": 728,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 4,
+          "start_phrase": "An ordinary move or capture involves two board squares.",
+          "original_character_index": 1077,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 5,
+          "start_phrase": "Memory is still being used for saved values,",
+          "original_character_index": 1270,
+          "trigger": "phrase_start"
+        }
+      ],
+      "production_note": "Beat 1 establishes the save rail; actual commitment should finish/start with beat 2 at Then Make Changes, then show descent. Beat 4 begins at the exact two-square sentence, after the restored-parent reminder."
+    },
+    {
+      "id": "07_score",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "The same principle appears in the original evaluation.",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Move a knight from one square to another.",
+          "original_character_index": 264,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "The initial totals are calculated when the state is set up.",
+          "original_character_index": 542,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "This is an estimate of the position,",
+          "original_character_index": 827,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "08_recursion",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "A collection of good-looking positions is not yet a chess decision.",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Take a small illustrative branch.",
+          "original_character_index": 376,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "Recursion turns this repeated rule into a reusable procedure.",
+          "original_character_index": 688,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "The diagram shows many possibilities at once",
+          "original_character_index": 856,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "09_bounds",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Once useful information has returned from one branch,",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "The first reply examined there returns two.",
+          "original_character_index": 285,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "The root already has a better option,",
+          "original_character_index": 540,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "Mr. Bits updates alpha and beta",
+          "original_character_index": 760,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "10_order_clock",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "A bound is more useful when it arrives early.",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "The original heuristic uses information",
+          "original_character_index": 225,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "Some experimental policies also keep only a short list of candidates.",
+          "original_character_index": 498,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "The clock adds another constraint.",
+          "original_character_index": 734,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "11_system",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "So far, the explanation has followed one search unit.",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "The C plus plus",
+          "original_character_index": 199,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "Persistent Kernel processes exchange requests through pipes.",
+          "original_character_index": 406,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "The current configuration allows up to twenty-eight workers,",
+          "original_character_index": 582,
+          "trigger": "phrase_start"
+        }
+      ],
+      "production_note": "Beat 1 starts at The C plus plus so it survives the UCI -> U C I synthesis replacement; Stockfish and database responsibilities unfold within that beat."
+    },
+    {
+      "id": "12_next",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Later versions add another chapter:",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "For now, the board returns to where this story began.",
+          "original_character_index": 218,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "The next chapter can follow those same ideas outward:",
+          "original_character_index": 434,
+          "trigger": "after_narration",
+          "delay_seconds": 0.35,
+          "minimum_hold_seconds": 5
+        }
+      ],
+      "production_note": "Final end-card beat is special: start after the entire narration finishes plus 0.35 seconds. Do not trigger it at the textual cue, which is only a validation anchor. Give the end card at least five seconds; extend chapter length if necessary."
+    }
+  ],
+  "checks": {
+    "all_12_chapters": true,
+    "all_beat_counts_match": true,
+    "all_phrases_exact_unique": true,
+    "all_phrase_positions_strictly_monotonic": true,
+    "all_first_phrases_at_character_zero": true
+  }
+}

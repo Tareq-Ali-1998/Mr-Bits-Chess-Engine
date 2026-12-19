@@ -1,0 +1,2078 @@
+{
+  "schema": "mrbits.episode02.fixtures.v1",
+  "episodeTitle": "The Search That Comes Back",
+  "source": {
+    "path": "lichess-bot-master/engines/Kernel.cpp",
+    "sha256": "79afa02d4216712b5d53327c21c54e0756c4519bd8757be64a158c2e6e1b2a5a",
+    "lineCount": 3208,
+    "harness": "research/episode02_kernel_trace.cpp",
+    "harnessSha256": "654c2e6d58cc1b0106ae660318e9e457520ff6f655334e808d3c0d3d8f94d9cf",
+    "nativeTrace": "research/episode02_native_trace.json",
+    "nativeTraceSha256": "0c1810aa67e85aa67bd7543ac15144d1b572102fb11cef0ceef43fc099a2ed4f",
+    "pythonChessVersion": "1.10.0"
+  },
+  "engineColour": "Black",
+  "ENGINE_COLOR": false,
+  "turnSemantics": {
+    "true": "engine / MAX (Black here)",
+    "false": "opponent / MIN (White here)"
+  },
+  "setupHistoryUci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "d7d6",
+    "f1c4",
+    "c8g4",
+    "b1c3",
+    "b8c6",
+    "f3e5"
+  ],
+  "states": {
+    "root": {
+      "fen": "r2qkbnr/ppp2ppp/2np4/4N3/2B1P1b1/2N5/PPPP1PPP/R1BQK2R b KQkq - 0 5",
+      "sideToMove": "black",
+      "turn": "Black",
+      "turnIsEngine": true,
+      "previousMove": "f3e5",
+      "previousMoveValue": 2285,
+      "cells": {
+        "a8": {
+          "piece": 5,
+          "counter": 0
+        },
+        "b8": {
+          "piece": 0,
+          "counter": 0
+        },
+        "c8": {
+          "piece": 0,
+          "counter": 0
+        },
+        "d8": {
+          "piece": 6,
+          "counter": 0
+        },
+        "e8": {
+          "piece": 7,
+          "counter": 0
+        },
+        "f8": {
+          "piece": 4,
+          "counter": 0
+        },
+        "g8": {
+          "piece": 3,
+          "counter": 0
+        },
+        "h8": {
+          "piece": 5,
+          "counter": 0
+        },
+        "a7": {
+          "piece": 1,
+          "counter": 0
+        },
+        "b7": {
+          "piece": 1,
+          "counter": 0
+        },
+        "c7": {
+          "piece": 1,
+          "counter": 0
+        },
+        "d7": {
+          "piece": 0,
+          "counter": 0
+        },
+        "e7": {
+          "piece": 0,
+          "counter": 0
+        },
+        "f7": {
+          "piece": 1,
+          "counter": 0
+        },
+        "g7": {
+          "piece": 1,
+          "counter": 0
+        },
+        "h7": {
+          "piece": 1,
+          "counter": 0
+        },
+        "a6": {
+          "piece": 0,
+          "counter": 0
+        },
+        "b6": {
+          "piece": 0,
+          "counter": 0
+        },
+        "c6": {
+          "piece": 3,
+          "counter": 1
+        },
+        "d6": {
+          "piece": 1,
+          "counter": 1
+        },
+        "e6": {
+          "piece": 0,
+          "counter": 0
+        },
+        "f6": {
+          "piece": 0,
+          "counter": 0
+        },
+        "g6": {
+          "piece": 0,
+          "counter": 0
+        },
+        "h6": {
+          "piece": 0,
+          "counter": 0
+        },
+        "a5": {
+          "piece": 0,
+          "counter": 0
+        },
+        "b5": {
+          "piece": 0,
+          "counter": 0
+        },
+        "c5": {
+          "piece": 0,
+          "counter": 0
+        },
+        "d5": {
+          "piece": 0,
+          "counter": 0
+        },
+        "e5": {
+          "piece": 11,
+          "counter": 2
+        },
+        "f5": {
+          "piece": 0,
+          "counter": 0
+        },
+        "g5": {
+          "piece": 0,
+          "counter": 0
+        },
+        "h5": {
+          "piece": 0,
+          "counter": 0
+        },
+        "a4": {
+          "piece": 0,
+          "counter": 0
+        },
+        "b4": {
+          "piece": 0,
+          "counter": 0
+        },
+        "c4": {
+          "piece": 12,
+          "counter": 1
+        },
+        "d4": {
+          "piece": 0,
+          "counter": 0
+        },
+        "e4": {
+          "piece": 9,
+          "counter": 1
+        },
+        "f4": {
+          "piece": 0,
+          "counter": 0
+        },
+        "g4": {
+          "piece": 4,
+          "counter": 1
+        },
+        "h4": {
+          "piece": 0,
+          "counter": 0
+        },
+        "a3": {
+          "piece": 0,
+          "counter": 0
+        },
+        "b3": {
+          "piece": 0,
+          "counter": 0
+        },
+        "c3": {
+          "piece": 11,
+          "counter": 1
+        },
+        "d3": {
+          "piece": 0,
+          "counter": 0
+        },
+        "e3": {
+          "piece": 0,
+          "counter": 0
+        },
+        "f3": {
+          "piece": 0,
+          "counter": 0
+        },
+        "g3": {
+          "piece": 0,
+          "counter": 0
+        },
+        "h3": {
+          "piece": 0,
+          "counter": 0
+        },
+        "a2": {
+          "piece": 9,
+          "counter": 0
+        },
+        "b2": {
+          "piece": 9,
+          "counter": 0
+        },
+        "c2": {
+          "piece": 9,
+          "counter": 0
+        },
+        "d2": {
+          "piece": 9,
+          "counter": 0
+        },
+        "e2": {
+          "piece": 0,
+          "counter": 0
+        },
+        "f2": {
+          "piece": 9,
+          "counter": 0
+        },
+        "g2": {
+          "piece": 9,
+          "counter": 0
+        },
+        "h2": {
+          "piece": 9,
+          "counter": 0
+        },
+        "a1": {
+          "piece": 13,
+          "counter": 0
+        },
+        "b1": {
+          "piece": 0,
+          "counter": 0
+        },
+        "c1": {
+          "piece": 12,
+          "counter": 0
+        },
+        "d1": {
+          "piece": 14,
+          "counter": 0
+        },
+        "e1": {
+          "piece": 15,
+          "counter": 0
+        },
+        "f1": {
+          "piece": 0,
+          "counter": 0
+        },
+        "g1": {
+          "piece": 0,
+          "counter": 0
+        },
+        "h1": {
+          "piece": 13,
+          "counter": 0
+        }
+      },
+      "board": [
+        [
+          5,
+          0,
+          0,
+          6,
+          7,
+          4,
+          3,
+          5
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          3,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          11,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          12,
+          0,
+          9,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          11,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          9,
+          9,
+          9,
+          9,
+          0,
+          9,
+          9,
+          9
+        ],
+        [
+          13,
+          0,
+          12,
+          14,
+          15,
+          0,
+          0,
+          13
+        ]
+      ],
+      "counters": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "whiteMask": "0x9DEF041410000000",
+      "blackMask": "0x00000040000CE7F9",
+      "engineScore": 10003810,
+      "opponentScore": 10003975,
+      "engineDisplayScore": 3810,
+      "opponentDisplayScore": 3975,
+      "evaluation": -165,
+      "castlingRights": "KQkq",
+      "fenEnPassant": "-",
+      "gameHistoryValues": [
+        2342,
+        2273,
+        2935,
+        1689,
+        1327,
+        3344,
+        1359,
+        1160,
+        2285
+      ]
+    },
+    "engine": {
+      "fen": "r2qkbnr/ppp2ppp/3p4/4n3/2B1P1b1/2N5/PPPP1PPP/R1BQK2R w KQkq - 0 6",
+      "sideToMove": "white",
+      "turn": "White",
+      "turnIsEngine": false,
+      "previousMove": "c6e5",
+      "previousMoveValue": 2258,
+      "cells": {
+        "a8": {
+          "piece": 5,
+          "counter": 0
+        },
+        "b8": {
+          "piece": 0,
+          "counter": 0
+        },
+        "c8": {
+          "piece": 0,
+          "counter": 0
+        },
+        "d8": {
+          "piece": 6,
+          "counter": 0
+        },
+        "e8": {
+          "piece": 7,
+          "counter": 0
+        },
+        "f8": {
+          "piece": 4,
+          "counter": 0
+        },
+        "g8": {
+          "piece": 3,
+          "counter": 0
+        },
+        "h8": {
+          "piece": 5,
+          "counter": 0
+        },
+        "a7": {
+          "piece": 1,
+          "counter": 0
+        },
+        "b7": {
+          "piece": 1,
+          "counter": 0
+        },
+        "c7": {
+          "piece": 1,
+          "counter": 0
+        },
+        "d7": {
+          "piece": 0,
+          "counter": 0
+        },
+        "e7": {
+          "piece": 0,
+          "counter": 0
+        },
+        "f7": {
+          "piece": 1,
+          "counter": 0
+        },
+        "g7": {
+          "piece": 1,
+          "counter": 0
+        },
+        "h7": {
+          "piece": 1,
+          "counter": 0
+        },
+        "a6": {
+          "piece": 0,
+          "counter": 0
+        },
+        "b6": {
+          "piece": 0,
+          "counter": 0
+        },
+        "c6": {
+          "piece": 0,
+          "counter": 0
+        },
+        "d6": {
+          "piece": 1,
+          "counter": 1
+        },
+        "e6": {
+          "piece": 0,
+          "counter": 0
+        },
+        "f6": {
+          "piece": 0,
+          "counter": 0
+        },
+        "g6": {
+          "piece": 0,
+          "counter": 0
+        },
+        "h6": {
+          "piece": 0,
+          "counter": 0
+        },
+        "a5": {
+          "piece": 0,
+          "counter": 0
+        },
+        "b5": {
+          "piece": 0,
+          "counter": 0
+        },
+        "c5": {
+          "piece": 0,
+          "counter": 0
+        },
+        "d5": {
+          "piece": 0,
+          "counter": 0
+        },
+        "e5": {
+          "piece": 3,
+          "counter": 2
+        },
+        "f5": {
+          "piece": 0,
+          "counter": 0
+        },
+        "g5": {
+          "piece": 0,
+          "counter": 0
+        },
+        "h5": {
+          "piece": 0,
+          "counter": 0
+        },
+        "a4": {
+          "piece": 0,
+          "counter": 0
+        },
+        "b4": {
+          "piece": 0,
+          "counter": 0
+        },
+        "c4": {
+          "piece": 12,
+          "counter": 1
+        },
+        "d4": {
+          "piece": 0,
+          "counter": 0
+        },
+        "e4": {
+          "piece": 9,
+          "counter": 1
+        },
+        "f4": {
+          "piece": 0,
+          "counter": 0
+        },
+        "g4": {
+          "piece": 4,
+          "counter": 1
+        },
+        "h4": {
+          "piece": 0,
+          "counter": 0
+        },
+        "a3": {
+          "piece": 0,
+          "counter": 0
+        },
+        "b3": {
+          "piece": 0,
+          "counter": 0
+        },
+        "c3": {
+          "piece": 11,
+          "counter": 1
+        },
+        "d3": {
+          "piece": 0,
+          "counter": 0
+        },
+        "e3": {
+          "piece": 0,
+          "counter": 0
+        },
+        "f3": {
+          "piece": 0,
+          "counter": 0
+        },
+        "g3": {
+          "piece": 0,
+          "counter": 0
+        },
+        "h3": {
+          "piece": 0,
+          "counter": 0
+        },
+        "a2": {
+          "piece": 9,
+          "counter": 0
+        },
+        "b2": {
+          "piece": 9,
+          "counter": 0
+        },
+        "c2": {
+          "piece": 9,
+          "counter": 0
+        },
+        "d2": {
+          "piece": 9,
+          "counter": 0
+        },
+        "e2": {
+          "piece": 0,
+          "counter": 0
+        },
+        "f2": {
+          "piece": 9,
+          "counter": 0
+        },
+        "g2": {
+          "piece": 9,
+          "counter": 0
+        },
+        "h2": {
+          "piece": 9,
+          "counter": 0
+        },
+        "a1": {
+          "piece": 13,
+          "counter": 0
+        },
+        "b1": {
+          "piece": 0,
+          "counter": 0
+        },
+        "c1": {
+          "piece": 12,
+          "counter": 0
+        },
+        "d1": {
+          "piece": 14,
+          "counter": 0
+        },
+        "e1": {
+          "piece": 15,
+          "counter": 0
+        },
+        "f1": {
+          "piece": 0,
+          "counter": 0
+        },
+        "g1": {
+          "piece": 0,
+          "counter": 0
+        },
+        "h1": {
+          "piece": 13,
+          "counter": 0
+        }
+      },
+      "board": [
+        [
+          5,
+          0,
+          0,
+          6,
+          7,
+          4,
+          3,
+          5
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          12,
+          0,
+          9,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          11,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          9,
+          9,
+          9,
+          9,
+          0,
+          9,
+          9,
+          9
+        ],
+        [
+          13,
+          0,
+          12,
+          14,
+          15,
+          0,
+          0,
+          13
+        ]
+      ],
+      "counters": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "whiteMask": "0x9DEF041400000000",
+      "blackMask": "0x000000401008E7F9",
+      "engineScore": 10003820,
+      "opponentScore": 10003655,
+      "engineDisplayScore": 3820,
+      "opponentDisplayScore": 3655,
+      "evaluation": 165,
+      "castlingRights": "KQkq",
+      "fenEnPassant": "-",
+      "gameHistoryValues": [
+        2342,
+        2273,
+        2935,
+        1689,
+        1327,
+        3344,
+        1359,
+        1160,
+        2285
+      ]
+    },
+    "reply": {
+      "fen": "r2qkbnr/ppp2ppp/3p4/4n3/2BPP1b1/2N5/PPP2PPP/R1BQK2R b KQkq - 0 6",
+      "sideToMove": "black",
+      "turn": "Black",
+      "turnIsEngine": true,
+      "previousMove": "d2d4",
+      "previousMoveValue": 1822,
+      "cells": {
+        "a8": {
+          "piece": 5,
+          "counter": 0
+        },
+        "b8": {
+          "piece": 0,
+          "counter": 0
+        },
+        "c8": {
+          "piece": 0,
+          "counter": 0
+        },
+        "d8": {
+          "piece": 6,
+          "counter": 0
+        },
+        "e8": {
+          "piece": 7,
+          "counter": 0
+        },
+        "f8": {
+          "piece": 4,
+          "counter": 0
+        },
+        "g8": {
+          "piece": 3,
+          "counter": 0
+        },
+        "h8": {
+          "piece": 5,
+          "counter": 0
+        },
+        "a7": {
+          "piece": 1,
+          "counter": 0
+        },
+        "b7": {
+          "piece": 1,
+          "counter": 0
+        },
+        "c7": {
+          "piece": 1,
+          "counter": 0
+        },
+        "d7": {
+          "piece": 0,
+          "counter": 0
+        },
+        "e7": {
+          "piece": 0,
+          "counter": 0
+        },
+        "f7": {
+          "piece": 1,
+          "counter": 0
+        },
+        "g7": {
+          "piece": 1,
+          "counter": 0
+        },
+        "h7": {
+          "piece": 1,
+          "counter": 0
+        },
+        "a6": {
+          "piece": 0,
+          "counter": 0
+        },
+        "b6": {
+          "piece": 0,
+          "counter": 0
+        },
+        "c6": {
+          "piece": 0,
+          "counter": 0
+        },
+        "d6": {
+          "piece": 1,
+          "counter": 1
+        },
+        "e6": {
+          "piece": 0,
+          "counter": 0
+        },
+        "f6": {
+          "piece": 0,
+          "counter": 0
+        },
+        "g6": {
+          "piece": 0,
+          "counter": 0
+        },
+        "h6": {
+          "piece": 0,
+          "counter": 0
+        },
+        "a5": {
+          "piece": 0,
+          "counter": 0
+        },
+        "b5": {
+          "piece": 0,
+          "counter": 0
+        },
+        "c5": {
+          "piece": 0,
+          "counter": 0
+        },
+        "d5": {
+          "piece": 0,
+          "counter": 0
+        },
+        "e5": {
+          "piece": 3,
+          "counter": 2
+        },
+        "f5": {
+          "piece": 0,
+          "counter": 0
+        },
+        "g5": {
+          "piece": 0,
+          "counter": 0
+        },
+        "h5": {
+          "piece": 0,
+          "counter": 0
+        },
+        "a4": {
+          "piece": 0,
+          "counter": 0
+        },
+        "b4": {
+          "piece": 0,
+          "counter": 0
+        },
+        "c4": {
+          "piece": 12,
+          "counter": 1
+        },
+        "d4": {
+          "piece": 9,
+          "counter": 1
+        },
+        "e4": {
+          "piece": 9,
+          "counter": 1
+        },
+        "f4": {
+          "piece": 0,
+          "counter": 0
+        },
+        "g4": {
+          "piece": 4,
+          "counter": 1
+        },
+        "h4": {
+          "piece": 0,
+          "counter": 0
+        },
+        "a3": {
+          "piece": 0,
+          "counter": 0
+        },
+        "b3": {
+          "piece": 0,
+          "counter": 0
+        },
+        "c3": {
+          "piece": 11,
+          "counter": 1
+        },
+        "d3": {
+          "piece": 0,
+          "counter": 0
+        },
+        "e3": {
+          "piece": 0,
+          "counter": 0
+        },
+        "f3": {
+          "piece": 0,
+          "counter": 0
+        },
+        "g3": {
+          "piece": 0,
+          "counter": 0
+        },
+        "h3": {
+          "piece": 0,
+          "counter": 0
+        },
+        "a2": {
+          "piece": 9,
+          "counter": 0
+        },
+        "b2": {
+          "piece": 9,
+          "counter": 0
+        },
+        "c2": {
+          "piece": 9,
+          "counter": 0
+        },
+        "d2": {
+          "piece": 0,
+          "counter": 0
+        },
+        "e2": {
+          "piece": 0,
+          "counter": 0
+        },
+        "f2": {
+          "piece": 9,
+          "counter": 0
+        },
+        "g2": {
+          "piece": 9,
+          "counter": 0
+        },
+        "h2": {
+          "piece": 9,
+          "counter": 0
+        },
+        "a1": {
+          "piece": 13,
+          "counter": 0
+        },
+        "b1": {
+          "piece": 0,
+          "counter": 0
+        },
+        "c1": {
+          "piece": 12,
+          "counter": 0
+        },
+        "d1": {
+          "piece": 14,
+          "counter": 0
+        },
+        "e1": {
+          "piece": 15,
+          "counter": 0
+        },
+        "f1": {
+          "piece": 0,
+          "counter": 0
+        },
+        "g1": {
+          "piece": 0,
+          "counter": 0
+        },
+        "h1": {
+          "piece": 13,
+          "counter": 0
+        }
+      },
+      "board": [
+        [
+          5,
+          0,
+          0,
+          6,
+          7,
+          4,
+          3,
+          5
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          12,
+          9,
+          9,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          11,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          9,
+          9,
+          9,
+          0,
+          0,
+          9,
+          9,
+          9
+        ],
+        [
+          13,
+          0,
+          12,
+          14,
+          15,
+          0,
+          0,
+          13
+        ]
+      ],
+      "counters": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "whiteMask": "0x9DE7041C00000000",
+      "blackMask": "0x000000401008E7F9",
+      "engineScore": 10003820,
+      "opponentScore": 10003695,
+      "engineDisplayScore": 3820,
+      "opponentDisplayScore": 3695,
+      "evaluation": 125,
+      "castlingRights": "KQkq",
+      "fenEnPassant": "-",
+      "gameHistoryValues": [
+        2342,
+        2273,
+        2935,
+        1689,
+        1327,
+        3344,
+        1359,
+        1160,
+        2285
+      ]
+    },
+    "sibling": {
+      "fen": "r2qkbnr/ppp2ppp/2n5/4p3/2B1P1b1/2N5/PPPP1PPP/R1BQK2R w KQkq - 0 6",
+      "sideToMove": "white",
+      "turn": "White",
+      "turnIsEngine": false,
+      "previousMove": "d6e5",
+      "previousMoveValue": 2266,
+      "cells": {
+        "a8": {
+          "piece": 5,
+          "counter": 0
+        },
+        "b8": {
+          "piece": 0,
+          "counter": 0
+        },
+        "c8": {
+          "piece": 0,
+          "counter": 0
+        },
+        "d8": {
+          "piece": 6,
+          "counter": 0
+        },
+        "e8": {
+          "piece": 7,
+          "counter": 0
+        },
+        "f8": {
+          "piece": 4,
+          "counter": 0
+        },
+        "g8": {
+          "piece": 3,
+          "counter": 0
+        },
+        "h8": {
+          "piece": 5,
+          "counter": 0
+        },
+        "a7": {
+          "piece": 1,
+          "counter": 0
+        },
+        "b7": {
+          "piece": 1,
+          "counter": 0
+        },
+        "c7": {
+          "piece": 1,
+          "counter": 0
+        },
+        "d7": {
+          "piece": 0,
+          "counter": 0
+        },
+        "e7": {
+          "piece": 0,
+          "counter": 0
+        },
+        "f7": {
+          "piece": 1,
+          "counter": 0
+        },
+        "g7": {
+          "piece": 1,
+          "counter": 0
+        },
+        "h7": {
+          "piece": 1,
+          "counter": 0
+        },
+        "a6": {
+          "piece": 0,
+          "counter": 0
+        },
+        "b6": {
+          "piece": 0,
+          "counter": 0
+        },
+        "c6": {
+          "piece": 3,
+          "counter": 1
+        },
+        "d6": {
+          "piece": 0,
+          "counter": 0
+        },
+        "e6": {
+          "piece": 0,
+          "counter": 0
+        },
+        "f6": {
+          "piece": 0,
+          "counter": 0
+        },
+        "g6": {
+          "piece": 0,
+          "counter": 0
+        },
+        "h6": {
+          "piece": 0,
+          "counter": 0
+        },
+        "a5": {
+          "piece": 0,
+          "counter": 0
+        },
+        "b5": {
+          "piece": 0,
+          "counter": 0
+        },
+        "c5": {
+          "piece": 0,
+          "counter": 0
+        },
+        "d5": {
+          "piece": 0,
+          "counter": 0
+        },
+        "e5": {
+          "piece": 1,
+          "counter": 2
+        },
+        "f5": {
+          "piece": 0,
+          "counter": 0
+        },
+        "g5": {
+          "piece": 0,
+          "counter": 0
+        },
+        "h5": {
+          "piece": 0,
+          "counter": 0
+        },
+        "a4": {
+          "piece": 0,
+          "counter": 0
+        },
+        "b4": {
+          "piece": 0,
+          "counter": 0
+        },
+        "c4": {
+          "piece": 12,
+          "counter": 1
+        },
+        "d4": {
+          "piece": 0,
+          "counter": 0
+        },
+        "e4": {
+          "piece": 9,
+          "counter": 1
+        },
+        "f4": {
+          "piece": 0,
+          "counter": 0
+        },
+        "g4": {
+          "piece": 4,
+          "counter": 1
+        },
+        "h4": {
+          "piece": 0,
+          "counter": 0
+        },
+        "a3": {
+          "piece": 0,
+          "counter": 0
+        },
+        "b3": {
+          "piece": 0,
+          "counter": 0
+        },
+        "c3": {
+          "piece": 11,
+          "counter": 1
+        },
+        "d3": {
+          "piece": 0,
+          "counter": 0
+        },
+        "e3": {
+          "piece": 0,
+          "counter": 0
+        },
+        "f3": {
+          "piece": 0,
+          "counter": 0
+        },
+        "g3": {
+          "piece": 0,
+          "counter": 0
+        },
+        "h3": {
+          "piece": 0,
+          "counter": 0
+        },
+        "a2": {
+          "piece": 9,
+          "counter": 0
+        },
+        "b2": {
+          "piece": 9,
+          "counter": 0
+        },
+        "c2": {
+          "piece": 9,
+          "counter": 0
+        },
+        "d2": {
+          "piece": 9,
+          "counter": 0
+        },
+        "e2": {
+          "piece": 0,
+          "counter": 0
+        },
+        "f2": {
+          "piece": 9,
+          "counter": 0
+        },
+        "g2": {
+          "piece": 9,
+          "counter": 0
+        },
+        "h2": {
+          "piece": 9,
+          "counter": 0
+        },
+        "a1": {
+          "piece": 13,
+          "counter": 0
+        },
+        "b1": {
+          "piece": 0,
+          "counter": 0
+        },
+        "c1": {
+          "piece": 12,
+          "counter": 0
+        },
+        "d1": {
+          "piece": 14,
+          "counter": 0
+        },
+        "e1": {
+          "piece": 15,
+          "counter": 0
+        },
+        "f1": {
+          "piece": 0,
+          "counter": 0
+        },
+        "g1": {
+          "piece": 0,
+          "counter": 0
+        },
+        "h1": {
+          "piece": 13,
+          "counter": 0
+        }
+      },
+      "board": [
+        [
+          5,
+          0,
+          0,
+          6,
+          7,
+          4,
+          3,
+          5
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          12,
+          0,
+          9,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          11,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          9,
+          9,
+          9,
+          9,
+          0,
+          9,
+          9,
+          9
+        ],
+        [
+          13,
+          0,
+          12,
+          14,
+          15,
+          0,
+          0,
+          13
+        ]
+      ],
+      "counters": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "whiteMask": "0x9DEF041400000000",
+      "blackMask": "0x000000401004E7F9",
+      "engineScore": 10003830,
+      "opponentScore": 10003655,
+      "engineDisplayScore": 3830,
+      "opponentDisplayScore": 3655,
+      "evaluation": 175,
+      "castlingRights": "KQkq",
+      "fenEnPassant": "-",
+      "gameHistoryValues": [
+        2342,
+        2273,
+        2935,
+        1689,
+        1327,
+        3344,
+        1359,
+        1160,
+        2285
+      ]
+    }
+  },
+  "moves": {
+    "engine": {
+      "uci": "c6e5",
+      "from": "c6",
+      "to": "e5",
+      "tag": 0,
+      "value": 2258,
+      "hex": "0x08D2",
+      "sourceRow": 2,
+      "sourceCol": 2,
+      "destinationRow": 3,
+      "destinationCol": 4,
+      "sourceBit": 18,
+      "destinationBit": 28,
+      "fieldsHighToLow": [
+        "0000",
+        "100",
+        "011",
+        "010",
+        "010"
+      ],
+      "bits": "0000100011010010",
+      "movingPiece": 3,
+      "capturedPiece": 11,
+      "sourceCounterBefore": 1,
+      "destinationCounterBefore": 2,
+      "movingPSTBefore": 10,
+      "movingPSTAfter": 20,
+      "engineDelta": 10,
+      "opponentDelta": -320,
+      "evaluationDelta": 330
+    },
+    "reply": {
+      "uci": "d2d4",
+      "from": "d2",
+      "to": "d4",
+      "tag": 0,
+      "value": 1822,
+      "hex": "0x071E",
+      "sourceRow": 6,
+      "sourceCol": 3,
+      "destinationRow": 4,
+      "destinationCol": 3,
+      "sourceBit": 51,
+      "destinationBit": 35,
+      "fieldsHighToLow": [
+        "0000",
+        "011",
+        "100",
+        "011",
+        "110"
+      ],
+      "bits": "0000011100011110",
+      "movingPiece": 9,
+      "capturedPiece": 0,
+      "sourceCounterBefore": 0,
+      "destinationCounterBefore": 0,
+      "movingPSTBefore": -20,
+      "movingPSTAfter": 20,
+      "engineDelta": 0,
+      "opponentDelta": 40,
+      "evaluationDelta": -40
+    },
+    "sibling": {
+      "uci": "d6e5",
+      "from": "d6",
+      "to": "e5",
+      "tag": 0,
+      "value": 2266,
+      "hex": "0x08DA",
+      "sourceRow": 2,
+      "sourceCol": 3,
+      "destinationRow": 3,
+      "destinationCol": 4,
+      "sourceBit": 19,
+      "destinationBit": 28,
+      "fieldsHighToLow": [
+        "0000",
+        "100",
+        "011",
+        "011",
+        "010"
+      ],
+      "bits": "0000100011011010",
+      "movingPiece": 1,
+      "capturedPiece": 11,
+      "sourceCounterBefore": 1,
+      "destinationCounterBefore": 2,
+      "movingPSTBefore": 0,
+      "movingPSTAfter": 20,
+      "engineDelta": 20,
+      "opponentDelta": -320,
+      "evaluationDelta": 340
+    },
+    "previous": {
+      "uci": "f3e5",
+      "from": "f3",
+      "to": "e5",
+      "tag": 0,
+      "value": 2285,
+      "hex": "0x08ED",
+      "sourceRow": 5,
+      "sourceCol": 5,
+      "destinationRow": 3,
+      "destinationCol": 4,
+      "sourceBit": 45,
+      "destinationBit": 28,
+      "fieldsHighToLow": [
+        "0000",
+        "100",
+        "011",
+        "101",
+        "101"
+      ],
+      "bits": "0000100011101101"
+    }
+  },
+  "trace": [
+    "root",
+    "engine",
+    "reply",
+    "engine",
+    "root",
+    "sibling",
+    "root"
+  ],
+  "frames": [
+    {
+      "name": "parent",
+      "depth": 2,
+      "turn": true,
+      "previousMove": 2285,
+      "candidate": 2258
+    },
+    {
+      "name": "child",
+      "depth": 1,
+      "turn": false,
+      "previousMove": 2258,
+      "candidate": 1822
+    },
+    {
+      "name": "leaf",
+      "depth": 0,
+      "turn": true,
+      "previousMove": 1822,
+      "returnValue": 125,
+      "candidateVectorConstructed": false
+    }
+  ],
+  "records": {
+    "parent": {
+      "takenPiece": 11,
+      "takenCounter": 2,
+      "whiteMask": "0x9DEF041410000000",
+      "blackMask": "0x00000040000CE7F9",
+      "engineScore": 10003810,
+      "opponentScore": 10003975
+    },
+    "child": {
+      "takenPiece": 0,
+      "takenCounter": 0,
+      "whiteMask": "0x9DEF041400000000",
+      "blackMask": "0x000000401008E7F9",
+      "engineScore": 10003820,
+      "opponentScore": 10003655
+    }
+  },
+  "sourceExcerpts": {
+    "globals": {
+      "startLine": 22,
+      "endLine": 34,
+      "code": "bool ENGINE_COLOR = 1;\nint8_t board[8][8];\nint16_t numberOfMovesOfThePieceOnThisSquare[8][8];\nint engineScore;\nint opponentScore;\nlong long whitePieces;\nlong long blackPieces;\nvector<int16_t> previousMoves = {};\nint8_t getPieceRowFromBit[64];\nint8_t getPieceColumnFromBit[64];\nint8_t getBitNumberFromItsRowAndColumn[8][8];\nvector<vector<int16_t>> pieceSquaresTable[16];\nvector<vector<int16_t>> preCalculatedMoves[8][8][8][2];"
+    },
+    "decode": {
+      "startLine": 1531,
+      "endLine": 1538,
+      "code": "    int8_t moveType = (currentMove >> 12) & 15;\n    int8_t sourcePieceRow = currentMove & 7;\n    int8_t sourcePieceColumn = (currentMove >> 3) & 7;\n    int8_t destinationPieceRow = (currentMove >> 6) & 7;\n    int8_t destinationPieceColumn = (currentMove >> 9) & 7;\n    int8_t sourcePieceType = board[sourcePieceRow][sourcePieceColumn] & 7;\n    int8_t destinationPieceType = board[destinationPieceRow][destinationPieceColumn] & 7;\n    bool sourcePieceColor = (board[sourcePieceRow][sourcePieceColumn] & 8) ? 1 : 0;"
+    },
+    "black_mask_and_score": {
+      "startLine": 1570,
+      "endLine": 1585,
+      "code": "            blackPieces ^= (1ll << getBitNumberFromItsRowAndColumn[sourcePieceRow][sourcePieceColumn]);\n            blackPieces ^= (1ll << getBitNumberFromItsRowAndColumn[destinationPieceRow][destinationPieceColumn]);\n            if (destinationPieceType) {\n                whitePieces ^= (1ll << getBitNumberFromItsRowAndColumn[destinationPieceRow][destinationPieceColumn]);\n            }\n\n            if (ENGINE_COLOR) {\n                engineScore -= PIECE_VALUE[destinationPieceType] + pieceSquaresTable[destinationPieceType | 8][destinationPieceRow][destinationPieceColumn];\n                opponentScore += pieceSquaresTable[sourcePieceType][destinationPieceRow][destinationPieceColumn] -\n                                 pieceSquaresTable[sourcePieceType][sourcePieceRow][sourcePieceColumn];\n            }\n            else {\n                opponentScore -= PIECE_VALUE[destinationPieceType] + pieceSquaresTable[destinationPieceType | 8][destinationPieceRow][destinationPieceColumn];\n                engineScore += pieceSquaresTable[sourcePieceType][destinationPieceRow][destinationPieceColumn] -\n                               pieceSquaresTable[sourcePieceType][sourcePieceRow][sourcePieceColumn];\n            }"
+    },
+    "white_quiet_score": {
+      "startLine": 1558,
+      "endLine": 1562,
+      "code": "            else {\n                engineScore -= PIECE_VALUE[destinationPieceType] + pieceSquaresTable[destinationPieceType][destinationPieceRow][destinationPieceColumn];\n                opponentScore += pieceSquaresTable[sourcePieceType | 8][destinationPieceRow][destinationPieceColumn] -\n                                 pieceSquaresTable[sourcePieceType | 8][sourcePieceRow][sourcePieceColumn];\n            }"
+    },
+    "ordinary_cells": {
+      "startLine": 1589,
+      "endLine": 1593,
+      "code": "        board[destinationPieceRow][destinationPieceColumn] = board[sourcePieceRow][sourcePieceColumn];\n        numberOfMovesOfThePieceOnThisSquare[destinationPieceRow][destinationPieceColumn] =\n                        numberOfMovesOfThePieceOnThisSquare[sourcePieceRow][sourcePieceColumn] + 1;\n        board[sourcePieceRow][sourcePieceColumn] = 0;\n        numberOfMovesOfThePieceOnThisSquare[sourcePieceRow][sourcePieceColumn] = 0;"
+    },
+    "return_changes": {
+      "startLine": 2071,
+      "endLine": 2085,
+      "code": "void ReturnChanges(const int16_t& currentMove, const int8_t& takenPiece, const int16_t& takenPieceNumberOfMoves) {\n\n    int8_t moveType = (currentMove >> 12) & 15;\n    int8_t sourcePieceRow = currentMove & 7;\n    int8_t sourcePieceColumn = (currentMove >> 3) & 7;\n    int8_t destinationPieceRow = (currentMove >> 6) & 7;\n    int8_t destinationPieceColumn = (currentMove >> 9) & 7;\n\n    if (moveType == 0) {\n\n        numberOfMovesOfThePieceOnThisSquare[sourcePieceRow][sourcePieceColumn] =\n            numberOfMovesOfThePieceOnThisSquare[destinationPieceRow][destinationPieceColumn] - 1;\n        board[sourcePieceRow][sourcePieceColumn] = board[destinationPieceRow][destinationPieceColumn];\n        board[destinationPieceRow][destinationPieceColumn] = takenPiece;\n        numberOfMovesOfThePieceOnThisSquare[destinationPieceRow][destinationPieceColumn] = takenPieceNumberOfMoves;"
+    },
+    "magic_entry_leaf": {
+      "startLine": 2445,
+      "endLine": 2458,
+      "code": "int Magic(const int8_t& depth, const bool& turn, const int16_t& previousMove, int alpha, int beta) {\n\n    if (processHandler.processTimeExceeded()) {\n        return 0;\n    }\n\n    processHandler.increaseTheNumberOfStatesForACertainDepth(depth);\n    if ((depth == 0) || ((abs(engineScore - opponentScore)) > CHECKMATE_FLAG_SCORE_DIFFERENCE)) {\n        processHandler.increaseTheNumberOfFinalStates();\n        return (engineScore - opponentScore);\n    }\n\n    vector<int16_t> allPossibleMoves;\n    if (((turn && ENGINE_COLOR)) || (((!turn)) && (!ENGINE_COLOR))) {"
+    },
+    "save_make_call_restore": {
+      "startLine": 2603,
+      "endLine": 2619,
+      "code": "    int currentScore = turn ? INT_MIN : INT_MAX;\n    for (const int16_t& currentMove : allPossibleMoves) {\n\n        int8_t takenPiece = board[(currentMove >> 6) & 7][(currentMove >> 9) & 7];\n        int16_t numberOfMovesOfTheTakenPiece = numberOfMovesOfThePieceOnThisSquare[(currentMove >> 6) & 7]\n                                                                                  [(currentMove >> 9) & 7];\n        long long whitePiecesBeforeCommittingTheCurrentMove = whitePieces;\n        long long blackPiecesBeforeCommittingTheCurrentMove = blackPieces;\n        int engineScoreBeforeCommittingTheCurrentMove = engineScore;\n        int opponentScoreBeforeCommittingTheCurrentMove = opponentScore;\n        MakeChanges(currentMove);\n        int correspondingScore = Magic(depth - 1, !turn, currentMove, alpha, beta);\n        whitePieces = whitePiecesBeforeCommittingTheCurrentMove;\n        blackPieces = blackPiecesBeforeCommittingTheCurrentMove;\n        engineScore = engineScoreBeforeCommittingTheCurrentMove;\n        opponentScore = opponentScoreBeforeCommittingTheCurrentMove;\n        ReturnChanges(currentMove, takenPiece, numberOfMovesOfTheTakenPiece);"
+    },
+    "back_up_and_cutoff": {
+      "startLine": 2621,
+      "endLine": 2633,
+      "code": "        if (turn) {\n            currentScore = max(currentScore, correspondingScore);\n            alpha = max(alpha, correspondingScore);\n        }\n        else {\n            currentScore = min(currentScore, correspondingScore);\n            beta = min(beta, correspondingScore);\n        }\n\n        if (beta <= alpha) {\n            processHandler.increaseTheNumberOfPrunedBranchesForACertainDepth(depth);\n            break;\n        }"
+    }
+  },
+  "nativeChecks": {
+    "all_selected_undos_restore_arrays_masks_scores_history": true,
+    "ordinary_moves_present_in_original_generator": true,
+    "real_magic_restores_parent": true,
+    "selected_leaf_is_actual_magic": true
+  },
+  "nativeSizes": {
+    "counter_payload": 128,
+    "grid_payload": 64,
+    "int": 4,
+    "int16": 2,
+    "int8": 1,
+    "lab_grouped_return_record": 32,
+    "long_long": 8,
+    "vector_int16_object": 24
+  },
+  "memory": {
+    "fixedGridCounterMasksScorePayloadBytes": 216,
+    "savedOrdinaryScalarPayloadBytes": 27,
+    "warning": "Raw field payloads are not frame size, RSS, total memory or a universal upper bound; vectors, tables, stack, allocator and ABI add storage."
+  },
+  "boundaries": [
+    "Selected educational branch; 125 is this leaf, not the full depth-two search result or best move.",
+    "Actual separate Magic(2) returns 415 in the retained native audit; never call 125 its result.",
+    "Native node counter126 is cumulative across selected Magic(0) then Magic(2); it is not an isolated depth-two benchmark.",
+    "Ordinary move bodies and manual caller restoration are the focus; no general legality or special-move correctness claim.",
+    "One global board per process; suspended calls keep local scalar records and candidate vectors, not complete future boards.",
+    "The offline harness takes full snapshots for comparison; those snapshots are validation code, not production per-node allocation.",
+    "previousMoves remains the root game-history vector during the chosen recursion; previousMove parameters provide child context."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "state": "complete",
+  "created_utc": "2026-12-03T05:39:41.117079+00:00",
+  "file": "renders/episode08-v1/Mr_Bits_Episode08_Many_Workers_One_Move_Bella_1080p.mp4",
+  "bytes": 9146906,
+  "sha256": "43918adbdab96c408d36362424b2a8bf8acc9d439af9c5e0f4f7b837b80116e5",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "decoded_frames": 2472,
+  "decoded_video_seconds": 82.4,
+  "decoded_audio_seconds": 82.4,
+  "voice_choice": "Bella",
+  "chapters": 4,
+  "caption_blocks": 25,
+  "audio_master_sha256": "7be2136000140e76502607d731f85f53e141c0c87b375260d656b7c13f3d03e5",
+  "silent_video_sha256": "a7b454f5b5516af697a52f008eedf84c3b0634223c3c0930561ef3e402fdd650",
+  "checks": {
+    "full_video_decode": true,
+    "full_audio_decode": true,
+    "complete_audio_duration": true,
+    "embedded_chapters": 4,
+    "embedded_captions": 25
+  },
+  "review_note": "First complete review cut. Automated checks and inspected frames do not establish that it surpasses another film or replace a human full listen/watch."
+}

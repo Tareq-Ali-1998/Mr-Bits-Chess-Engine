@@ -1,0 +1,272 @@
+{
+  "chapters": {
+    "01_clock": {
+      "0": {
+        "speech_landmarks": [
+          {
+            "design": 0.25,
+            "phrase": "take the white queen"
+          },
+          {
+            "design": 0.5,
+            "phrase": "take the white knight"
+          },
+          {
+            "design": 0.74,
+            "phrase": "The clock rings"
+          }
+        ]
+      },
+      "1": {
+        "speech_landmarks": [
+          {
+            "design": 0.22,
+            "phrase": "Two arrows are lit here."
+          },
+          {
+            "design": 0.44,
+            "phrase": "forty one legal choices"
+          }
+        ]
+      },
+      "2": {
+        "speech_landmarks": [
+          {
+            "design": 0.23,
+            "phrase": "depth two"
+          },
+          {
+            "design": 0.45,
+            "phrase": "make two plies"
+          },
+          {
+            "design": 0.61,
+            "phrase": "the move, the score, and the depth together",
+            "sync_effect": true
+          }
+        ]
+      },
+      "3": {
+        "speech_landmarks": [
+          {
+            "design": 0.23,
+            "phrase": "allow four plies"
+          },
+          {
+            "design": 0.67,
+            "phrase": "answer from depth two stays available"
+          }
+        ]
+      }
+    },
+    "02_iteration": {
+      "0": {
+        "speech_landmarks": [
+          {
+            "design": 0.3,
+            "phrase": "all forty one moves"
+          },
+          {
+            "design": 0.55,
+            "phrase": "clock limit switched off"
+          }
+        ]
+      },
+      "1": {
+        "speech_landmarks": [
+          {
+            "design": 0.32,
+            "phrase": "bishop takes the queen",
+            "sync_effect": true
+          },
+          {
+            "design": 0.51,
+            "phrase": "plus three hundred and sixty three centipawns"
+          },
+          {
+            "design": 0.75,
+            "phrase": "four hundred and eighty nine positions"
+          }
+        ]
+      },
+      "2": {
+        "speech_landmarks": [
+          {
+            "design": 0.32,
+            "phrase": "takes the white knight instead",
+            "sync_effect": true
+          },
+          {
+            "design": 0.51,
+            "phrase": "plus a hundred and forty one"
+          },
+          {
+            "design": 0.77,
+            "phrase": "it won the new comparison"
+          }
+        ]
+      },
+      "3": {
+        "speech_landmarks": [
+          {
+            "design": 0.47,
+            "phrase": "fifteen thousand eight hundred and thirty three visits"
+          },
+          {
+            "design": 0.77,
+            "phrase": "sixteen thousand three hundred and twenty two"
+          }
+        ]
+      }
+    },
+    "03_forecast": {
+      "0": {
+        "speech_landmarks": [
+          {
+            "design": 0.21,
+            "phrase": "one second budget"
+          },
+          {
+            "design": 0.43,
+            "phrase": "twenty milliseconds"
+          },
+          {
+            "design": 0.62,
+            "phrase": "took eighty"
+          }
+        ]
+      },
+      "1": {
+        "speech_landmarks": [
+          {
+            "design": 0.28,
+            "phrase": "growth factor of four"
+          },
+          {
+            "design": 0.46,
+            "phrase": "three hundred and twenty milliseconds"
+          },
+          {
+            "design": 0.67,
+            "phrase": "bringing that to four hundred"
+          },
+          {
+            "design": 0.84,
+            "phrase": "four hundred and five",
+            "sync_effect": true
+          }
+        ]
+      },
+      "2": {
+        "speech_landmarks": [
+          {
+            "design": 0.27,
+            "phrase": "Five hundred milliseconds remain"
+          },
+          {
+            "design": 0.43,
+            "phrase": "It starts another pass"
+          },
+          {
+            "design": 0.65,
+            "phrase": "only four hundred milliseconds left"
+          },
+          {
+            "design": 0.79,
+            "phrase": "Five milliseconds short"
+          }
+        ]
+      },
+      "3": {
+        "speech_landmarks": [
+          {
+            "design": 0.31,
+            "phrase": "eighty percent"
+          },
+          {
+            "design": 0.73,
+            "phrase": "growth factor of sixteen"
+          },
+          {
+            "design": 0.91,
+            "phrase": "two and sixty four"
+          }
+        ]
+      }
+    },
+    "04_answer": {
+      "0": {
+        "sound_effect": null,
+        "speech_landmarks": [
+          {
+            "design": 0.22,
+            "phrase": "A forecast can be wrong."
+          },
+          {
+            "design": 0.74,
+            "phrase": "a clock we could control"
+          }
+        ]
+      },
+      "1": {
+        "sound_effect": "cutoff",
+        "speech_landmarks": [
+          {
+            "design": 0.14,
+            "phrase": "let depth two finish"
+          },
+          {
+            "design": 0.34,
+            "phrase": "one root move had been scored"
+          },
+          {
+            "design": 0.47,
+            "phrase": "reach its deadline",
+            "sync_effect": true
+          },
+          {
+            "design": 0.63,
+            "phrase": "with its time and work"
+          },
+          {
+            "design": 0.85,
+            "phrase": "Those two fields are absent."
+          }
+        ]
+      },
+      "2": {
+        "speech_landmarks": [
+          {
+            "design": 0.28,
+            "phrase": "its depth travel together"
+          },
+          {
+            "design": 0.57,
+            "phrase": "no completed depth to report"
+          },
+          {
+            "design": 0.77,
+            "phrase": "and depth zero"
+          }
+        ]
+      },
+      "3": {
+        "speech_landmarks": [
+          {
+            "design": 0.27,
+            "phrase": "bishop capture from depth two",
+            "sync_effect": true
+          },
+          {
+            "design": 0.62,
+            "phrase": "sends the knight capture"
+          },
+          {
+            "design": 0.87,
+            "phrase": "moves of their own"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "chapters": {
+    "01_teacher": {
+      "0": {
+        "speech_landmarks": [
+          {
+            "design": 0.3,
+            "phrase": "Shift the king"
+          },
+          {
+            "design": 0.66,
+            "phrase": "promotion square"
+          }
+        ]
+      },
+      "1": {
+        "speech_landmarks": [
+          {
+            "design": 0.3,
+            "phrase": "this board"
+          },
+          {
+            "design": 0.66,
+            "phrase": "depth forty-six"
+          }
+        ]
+      },
+      "2": {
+        "speech_landmarks": [
+          {
+            "design": 0.3,
+            "phrase": "the king"
+          },
+          {
+            "design": 0.66,
+            "phrase": "Plus sixty-nine"
+          }
+        ]
+      },
+      "3": {
+        "speech_landmarks": [
+          {
+            "design": 0.3,
+            "phrase": "training target"
+          },
+          {
+            "design": 0.66,
+            "phrase": "centipawns",
+            "sync_effect": true
+          }
+        ]
+      }
+    },
+    "02_features": {
+      "0": {
+        "speech_landmarks": [
+          {
+            "design": 0.3,
+            "phrase": "white rook plane"
+          },
+          {
+            "design": 0.66,
+            "phrase": "piece type"
+          }
+        ]
+      },
+      "1": {
+        "speech_landmarks": [
+          {
+            "design": 0.3,
+            "phrase": "sixty-four squares"
+          },
+          {
+            "design": 0.66,
+            "phrase": "four castling"
+          }
+        ]
+      },
+      "2": {
+        "speech_landmarks": [
+          {
+            "design": 0.3,
+            "phrase": "or none"
+          },
+          {
+            "design": 0.66,
+            "phrase": "en passant",
+            "sync_effect": true
+          }
+        ]
+      },
+      "3": {
+        "speech_landmarks": [
+          {
+            "design": 0.3,
+            "phrase": "Sixteen"
+          },
+          {
+            "design": 0.66,
+            "phrase": "adds weights"
+          }
+        ]
+      }
+    },
+    "03_networks": {
+      "0": {
+        "speech_landmarks": [
+          {
+            "design": 0.3,
+            "phrase": "two hidden layers"
+          },
+          {
+            "design": 0.66,
+            "phrase": "negative values"
+          }
+        ]
+      },
+      "1": {
+        "speech_landmarks": [
+          {
+            "design": 0.3,
+            "phrase": "eight blocks"
+          },
+          {
+            "design": 0.66,
+            "phrase": "learned correction",
+            "sync_effect": true
+          }
+        ]
+      },
+      "2": {
+        "speech_landmarks": [
+          {
+            "design": 0.3,
+            "phrase": "plus fourteen"
+          },
+          {
+            "design": 0.66,
+            "phrase": "Large says"
+          }
+        ]
+      },
+      "3": {
+        "speech_landmarks": [
+          {
+            "design": 0.3,
+            "phrase": "test set"
+          },
+          {
+            "design": 0.66,
+            "phrase": "closer on average"
+          }
+        ]
+      }
+    },
+    "04_ranking": {
+      "0": {
+        "speech_landmarks": [
+          {
+            "design": 0.3,
+            "phrase": "each move"
+          },
+          {
+            "design": 0.66,
+            "phrase": "restore the board",
+            "sync_effect": true
+          }
+        ]
+      },
+      "1": {
+        "speech_landmarks": [
+          {
+            "design": 0.3,
+            "phrase": "prefer the rook"
+          },
+          {
+            "design": 0.66,
+            "phrase": "prefers the king"
+          }
+        ]
+      },
+      "2": {
+        "speech_landmarks": [
+          {
+            "design": 0.3,
+            "phrase": "revisit the king"
+          },
+          {
+            "design": 0.66,
+            "phrase": "Cut one"
+          }
+        ]
+      },
+      "3": {
+        "speech_landmarks": [
+          {
+            "design": 0.3,
+            "phrase": "recorded decision"
+          },
+          {
+            "design": 0.66,
+            "phrase": "the move"
+          }
+        ]
+      }
+    }
+  }
+}

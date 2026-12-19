@@ -1,0 +1,402 @@
+{
+  "schema": "mrbits.video.storyboard.v1",
+  "episode": "episode05",
+  "series_episode_number": 5,
+  "revision": "v1",
+  "title": "Mr. Bits - Which Move Goes First?",
+  "status": "Narration and chapter order frozen for the Bella recording",
+  "language": "English",
+  "narrative_person": "Third-person engineering narration with direct questions to the audience",
+  "audience": "Curious viewers following two captures through a chess engine's move ordering",
+  "voice_status": "Bella retained",
+  "preserve_prior_episodes": true,
+  "target_duration": 549.3,
+  "timing_status": "Recording alignment determines final timings.",
+  "audio_contract": {
+    "narration_lead_seconds": 0.45,
+    "minimum_tail_seconds": 0.35,
+    "planned_tail_seconds": 1.5,
+    "never_crop_utterances": true,
+    "never_overlap_narration": true
+  },
+  "narration_word_count": 1329,
+  "narration_characters": 7330,
+  "chapters": [
+    {
+      "id": "01_queue",
+      "title": "Two ways to take a knight",
+      "start": 0,
+      "target_duration": 84.35,
+      "pause_budget": 1.5,
+      "narration": "Look at the white knight in the center. It's Black's turn. The black knight can jump in and take it. The little black pawn standing beside that knight can take it too. If you were playing this position, which capture would you spend your next few seconds thinking about?\n\nTrace both routes to the same square, e five. If Black goes with the pawn, a pawn will be standing there for White to attack. If Black goes with the knight, a much more valuable piece will be standing there. The piece that disappears is identical. The piece left behind changes the question.\n\nNow follow the black bishop's diagonal all the way down. White's knight just stepped out of its path. At the far end sits the white queen. That's a third capture worth a look. And now the order matters. How long would you spend comparing those first two ideas before even noticing the queen?\n\nOur test gives the original C plus plus kernel all forty one legal Black moves. Put one move at the front and the search gets to learn from it first. Let's build the list two ways, starting with everything Black can learn while the pieces stand perfectly still.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 20.35,
+          "action": "Highlight e5 and bring in the two black attackers.",
+          "onscreen": "Two ways to take one knight",
+          "cue_phrase": "Look at the white knight in the center."
+        },
+        {
+          "offset": 20.35,
+          "duration": 21.5,
+          "action": "Trace the pawn and knight paths one at a time onto e5.",
+          "onscreen": "Same victim, different attacker",
+          "cue_phrase": "Trace both routes to the same square, e"
+        },
+        {
+          "offset": 41.85,
+          "duration": 21.5,
+          "action": "Open the bishop's ray from g4 through f3 and e2 to d1.",
+          "onscreen": "A third capture, on d1",
+          "cue_phrase": "Now follow the black bishop's diagonal all the",
+          "sound_effect": "encode",
+          "effect_progress": 0.25
+        },
+        {
+          "offset": 63.35,
+          "duration": 21,
+          "action": "Show the list of legal replies beside the unchanged position.",
+          "onscreen": "Which move goes first?",
+          "cue_phrase": "Our test gives the original C plus plus"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 1434
+        },
+        {
+          "file": "Video Lab/research/episode05_native_trace.json"
+        }
+      ],
+      "narration_word_count": 203,
+      "estimated_spoken_wpm": 150,
+      "narration_lead_seconds": 0.45,
+      "minimum_tail_seconds": 0.35,
+      "planned_tail_seconds": 1.5
+    },
+    {
+      "id": "02_score",
+      "title": "The price of a capture",
+      "start": 84.35,
+      "target_duration": 89.55,
+      "pause_budget": 1.5,
+      "narration": "Pick up the card for the pawn capture. The move is a small packed integer. It carries the starting square, the landing square and a tag for the kind of move. The sorter reads those fields and looks up the pieces on the two squares. Here the tag says ordinary move, and the destination is occupied.\n\nThe kernel values a knight at three hundred and a pawn at one hundred. Its rule for this capture is to subtract the attacker's value from the victim's, then double the difference. Three hundred minus one hundred, twice. That gives the pawn capture four hundred points of priority before we look at either square.\n\nThere's a second ingredient. The black pawn has a table with a number for each square. Look up where the pawn would land, subtract the number where it stands now, and the improvement is twenty. That brings the pawn capture to four hundred and twenty. The board in front of you is still exactly as Black found it.\n\nTry the knight capture beside it. A knight taking a knight gets zero from the material rule. Its square improves by ten, so ten is the whole priority. Both pieces can remove the same white knight. Would you really give the pawn capture that big a head start?",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 23.15,
+          "action": "Decode the pawn capture and connect its two square fields to the board.",
+          "onscreen": "d6 to e5",
+          "cue_phrase": "Pick up the card for the pawn capture.",
+          "sound_effect": "encode",
+          "effect_progress": 0.15
+        },
+        {
+          "offset": 23.15,
+          "duration": 21.9,
+          "action": "Work the two material lookups through the arithmetic.",
+          "onscreen": "2 × (300 − 100) = 400",
+          "cue_phrase": "The kernel values a knight at three hundred"
+        },
+        {
+          "offset": 45.05,
+          "duration": 23.5,
+          "action": "Map the black pawn's source and destination through its square table.",
+          "onscreen": "Destination minus source",
+          "cue_phrase": "There's a second ingredient. The black pawn has"
+        },
+        {
+          "offset": 68.55,
+          "duration": 21,
+          "action": "Compare the knight's equal-value exchange with the pawn's score.",
+          "onscreen": "Knight × knight: zero material bonus",
+          "cue_phrase": "Try the knight capture beside it. A knight"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 17
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 884
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 1434
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 1464
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 1478
+        },
+        {
+          "file": "Video Lab/research/episode05_native_trace.json"
+        }
+      ],
+      "narration_word_count": 216,
+      "estimated_spoken_wpm": 150,
+      "narration_lead_seconds": 0.45,
+      "minimum_tail_seconds": 0.35,
+      "planned_tail_seconds": 1.5
+    },
+    {
+      "id": "03_order",
+      "title": "Put the cards in order",
+      "start": 173.9,
+      "target_duration": 89.55,
+      "pause_budget": 1.5,
+      "narration": "Follow the bishop to the queen again. The queen is worth nine hundred, the bishop three hundred. Double their difference and the capture starts at twelve hundred. The bishop gives back fifteen on its square table. Its card lands at eleven eighty five, easily ahead of both knight captures. Remember that bishop. We'll come back to it.\n\nA move to an empty square gets just the square adjustment under the ordinary move rule. Special moves have their own entries. Promoting a pawn to a queen gets a flat thousand. Castling on the king's side gets a hundred and seventy five. The same little sorting routine can now compare very different moves.\n\nEvery card carries two numbers, its priority and the packed move itself. The kernel sorts these pairs from largest to smallest. When two priorities are equal, the larger move code wins the tie. That can decide which piece gets the first look even if the programmer gave the moves exactly the same priority.\n\nFor a list of moves, there's one quick calculation per card, then the cost of sorting the cards. The kernel keeps one temporary pair per entry. The board stays in place throughout. That buys a useful first guess, with one conspicuous gap. Where in all that arithmetic did White get a say?",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 23.55,
+          "action": "Trace the bishop capture to the top of the priority list.",
+          "onscreen": "Queen victim · bishop attacker",
+          "cue_phrase": "Follow the bishop to the queen again. The"
+        },
+        {
+          "offset": 23.55,
+          "duration": 21.9,
+          "action": "Show an ordinary noncapture and the constant entries used by special moves.",
+          "onscreen": "Quiet and special moves",
+          "cue_phrase": "A move to an empty square gets just"
+        },
+        {
+          "offset": 45.45,
+          "duration": 21.5,
+          "action": "Sort score-and-move pairs; reveal the second field in a tie.",
+          "onscreen": "Equal priorities: compare the move codes",
+          "cue_phrase": "Every card carries two numbers, its priority and",
+          "sound_effect": "encode",
+          "effect_progress": 0.2
+        },
+        {
+          "offset": 66.95,
+          "duration": 22.6,
+          "action": "Stack one score-and-move pair per move beside the original board.",
+          "onscreen": "A lookup, a pair, a place in line",
+          "cue_phrase": "For a list of moves, there's one quick"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 1482
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 1513
+        },
+        {
+          "file": "Video Lab/research/episode05_native_trace.json"
+        }
+      ],
+      "narration_word_count": 216,
+      "estimated_spoken_wpm": 150,
+      "narration_lead_seconds": 0.45,
+      "minimum_tail_seconds": 0.35,
+      "planned_tail_seconds": 1.5
+    },
+    {
+      "id": "04_probe",
+      "title": "Give White a reply",
+      "start": 263.45,
+      "target_duration": 88.35,
+      "pause_budget": 1.5,
+      "narration": "This time, let Black actually move. The second sorter begins with the cheap order we just built. It plays a candidate, hands the turn to White and runs a smaller search with the original kernel's own move generator. For a two ply preview, Black's candidate counts as the first ply. White supplies the second.\n\nBlack is the engine in this experiment, so a larger position score favors Black. White chooses the reply that brings it down. The number that comes back to Black's move belongs to the position after both sides have had a say. It's measured in centipawns, a hundred to the pawn.\n\nThe kernel then puts the pieces, the occupancy masks and the running scores back where they were. It tries the next candidate with the full starting range of scores again. A great result for the first move doesn't cut the next preview short. Each candidate gets a value it can enter in the new list.\n\nEach move now carries the score of its preview. On the engine's turn the new list goes from high to low. On the opponent's turn it goes from low to high. Flip the turn and the meaning of a good reply flips with it. Let's see what these two ways of ordering actually buy.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 22.35,
+          "action": "Commit Black's move and expand one level of White replies.",
+          "onscreen": "Two plies, including Black's move",
+          "cue_phrase": "This time, let Black actually move. The second",
+          "sound_effect": "commit",
+          "effect_progress": 0.18
+        },
+        {
+          "offset": 22.35,
+          "duration": 20.3,
+          "action": "Walk the opposing reply evaluations back up from White's turn.",
+          "onscreen": "Black's perspective · White minimizes",
+          "cue_phrase": "Black is the engine in this experiment, so"
+        },
+        {
+          "offset": 42.65,
+          "duration": 22.3,
+          "action": "Restore the board, masks and material scores and reset the search window.",
+          "onscreen": "Fresh board and full window",
+          "cue_phrase": "The kernel then puts the pieces, the occupancy",
+          "sound_effect": "restore",
+          "effect_progress": 0.22
+        },
+        {
+          "offset": 64.95,
+          "duration": 23.4,
+          "action": "Arrange probed scores according to which side is choosing the move.",
+          "onscreen": "High first on the engine's turn",
+          "cue_phrase": "Each move now carries the score of its"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2290
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2388
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2417
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2431
+        },
+        {
+          "file": "Video Lab/research/episode05_native_trace.json"
+        }
+      ],
+      "narration_word_count": 213,
+      "estimated_spoken_wpm": 150,
+      "narration_lead_seconds": 0.45,
+      "minimum_tail_seconds": 0.35,
+      "planned_tail_seconds": 1.5
+    },
+    {
+      "id": "05_price",
+      "title": "Count the work",
+      "start": 351.8,
+      "target_duration": 95.55,
+      "pause_budget": 1.5,
+      "narration": "Let's follow the black knight. Its capture on e five came eighth out of forty one in the cheap order. The pawn capture came second. If somebody had kept just the first four cards right then, the knight's move would already be gone. Keep the whole deck for now and see how that decision ages.\n\nAfter the two ply probe, the knight jumps to third. Its score is minus a hundred and forty five for Black. The pawn capture scores minus a hundred and thirty five and holds second place. Only ten centipawns separate them here. The gap of four hundred and ten on the earlier cards belonged to a different calculation entirely.\n\nGive the preview four plies and the knight edges ahead. Now its capture scores minus a hundred and thirty and moves into second place. The pawn falls to third at minus a hundred and ninety five. Nothing about the starting board changed. Two more turns of play changed which of those two captures the kernel would try first.\n\nHere's the bill for arranging all forty one cards. The two ply preview evaluated one thousand six hundred and seventy two leaves. The four ply preview evaluated more than a hundred and fifty nine thousand. Those counts cover the preview alone. To learn whether either order saves time overall, the clock has to include the deeper search that uses it.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 22.75,
+          "action": "Expose both starting ranks over their e5 board paths.",
+          "onscreen": "Cheap order · knight 8th, pawn 2nd",
+          "cue_phrase": "Let's follow the black knight. Its capture on"
+        },
+        {
+          "offset": 22.75,
+          "duration": 23.5,
+          "action": "Slide the knight into third and reveal both two-ply position scores.",
+          "onscreen": "2 plies · pawn 2nd, knight 3rd",
+          "cue_phrase": "After the two ply probe, the knight jumps"
+        },
+        {
+          "offset": 46.25,
+          "duration": 23.5,
+          "action": "Cross the pawn and knight queue entries at four plies.",
+          "onscreen": "4 plies · knight 2nd, pawn 3rd",
+          "cue_phrase": "Give the preview four plies and the knight"
+        },
+        {
+          "offset": 69.75,
+          "duration": 25.8,
+          "action": "Count the traced leaves for both sorting passes, leaving main search uncounted.",
+          "onscreen": "1,672 and 159,391 preview leaves",
+          "cue_phrase": "Here's the bill for arranging all forty one"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2388
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2417
+        },
+        {
+          "file": "Video Lab/research/episode05_native_trace.json"
+        }
+      ],
+      "narration_word_count": 231,
+      "estimated_spoken_wpm": 150,
+      "narration_lead_seconds": 0.45,
+      "minimum_tail_seconds": 0.35,
+      "planned_tail_seconds": 1.5
+    },
+    {
+      "id": "06_choice",
+      "title": "When to pay for the preview",
+      "start": 447.35,
+      "target_duration": 101.95,
+      "pause_budget": 1.5,
+      "narration": "Distance from the end of the search changes the bargain. Inside the main recursive search, with one move left to look ahead, the original kernel takes the moves in the order its generator produced them. At two or three plies remaining, it uses the cheap sorter. A ply is one move by one side.\n\nAt four or five plies remaining, the kernel asks a different question. What order would a two ply preview suggest? It uses that answer to arrange the moves, then carries on with the main search. The list still has every candidate it had before. A low rating can mean a long wait for a turn.\n\nAt six plies remaining, it orders the list with a four ply preview and keeps only the first four entries. Farther from the leaves it still keeps at most four. On our board, the knight that started in eighth place would survive that four ply selection. Once a move falls below the cut, the deeper search never gets to try it here.\n\nRemember the bishop that takes the queen? All three lists put that capture first. Play it out under the rules of chess. White's bishop takes the pawn on f seven. Check. Black has just one way out of check. The king steps one square toward the white pieces. Now White's other knight jumps from c three to d five. Checkmate. The king is under attack, and no move can save it. Black got the queen. White won the game.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 22.35,
+          "action": "Place generated order and cheap order at the correct remaining depths of Magic.",
+          "onscreen": "1 ply · 2–3 plies",
+          "cue_phrase": "Distance from the end of the search changes"
+        },
+        {
+          "offset": 22.35,
+          "duration": 22.3,
+          "action": "Set the preview to two plies, with all entries still present.",
+          "onscreen": "4–5 plies remaining",
+          "cue_phrase": "At four or five plies remaining, the kernel"
+        },
+        {
+          "offset": 44.65,
+          "duration": 25.1,
+          "action": "Raise the preview depth and move a cut line below card four.",
+          "onscreen": "At most four survive",
+          "cue_phrase": "At six plies remaining, it orders the list",
+          "sound_effect": "cutoff",
+          "effect_progress": 0.45
+        },
+        {
+          "offset": 69.75,
+          "duration": 32.2,
+          "action": "Play ...Bxd1 Bxf7+ Ke7 Nd5# on the legal board and show the white king's opponent has no escape.",
+          "onscreen": "Black took the queen. White delivered mate.",
+          "cue_phrase": "Remember the bishop that takes the queen? All",
+          "sound_effect": "commit",
+          "effect_progress": 0.18
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2445
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2500
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2518
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2527
+        },
+        {
+          "file": "Video Lab/research/episode05_native_trace.json"
+        }
+      ],
+      "narration_word_count": 250,
+      "estimated_spoken_wpm": 150,
+      "narration_lead_seconds": 0.45,
+      "minimum_tail_seconds": 0.35,
+      "planned_tail_seconds": 1.5
+    }
+  ],
+  "audit": "research/EPISODE_05_ENGINE_AUDIT.md",
+  "native_trace": "research/episode05_native_trace.json"
+}

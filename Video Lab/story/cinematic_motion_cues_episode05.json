@@ -1,0 +1,263 @@
+{
+  "chapters": {
+    "01_queue": {
+      "0": {
+        "speech_landmarks": [
+          {
+            "design": 0.2,
+            "phrase": "The black knight can jump in"
+          },
+          {
+            "design": 0.48,
+            "phrase": "little black pawn"
+          }
+        ]
+      },
+      "1": {
+        "speech_landmarks": [
+          {
+            "design": 0.22,
+            "phrase": "goes with the pawn"
+          },
+          {
+            "design": 0.53,
+            "phrase": "goes with the knight"
+          }
+        ]
+      },
+      "2": {
+        "speech_landmarks": [
+          {
+            "design": 0.38,
+            "phrase": "At the far end sits the white queen.",
+            "sync_effect": true
+          }
+        ]
+      }
+    },
+    "02_score": {
+      "0": {
+        "speech_landmarks": [
+          {
+            "design": 0.19,
+            "phrase": "starting square",
+            "sync_effect": true
+          },
+          {
+            "design": 0.39,
+            "phrase": "landing square"
+          },
+          {
+            "design": 0.63,
+            "phrase": "ordinary move"
+          }
+        ]
+      },
+      "1": {
+        "speech_landmarks": [
+          {
+            "design": 0.7,
+            "phrase": "four hundred points"
+          }
+        ]
+      },
+      "2": {
+        "speech_landmarks": [
+          {
+            "design": 0.35,
+            "phrase": "would land"
+          },
+          {
+            "design": 0.55,
+            "phrase": "where it stands"
+          }
+        ]
+      },
+      "3": {
+        "speech_landmarks": [
+          {
+            "design": 0.29,
+            "phrase": "gets zero"
+          }
+        ]
+      }
+    },
+    "03_order": {
+      "0": {
+        "speech_landmarks": [
+          {
+            "design": 0.39,
+            "phrase": "twelve hundred"
+          }
+        ]
+      },
+      "1": {
+        "speech_landmarks": [
+          {
+            "design": 0.45,
+            "phrase": "flat thousand"
+          },
+          {
+            "design": 0.65,
+            "phrase": "hundred and seventy five"
+          }
+        ]
+      },
+      "2": {
+        "speech_landmarks": [
+          {
+            "design": 0.56,
+            "phrase": "larger move code",
+            "sync_effect": true
+          }
+        ]
+      }
+    },
+    "04_probe": {
+      "0": {
+        "speech_landmarks": [
+          {
+            "design": 0.29,
+            "phrase": "plays a candidate",
+            "sync_effect": true
+          }
+        ]
+      },
+      "1": {
+        "speech_landmarks": [
+          {
+            "design": 0.23,
+            "phrase": "larger position score favors Black"
+          },
+          {
+            "design": 0.54,
+            "phrase": "brings it down"
+          }
+        ]
+      },
+      "2": {
+        "speech_landmarks": [
+          {
+            "design": 0.24,
+            "phrase": "puts the pieces",
+            "sync_effect": true
+          },
+          {
+            "design": 0.55,
+            "phrase": "next candidate"
+          }
+        ]
+      },
+      "3": {
+        "speech_landmarks": [
+          {
+            "design": 0.34,
+            "phrase": "high to low"
+          },
+          {
+            "design": 0.61,
+            "phrase": "low to high"
+          }
+        ]
+      }
+    },
+    "06_choice": {
+      "2": {
+        "speech_landmarks": [
+          {
+            "design": 0.52,
+            "phrase": "first four entries",
+            "sync_effect": true
+          }
+        ]
+      },
+      "3": {
+        "speech_landmarks": [
+          {
+            "design": 0.13,
+            "phrase": "takes the queen"
+          },
+          {
+            "design": 0.4,
+            "phrase": "takes the pawn on f seven"
+          },
+          {
+            "design": 0.6,
+            "phrase": "one square toward the white pieces"
+          },
+          {
+            "design": 0.77,
+            "phrase": "from c three to d five"
+          },
+          {
+            "design": 0.83,
+            "phrase": "Checkmate.",
+            "sync_effect": true
+          }
+        ]
+      }
+    },
+    "05_price": {
+      "0": {
+        "speech_landmarks": [
+          {
+            "design": 0.24,
+            "phrase": "came eighth"
+          },
+          {
+            "design": 0.47,
+            "phrase": "pawn capture came second"
+          },
+          {
+            "design": 0.65,
+            "phrase": "first four cards"
+          }
+        ]
+      },
+      "1": {
+        "speech_landmarks": [
+          {
+            "design": 0.19,
+            "phrase": "jumps to third"
+          },
+          {
+            "design": 0.35,
+            "phrase": "minus a hundred and forty five"
+          },
+          {
+            "design": 0.61,
+            "phrase": "holds second place"
+          }
+        ]
+      },
+      "2": {
+        "speech_landmarks": [
+          {
+            "design": 0.18,
+            "phrase": "knight edges ahead"
+          },
+          {
+            "design": 0.43,
+            "phrase": "moves into second place"
+          },
+          {
+            "design": 0.58,
+            "phrase": "pawn falls to third"
+          }
+        ]
+      },
+      "3": {
+        "speech_landmarks": [
+          {
+            "design": 0.27,
+            "phrase": "one thousand six hundred and seventy two"
+          },
+          {
+            "design": 0.54,
+            "phrase": "more than a hundred and fifty nine thousand"
+          }
+        ]
+      }
+    }
+  }
+}

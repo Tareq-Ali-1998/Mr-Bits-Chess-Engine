@@ -1,0 +1,26 @@
+{
+  "state": "complete",
+  "created_utc": "2026-12-03T05:40:55.728621+00:00",
+  "file": "renders/episode10-v1/Mr_Bits_Episode10_One_Game_End_to_End_Bella_1080p.mp4",
+  "bytes": 10744575,
+  "sha256": "eb86d8dfb6e16bdb321e49514077cf220d2e851f7d3a1e44dd1542d04045d0d7",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "decoded_frames": 2508,
+  "decoded_video_seconds": 83.6,
+  "decoded_audio_seconds": 83.6,
+  "voice_choice": "Bella",
+  "chapters": 4,
+  "caption_blocks": 28,
+  "audio_master_sha256": "b53fe5c500ca4e3e2e07b32dc449ec2096b7d6e8adb0076d3d35fa194dafb079",
+  "silent_video_sha256": "74185a1554cf84e959226ffe998802ecb793d034c7a8505c519f60581e3b232c",
+  "checks": {
+    "full_video_decode": true,
+    "full_audio_decode": true,
+    "complete_audio_duration": true,
+    "embedded_chapters": 4,
+    "embedded_captions": 28
+  },
+  "review_note": "First complete review cut. Automated checks and inspected frames do not establish that it surpasses another film or replace a human full listen/watch."
+}

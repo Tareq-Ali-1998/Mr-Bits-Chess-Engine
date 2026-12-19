@@ -1,0 +1,67 @@
+{
+  "cards": 10,
+  "ids": [
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5"
+  ],
+  "maleCount": 5,
+  "femaleCount": 5,
+  "allAmerican": true,
+  "selectElements": 0,
+  "autoplayElements": 0,
+  "oldABCVisible": false,
+  "first": {
+    "malePlaying": true,
+    "maleTime": 0.252002
+  },
+  "switched": {
+    "malePaused": true,
+    "femalePlaying": true,
+    "femaleTime": 0.404015
+  },
+  "men": {
+    "visible": [
+      "M1",
+      "M2",
+      "M3",
+      "M4",
+      "M5"
+    ],
+    "hiddenFemalePaused": true
+  },
+  "women": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5"
+  ],
+  "restored": 10,
+  "desktopNoOverflow": true,
+  "firstRow": [
+    {
+      "x": 140.5,
+      "y": 493.921875
+    },
+    {
+      "x": 547.828125,
+      "y": 493.921875
+    },
+    {
+      "x": 955.15625,
+      "y": 493.921875
+    }
+  ],
+  "mobileNoOverflow": true,
+  "status": "passed",
+  "audio_playback": "actual muted MP3 playback in isolated headless Edge",
+  "page": "VOICE_AUDITIONS.html"
+}

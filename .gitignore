@@ -7,6 +7,8 @@
 lichess-bot-master/config.yml
 # Bot account details.
 /Mr_Bits Lichess Bot Account Info.txt
+/Elevenlabs Credentials.txt
+/Claude Example Video - Sentinel-Core v2.0 - Video Tutorial v1.mp4
 .env
 .env.*
 

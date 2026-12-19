@@ -1,0 +1,6 @@
+{
+  "nvenc_available": false,
+  "test": "1080p60 two-second hardware H.264 encode",
+  "stderr": "[h264_nvenc @ 000001bf0f720200] Driver does not support the required nvenc API version. Required: 13.1 Found: 13.0\n[h264_nvenc @ 000001bf0f720200] The minimum required Nvidia driver for nvenc is 610.00 or newer\n[vost#0:0/h264_nvenc @ 000001bf0f71ffc0] [enc:h264_nvenc @ 000001bf0d79a680] Error while opening encoder - maybe incorrect parameters such as bit_rate, rate, width or height.\n[vf#0:0 @ 000001bf0f7205c0] Error sending frames to consumers: Function not implemented\n[vf#0:0 @ 000001bf0f7205c0] Task finished with error code: -40 (Function not implemented)\n[vf#0:0 @ 000001bf0f7205c0] Terminating thread with return code -40 (Function not implemented)\n[vost#0:0/h264_nvenc @ 000001bf0f71ffc0] [enc:h264_nvenc @ 000001bf0d79a680] Could not open encoder before EOF\n[vost#0:0/h264_nvenc @ 000001bf0f71ffc0] Task finished with error code: -22 (Invalid argument)\n[vost#0:0/h264_nvenc @ 000001bf0f71ffc0] Terminating thread with return code -22 (Invalid argument)\n[out#0/mp4 @ 000001bf0d794500] Nothing was written into output file, because at least one of its streams received no packets.\n",
+  "bytes": 0
+}

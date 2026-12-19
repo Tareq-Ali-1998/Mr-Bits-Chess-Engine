@@ -1,0 +1,88 @@
+{
+  "errors": [],
+  "bounds": [
+    [
+      {
+        "text": "WHITE e5: COUNTER 2",
+        "rect": {
+          "x": 349.8671875,
+          "y": 968,
+          "width": 240.265625,
+          "height": 27,
+          "top": 968,
+          "right": 590.1328125,
+          "bottom": 995,
+          "left": 349.8671875
+        }
+      },
+      {
+        "text": "LIVE e5: BLACK KNIGHT / 2",
+        "rect": {
+          "x": 160,
+          "y": 946,
+          "width": 357.375,
+          "height": 31,
+          "top": 946,
+          "right": 517.375,
+          "bottom": 977,
+          "left": 160
+        }
+      },
+      {
+        "text": "SAVED e5: WHITE KNIGHT / 2",
+        "rect": {
+          "x": 910,
+          "y": 946,
+          "width": 371.671875,
+          "height": 31,
+          "top": 946,
+          "right": 1281.671875,
+          "bottom": 977,
+          "left": 910
+        }
+      }
+    ],
+    [
+      {
+        "text": "WHITE e5: COUNTER 2",
+        "rect": {
+          "x": 349.8671875,
+          "y": 968,
+          "width": 240.265625,
+          "height": 27,
+          "top": 968,
+          "right": 590.1328125,
+          "bottom": 995,
+          "left": 349.8671875
+        }
+      },
+      {
+        "text": "LIVE e5: BLACK KNIGHT / 2",
+        "rect": {
+          "x": 160,
+          "y": 946,
+          "width": 357.375,
+          "height": 31,
+          "top": 946,
+          "right": 517.375,
+          "bottom": 977,
+          "left": 160
+        }
+      },
+      {
+        "text": "SAVED e5: WHITE KNIGHT / 2",
+        "rect": {
+          "x": 910,
+          "y": 946,
+          "width": 371.671875,
+          "height": 31,
+          "top": 946,
+          "right": 1281.671875,
+          "bottom": 977,
+          "left": 910
+        }
+      }
+    ]
+  ],
+  "scope": "Two targeted save-chapter footer frames; no logic change."
+}

@@ -1,0 +1,81 @@
+{
+  "state": "pass",
+  "main_previews": 10,
+  "men": 5,
+  "women": 5,
+  "different_audio_hashes": 10,
+  "different_generated_voice_ids": 10,
+  "note": "Checks audio decoding and requested design metadata; accent/listening preference remains a human audition.",
+  "voices": [
+    {
+      "choice": "M1",
+      "gender": "male",
+      "duration_seconds": 26.202625,
+      "checksum_matches": true,
+      "full_decode": "pass"
+    },
+    {
+      "choice": "M2",
+      "gender": "male",
+      "duration_seconds": 24.609166666666667,
+      "checksum_matches": true,
+      "full_decode": "pass"
+    },
+    {
+      "choice": "M3",
+      "gender": "male",
+      "duration_seconds": 26.829583333333332,
+      "checksum_matches": true,
+      "full_decode": "pass"
+    },
+    {
+      "choice": "M4",
+      "gender": "male",
+      "duration_seconds": 26.359375,
+      "checksum_matches": true,
+      "full_decode": "pass"
+    },
+    {
+      "choice": "M5",
+      "gender": "male",
+      "duration_seconds": 25.079375,
+      "checksum_matches": true,
+      "full_decode": "pass"
+    },
+    {
+      "choice": "F1",
+      "gender": "female",
+      "duration_seconds": 27.012416666666667,
+      "checksum_matches": true,
+      "full_decode": "pass"
+    },
+    {
+      "choice": "F2",
+      "gender": "female",
+      "duration_seconds": 28.841,
+      "checksum_matches": true,
+      "full_decode": "pass"
+    },
+    {
+      "choice": "F3",
+      "gender": "female",
+      "duration_seconds": 28.68425,
+      "checksum_matches": true,
+      "full_decode": "pass"
+    },
+    {
+      "choice": "F4",
+      "gender": "female",
+      "duration_seconds": 26.751208333333334,
+      "checksum_matches": true,
+      "full_decode": "pass"
+    },
+    {
+      "choice": "F5",
+      "gender": "female",
+      "duration_seconds": 24.530791666666666,
+      "checksum_matches": true,
+      "full_decode": "pass"
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "chapters": {
+    "01_root": {
+      "0": {
+        "speech_landmarks": [
+          {
+            "design": 0.26,
+            "phrase": "A bishop"
+          },
+          {
+            "design": 0.58,
+            "phrase": "A rook"
+          }
+        ]
+      },
+      "1": {
+        "speech_landmarks": [
+          {
+            "design": 0.26,
+            "phrase": "shuffles"
+          },
+          {
+            "design": 0.58,
+            "phrase": "twenty-eight workers",
+            "sync_effect": true
+          }
+        ]
+      },
+      "2": {
+        "speech_landmarks": [
+          {
+            "design": 0.26,
+            "phrase": "a second move"
+          },
+          {
+            "design": 0.58,
+            "phrase": "the bishop"
+          }
+        ]
+      }
+    },
+    "02_pipes": {
+      "0": {
+        "speech_landmarks": [
+          {
+            "design": 0.26,
+            "phrase": "stays alive"
+          },
+          {
+            "design": 0.58,
+            "phrase": "Two pipes"
+          }
+        ]
+      },
+      "1": {
+        "speech_landmarks": [
+          {
+            "design": 0.26,
+            "phrase": "clock allowance"
+          },
+          {
+            "design": 0.58,
+            "phrase": "rebuilds its board",
+            "sync_effect": true
+          }
+        ]
+      },
+      "2": {
+        "speech_landmarks": [
+          {
+            "design": 0.26,
+            "phrase": "other pipe"
+          },
+          {
+            "design": 0.58,
+            "phrase": "reader thread"
+          }
+        ]
+      }
+    },
+    "03_clock": {
+      "0": {
+        "speech_landmarks": [
+          {
+            "design": 0.26,
+            "phrase": "two moves"
+          },
+          {
+            "design": 0.58,
+            "phrase": "Worker one"
+          }
+        ]
+      },
+      "1": {
+        "speech_landmarks": [
+          {
+            "design": 0.26,
+            "phrase": "whole kernel stage"
+          },
+          {
+            "design": 0.58,
+            "phrase": "different trees",
+            "sync_effect": true
+          }
+        ]
+      },
+      "2": {
+        "speech_landmarks": [
+          {
+            "design": 0.26,
+            "phrase": "request number"
+          },
+          {
+            "design": 0.58,
+            "phrase": "belongs"
+          }
+        ]
+      }
+    },
+    "04_choice": {
+      "0": {
+        "speech_landmarks": [
+          {
+            "design": 0.26,
+            "phrase": "thirty-seven"
+          },
+          {
+            "design": 0.58,
+            "phrase": "forty-three"
+          }
+        ]
+      },
+      "1": {
+        "speech_landmarks": [
+          {
+            "design": 0.26,
+            "phrase": "to the bot"
+          },
+          {
+            "design": 0.58,
+            "phrase": "f one",
+            "sync_effect": true
+          }
+        ]
+      },
+      "2": {
+        "speech_landmarks": [
+          {
+            "design": 0.26,
+            "phrase": "scores begin"
+          },
+          {
+            "design": 0.58,
+            "phrase": "small neural network"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "schema": "mrbits.video.narration-cues.v1",
+  "source": "episode09.storyboard.json",
+  "contract": "Each beat begins with the recorded opening words of a paragraph.",
+  "chapters": [
+    {
+      "id": "01_teacher",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Black to move. Shift",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Lichess saved this board",
+          "original_character_index": 77,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "Its first line starts",
+          "original_character_index": 137,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "That's the training target.",
+          "original_character_index": 205,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "02_features",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Light up e6 on",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Twelve planes of sixty-four",
+          "original_character_index": 78,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "Eight files, or none,",
+          "original_character_index": 155,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "Sixteen light up here.",
+          "original_character_index": 239,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "03_networks",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Small has two hidden",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Large has eight blocks.",
+          "original_character_index": 74,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "Small says plus fourteen",
+          "original_character_index": 144,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "On the test set,",
+          "original_character_index": 217,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "04_ranking",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Play each move. Score",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Black wants less. Both",
+          "original_character_index": 58,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "Order both and search",
+          "original_character_index": 137,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "Next, follow one recorded",
+          "original_character_index": 218,
+          "trigger": "phrase_start"
+        }
+      ]
+    }
+  ]
+}

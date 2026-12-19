@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mr. Bits · Which Move Goes First?</title>
+  <link rel="stylesheet" href="episode.css">
+</head>
+<body>
+<main>
+  <svg id="stage" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" role="img" aria-label="A chessboard and an animated move-ordering desk">
+    <defs>
+      <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#152a44"/><stop offset=".55" stop-color="#111e35"/><stop offset="1" stop-color="#11182d"/></linearGradient>
+      <linearGradient id="slip" x2="1" y2=".3"><stop stop-color="#1d334c"/><stop offset="1" stop-color="#15223b"/></linearGradient>
+      <radialGradient id="harbor"><stop stop-color="#184564"/><stop offset="1" stop-color="#081020" stop-opacity="0"/></radialGradient>
+      <radialGradient id="iris"><stop stop-color="#34305c"/><stop offset="1" stop-color="#101427" stop-opacity="0"/></radialGradient>
+      <pattern id="field" width="44" height="44" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="#8eb3d0" opacity=".16"/></pattern>
+    </defs>
+    <rect width="1920" height="1080" fill="#091020"/>
+    <ellipse cx="270" cy="430" rx="1150" ry="800" fill="url(#harbor)"/>
+    <ellipse cx="1600" cy="540" rx="1130" ry="850" fill="url(#iris)"/>
+    <rect width="1920" height="1080" fill="url(#field)"/>
+    <g id="picture"></g>
+  </svg>
+  <nav id="controls" aria-label="Animation preview">
+    <button id="play" type="button">Play animation</button><label for="scrub">Position</label>
+    <input type="range" id="scrub" min="0" max="1" step=".01" value="0"><output id="time">00:00</output>
+    <select id="chapter" aria-label="Chapter"></select>
+  </nav>
+</main>
+<script src="pieces.js"></script><script src="drawing.js"></script><script src="case.js"></script><script src="panels.js"></script><script src="episode.js"></script>
+</body>
+</html>

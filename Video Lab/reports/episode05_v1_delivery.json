@@ -1,0 +1,26 @@
+{
+  "state": "complete",
+  "created_utc": "2026-12-03T01:52:49.939325+00:00",
+  "file": "renders/episode05-v1/Mr_Bits_Episode05_Which_Move_Goes_First_Bella_1080p.mp4",
+  "bytes": 43376734,
+  "sha256": "f2211ab3d561b4d15fa91ede8776761b946f66e02fbe7867358ba12bdd366495",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "decoded_frames": 14050,
+  "decoded_video_seconds": 468.33,
+  "decoded_audio_seconds": 468.3333333333333,
+  "voice_choice": "Bella",
+  "chapters": 6,
+  "caption_blocks": 137,
+  "audio_master_sha256": "aaa914dd1bee8805bfce7b485e3496b54a60d2626541db83bf18b3286ea36952",
+  "silent_video_sha256": "d5d256203d7135eafdbb33dc9d7fc9797ad420e80793e251874482a2e2cee9c4",
+  "checks": {
+    "full_video_decode": true,
+    "full_audio_decode": true,
+    "complete_audio_duration": true,
+    "embedded_chapters": 6,
+    "embedded_captions": 137
+  },
+  "review_note": "First complete review cut. Automated checks and inspected frames do not establish that it surpasses another film or replace a human full listen/watch."
+}

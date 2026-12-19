@@ -1,0 +1,36 @@
+{
+  "cards": 3,
+  "choices": [
+    "A1",
+    "B2",
+    "C1"
+  ],
+  "audio": [
+    {
+      "loaded": true,
+      "duration": 28.368958,
+      "error": null
+    },
+    {
+      "loaded": true,
+      "duration": 26.279167,
+      "error": null
+    },
+    {
+      "loaded": true,
+      "duration": 33.645708,
+      "error": null
+    }
+  ],
+  "overflow": false,
+  "errors": [],
+  "mobile_overflow": false,
+  "actual_playback_no_overlap": {
+    "paused": [
+      true,
+      false,
+      true
+    ],
+    "noOverlap": true
+  }
+}

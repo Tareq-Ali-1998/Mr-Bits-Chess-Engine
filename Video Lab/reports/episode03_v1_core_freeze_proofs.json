@@ -1,0 +1,157 @@
+{
+  "state": "pass",
+  "timeline_duration": 1055.3,
+  "page_errors": [],
+  "frames": [
+    {
+      "file": "renders\\episode03-v1\\core-freeze-proofs\\01-clear-route-arrival.png",
+      "time": 27.485725000000002,
+      "state": {
+        "time": 27.485725000000002,
+        "chapterId": "01_route",
+        "chapterIndex": 0,
+        "beatIndex": 2,
+        "beatProgress": 0.4350000000000001,
+        "fixtureBefore": "r2qkbnr/ppp2ppp/2np4/4p3/2B1P1b1/2N2N2/PPPP1PPP/R1BQK2R w KQkq - 2 5",
+        "fixtureAfter": "r2qkbnr/ppp2ppp/2np4/4N3/2B1P1b1/2N5/PPPP1PPP/R1BQK2R b KQkq - 0 5",
+        "sourceSquare": "g4",
+        "geometricRay": [
+          "f3",
+          "e2",
+          "d1"
+        ],
+        "initialBlocker": "White knight f3",
+        "movePlayed": "f3e5",
+        "moveIsLegal": true,
+        "blackMoveNotPlayedOutOfTurn": true,
+        "geometryIsLegality": false
+      }
+    },
+    {
+      "file": "renders\\episode03-v1\\core-freeze-proofs\\03-corner-count.png",
+      "time": 186.5260933333333,
+      "state": {
+        "time": 186.5260933333333,
+        "chapterId": "03_steps",
+        "chapterIndex": 2,
+        "beatIndex": 1,
+        "beatProgress": 0.9099999999999991,
+        "knightOffsets": [
+          [
+            -2,
+            -1
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -1,
+            -2
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            -1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "centralKnightDestinations": 8,
+        "cornerKnightDestinations": 2,
+        "stepToken": 2258,
+        "kingStepsNotLegalFilter": true,
+        "ownPieceBlocksLanding": false
+      }
+    },
+    {
+      "file": "renders\\episode03-v1\\core-freeze-proofs\\04-queen-stops-ray.png",
+      "time": 295.25029333333333,
+      "state": {
+        "time": 295.25029333333333,
+        "chapterId": "04_rays",
+        "chapterIndex": 3,
+        "beatIndex": 4,
+        "beatProgress": 0.9100000000000004,
+        "rayOrder": [
+          "f3",
+          "e2",
+          "d1"
+        ],
+        "firstBlockerStopsRay": true,
+        "captureStopsAtFirstOpponent": true,
+        "friendlySquareExcluded": true,
+        "contextStillRequired": true
+      }
+    },
+    {
+      "file": "renders\\episode03-v1\\core-freeze-proofs\\02-worker-tables.png",
+      "time": 149.35697666666667,
+      "state": {
+        "time": 149.35697666666667,
+        "chapterId": "02_repeat",
+        "chapterIndex": 1,
+        "beatIndex": 4,
+        "beatProgress": 0.9100000000000001,
+        "repeatedWorkIsConceptual": true,
+        "preparedOncePerPersistentProcess": true,
+        "timeStorageTrade": true,
+        "lookupIsNotFullLegality": true
+      }
+    },
+    {
+      "file": "renders\\episode03-v1\\core-freeze-proofs\\06-pawn-rook-restored.png",
+      "time": 449.41351,
+      "state": {
+        "time": 449.41351,
+        "chapterId": "06_promotion",
+        "chapterIndex": 5,
+        "beatIndex": 4,
+        "beatProgress": 0.9099999999999995,
+        "promotionTags": {
+          "queen": 1,
+          "rook": 6,
+          "bishop": 7,
+          "knight": 2
+        },
+        "pieceChoice": "QUEEN",
+        "source": "b7",
+        "destination": "a8",
+        "touchedSquares": 2,
+        "capturingPromotion": true,
+        "capturedPiece": "Black rook a8",
+        "undoMustRecoverPawn": true,
+        "sourceVerifiedCase": "promotion_capture_q"
+      }
+    },
+    {
+      "file": "renders\\episode03-v1\\core-freeze-proofs\\05-permission-stages.png",
+      "time": 372.8409,
+      "state": {
+        "time": 372.8409,
+        "chapterId": "05_context",
+        "chapterIndex": 4,
+        "beatIndex": 4,
+        "beatProgress": 0.9099999999999996,
+        "samePlacementDoesNotImplySameRights": true,
+        "previousMoveContextNeeded": true,
+        "tagIsNotPermission": true,
+        "turnAndKingSafetyStillRequired": true
+      }
+    }
+  ],
+  "notes": "Main1-6 frozen after measured opening arrival .435, fixed geometry title, and d1 opposing-queen label correction. Earlier144runtime/nooverflow owner pass plus these targeted checks."
+}

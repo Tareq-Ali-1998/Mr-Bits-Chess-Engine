@@ -1,0 +1,4 @@
+runtime/
+*.sqlite*
+*.pgn
+!requirements.txt

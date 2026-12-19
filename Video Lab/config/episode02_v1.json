@@ -1,0 +1,29 @@
+{
+  "id": "episode02-v1",
+  "storyboard": "story/episode02.storyboard.json",
+  "cues": "story/cues_episode02.json",
+  "voice": "config/episode_v2_voice.json",
+  "narration_root": "audio/generated/episode02/Bella-v1-final",
+  "output_root": "renders/episode02-v1",
+  "scene": "episode02/index.html",
+  "motion_cues": "story/cinematic_motion_cues_episode02.json",
+  "output_stem": "Mr_Bits_Episode02_The_Search_That_Comes_Back_Bella_1080p",
+  "model": "eleven_multilingual_v2",
+  "voice_settings": {
+    "stability": 0.58,
+    "similarity_boost": 0.85,
+    "style": 0.2,
+    "use_speaker_boost": true,
+    "speed": 1.0
+  },
+  "pad_to_target": false,
+  "lead_seconds": 0.45,
+  "end_card_hold_seconds": 5,
+  "reports_prefix": "episode02_v1",
+  "player_navigation_selector": ".series-links a",
+  "player_required_links": [
+    "WATCH_SERIES.html",
+    "WATCH_EPISODE.html",
+    "WATCH_EPISODE_02.html"
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "state": "pass",
+  "browser": "isolated Microsoft Edge with normal local-file restrictions",
+  "watch_page": "WATCH_EPISODE_09.html",
+  "initial": {
+    "duration": 87.133333,
+    "width": 1920,
+    "height": 1080,
+    "paused": true,
+    "autoplay": false,
+    "hasAutoplayAttribute": false,
+    "captions": 28,
+    "captionMode": "showing",
+    "chapterCount": 4,
+    "colorScheme": "dark",
+    "voice": "BELLA \u00b7 NARRATION",
+    "source": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode09-v1/Mr_Bits_Episode09_What_a_Position_Is_Worth_Bella_1080p.mp4",
+    "poster": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode09-v1/final-checks/poster.png",
+    "overflow": false,
+    "mediaError": false
+  },
+  "preserved_versions": [
+    {
+      "href": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_SERIES.html",
+      "label": "All episodes",
+      "current": null
+    },
+    {
+      "href": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_PLAYLIST.html",
+      "label": "Playlist player",
+      "current": null
+    },
+    {
+      "href": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE.html",
+      "label": "01 / Introduction",
+      "current": null
+    },
+    {
+      "href": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_02.html",
+      "label": "02 / The Search That Comes Back",
+      "current": null
+    },
+    {
+      "href": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_03.html",
+      "label": "03 / The Rules Behind Every Move",
+      "current": null
+    },
+    {
+      "href": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_04.html",
+      "label": "04 / The Branch You Can Stop Searching",
+      "current": null
+    },
+    {
+      "href": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_05.html",
+      "label": "05 / Which Move Goes First?",
+      "current": null
+    },
+    {
+      "href": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_06.html",
+      "label": "06 / The Only Legal Reply",
+      "current": null
+    },
+    {
+      "href": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_07.html",
+      "label": "07 / One More Depth?",
+      "current": null
+    },
+    {
+      "href": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_08.html",
+      "label": "08 / Many Workers, One Move",
+      "current": null
+    },
+    {
+      "href": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_09.html",
+      "label": "09 / What a Position Is Worth",
+      "current": "page"
+    }
+  ],
+  "all_chapter_seeks": [
+    {
+      "chapter": 1,
+      "expected": 0,
+      "actual": 0,
+      "paused": true,
+      "active": 0
+    },
+    {
+      "chapter": 2,
+      "expected": 18.733333,
+      "actual": 18.733333,
+      "paused": true,
+      "active": 1
+    },
+    {
+      "chapter": 3,
+      "expected": 41,
+      "actual": 41,
+      "paused": true,
+      "active": 2
+    },
+    {
+      "chapter": 4,
+      "expected": 63.6,
+      "actual": 63.6,
+      "paused": true,
+      "active": 3
+    }
+  ],
+  "playing_state_preserved_after_jump": true,
+  "mobile": {
+    "overflow": false,
+    "visibleButtons": 4,
+    "videoWidth": 354,
+    "viewport": 390,
+    "paused": true,
+    "captions": 28
+  },
+  "screenshots": [
+    "reports\\episode09_v1_watch_desktop.png",
+    "reports\\episode09_v1_watch_mobile.png"
+  ],
+  "review_note": "Muted playback and UI checks; no full human listening/viewing claim."
+}

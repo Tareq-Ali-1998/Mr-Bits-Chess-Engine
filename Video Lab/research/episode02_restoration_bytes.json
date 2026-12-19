@@ -1,0 +1,33 @@
+{
+  "status": "pass",
+  "scope": "Byte comparison of fixed-width little-endian encodings of actual native snapshots; not a separate raw-process-memory or memcmp instrument.",
+  "checks": [
+    {
+      "restored": "after_undo_white",
+      "expected": "after_black_knight",
+      "grid_bytes": 64,
+      "counter_bytes": 128,
+      "grid_equal": true,
+      "counter_equal": true,
+      "combined_array_sha256": "670fe6108d0a740c02ec9167af5a8feb3d62933fb3ade4c94b556e00773c4367"
+    },
+    {
+      "restored": "after_undo_black",
+      "expected": "parent",
+      "grid_bytes": 64,
+      "counter_bytes": 128,
+      "grid_equal": true,
+      "counter_equal": true,
+      "combined_array_sha256": "a160c9c6f63a570657b67fd54e2cf25365ca85500234f08f01bf4ed44e8159fe"
+    },
+    {
+      "restored": "after_undo_sibling",
+      "expected": "parent",
+      "grid_bytes": 64,
+      "counter_bytes": 128,
+      "grid_equal": true,
+      "counter_equal": true,
+      "combined_array_sha256": "a160c9c6f63a570657b67fd54e2cf25365ca85500234f08f01bf4ed44e8159fe"
+    }
+  ]
+}

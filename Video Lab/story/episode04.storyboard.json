@@ -1,0 +1,529 @@
+{
+  "schema": "mrbits.video.storyboard.v1",
+  "episode": "episode04",
+  "series_episode_number": 4,
+  "revision": "v1",
+  "title": "Mr. Bits - The Branch You Can Stop Searching",
+  "status": "Narration and chapter order frozen for the Bella recording",
+  "language": "English",
+  "narrative_person": "Third-person engineering narration with direct questions to the audience",
+  "audience": "Viewers following a chess decision from legal choices to opposing replies",
+  "voice_status": "Bella retained",
+  "preserve_prior_episodes": true,
+  "target_duration": 667.2,
+  "timing_status": "Recording alignment determines final timings.",
+  "audio_contract": {
+    "narration_lead_seconds": 0.45,
+    "minimum_tail_seconds": 0.35,
+    "planned_tail_seconds": 1.5,
+    "never_crop_utterances": true,
+    "never_overlap_narration": true
+  },
+  "narration_word_count": 1619,
+  "narration_characters": 8979,
+  "chapters": [
+    {
+      "id": "01_choice",
+      "title": "One reply can be enough",
+      "start": 0,
+      "target_duration": 78.85,
+      "pause_budget": 1.5,
+      "narration": "Suppose you have a move you would be happy to play. You look at a second move, and your opponent has an answer that would make you regret switching. How many of their other answers do you need to see before you go back to your first choice?\n\nGive White three moves to choose from. Call them A, B, and C. After each move, Black has two replies. Each path stands for a possible line of play. We've given the six resulting positions simple example scores so you can follow the whole search in your head.\n\nRead every number from White's side of the board. A hundred centipawns is one pawn unit on this scale. A positive number favors White. Black would like the number to fall. Keep that same measuring stick even when the turn passes from one player to the other.\n\nFor this little tree, looking ahead ends after Black replies. Each endpoint is called a leaf. An exhaustive search would ask for the score at all six leaves. Let's leave the numbers covered until the search actually visits them. Pay particular attention to the second reply under B.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 19.65,
+          "action": "Keep B's second reply face down while highlighting the competing alternative.",
+          "onscreen": "Keep the move in hand",
+          "cue_phrase": "Suppose you have a move you would be"
+        },
+        {
+          "offset": 19.65,
+          "duration": 19.2,
+          "action": "Draw three outgoing White choices and two Black replies below each.",
+          "onscreen": "Three moves, two replies each",
+          "cue_phrase": "Give White three moves to choose from. Call"
+        },
+        {
+          "offset": 38.85,
+          "duration": 18.8,
+          "action": "Place the centipawn scale beside the tree and fix the White perspective label.",
+          "onscreen": "One scale for both players",
+          "cue_phrase": "Read every number from White's side of the"
+        },
+        {
+          "offset": 57.65,
+          "duration": 21.2,
+          "action": "Show six covered endpoints and the exhaustive six-leaf count.",
+          "onscreen": "Six covered leaf scores",
+          "cue_phrase": "For this little tree, looking ahead ends after"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2445
+        },
+        {
+          "file": "Video Lab/research/episode04_teaching_trace.json"
+        }
+      ],
+      "narration_word_count": 191,
+      "estimated_spoken_wpm": 150,
+      "narration_lead_seconds": 0.45,
+      "minimum_tail_seconds": 0.35,
+      "planned_tail_seconds": 1.5
+    },
+    {
+      "id": "02_reply",
+      "title": "Who gets to choose the reply?",
+      "start": 78.85,
+      "target_duration": 77.25,
+      "pause_budget": 1.5,
+      "narration": "Start with A. For a moment, follow just that move down from the top. The next fork belongs to Black. This change of hands is easy to miss in a diagram. White can choose to enter this branch. Once White has committed, Black gets to decide how the branch ends.\n\nBlack's first reply leaves White with plus thirty. At the bottom of the drawing, thirty is simply the score of this one position. Follow it up one level. Now it says something about Black's options. Black already knows a way to hold White to thirty.\n\nThe other reply leaves White with plus fifty. If White could pick the ending, fifty would be lovely. Black has a choice, though. Looking at both replies, Black takes the smaller number. Cover the fifty again with your hand. Its presence never persuaded Black to give up the thirty.\n\nWe can write plus thirty beside A itself. Both of Black's replies have been counted, so this number is exact for A in our example. Working this way, taking the smaller score on Black's turn and the larger on White's, is called minimax.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 20.45,
+          "action": "Follow the A branch and show the change of side at the fork.",
+          "onscreen": "White picks A, Black replies",
+          "cue_phrase": "Start with A. For a moment, follow just"
+        },
+        {
+          "offset": 20.45,
+          "duration": 18.0,
+          "action": "Turn A's first card to +30.",
+          "onscreen": "A gives Black a +30 reply",
+          "cue_phrase": "Black's first reply leaves White with plus thirty."
+        },
+        {
+          "offset": 38.45,
+          "duration": 19.6,
+          "action": "Turn A's second card to +50.",
+          "onscreen": "The other reply gives +50",
+          "cue_phrase": "The other reply leaves White with plus fifty."
+        },
+        {
+          "offset": 58.05,
+          "duration": 19.2,
+          "action": "Move +30 back up to A as its exact minimum.",
+          "onscreen": "A is worth +30",
+          "cue_phrase": "We can write plus thirty beside A itself."
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2603
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2622
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2627
+        },
+        {
+          "file": "Video Lab/research/episode04_teaching_trace.json"
+        }
+      ],
+      "narration_word_count": 187,
+      "estimated_spoken_wpm": 150,
+      "narration_lead_seconds": 0.45,
+      "minimum_tail_seconds": 0.35,
+      "planned_tail_seconds": 1.5
+    },
+    {
+      "id": "03_bound",
+      "title": "Carry one number into the next branch",
+      "start": 156.1,
+      "target_duration": 79.25,
+      "pause_budget": 1.5,
+      "narration": "Come back up to White's turn. The entire little calculation under A has bought White an option worth thirty. White could choose A right now. Whatever turns up under B or C, the best choice among all three is already worth at least that much in this tree.\n\nPut a marker at plus thirty. Its name is alpha. Here it records the floor White has established by examining A. It stays on the drawing when the search walks into B, because the option to choose A still exists back at the fork.\n\nInside B, it is Black's turn again. Read the marker as a question from the parent. Can Black find any reply here that holds White to thirty or less? One such reply would settle White's decision about switching to B, even while another reply still sat under its cover.\n\nThere is a second marker called beta. At this fork it tracks a ceiling on what Black will let White get from B. Before the first reply has been inspected, the search starts with that ceiling wide open. Watch what happens to the distance between the markers when one number appears.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 19.65,
+          "action": "Carry A's completed +30 back to the White root.",
+          "onscreen": "Return to the root",
+          "cue_phrase": "Come back up to White's turn. The entire"
+        },
+        {
+          "offset": 19.65,
+          "duration": 17.6,
+          "action": "Place the root alpha marker at +30.",
+          "onscreen": "White can secure at least +30",
+          "cue_phrase": "Put a marker at plus thirty. Its name",
+          "sound_effect": "encode",
+          "effect_progress": 0.12
+        },
+        {
+          "offset": 37.25,
+          "duration": 19.6,
+          "action": "Focus on Black's as-yet-unexamined replies to B.",
+          "onscreen": "Can B beat that option?",
+          "cue_phrase": "Inside B, it is Black's turn again. Read"
+        },
+        {
+          "offset": 56.85,
+          "duration": 22.4,
+          "action": "Start the local beta ceiling open while keeping alpha visible.",
+          "onscreen": "Black's ceiling starts open",
+          "cue_phrase": "There is a second marker called beta. At"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2697
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2729
+        },
+        {
+          "file": "Video Lab/research/episode04_teaching_trace.json"
+        }
+      ],
+      "narration_word_count": 192,
+      "estimated_spoken_wpm": 150,
+      "narration_lead_seconds": 0.45,
+      "minimum_tail_seconds": 0.35,
+      "planned_tail_seconds": 1.5
+    },
+    {
+      "id": "04_cut",
+      "title": "The reply under the cover",
+      "start": 235.35,
+      "target_duration": 81.25,
+      "pause_budget": 1.5,
+      "narration": "Turn over Black's first reply under B. Plus ten. The old move, A, still gives White thirty. If White switches to B in the hope of something better, Black can choose the reply we just saw and hold White to ten. That single reply is enough evidence.\n\nThe sign beside the ten matters. B is worth at most ten. Imagine its covered reply is wonderful for White. Black can still choose ten. Imagine instead that the covered reply is even stronger for Black. That only makes B less attractive to White. Try inventing a number that could rescue B.\n\nMove beta down to ten. Alpha is still at thirty. When beta is less than or equal to alpha, the search can break out of the loop over the remaining replies here. That's the alpha-beta cutoff. The search leaves B's second card face down and goes back up.\n\nWhat should White write down for B? At most ten. Writing exactly ten would claim more than the search learned. We have enough information to keep A ahead of B. Leave the cover where it is. There is another White move to examine, and it could still change the decision.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 19.25,
+          "action": "Reveal the first B reply at +10.",
+          "onscreen": "Reveal +10 under B",
+          "cue_phrase": "Turn over Black's first reply under B. Plus"
+        },
+        {
+          "offset": 19.25,
+          "duration": 20.8,
+          "action": "Write the upper-bound sign beside +10 while B's second card stays hidden.",
+          "onscreen": "B is worth at most +10",
+          "cue_phrase": "The sign beside the ten matters. B is"
+        },
+        {
+          "offset": 40.05,
+          "duration": 19.2,
+          "action": "Lower beta below alpha and close the path to the second B leaf.",
+          "onscreen": "Black can stop here",
+          "cue_phrase": "Move beta down to ten. Alpha is still",
+          "sound_effect": "cutoff",
+          "effect_progress": 0.34
+        },
+        {
+          "offset": 59.25,
+          "duration": 22.0,
+          "action": "Pass a bound for B back to the parent.",
+          "onscreen": "Return an upper bound",
+          "cue_phrase": "What should White write down for B? At"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2622
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2627
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2630
+        },
+        {
+          "file": "Video Lab/research/episode04_teaching_trace.json"
+        }
+      ],
+      "narration_word_count": 197,
+      "estimated_spoken_wpm": 150,
+      "narration_lead_seconds": 0.45,
+      "minimum_tail_seconds": 0.35,
+      "planned_tail_seconds": 1.5
+    },
+    {
+      "id": "05_winner",
+      "title": "Choose the move, then check the hidden card",
+      "start": 316.6,
+      "target_duration": 78.45,
+      "pause_budget": 1.5,
+      "narration": "White tries C. Its first reply gives plus sixty. Work the same test before uncovering anything else. Black can hold White to sixty, but White's other option gives thirty. A ceiling of sixty still leaves room for C to be better. This time, the search needs Black's other reply.\n\nBlack's second reply gives plus forty-five. Black compares the two available endings and chooses forty-five over sixty. With both replies accounted for, C is worth exactly forty-five. White's best option has improved, so the alpha marker can rise from thirty to forty-five.\n\nWhite chooses C. Count the leaf scores the search requested. Two under A. One under B. Two under C. Five in all. The winning move and its value are settled for this tree, while one score is still covered. Now we can check that claim from outside the search.\n\nLift the last cover. Black's second reply under B was minus eighty. The full calculation gives A thirty, B minus eighty, and C forty-five. White still chooses C. Notice that the search got the decision right while keeping an honest upper bound of ten for the branch it left early.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 20.05,
+          "action": "Reveal +60. The gap from alpha +30 remains open.",
+          "onscreen": "Under C, +60 still leaves a question",
+          "cue_phrase": "White tries C. Its first reply gives plus"
+        },
+        {
+          "offset": 20.05,
+          "duration": 16.8,
+          "action": "Reveal C's second reply at +45 and choose the smaller number.",
+          "onscreen": "Black chooses +45",
+          "cue_phrase": "Black's second reply gives plus forty-five. Black compares"
+        },
+        {
+          "offset": 36.85,
+          "duration": 19.6,
+          "action": "Raise alpha, highlight C and count five visited endpoints.",
+          "onscreen": "Five leaves, White chooses C",
+          "cue_phrase": "White chooses C. Count the leaf scores the",
+          "sound_effect": "commit",
+          "effect_progress": 0.18
+        },
+        {
+          "offset": 56.45,
+          "duration": 22.0,
+          "action": "Switch to a separate exhaustive verification and reveal the previously skipped −80.",
+          "onscreen": "Verification reveals the hidden −80",
+          "cue_phrase": "Lift the last cover. Black's second reply under",
+          "sound_effect": "encode",
+          "effect_progress": 0.12
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2637
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2737
+        },
+        {
+          "file": "Video Lab/research/episode04_teaching_trace.json"
+        }
+      ],
+      "narration_word_count": 190,
+      "estimated_spoken_wpm": 150,
+      "narration_lead_seconds": 0.45,
+      "minimum_tail_seconds": 0.35,
+      "planned_tail_seconds": 1.5
+    },
+    {
+      "id": "06_order",
+      "title": "What changes when the best candidate comes first?",
+      "start": 395.05,
+      "target_duration": 80.05,
+      "pause_budget": 1.5,
+      "narration": "Keep the six scores exactly where they were and start over with a fresh set of markers. This time inspect C first, then A, then B. The order in which White investigates its moves is ours to choose. Black still has precisely the same two replies under each one.\n\nC takes two leaf evaluations again. Black chooses forty-five over sixty, just as before. This time the return from C gives White a floor of forty-five before either of the competing moves has been examined. Think back to the first Black reply waiting under A.\n\nThirty. With forty-five available elsewhere, that first reply rules A out. Under B, ten rules B out as well. Two scores to establish C, one to dismiss A, one to dismiss B. Four leaf evaluations find the same winning move and the same score as the first pass.\n\nTry a less fortunate order. B first, then A, then C, with the reply order unchanged. White's first floor is minus eighty. Then A really does improve it to thirty. Then C improves it to forty-five. All six leaves are visited. The earlier discovery of a strong alternative is what saved work.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 20.05,
+          "action": "Reset all six covers, arrange root traversal C, A, B.",
+          "onscreen": "Reset and try C first",
+          "cue_phrase": "Keep the six scores exactly where they were",
+          "sound_effect": "restore",
+          "effect_progress": 0.11
+        },
+        {
+          "offset": 20.05,
+          "duration": 18.0,
+          "action": "Reveal both C replies and raise alpha to +45.",
+          "onscreen": "C sets the floor at +45",
+          "cue_phrase": "C takes two leaf evaluations again. Black chooses"
+        },
+        {
+          "offset": 38.05,
+          "duration": 19.2,
+          "action": "Reveal A's +30 and B's +10, closing both second replies.",
+          "onscreen": "Two cutoffs, four leaves",
+          "cue_phrase": "Thirty. With forty-five available elsewhere, that first reply",
+          "sound_effect": "cutoff",
+          "effect_progress": 0.14
+        },
+        {
+          "offset": 57.25,
+          "duration": 22.8,
+          "action": "Compare leaf visits for C,A,B; A,B,C; and B,A,C with the same result.",
+          "onscreen": "A different order reaches six leaves",
+          "cue_phrase": "Try a less fortunate order. B first, then"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2390
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2697
+        },
+        {
+          "file": "Video Lab/research/episode04_teaching_trace.json"
+        }
+      ],
+      "narration_word_count": 194,
+      "estimated_spoken_wpm": 150,
+      "narration_lead_seconds": 0.45,
+      "minimum_tail_seconds": 0.35,
+      "planned_tail_seconds": 1.5
+    },
+    {
+      "id": "07_kernel",
+      "title": "Find the same decision in the C++ kernel",
+      "start": 475.1,
+      "target_duration": 99.65,
+      "pause_budget": 1.5,
+      "narration": "In the original Mr. Bits kernel, follow the recursive function called Magic. Its score is measured from the engine's side. At an ordinary depth limit, it subtracts the opponent's score from the engine's score. White played the engine in our drawing. With Black as the engine, Black would be the player trying to raise that number.\n\nFor one candidate, Magic saves the fields it needs and changes the working board. It calls itself with one less level to search, the other side to move, and the current alpha and beta. When that call comes back, it restores the saved masks and scores and undoes the changes to the board.\n\nOnly then does the caller use the returned score. On the engine's turn it keeps the larger result and raises alpha when it can. On the opponent's turn it keeps the smaller result and lowers beta when it can. If beta has reached or fallen below alpha, the loop stops trying siblings here.\n\nThe root code records whether a move's score improved the incoming bound. Let's run that code on the board from Episode Three, just after White's knight capture. Black is the engine. Give it three legal choices and a depth of two. Try the knight capture first, the pawn capture second, and the bishop taking the queen last. The kernel evaluates a hundred and nine leaves. It chooses the bishop capture, with a score of plus four hundred and fifteen for Black.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 22.85,
+          "action": "Set the C++ score perspective to engine and the role to engine or opponent.",
+          "onscreen": "The engine sets the perspective",
+          "cue_phrase": "In the original Mr. Bits kernel, follow the"
+        },
+        {
+          "offset": 22.85,
+          "duration": 21.2,
+          "action": "Animate the saved state returning after the recursive call and the subsequent undo.",
+          "onscreen": "Commit, search, restore",
+          "cue_phrase": "For one candidate, Magic saves the fields it",
+          "sound_effect": "restore",
+          "effect_progress": 0.65
+        },
+        {
+          "offset": 44.05,
+          "duration": 21.2,
+          "action": "Show the maximizing and minimizing updates and beta <= alpha.",
+          "onscreen": "Update alpha or beta, then compare",
+          "cue_phrase": "Only then does the caller use the returned"
+        },
+        {
+          "offset": 65.25,
+          "duration": 34.4,
+          "action": "Switch to the measured Black-engine board. Show three supplied moves, bishop capture last, 109 leaves and +415.",
+          "onscreen": "Measured run with the bishop capture last",
+          "cue_phrase": "The root code records whether a move's score"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2445
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2454
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2613
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2630
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2678
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2722
+        },
+        {
+          "file": "Video Lab/research/episode04_teaching_trace.json"
+        },
+        {
+          "file": "Video Lab/research/episode04_native_trace.json"
+        }
+      ],
+      "narration_word_count": 243,
+      "estimated_spoken_wpm": 150,
+      "narration_lead_seconds": 0.45,
+      "minimum_tail_seconds": 0.35,
+      "planned_tail_seconds": 1.5
+    },
+    {
+      "id": "08_limits",
+      "title": "Two ways a branch can disappear",
+      "start": 574.75,
+      "target_duration": 92.45,
+      "pause_budget": 1.5,
+      "narration": "Reset the very same position. Put that bishop capture first and keep the same three choices, depth, and scoring code. This time the kernel evaluates forty-three leaves. It records two cutoffs and again picks the bishop capture at plus four hundred and fifteen for Black. The counts come from those specific runs. Searching further could change the decision.\n\nIn the original Magic function, at six levels remaining, another decision happens before the main child loop begins. The kernel uses a four-level search to help order the candidates. If more than four remain, it pops moves from the back of the list until four are left.\n\nFor a move removed at that stage, the deeper comparison never gets a chance to show what an opponent could do. A shallow ordering can underrate a move. The guarantee we just worked through applies to alpha-beta on the same tree with the same leaf scores. Changing which candidates enter the tree changes that question.\n\nGo back to the face-down card and leave it there this time. White can get thirty from A. Black can hold B to ten or less. C is worth forty-five. If a friend asks what was on the covered card, the search can give a better answer about its job. It can show exactly why White could choose C before anybody turned that card over.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 23.65,
+          "action": "Reorder the measured root choices on the same board. Record 43 leaves, two cutoffs and the same +415.",
+          "onscreen": "The bishop capture first",
+          "cue_phrase": "Reset the very same position. Put that bishop",
+          "sound_effect": "whoosh",
+          "effect_progress": 0.15
+        },
+        {
+          "offset": 23.65,
+          "duration": 18.8,
+          "action": "Show a separate remaining-depth-six ordering probe and the width cap before the main child loop.",
+          "onscreen": "At depth six the kernel keeps up to four",
+          "cue_phrase": "In the original Magic function, at six levels"
+        },
+        {
+          "offset": 42.45,
+          "duration": 22.0,
+          "action": "Distinguish what a bound proves from a move omitted on its shallow ordering score.",
+          "onscreen": "What retaining four changes",
+          "cue_phrase": "For a move removed at that stage, the"
+        },
+        {
+          "offset": 64.45,
+          "duration": 28.0,
+          "action": "Return to the teaching tree with A +30, B at most +10, C +45 and B's skipped card covered.",
+          "onscreen": "The card can stay covered",
+          "cue_phrase": "Go back to the face-down card and leave",
+          "sound_effect": "whoosh",
+          "effect_progress": 0.05
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2507
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2520
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2533
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2630
+        },
+        {
+          "file": "Video Lab/research/episode04_teaching_trace.json"
+        },
+        {
+          "file": "Video Lab/research/episode04_native_trace.json"
+        }
+      ],
+      "narration_word_count": 225,
+      "estimated_spoken_wpm": 150,
+      "narration_lead_seconds": 0.45,
+      "minimum_tail_seconds": 0.35,
+      "planned_tail_seconds": 1.5
+    }
+  ],
+  "audit": "research/EPISODE_04_ENGINE_AUDIT.md",
+  "teaching_trace": "research/episode04_teaching_trace.json",
+  "native_trace": "research/episode04_native_trace.json"
+}

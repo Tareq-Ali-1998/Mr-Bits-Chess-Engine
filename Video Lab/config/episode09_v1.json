@@ -1,0 +1,43 @@
+{
+  "id": "episode09-v1",
+  "storyboard": "story/episode09.storyboard.json",
+  "cues": "story/cues_episode09.json",
+  "voice": "config/episode_v2_voice.json",
+  "narration_root": "audio/generated/episode09/Bella-v1",
+  "output_root": "renders/episode09-v1",
+  "scene": "episode09/index.html",
+  "motion_cues": "story/cinematic_motion_cues_episode09.json",
+  "output_stem": "Mr_Bits_Episode09_What_a_Position_Is_Worth_Bella_1080p",
+  "model": "eleven_flash_v2_5",
+  "voice_settings": {
+    "stability": 0.58,
+    "similarity_boost": 0.85,
+    "speed": 1
+  },
+  "pad_to_target": false,
+  "lead_seconds": 0.45,
+  "end_card_hold_seconds": 3.5,
+  "reports_prefix": "episode09_v1",
+  "episode_number": 9,
+  "episode_title": "What a Position Is Worth",
+  "player_headline": "What is a\nposition worth?",
+  "player_description": "Follow a board through the two trained networks, then read the test that measures how close their scores came to the teacher.",
+  "player_footer": "How close did the two networks come to their teacher?",
+  "watch_page": "WATCH_EPISODE_09.html",
+  "reader_script": "story/EPISODE_09_SCRIPT.html",
+  "reader_audit": "research/EPISODE_09_ENGINE_AUDIT.html",
+  "player_navigation_selector": ".series-links a",
+  "player_required_links": [
+    "WATCH_SERIES.html",
+    "WATCH_PLAYLIST.html",
+    "WATCH_EPISODE.html",
+    "WATCH_EPISODE_02.html",
+    "WATCH_EPISODE_03.html",
+    "WATCH_EPISODE_04.html",
+    "WATCH_EPISODE_05.html",
+    "WATCH_EPISODE_06.html",
+    "WATCH_EPISODE_07.html",
+    "WATCH_EPISODE_08.html",
+    "WATCH_EPISODE_09.html"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "episode08-v1",
+  "storyboard": "story/episode08.storyboard.json",
+  "cues": "story/cues_episode08.json",
+  "voice": "config/episode_v2_voice.json",
+  "narration_root": "audio/generated/episode08/Bella-v1",
+  "output_root": "renders/episode08-v1",
+  "scene": "episode08/index.html",
+  "motion_cues": "story/cinematic_motion_cues_episode08.json",
+  "output_stem": "Mr_Bits_Episode08_Many_Workers_One_Move_Bella_1080p",
+  "model": "eleven_flash_v2_5",
+  "voice_settings": {
+    "stability": 0.58,
+    "similarity_boost": 0.85,
+    "speed": 1
+  },
+  "pad_to_target": false,
+  "lead_seconds": 0.45,
+  "end_card_hold_seconds": 3.5,
+  "reports_prefix": "episode08_v1",
+  "episode_number": 8,
+  "episode_title": "Many Workers, One Move",
+  "player_headline": "Many workers.\nOne move.",
+  "player_description": "Follow 32 legal moves from the engine into its workers, then follow the winning reply back to the board.",
+  "player_footer": "How does one engine compare answers from 28 workers?",
+  "watch_page": "WATCH_EPISODE_08.html",
+  "reader_script": "story/EPISODE_08_SCRIPT.html",
+  "reader_audit": "research/EPISODE_08_ENGINE_AUDIT.html",
+  "player_navigation_selector": ".series-links a",
+  "player_required_links": [
+    "WATCH_SERIES.html",
+    "WATCH_PLAYLIST.html",
+    "WATCH_EPISODE.html",
+    "WATCH_EPISODE_02.html",
+    "WATCH_EPISODE_03.html",
+    "WATCH_EPISODE_04.html",
+    "WATCH_EPISODE_05.html",
+    "WATCH_EPISODE_06.html",
+    "WATCH_EPISODE_07.html",
+    "WATCH_EPISODE_08.html"
+  ]
+}

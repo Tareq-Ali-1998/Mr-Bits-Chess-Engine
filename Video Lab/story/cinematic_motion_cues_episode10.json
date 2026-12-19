@@ -1,0 +1,217 @@
+{
+  "chapters": {
+    "01_game": {
+      "0": {
+        "speech_landmarks": [
+          {
+            "design": 0.34,
+            "phrase": "steps back"
+          },
+          {
+            "design": 0.62,
+            "phrase": "in one move"
+          }
+        ]
+      },
+      "1": {
+        "speech_landmarks": [
+          {
+            "design": 0.32,
+            "phrase": "Mochi Bot"
+          },
+          {
+            "design": 0.62,
+            "phrase": "chased the king",
+            "sync_effect": true
+          }
+        ]
+      },
+      "2": {
+        "speech_landmarks": [
+          {
+            "design": 0.25,
+            "phrase": "starting position"
+          },
+          {
+            "design": 0.64,
+            "phrase": "fifty-eight half moves"
+          }
+        ]
+      },
+      "3": {
+        "speech_landmarks": [
+          {
+            "design": 0.3,
+            "phrase": "clock arrives"
+          },
+          {
+            "design": 0.66,
+            "phrase": "less than a second"
+          }
+        ]
+      }
+    },
+    "02_split": {
+      "0": {
+        "speech_landmarks": [
+          {
+            "design": 0.22,
+            "phrase": "fifty one legal moves"
+          },
+          {
+            "design": 0.66,
+            "phrase": "search them all"
+          }
+        ]
+      },
+      "1": {
+        "speech_landmarks": [
+          {
+            "design": 0.24,
+            "phrase": "workers share"
+          },
+          {
+            "design": 0.66,
+            "phrase": "one or two",
+            "sync_effect": true
+          }
+        ]
+      },
+      "2": {
+        "speech_landmarks": [
+          {
+            "design": 0.3,
+            "phrase": "two bishop moves"
+          },
+          {
+            "design": 0.67,
+            "phrase": "an empty square"
+          }
+        ]
+      },
+      "3": {
+        "speech_landmarks": [
+          {
+            "design": 0.33,
+            "phrase": "Black can take"
+          },
+          {
+            "design": 0.69,
+            "phrase": "corner rook"
+          }
+        ]
+      }
+    },
+    "03_answer": {
+      "0": {
+        "speech_landmarks": [
+          {
+            "design": 0.32,
+            "phrase": "the other rook",
+            "sync_effect": true
+          },
+          {
+            "design": 0.68,
+            "phrase": "bishop gives check"
+          }
+        ]
+      },
+      "1": {
+        "speech_landmarks": [
+          {
+            "design": 0.26,
+            "phrase": "king capture"
+          },
+          {
+            "design": 0.64,
+            "phrase": "rook guards it"
+          }
+        ]
+      },
+      "2": {
+        "speech_landmarks": [
+          {
+            "design": 0.23,
+            "phrase": "other four exits"
+          },
+          {
+            "design": 0.67,
+            "phrase": "at depth two"
+          }
+        ]
+      },
+      "3": {
+        "speech_landmarks": [
+          {
+            "design": 0.19,
+            "phrase": "deeper passes"
+          },
+          {
+            "design": 0.47,
+            "phrase": "about one second"
+          },
+          {
+            "design": 0.86,
+            "phrase": "White wins",
+            "sync_effect": true
+          }
+        ]
+      }
+    },
+    "04_receipt": {
+      "0": {
+        "speech_landmarks": [
+          {
+            "design": 0.25,
+            "phrase": "this game"
+          },
+          {
+            "design": 0.64,
+            "phrase": "ply fifty nine"
+          }
+        ]
+      },
+      "1": {
+        "speech_landmarks": [
+          {
+            "design": 0.29,
+            "phrase": "worker nine"
+          },
+          {
+            "design": 0.64,
+            "phrase": "its winning score"
+          }
+        ]
+      },
+      "2": {
+        "speech_landmarks": [
+          {
+            "design": 0.29,
+            "phrase": "kept the search"
+          },
+          {
+            "design": 0.68,
+            "phrase": "moves and the result"
+          }
+        ]
+      },
+      "3": {
+        "speech_landmarks": [
+          {
+            "design": 0.18,
+            "phrase": "queen closes the exits"
+          },
+          {
+            "design": 0.47,
+            "phrase": "rook guards the bishop"
+          },
+          {
+            "design": 0.75,
+            "phrase": "One step by the bishop",
+            "sync_effect": true
+          }
+        ]
+      }
+    }
+  }
+}

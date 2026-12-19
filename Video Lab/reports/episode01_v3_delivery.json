@@ -1,0 +1,26 @@
+{
+  "state": "complete",
+  "created_utc": "2026-12-01T13:32:50.104205+00:00",
+  "file": "renders/episode01-v3/Mr_Bits_What_Makes_A_Move_Good_Bella_V3_1080p.mp4",
+  "bytes": 201391238,
+  "sha256": "e5555c38ca7b1067d7d9dcaf33e36ed122ba707458f4354a7ac874425257cfe2",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "decoded_frames": 31956,
+  "decoded_video_seconds": 1065.2,
+  "decoded_audio_seconds": 1065.2,
+  "voice_choice": "Bella",
+  "chapters": 14,
+  "caption_blocks": 287,
+  "audio_master_sha256": "b119a033ad565d323172695a782114c3365ee8c9ca7cb32e93cd39b6215a401a",
+  "silent_video_sha256": "73b6fcee9ca225f4f66aaa861dd50a3622a58df353a03178e96db6f492d490dc",
+  "checks": {
+    "full_video_decode": true,
+    "full_audio_decode": true,
+    "complete_audio_duration": true,
+    "embedded_chapters": 14,
+    "embedded_captions": 287
+  },
+  "review_note": "First complete review cut. Automated checks and inspected frames do not establish that it surpasses another film or replace a human full listen/watch."
+}

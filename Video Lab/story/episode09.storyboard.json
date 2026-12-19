@@ -1,0 +1,232 @@
+{
+  "schema": "mrbits.video.storyboard.v1",
+  "episode": "episode09",
+  "series_episode_number": 9,
+  "revision": "v1",
+  "title": "Mr. Bits - What a Position Is Worth",
+  "status": "Frozen for Bella narration",
+  "language": "English",
+  "narrative_person": "Third-person engineering narration with an invitation to choose a move",
+  "audience": "Curious chess viewers and programmers",
+  "voice_status": "Bella retained",
+  "preserve_prior_episodes": true,
+  "target_duration": 92.2,
+  "timing_status": "Final timing follows each complete recording.",
+  "audio_contract": {
+    "narration_lead_seconds": 0.45,
+    "minimum_tail_seconds": 0.35,
+    "planned_tail_seconds": 1.5,
+    "never_crop_utterances": true,
+    "never_overlap_narration": true
+  },
+  "narration_word_count": 199,
+  "narration_characters": 1165,
+  "chapters": [
+    {
+      "id": "01_teacher",
+      "title": "A price on this position",
+      "start": 0,
+      "target_duration": 21.15,
+      "pause_budget": 1.5,
+      "narration": "Black to move. Shift the king, or guard the promotion square with the rook?\n\nLichess saved this board with a search at depth forty-six.\n\nIts first line starts with the king. Plus sixty-nine favors White.\n\nThat's the training target. A hundred centipawns make one pawn.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 6.45,
+          "action": "Trace the pawn's path and the two candidate moves.",
+          "onscreen": "A pawn two steps from promotion",
+          "cue_phrase": "Black to move. Shift"
+        },
+        {
+          "offset": 6.45,
+          "duration": 4.4,
+          "action": "Open the real archive record beside the board.",
+          "onscreen": "Where the answer comes from",
+          "cue_phrase": "Lichess saved this board"
+        },
+        {
+          "offset": 10.85,
+          "duration": 4.8,
+          "action": "Build the signed White-perspective scale.",
+          "onscreen": "Read the sign before the number",
+          "cue_phrase": "Its first line starts"
+        },
+        {
+          "offset": 15.65,
+          "duration": 5.5,
+          "action": "Reveal the row's depth and first-PV target.",
+          "onscreen": "A teacher can leave a label",
+          "cue_phrase": "That's the training target.",
+          "sound_effect": "encode",
+          "effect_progress": 0.66
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/Mr Bits Docs/ChatGPT Neural Network Lab/chesslab/prepare.py",
+          "line": 58
+        }
+      ],
+      "narration_word_count": 45,
+      "estimated_spoken_wpm": 150,
+      "narration_lead_seconds": 0.45,
+      "minimum_tail_seconds": 0.35,
+      "planned_tail_seconds": 1.5
+    },
+    {
+      "id": "02_features",
+      "title": "How a board becomes numbers",
+      "start": 21.15,
+      "target_duration": 24.35,
+      "pause_budget": 1.5,
+      "narration": "Light up e6 on the white rook plane. Each piece type and color gets a plane.\n\nTwelve planes of sixty-four squares. Add the turn and four castling rights.\n\nEight files, or none, describe en passant. Seven hundred eighty-two inputs in all.\n\nSixteen light up here. The first layer adds weights for those switches.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 7.25,
+          "action": "Light the rook plane and the e6 feature cell.",
+          "onscreen": "One square on one plane",
+          "cue_phrase": "Light up e6 on"
+        },
+        {
+          "offset": 7.25,
+          "duration": 5.2,
+          "action": "Assemble the board features, turn and rights.",
+          "onscreen": "What the pieces leave out",
+          "cue_phrase": "Twelve planes of sixty-four"
+        },
+        {
+          "offset": 12.45,
+          "duration": 5.6,
+          "action": "Illuminate the explicit no-target bit.",
+          "onscreen": "Nine ways to describe en passant",
+          "cue_phrase": "Eight files, or none,",
+          "sound_effect": "restore",
+          "effect_progress": 0.66
+        },
+        {
+          "offset": 18.05,
+          "duration": 6.3,
+          "action": "Accumulate active feature rows plus the initial bias.",
+          "onscreen": "Pay for the lights that are on",
+          "cue_phrase": "Sixteen light up here."
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Neural Networks/common.hpp",
+          "line": 294
+        }
+      ],
+      "narration_word_count": 53,
+      "estimated_spoken_wpm": 150,
+      "narration_lead_seconds": 0.45,
+      "minimum_tail_seconds": 0.35,
+      "planned_tail_seconds": 1.5
+    },
+    {
+      "id": "03_networks",
+      "title": "Two ways to estimate",
+      "start": 45.5,
+      "target_duration": 23.15,
+      "pause_budget": 1.5,
+      "narration": "Small has two hidden layers. Their gates turn negative values into zero.\n\nLarge has eight blocks. Each adds a learned correction to its input.\n\nSmall says plus fourteen here. Large says plus one hundred sixty-seven.\n\nOn the test set, Large is closer on average. Can it choose the better move?",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 5.65,
+          "action": "Reveal both hidden layers and the rectifier.",
+          "onscreen": "Inside Small",
+          "cue_phrase": "Small has two hidden"
+        },
+        {
+          "offset": 5.65,
+          "duration": 5.2,
+          "action": "Follow the skip route across the residual block.",
+          "onscreen": "Inside Large",
+          "cue_phrase": "Large has eight blocks.",
+          "sound_effect": "encode",
+          "effect_progress": 0.66
+        },
+        {
+          "offset": 10.85,
+          "duration": 4.8,
+          "action": "Place both measured estimates and the archived label on a common ruler.",
+          "onscreen": "Let both models answer",
+          "cue_phrase": "Small says plus fourteen"
+        },
+        {
+          "offset": 15.65,
+          "duration": 7.5,
+          "action": "Compare the recorded held-out mean absolute errors.",
+          "onscreen": "One example, half a million tests",
+          "cue_phrase": "On the test set,"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Neural Networks/Large/Large.hpp",
+          "line": 42
+        }
+      ],
+      "narration_word_count": 50,
+      "estimated_spoken_wpm": 150,
+      "narration_lead_seconds": 0.45,
+      "minimum_tail_seconds": 0.35,
+      "planned_tail_seconds": 1.5
+    },
+    {
+      "id": "04_ranking",
+      "title": "A score becomes a choice",
+      "start": 68.65,
+      "target_duration": 23.55,
+      "pause_budget": 1.5,
+      "narration": "Play each move. Score the child, then restore the board.\n\nBlack wants less. Both networks prefer the rook. The search prefers the king.\n\nOrder both and search can revisit the king. Cut one and that chance disappears.\n\nNext, follow one recorded decision from the board to the move Mr. Bits plays.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 4.85,
+          "action": "Advance and restore the king before trying the rook.",
+          "onscreen": "Two moves, two fresh boards",
+          "cue_phrase": "Play each move. Score",
+          "sound_effect": "encode",
+          "effect_progress": 0.66
+        },
+        {
+          "offset": 4.85,
+          "duration": 5.6,
+          "action": "Align the two child predictions with the search PV scores.",
+          "onscreen": "When both networks disagree with search",
+          "cue_phrase": "Black wants less. Both"
+        },
+        {
+          "offset": 10.45,
+          "duration": 6,
+          "action": "Contrast a changed order with a discarded branch.",
+          "onscreen": "What survives the cut?",
+          "cue_phrase": "Order both and search"
+        },
+        {
+          "offset": 16.45,
+          "duration": 7.1,
+          "action": "Connect a position, two estimates and the selected move to the finale.",
+          "onscreen": "Follow one decision home",
+          "cue_phrase": "Next, follow one recorded"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "Video Lab/research/episode09_probe.cpp",
+          "line": 9
+        }
+      ],
+      "narration_word_count": 51,
+      "estimated_spoken_wpm": 150,
+      "narration_lead_seconds": 0.45,
+      "minimum_tail_seconds": 0.35,
+      "planned_tail_seconds": 1.5
+    }
+  ],
+  "audit": "research/EPISODE_09_ENGINE_AUDIT.md",
+  "native_trace": "research/episode09_probe.cpp"
+}

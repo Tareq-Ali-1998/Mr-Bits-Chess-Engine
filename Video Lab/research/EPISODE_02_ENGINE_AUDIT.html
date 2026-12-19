@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="mrbits-source" content="1:160e9715e0217af67c83bec003035a826e046dc4c110a576bc277d02218859ce">
+<title>EPISODE_02_ENGINE_AUDIT.md</title>
+<style>
+
+body{font-family:Segoe UI,Arial,sans-serif;font-size:15px;line-height:1.65;
+  color:#243247;background:white;max-width:1100px;margin:2rem auto;padding:0 26px;
+  overflow-wrap:break-word}
+h1,h2,h3,h4{line-height:1.3}h1,h2{color:#2354a5}
+a{color:#2563eb}table{border-collapse:collapse;max-width:100%;margin:1em 0}
+th,td{border:1px solid #cbd5e1;padding:.45em .65em;text-align:left;vertical-align:top}
+th{background:#edf3fc}blockquote{border-left:4px solid #60a5fa;margin:1em 0;
+  padding:.2em 1em;background:#eff6ff}pre{padding:1em;overflow:auto;background:#f3f5f8;
+  border-radius:6px;line-height:1.45}code{font-family:Consolas,monospace;font-size:.9em}
+img{max-width:100%}pre code{font-size:inherit}.mermaid{background:transparent}
+@media print{body{max-width:none;margin:0;font-size:10.5pt}h1,h2,h3{break-after:avoid}
+  pre,blockquote{break-inside:avoid}a{color:inherit}}
+
+pre { line-height: 125%; }
+td.linenos .normal { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+span.linenos { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+td.linenos .special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+pre .hll { background-color: #ffffcc }
+pre { background: #f8f8f8; }
+pre .c { color: #3D7B7B; font-style: italic } /* Comment */
+pre .err { border: 1px solid #F00 } /* Error */
+pre .k { color: #008000; font-weight: bold } /* Keyword */
+pre .o { color: #666 } /* Operator */
+pre .ch { color: #3D7B7B; font-style: italic } /* Comment.Hashbang */
+pre .cm { color: #3D7B7B; font-style: italic } /* Comment.Multiline */
+pre .cp { color: #9C6500 } /* Comment.Preproc */
+pre .cpf { color: #3D7B7B; font-style: italic } /* Comment.PreprocFile */
+pre .c1 { color: #3D7B7B; font-style: italic } /* Comment.Single */
+pre .cs { color: #3D7B7B; font-style: italic } /* Comment.Special */
+pre .gd { color: #A00000 } /* Generic.Deleted */
+pre .ge { font-style: italic } /* Generic.Emph */
+pre .ges { font-weight: bold; font-style: italic } /* Generic.EmphStrong */
+pre .gr { color: #E40000 } /* Generic.Error */
+pre .gh { color: #000080; font-weight: bold } /* Generic.Heading */
+pre .gi { color: #008400 } /* Generic.Inserted */
+pre .go { color: #717171 } /* Generic.Output */
+pre .gp { color: #000080; font-weight: bold } /* Generic.Prompt */
+pre .gs { font-weight: bold } /* Generic.Strong */
+pre .gu { color: #800080; font-weight: bold } /* Generic.Subheading */
+pre .gt { color: #04D } /* Generic.Traceback */
+pre .kc { color: #008000; font-weight: bold } /* Keyword.Constant */
+pre .kd { color: #008000; font-weight: bold } /* Keyword.Declaration */
+pre .kn { color: #008000; font-weight: bold } /* Keyword.Namespace */
+pre .kp { color: #008000 } /* Keyword.Pseudo */
+pre .kr { color: #008000; font-weight: bold } /* Keyword.Reserved */
+pre .kt { color: #B00040 } /* Keyword.Type */
+pre .m { color: #666 } /* Literal.Number */
+pre .s { color: #BA2121 } /* Literal.String */
+pre .na { color: #687822 } /* Name.Attribute */
+pre .nb { color: #008000 } /* Name.Builtin */
+pre .nc { color: #00F; font-weight: bold } /* Name.Class */
+pre .no { color: #800 } /* Name.Constant */
+pre .nd { color: #A2F } /* Name.Decorator */
+pre .ni { color: #717171; font-weight: bold } /* Name.Entity */
+pre .ne { color: #CB3F38; font-weight: bold } /* Name.Exception */
+pre .nf { color: #00F } /* Name.Function */
+pre .nl { color: #767600 } /* Name.Label */
+pre .nn { color: #00F; font-weight: bold } /* Name.Namespace */
+pre .nt { color: #008000; font-weight: bold } /* Name.Tag */
+pre .nv { color: #19177C } /* Name.Variable */
+pre .ow { color: #A2F; font-weight: bold } /* Operator.Word */
+pre .w { color: #BBB } /* Text.Whitespace */
+pre .mb { color: #666 } /* Literal.Number.Bin */
+pre .mf { color: #666 } /* Literal.Number.Float */
+pre .mh { color: #666 } /* Literal.Number.Hex */
+pre .mi { color: #666 } /* Literal.Number.Integer */
+pre .mo { color: #666 } /* Literal.Number.Oct */
+pre .sa { color: #BA2121 } /* Literal.String.Affix */
+pre .sb { color: #BA2121 } /* Literal.String.Backtick */
+pre .sc { color: #BA2121 } /* Literal.String.Char */
+pre .dl { color: #BA2121 } /* Literal.String.Delimiter */
+pre .sd { color: #BA2121; font-style: italic } /* Literal.String.Doc */
+pre .s2 { color: #BA2121 } /* Literal.String.Double */
+pre .se { color: #AA5D1F; font-weight: bold } /* Literal.String.Escape */
+pre .sh { color: #BA2121 } /* Literal.String.Heredoc */
+pre .si { color: #A45A77; font-weight: bold } /* Literal.String.Interpol */
+pre .sx { color: #008000 } /* Literal.String.Other */
+pre .sr { color: #A45A77 } /* Literal.String.Regex */
+pre .s1 { color: #BA2121 } /* Literal.String.Single */
+pre .ss { color: #19177C } /* Literal.String.Symbol */
+pre .bp { color: #008000 } /* Name.Builtin.Pseudo */
+pre .fm { color: #00F } /* Name.Function.Magic */
+pre .vc { color: #19177C } /* Name.Variable.Class */
+pre .vg { color: #19177C } /* Name.Variable.Global */
+pre .vi { color: #19177C } /* Name.Variable.Instance */
+pre .vm { color: #19177C } /* Name.Variable.Magic */
+pre .il { color: #666 } /* Literal.Number.Integer.Long */
+</style>
+</head>
+<body>
+<h1 id="episode-02--the-search-that-comes-back">Episode 02 — The Search That Comes Back</h1>
+<div style="border-left:5px solid #4DE0C3;background:#091621;color:#E6F3FF;padding:14px 18px"><strong>✅ Evidence first.</strong> This film follows one selected, legal, two-ply example through the real original Kernel's ordinary make/restore path. The native harness includes the unchanged engine source. It verifies every board cell and movement counter, both masks, both totals and the game-history vector after restoration.</div>
+<p>The important idea is a return contract: <strong>a child may change the working position, but its caller must recover the same position before trying the next candidate.</strong> The suspended caller retains its own local work. It does not retain a full board for each future.</p>
+<h2 id="1-what-was-actually-checked">1. What was actually checked</h2>
+<table>
+<thead>
+<tr>
+<th>Evidence</th>
+<th>Location / result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Audited source</td>
+<td><a href="../../lichess-bot-master/engines/Kernel.cpp">Original Kernel.cpp</a></td>
+</tr>
+<tr>
+<td>Source SHA-256</td>
+<td><code>79afa02d4216712b5d53327c21c54e0756c4519bd8757be64a158c2e6e1b2a5a</code></td>
+</tr>
+<tr>
+<td>Source-including native harness</td>
+<td><a href="episode02_kernel_trace.cpp">episode02_kernel_trace.cpp</a></td>
+</tr>
+<tr>
+<td>Retained native output</td>
+<td><a href="episode02_native_trace.json">episode02_native_trace.json</a> — <strong>pass</strong></td>
+</tr>
+<tr>
+<td>Animation fixture</td>
+<td><a href="../story/episode02_fixtures.json">episode02_fixtures.json</a></td>
+</tr>
+<tr>
+<td>Independent checker</td>
+<td><a href="../scripts/verify_episode02_fixtures.py">verify_episode02_fixtures.py</a> — <strong>pass</strong></td>
+</tr>
+</tbody>
+</table>
+<p>The harness renames the source's <code>main</code> while including it; it calls the actual <code>MakeChanges</code>, <code>ReturnChanges</code>, setup functions and <code>Magic</code>. It never starts the bot, connects to Lichess, edits the engine or runs a neural model. The ordinary selected moves also appear in the original generator. Python-chess independently checks their legality, board arrangement and masks. A separate Python calculation parses the actual source piece-square tables and reproduces all score totals.</p>
+<p>The comparisons cover all <strong>64 one-byte cells and 64 two-byte counters</strong>, plus both masks, both totals, engine colour and the complete history vector. The native harness compares their serialized values. A retained <a href="episode02_restoration_bytes.json">byte-comparison report</a> also packs each native snapshot's grid and counters into64 +128 little-endian bytes and confirms all three restorations match exactly. This is not a separate raw-process-memory <code>memcmp</code> or allocator inspection. Every element is covered, including squares that did not move.</p>
+<h2 id="2-the-exact-example">2. The exact example</h2>
+<p>The starting position follows:</p>
+<pre><code class="language-text">1. e4 e5 2. Nf3 d6 3. Bc4 Bg4 4. Nc3 Nc6 5. Nxe5
+</code></pre>
+<p>Black is the configured engine. The film selects <strong>Black Nc6xe5</strong>, then <strong>White d2-d4</strong>. Both are legal. White's reply is a quiet two-square pawn move; the capture tag remains ordinary zero.</p>
+<pre><code class="language-text">ROOT                         Black Nc6xe5                 White d2-d4
+Black chooses                White chooses                selected leaf
+score -165 cp  ───────────▶  score +165 cp  ───────────▶  score +125 cp
+       ▲                            ▲                           │
+       │                            └──── undo White ──────────┘
+       └──────── undo Black ────────┘
+       │
+       └──── sibling: Black d6xe5 → static score +175 cp
+</code></pre>
+<p><strong>These are selected static positions, not a ranking of all candidates.</strong> In particular, <code>+125</code> is the chosen leaf's score. It is not the complete depth-two search result or a best-move claim.</p>
+<table>
+<thead>
+<tr>
+<th>Move</th>
+<th style="text-align:right">Encoded value</th>
+<th>Hex</th>
+<th>Source → destination</th>
+<th>Counters before → after</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Black Nc6xe5</td>
+<td style="text-align:right">2258</td>
+<td><code>0x08D2</code></td>
+<td>row2,col2 → row3,col4</td>
+<td>Black knight1 →2; captured White knight2 is saved</td>
+</tr>
+<tr>
+<td>White d2-d4</td>
+<td style="text-align:right">1822</td>
+<td><code>0x071E</code></td>
+<td>row6,col3 → row4,col3</td>
+<td>White pawn0 →1; empty destination counter0 is saved</td>
+</tr>
+<tr>
+<td>Black d6xe5 sibling</td>
+<td style="text-align:right">2266</td>
+<td><code>0x08DA</code></td>
+<td>row2,col3 → row3,col4</td>
+<td>Black pawn1 →2; captured White knight2 is saved</td>
+</tr>
+</tbody>
+</table>
+<p>For every ordinary move, high-to-low fields are <code>tag / destination column / destination row / source column / source row</code>. The complete machine-checkable bit groups are in the fixture.</p>
+<h2 id="3-one-working-position-local-records-around-it">3. One working position; local records around it</h2>
+<p>The actual globals are at source lines23–34:</p>
+<pre><code class="language-cpp"><span class="kt">int8_t</span><span class="w"> </span><span class="n">board</span><span class="p">[</span><span class="mi">8</span><span class="p">][</span><span class="mi">8</span><span class="p">];</span>
+<span class="kt">int16_t</span><span class="w"> </span><span class="n">numberOfMovesOfThePieceOnThisSquare</span><span class="p">[</span><span class="mi">8</span><span class="p">][</span><span class="mi">8</span><span class="p">];</span>
+<span class="kt">int</span><span class="w"> </span><span class="n">engineScore</span><span class="p">;</span>
+<span class="kt">int</span><span class="w"> </span><span class="n">opponentScore</span><span class="p">;</span>
+<span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="n">whitePieces</span><span class="p">;</span>
+<span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="n">blackPieces</span><span class="p">;</span>
+<span class="n">vector</span><span class="o">&lt;</span><span class="kt">int16_t</span><span class="o">&gt;</span><span class="w"> </span><span class="n">previousMoves</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{};</span>
+</code></pre>
+<p>The board identifies pieces. The masks locate each colour's occupied squares. The counters retain movement information. The totals cache material plus square contributions. These views must describe the same position at completed search boundaries.</p>
+<p><code>allPossibleMoves</code> is a <strong>local vector of candidate moves</strong> declared at line2457. It is not a permanent vector of pieces. The caller's list and current loop position remain alive while the child constructs its own list. The <code>previousMoves</code> global retains the root game history in this trace; recursive children receive their immediate previous move through a parameter instead of appending to this history vector.</p>
+<h2 id="4-the-six-saved-values-are-a-return-record">4. The six saved values are a return record</h2>
+<p>At lines2606–2612 the caller saves:</p>
+<table>
+<thead>
+<tr>
+<th>Saved item</th>
+<th>Why it is needed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Destination piece</td>
+<td>The capture will overwrite its identity; zero still matters for a quiet move.</td>
+</tr>
+<tr>
+<td>Destination movement counter</td>
+<td>The overwritten square may belong to a captured piece, or be empty.</td>
+</tr>
+<tr>
+<td>White mask</td>
+<td>Recover the parent's occupancy exactly.</td>
+</tr>
+<tr>
+<td>Black mask</td>
+<td>Recover the other colour's occupancy exactly.</td>
+</tr>
+<tr>
+<td>Engine total</td>
+<td>Recover the parent's cached evaluation contribution.</td>
+</tr>
+<tr>
+<td>Opponent total</td>
+<td>Recover the other cached contribution.</td>
+</tr>
+</tbody>
+</table>
+<p>The original code stores these as local scalar variables. A labelled record in the animation groups them for understanding; it is not an invented production struct.</p>
+<p>For Black's capture, save <strong>White knight code11, counter2</strong>. For White's quiet reply, save <strong>empty code0, counter0</strong>. The latter must still restore d4 to empty.</p>
+<h2 id="5-what-making-an-ordinary-move-changes">5. What making an ordinary move changes</h2>
+<p>The decoder is at lines1531–1538. For Black's ordinary move, lines1570–1574 toggle source and destination in the Black mask and remove the captured piece from White's mask. XOR works here because the move's preconditions provide the expected occupied/empty bits; it is not an unrestricted replacement for setting arbitrary state.</p>
+<p>The common cell update at lines1589–1593 is:</p>
+<pre><code class="language-cpp"><span class="n">board</span><span class="p">[</span><span class="n">destinationPieceRow</span><span class="p">][</span><span class="n">destinationPieceColumn</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">board</span><span class="p">[</span><span class="n">sourcePieceRow</span><span class="p">][</span><span class="n">sourcePieceColumn</span><span class="p">];</span>
+<span class="n">numberOfMovesOfThePieceOnThisSquare</span><span class="p">[</span><span class="n">destinationPieceRow</span><span class="p">][</span><span class="n">destinationPieceColumn</span><span class="p">]</span><span class="w"> </span><span class="o">=</span>
+<span class="w">                </span><span class="n">numberOfMovesOfThePieceOnThisSquare</span><span class="p">[</span><span class="n">sourcePieceRow</span><span class="p">][</span><span class="n">sourcePieceColumn</span><span class="p">]</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
+<span class="n">board</span><span class="p">[</span><span class="n">sourcePieceRow</span><span class="p">][</span><span class="n">sourcePieceColumn</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="n">numberOfMovesOfThePieceOnThisSquare</span><span class="p">[</span><span class="n">sourcePieceRow</span><span class="p">][</span><span class="n">sourcePieceColumn</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+</code></pre>
+<div style="border-left:5px solid #FFD366;background:#211D14;color:#FFF1C7;padding:12px 16px"><strong>⚙️ An update is a sequence of instructions.</strong> During the illustrated transaction, some views can temporarily differ. Label that interval as an update in progress. Require agreement after the complete make or restore; do not present an intermediate subtotal as a completed position evaluation.</div>
+<h2 id="6-scores-and-masks-that-the-animation-can-show">6. Scores and masks that the animation can show</h2>
+<p>The source counts a common king value of10,000,000 in each total. The table below displays totals with that same constant removed from each side; it cancels in <code>E - O</code>. Full raw totals are retained in the fixture.</p>
+<table>
+<thead>
+<tr>
+<th>Position</th>
+<th style="text-align:right">Display E, Black</th>
+<th style="text-align:right">Display O, White</th>
+<th style="text-align:right">E − O</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Root</td>
+<td style="text-align:right">3810</td>
+<td style="text-align:right">3975</td>
+<td style="text-align:right">−165</td>
+</tr>
+<tr>
+<td>After Black Nc6xe5</td>
+<td style="text-align:right">3820</td>
+<td style="text-align:right">3655</td>
+<td style="text-align:right">+165</td>
+</tr>
+<tr>
+<td>After White d2-d4</td>
+<td style="text-align:right">3820</td>
+<td style="text-align:right">3695</td>
+<td style="text-align:right">+125</td>
+</tr>
+<tr>
+<td>After undo White</td>
+<td style="text-align:right">3820</td>
+<td style="text-align:right">3655</td>
+<td style="text-align:right">+165</td>
+</tr>
+<tr>
+<td>After undo Black</td>
+<td style="text-align:right">3810</td>
+<td style="text-align:right">3975</td>
+<td style="text-align:right">−165</td>
+</tr>
+<tr>
+<td>Black d6xe5 sibling</td>
+<td style="text-align:right">3830</td>
+<td style="text-align:right">3655</td>
+<td style="text-align:right">+175</td>
+</tr>
+</tbody>
+</table>
+<p>Black's knight square term changes10→20, adding10 to E. The captured White knight contributes300 material plus20 on e5, removing320 from O: score delta <strong>+330</strong>. White's pawn then changes from a −20 square term on d2 to +20 on d4, adding40 to O: Black's score falls by40. No extra pawn material is created by moving it. The sibling Black pawn's square term changes0→20; together with the same captured White knight, its delta from the root is+340.</p>
+<table>
+<thead>
+<tr>
+<th>Position</th>
+<th>White mask</th>
+<th>Black mask</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Root</td>
+<td><code>0x9DEF041410000000</code></td>
+<td><code>0x00000040000CE7F9</code></td>
+</tr>
+<tr>
+<td>After Black knight</td>
+<td><code>0x9DEF041400000000</code></td>
+<td><code>0x000000401008E7F9</code></td>
+</tr>
+<tr>
+<td>After White pawn</td>
+<td><code>0x9DE7041C00000000</code></td>
+<td><code>0x000000401008E7F9</code></td>
+</tr>
+<tr>
+<td>Black pawn sibling</td>
+<td><code>0x9DEF041400000000</code></td>
+<td><code>0x000000401004E7F9</code></td>
+</tr>
+</tbody>
+</table>
+<p>Mask indices are a8-first: c6=18, e5=28, d2=51, d4=35 and d6=19. Moving White's pawn changes its two White bits; Black's mask stays unchanged.</p>
+<h2 id="7-what-the-recursive-call-means">7. What the recursive call means</h2>
+<p><strong><code>turn</code> means engine versus opponent, not White versus Black.</strong> With <code>ENGINE_COLOR=false</code> for Black, <code>turn=true</code> is Black/MAX; <code>turn=false</code> is White/MIN.</p>
+<pre><code class="language-text">parent: Magic(2, true,  2285, alpha, beta)  // engine / Black
+child:  Magic(1, false, 2258, alpha, beta)  // opponent / White
+leaf:   Magic(0, true,  1822, alpha, beta)  // selected static leaf: 125
+</code></pre>
+<p>The source signature uses const references for <code>depth</code>, <code>turn</code> and <code>previousMove</code>; <code>alpha</code> and <code>beta</code> are value parameters. The parent parameters and local vector remain valid during the call. The child receives the selected move as its previous-move context. At depth zero, <code>Magic</code> returns <strong>before</strong> the local candidate vector is declared, so the leaf picture should not show a newly constructed move list.</p>
+<p>The native call <code>Magic(0, true, 1822, INT_MIN, INT_MAX)</code> returned125. The original function also checks the clock and a large score-difference condition. This is the original evaluation/termination path; it is not a complete modern legal checkmate adjudicator.</p>
+<h2 id="8-returning-from-a-child-has-two-parts">8. Returning from a child has two parts</h2>
+<p>The exact core sequence, source lines2613–2619:</p>
+<pre><code class="language-cpp"><span class="n">MakeChanges</span><span class="p">(</span><span class="n">currentMove</span><span class="p">);</span>
+<span class="kt">int</span><span class="w"> </span><span class="n">correspondingScore</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Magic</span><span class="p">(</span><span class="n">depth</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="o">!</span><span class="n">turn</span><span class="p">,</span><span class="w"> </span><span class="n">currentMove</span><span class="p">,</span><span class="w"> </span><span class="n">alpha</span><span class="p">,</span><span class="w"> </span><span class="n">beta</span><span class="p">);</span>
+<span class="n">whitePieces</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">whitePiecesBeforeCommittingTheCurrentMove</span><span class="p">;</span>
+<span class="n">blackPieces</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">blackPiecesBeforeCommittingTheCurrentMove</span><span class="p">;</span>
+<span class="n">engineScore</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">engineScoreBeforeCommittingTheCurrentMove</span><span class="p">;</span>
+<span class="n">opponentScore</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">opponentScoreBeforeCommittingTheCurrentMove</span><span class="p">;</span>
+<span class="n">ReturnChanges</span><span class="p">(</span><span class="n">currentMove</span><span class="p">,</span><span class="w"> </span><span class="n">takenPiece</span><span class="p">,</span><span class="w"> </span><span class="n">numberOfMovesOfTheTakenPiece</span><span class="p">);</span>
+</code></pre>
+<p>The caller restores masks and scores. <code>ReturnChanges</code> restores cells and counters. Its ordinary path, lines2081–2085, reconstructs the moving piece's old counter from its destination counter minus one, moves the piece back, and reinstates the saved destination piece/counter.</p>
+<p><strong>Undo White first, then Black.</strong> Reversing the outer move while an inner move remains committed would break the assumptions used to recover it. After White returns, Black's knight still occupies e5: that is the correct child position. Only after Black returns does White's captured knight reappear on e5 and Black's knight return to c6. The next Black pawn candidate begins from that restored root.</p>
+<p>After restoration, the score is backed up: MAX updates <code>currentScore</code>/alpha; MIN updates <code>currentScore</code>/beta, then <code>beta &lt;= alpha</code> can end the loop. A returned selected leaf is one input to that process; it is not automatically the final value of its parent.</p>
+<h2 id="9-the-memory-claim-precisely">9. The memory claim, precisely</h2>
+<p>On the tested ABI, board64 + counters128 + two masks16 + two totals8 = <strong>216 bytes of those fixed payloads</strong>. That excludes engine colour, history, tables, vectors, other globals, allocator overhead and stack data.</p>
+<p>The six ordinary saved scalar values contain <strong>27 bytes of raw field payload</strong>:1 +2 +8 +8 +4 +4. A grouped struct in the Lab harness measures32 bytes with padding, but the production code uses individual locals. Neither number is a measured production call-frame size. The tested <code>vector&lt;int16_t&gt;</code> object is24 bytes; its move storage is additional.</p>
+<p>This path avoids a complete board copy for every visited child. It still retains local move vectors and stack frames along the active recursion path. Setup replay and the evidence harness can copy boards for their own jobs. No zero-RAM, universal memory upper-bound or full-engine speed claim follows from this trace.</p>
+<h2 id="10-recheck-the-evidence-and-keep-the-boundaries">10. Recheck the evidence and keep the boundaries</h2>
+<p>From the workspace root, use global Python with python-chess:</p>
+<pre><code class="language-powershell"><span class="n">python</span> <span class="s2">&quot;Video Lab/scripts/verify_episode02_fixtures.py&quot;</span>
+</code></pre>
+<p>The checker verifies the current source hash, exact excerpts, legal selected moves, all source-derived totals and full-state restorations against the retained native output. A source change requires another explicit audit; the checker does not silently replace the fixture.</p>
+<p>The retained harness also made a separate complete original <code>Magic(2)</code> call. It returned415 and restored the parent. Keep415 in this audit boundary, away from the film's selected-leaf result125. Its reported node counter126 is cumulative across the earlier selected leaf and the later depth-two call; it is not an isolated performance benchmark.</p>
+<p>This episode studies <strong>ordinary moves in the original manual restoration path</strong>. Later RAII guards, legal-search checks, quiescence and neural scoring policies are different implementations. This evidence neither proves all special moves correct nor claims that the demonstrated line is best. Its verified result is narrower and useful: <strong>the selected children change the intended state, and their complete return protocol recovers the parent exactly.</strong></p>
+</body>
+</html>

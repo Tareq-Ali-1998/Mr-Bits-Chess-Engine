@@ -1,0 +1,285 @@
+{
+  "chapters": {
+    "02_reply": {
+      "0": {
+        "speech_landmarks": [
+          {
+            "design": 0.18,
+            "phrase": "Start with A."
+          }
+        ]
+      },
+      "1": {
+        "speech_landmarks": [
+          {
+            "design": 0.3,
+            "phrase": "leaves White with plus thirty."
+          }
+        ]
+      },
+      "2": {
+        "speech_landmarks": [
+          {
+            "design": 0.3,
+            "phrase": "leaves White with plus fifty."
+          }
+        ]
+      },
+      "3": {
+        "speech_landmarks": [
+          {
+            "design": 0.46,
+            "phrase": "plus thirty beside A itself."
+          }
+        ]
+      }
+    },
+    "03_bound": {
+      "0": {
+        "speech_landmarks": [
+          {
+            "design": 0.48,
+            "phrase": "Come back up to White's turn."
+          }
+        ]
+      },
+      "1": {
+        "speech_landmarks": [
+          {
+            "design": 0.4,
+            "phrase": "Its name is alpha.",
+            "sync_effect": true
+          }
+        ]
+      },
+      "2": {
+        "speech_landmarks": [
+          {
+            "design": 0.3,
+            "phrase": "Inside B, it is Black's turn again."
+          }
+        ]
+      }
+    },
+    "04_cut": {
+      "0": {
+        "speech_landmarks": [
+          {
+            "design": 0.3,
+            "phrase": "Plus ten."
+          }
+        ]
+      },
+      "1": {
+        "speech_landmarks": [
+          {
+            "design": 0.3,
+            "phrase": "B is worth at most ten."
+          }
+        ]
+      },
+      "2": {
+        "speech_landmarks": [
+          {
+            "design": 0.22,
+            "phrase": "Move beta down to ten."
+          },
+          {
+            "design": 0.42,
+            "phrase": "the search can break out of the loop over the remaining replies here.",
+            "sync_effect": true
+          }
+        ]
+      },
+      "3": {
+        "speech_landmarks": [
+          {
+            "design": 0.46,
+            "phrase": "We have enough information to keep A ahead of B."
+          }
+        ]
+      }
+    },
+    "05_winner": {
+      "0": {
+        "speech_landmarks": [
+          {
+            "design": 0.05,
+            "phrase": "White tries C."
+          },
+          {
+            "design": 0.3,
+            "phrase": "Its first reply gives plus sixty."
+          }
+        ]
+      },
+      "1": {
+        "speech_landmarks": [
+          {
+            "design": 0.3,
+            "phrase": "gives plus forty-five."
+          },
+          {
+            "design": 0.5,
+            "phrase": "C is worth exactly forty-five."
+          },
+          {
+            "design": 0.77,
+            "phrase": "can rise from thirty to forty-five."
+          }
+        ]
+      },
+      "2": {
+        "speech_landmarks": [
+          {
+            "design": 0.52,
+            "phrase": "White chooses C.",
+            "sync_effect": true
+          }
+        ]
+      },
+      "3": {
+        "speech_landmarks": [
+          {
+            "design": 0.48,
+            "phrase": "was minus eighty.",
+            "sync_effect": true
+          }
+        ]
+      }
+    },
+    "06_order": {
+      "1": {
+        "speech_landmarks": [
+          {
+            "design": 0.16,
+            "phrase": "two leaf evaluations again."
+          },
+          {
+            "design": 0.38,
+            "phrase": "Black chooses forty-five"
+          },
+          {
+            "design": 0.5,
+            "phrase": "over sixty, just as before."
+          },
+          {
+            "design": 0.56,
+            "phrase": "gives White a floor of forty-five"
+          }
+        ]
+      },
+      "2": {
+        "speech_landmarks": [
+          {
+            "design": 0.15,
+            "phrase": "Thirty."
+          },
+          {
+            "design": 0.36,
+            "phrase": "that first reply rules A out.",
+            "sync_effect": true
+          },
+          {
+            "design": 0.55,
+            "phrase": "Under B, ten"
+          },
+          {
+            "design": 0.74,
+            "phrase": "rules B out as well."
+          },
+          {
+            "design": 0.85,
+            "phrase": "find the same winning move"
+          }
+        ]
+      },
+      "3": {
+        "speech_landmarks": [
+          {
+            "design": 0.21,
+            "phrase": "White's first floor is minus eighty."
+          },
+          {
+            "design": 0.45,
+            "phrase": "A really does improve it to thirty."
+          },
+          {
+            "design": 0.8,
+            "phrase": "C improves it to forty-five."
+          }
+        ]
+      }
+    },
+    "07_kernel": {
+      "1": {
+        "speech_landmarks": [
+          {
+            "design": 0.7,
+            "phrase": "it restores the saved masks and scores",
+            "sync_effect": true
+          }
+        ]
+      },
+      "3": {
+        "speech_landmarks": [
+          {
+            "design": 0.22,
+            "phrase": "just after White's knight capture."
+          },
+          {
+            "design": 0.3,
+            "phrase": "Black is the engine."
+          },
+          {
+            "design": 0.37,
+            "phrase": "a depth of two."
+          },
+          {
+            "design": 0.63,
+            "phrase": "the bishop taking the queen last."
+          },
+          {
+            "design": 0.76,
+            "phrase": "a hundred and nine leaves."
+          },
+          {
+            "design": 0.9,
+            "phrase": "plus four hundred and fifteen for Black."
+          }
+        ]
+      }
+    },
+    "08_limits": {
+      "0": {
+        "speech_landmarks": [
+          {
+            "design": 0.17,
+            "phrase": "Put that bishop capture first",
+            "sync_effect": true
+          },
+          {
+            "design": 0.49,
+            "phrase": "forty-three leaves."
+          },
+          {
+            "design": 0.62,
+            "phrase": "two cutoffs"
+          },
+          {
+            "design": 0.83,
+            "phrase": "plus four hundred and fifteen for Black."
+          }
+        ]
+      },
+      "1": {
+        "speech_landmarks": [
+          {
+            "design": 0.56,
+            "phrase": "it pops moves from the back"
+          }
+        ]
+      }
+    }
+  }
+}

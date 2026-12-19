@@ -1,0 +1,204 @@
+{
+  "schema": "mrbits.video.storyboard.v1",
+  "episode": "episode08",
+  "series_episode_number": 8,
+  "revision": "v1",
+  "title": "Mr. Bits - Many Workers, One Move",
+  "status": "Frozen for Bella narration",
+  "language": "English",
+  "narrative_person": "Third-person engineering narration",
+  "audience": "Curious chess viewers and programmers",
+  "voice_status": "Bella retained",
+  "preserve_prior_episodes": true,
+  "target_duration": 88.75,
+  "timing_status": "Final timing follows recorded chapter audio.",
+  "audio_contract": {
+    "narration_lead_seconds": 0.45,
+    "minimum_tail_seconds": 0.35,
+    "planned_tail_seconds": 1.5,
+    "never_crop_utterances": true,
+    "never_overlap_narration": true
+  },
+  "narration_word_count": 194,
+  "narration_characters": 1122,
+  "chapters": [
+    {
+      "id": "01_root",
+      "title": "One game, thirty-two choices",
+      "start": 0,
+      "target_duration": 21.98,
+      "pause_budget": 1.5,
+      "narration": "White has thirty-two legal moves. A bishop can go to b five. A rook can slide one square left.\n\nEngine U C I shuffles the legal moves and deals them around twenty-eight workers.\n\nFour workers get a second move. Worker five gets both the bishop and the rook.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 8.58,
+          "onscreen": "Which first move gets the clock?",
+          "action": "Replay the real board before White's ninth move. Trace the bishop and rook.",
+          "cue_phrase": "White has thirty-two legal moves."
+        },
+        {
+          "offset": 8.58,
+          "duration": 6.49,
+          "onscreen": "Deal thirty-two roots",
+          "action": "Deal recorded roots to corresponding workers.",
+          "cue_phrase": "Engine U C I shuffles",
+          "sound_effect": "transition",
+          "effect_progress": 0.58
+        },
+        {
+          "offset": 15.07,
+          "duration": 6.91,
+          "onscreen": "Follow worker five",
+          "action": "Spotlight slots 2–5 and unfold the two cards in slot 5.",
+          "cue_phrase": "Four workers get a second"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Chess State.hpp",
+          "line": 319
+        }
+      ],
+      "narration_word_count": 48,
+      "estimated_spoken_wpm": 144,
+      "narration_lead_seconds": 0.45,
+      "minimum_tail_seconds": 0.35,
+      "planned_tail_seconds": 1.5
+    },
+    {
+      "id": "02_pipes",
+      "title": "Inside the pipes",
+      "start": 21.98,
+      "target_duration": 23.65,
+      "pause_budget": 1.5,
+      "narration": "Each kernel is a separate process. It stays alive between moves. Two pipes connect it to the coordinator.\n\nDown one pipe go the game history, the clock allowance, and this worker's moves. The kernel rebuilds its board.\n\nThe answer travels back on the other pipe. A reader thread in the coordinator listens.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 8.16,
+          "onscreen": "Two one-way pipes",
+          "action": "Wake persistent processes and draw two one-way pipes.",
+          "cue_phrase": "Each kernel is a separate"
+        },
+        {
+          "offset": 8.16,
+          "duration": 8.58,
+          "onscreen": "Send one request",
+          "action": "Show replayed plies, time budget and the worker’s own list.",
+          "cue_phrase": "Down one pipe go the",
+          "sound_effect": "encode",
+          "effect_progress": 0.58
+        },
+        {
+          "offset": 16.74,
+          "duration": 6.91,
+          "onscreen": "Bring the answer home",
+          "action": "Route the result line from the kernel into a listening thread.",
+          "cue_phrase": "The answer travels back on"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel Workers.hpp",
+          "line": 50
+        }
+      ],
+      "narration_word_count": 52,
+      "estimated_spoken_wpm": 144,
+      "narration_lead_seconds": 0.45,
+      "minimum_tail_seconds": 0.35,
+      "planned_tail_seconds": 1.5
+    },
+    {
+      "id": "03_clock",
+      "title": "Equal shares, unequal work",
+      "start": 45.63,
+      "target_duration": 22.81,
+      "pause_budget": 1.5,
+      "narration": "Worker five searched two moves in just over six seconds. Worker one searched a single move for fifty-six.\n\nThey ran together. The whole kernel stage took fifty-six seconds. Equal shares can hide very different trees.\n\nEach reply carries its request number. The coordinator checks the move belongs to that worker.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 8.16,
+          "onscreen": "One move took longer than two",
+          "action": "Compare measured root counts, search times and completed depths.",
+          "cue_phrase": "Worker five searched two moves"
+        },
+        {
+          "offset": 8.16,
+          "duration": 7.74,
+          "onscreen": "One wall clock",
+          "action": "Race aligned duration bars to the measured pool time.",
+          "cue_phrase": "They ran together. The whole",
+          "sound_effect": "cutoff",
+          "effect_progress": 0.58
+        },
+        {
+          "offset": 15.9,
+          "duration": 6.91,
+          "onscreen": "Match the reply",
+          "action": "Separate a stale request ID from the matching result and legal membership.",
+          "cue_phrase": "Each reply carries its request"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel Workers.hpp",
+          "line": 360
+        }
+      ],
+      "narration_word_count": 50,
+      "estimated_spoken_wpm": 144,
+      "narration_lead_seconds": 0.45,
+      "minimum_tail_seconds": 0.35,
+      "planned_tail_seconds": 1.5
+    },
+    {
+      "id": "04_choice",
+      "title": "One move goes back",
+      "start": 68.44,
+      "target_duration": 20.31,
+      "pause_budget": 1.5,
+      "narration": "The knight gets plus thirty-seven. The rook gets plus forty-three, the highest score returned.\n\nOne move goes back to the bot. Rook from f one to e one.\n\nWhere do those scores begin? Next time we follow a position through the small neural network.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 6.49,
+          "onscreen": "Read the scores",
+          "action": "Sort real worker winners by returned integer score.",
+          "cue_phrase": "The knight gets plus thirty-seven."
+        },
+        {
+          "offset": 6.49,
+          "duration": 6.49,
+          "onscreen": "Send bestmove",
+          "action": "Move the rook on the recorded board and issue the UCI command.",
+          "cue_phrase": "One move goes back to",
+          "sound_effect": "commit",
+          "effect_progress": 0.58
+        },
+        {
+          "offset": 12.98,
+          "duration": 7.33,
+          "onscreen": "From a board to a number",
+          "action": "Trace the rook position toward a preview of the neural evaluator.",
+          "cue_phrase": "Where do those scores begin?"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Chess State.hpp",
+          "line": 379
+        }
+      ],
+      "narration_word_count": 44,
+      "estimated_spoken_wpm": 144,
+      "narration_lead_seconds": 0.45,
+      "minimum_tail_seconds": 0.35,
+      "planned_tail_seconds": 1.5
+    }
+  ],
+  "audit": "research/EPISODE_08_ENGINE_AUDIT.md",
+  "native_trace": "research/episode08_worker_trace.json"
+}

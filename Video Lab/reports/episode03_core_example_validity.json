@@ -1,0 +1,22 @@
+{
+  "king_safety": {
+    "fen": "8/8/2k5/8/8/8/8/K2R4 b - - 0 1",
+    "valid": true
+  },
+  "bishop_friend": {
+    "fen": "7k/8/8/8/6b1/5n2/8/K2Q4 b - - 0 1",
+    "valid": true
+  },
+  "bishop_opponent": {
+    "fen": "7k/8/8/8/6b1/5N2/8/K2Q4 b - - 0 1",
+    "valid": true
+  },
+  "castle_context": {
+    "fen": "r3k2r/8/8/8/8/8/8/R3K2R w KQkq - 0 1",
+    "valid": true
+  },
+  "ep_context": {
+    "fen": "7k/8/8/3pP3/8/8/8/K7 w - d6 0 1",
+    "valid": true
+  }
+}

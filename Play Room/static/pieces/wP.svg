@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <title>White pawn</title>
+  <defs>
+    <linearGradient id="wP" x1="0" y1="0" x2="0.93" y2="0.47">
+      <stop stop-color="#fffef8"/>
+      <stop offset=".48" stop-color="#f9f9f4"/>
+      <stop offset="1" stop-color="#dce3e4"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#wP)" stroke="#202831" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M42 48C35 44 33 39 33 33C33 23.5 40.5 16 50 16S67 23.5 67 33C67 39 65 44 58 48C58 61 62 67 70 73Q74 77 71.5 79H28.5Q26 77 30 73C38 67 42 61 42 48Z"/>
+    <path d="M62.5 25C68 35 62.5 45 55 46L54 53C53 66 57 70 61 75L69 75C61 69 56 62 56 47C64 42 68 35 62.5 25Z" fill="#aab8c1" stroke="none" opacity=".60"/>
+    <path d="M63 27C64 37 55 44 43 43Q49 49 56 46C64 42 67 34 63 27Z" fill="#aab8c1" stroke="none" opacity=".60"/>
+    <path d="M38.5 32Q39 24 47 22" fill="none" stroke="#ffffff" stroke-width="3.5" opacity=".86"/>
+    <path d="M46 55Q45.5 66 37 72" fill="none" stroke="#ffffff" stroke-width="2.5" opacity=".86"/>
+    <path d="M37 48Q50 45 63 48C68 48.4 68 55.5 63 55.5Q50 53.3 37 55.5C32 55.5 32 48.4 37 48Z" stroke-width="3.25"/>
+    <path d="M38 50.7Q50 48.3 61 50.6" fill="none" stroke="#ffffff" stroke-width="1.8" opacity=".86"/>
+    <path d="M28 77Q50 75 72 77 Q77 77 77 83 L78 88Q78 91 75 91 H25Q22 91 22 88 L23 83 Q23 77 28 77Z"/>
+    <path d="M66 78.5Q74 78.5 75 83L76 89H24L24.5 86H67Q71 86 66 78.5Z" fill="#aab8c1" stroke="none" opacity=".60"/>
+    <path d="M28 83Q28.5 80 32 80L67 80" fill="none" stroke="#ffffff" stroke-width="2.25" opacity=".86"/>
+  </g>
+</svg>

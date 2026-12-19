@@ -1,0 +1,26 @@
+{
+  "state": "complete",
+  "created_utc": "2026-12-03T02:29:42.021020+00:00",
+  "file": "renders/episode07-v1/Mr_Bits_Episode07_One_More_Depth_Bella_1080p.mp4",
+  "bytes": 26047684,
+  "sha256": "4a2348509660c7319f934085babebb71872f8f3fcef42589a2cbbf6396a7bf80",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "decoded_frames": 8538,
+  "decoded_video_seconds": 284.6,
+  "decoded_audio_seconds": 284.6,
+  "voice_choice": "Bella",
+  "chapters": 4,
+  "caption_blocks": 84,
+  "audio_master_sha256": "f067f8c279bdcf133150f7532d40a214459c28470ae7a3017ddf0c081deaa0b2",
+  "silent_video_sha256": "fd11b691c4c8b7743328c9852e0bc9c890211f3b35362b545dc06c99ae194375",
+  "checks": {
+    "full_video_decode": true,
+    "full_audio_decode": true,
+    "complete_audio_duration": true,
+    "embedded_chapters": 4,
+    "embedded_captions": 84
+  },
+  "review_note": "First complete review cut. Automated checks and inspected frames do not establish that it surpasses another film or replace a human full listen/watch."
+}

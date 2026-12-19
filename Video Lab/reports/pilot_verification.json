@@ -1,0 +1,89 @@
+{
+  "kind": "silent_visual_pilot",
+  "full_episode_complete": false,
+  "created_utc": "2026-11-30T23:21:05.841715+00:00",
+  "native_audio_generated": false,
+  "viewport": [
+    1920,
+    1080
+  ],
+  "frames": [
+    {
+      "seconds": 3,
+      "file": "renders/pilot/frame-003.0.png",
+      "sha256": "80883224d3da5311e4ea1097cda9adbb85a663ff91ab62b58c3f0be45604db0c"
+    },
+    {
+      "seconds": 14,
+      "file": "renders/pilot/frame-014.0.png",
+      "sha256": "fa8077d6f03d621b66185add77f7921c36416d1fb1953d96f45edaf14ed01de0"
+    },
+    {
+      "seconds": 19,
+      "file": "renders/pilot/frame-019.0.png",
+      "sha256": "8e9ca867265e73b579ca3fac6d49787c4447e7f02413bdeaf570d2bad6f6a1b3"
+    },
+    {
+      "seconds": 28,
+      "file": "renders/pilot/frame-028.0.png",
+      "sha256": "b67b44a7bb63d15da8043f70917c0dc71cddd65f6e4fdf0f0c96943755490299"
+    },
+    {
+      "seconds": 33,
+      "file": "renders/pilot/frame-033.0.png",
+      "sha256": "554c20b311817d65c28e4af120b332580a41eb9aeeab2debc9769d4addf4885f"
+    },
+    {
+      "seconds": 38,
+      "file": "renders/pilot/frame-038.0.png",
+      "sha256": "3aec67a7891193fb64d3e10ba9a6181de951e964ec0e12e77e5c79bc910d8f0e"
+    },
+    {
+      "seconds": 42,
+      "file": "renders/pilot/frame-042.0.png",
+      "sha256": "862667ccd94a58bd30da6a6340db39126676115fece2ba3f29595dd264f9d203"
+    },
+    {
+      "seconds": 47,
+      "file": "renders/pilot/frame-047.0.png",
+      "sha256": "af89b814c0dba9806f013bd1443f9e575a34dbceb03cfb8ee1f476a2331b0886"
+    },
+    {
+      "seconds": 50,
+      "file": "renders/pilot/frame-050.0.png",
+      "sha256": "b01664e00068d51004a7978f8e41bb5b9a49ead3d90fb45450e691b2b12ee2a6"
+    },
+    {
+      "seconds": 56,
+      "file": "renders/pilot/frame-056.0.png",
+      "sha256": "a8d82c9fe88c1df351ce86859739c0054bfd5797390f7660ddc5a57ebb2d9b8c"
+    }
+  ],
+  "checks": {
+    "encoded_e2e4": true,
+    "binary_encoding": true,
+    "child_state_changed": true,
+    "parent_restored": true,
+    "pawn_returned_e2": true,
+    "deterministic_seek": true,
+    "encoded_frame_count": true,
+    "encoded_duration": true
+  },
+  "video": {
+    "file": "renders/pilot/Mr_Bits_Ivory_Circuit_60s_30fps.mp4",
+    "fps": 30,
+    "duration_seconds": 60.0,
+    "frame_count": 1800,
+    "bytes": 3328517,
+    "sha256": "ae5e22c40c16b2df618c6ff256169142a6b2954972828802fb6d4444b2dcba31",
+    "audio": "none; visual study",
+    "decoded_frame_count": 1800,
+    "decoded_duration_seconds": 60.0
+  },
+  "javascript_errors": [],
+  "seconds": 142.67505019996315,
+  "passed": true,
+  "notes": [
+    "Metadata-only parentRestored refinement after render; all visible pixels unaffected."
+  ]
+}

@@ -1,0 +1,336 @@
+{
+  "errors": [],
+  "seek_failures": [],
+  "states": [
+    {
+      "chapter": "06_restore",
+      "beat": 3,
+      "p": 0.94,
+      "expected": {
+        "parentRestored": true
+      },
+      "pass": true
+    },
+    {
+      "chapter": "06_restore",
+      "beat": 4,
+      "p": 0.5,
+      "expected": {
+        "parentIntegrityBeforeNextCandidate": true
+      },
+      "pass": true
+    },
+    {
+      "chapter": "07_score",
+      "beat": 1,
+      "p": 0.95,
+      "expected": {
+        "engineDelta": 10,
+        "opponentDelta": 0
+      },
+      "pass": true
+    },
+    {
+      "chapter": "07_score",
+      "beat": 2,
+      "p": 0.95,
+      "expected": {
+        "engineDelta": 10,
+        "opponentDelta": -125
+      },
+      "pass": true
+    },
+    {
+      "chapter": "07_score",
+      "beat": 4,
+      "p": 0.95,
+      "expected": {
+        "engineDelta": 0,
+        "opponentDelta": 0,
+        "undoRestoresScores": true
+      },
+      "pass": true
+    }
+  ],
+  "frames": [
+    {
+      "chapter": "06_restore",
+      "beat": 0,
+      "time": 382.0,
+      "state": {
+        "time": 382,
+        "chapterId": "06_restore",
+        "chapterIndex": 5,
+        "beatIndex": 0,
+        "beatProgress": 0.56,
+        "undoProtocol": "saved caller masks/scores + ReturnChanges cells/counters",
+        "parentRestored": true,
+        "parentIntegrityBeforeNextCandidate": false,
+        "childReply": null,
+        "fullBoardCopiedPerChild": false,
+        "touchedSquares": [
+          2
+        ],
+        "stateActionsAreOriginal": true
+      },
+      "file": "renders/episode01-v2/state-qa/06-beat-01.png",
+      "overflow": []
+    },
+    {
+      "chapter": "06_restore",
+      "beat": 1,
+      "time": 394.5,
+      "state": {
+        "time": 394.5,
+        "chapterId": "06_restore",
+        "chapterIndex": 5,
+        "beatIndex": 1,
+        "beatProgress": 0.56,
+        "undoProtocol": "saved caller masks/scores + ReturnChanges cells/counters",
+        "parentRestored": false,
+        "parentIntegrityBeforeNextCandidate": false,
+        "childReply": null,
+        "fullBoardCopiedPerChild": false,
+        "touchedSquares": [
+          2
+        ],
+        "stateActionsAreOriginal": true
+      },
+      "file": "renders/episode01-v2/state-qa/06-beat-02.png",
+      "overflow": []
+    },
+    {
+      "chapter": "06_restore",
+      "beat": 2,
+      "time": 407.0,
+      "state": {
+        "time": 407,
+        "chapterId": "06_restore",
+        "chapterIndex": 5,
+        "beatIndex": 2,
+        "beatProgress": 0.56,
+        "undoProtocol": "saved caller masks/scores + ReturnChanges cells/counters",
+        "parentRestored": false,
+        "parentIntegrityBeforeNextCandidate": false,
+        "childReply": "g8f6",
+        "fullBoardCopiedPerChild": false,
+        "touchedSquares": [
+          2
+        ],
+        "stateActionsAreOriginal": true
+      },
+      "file": "renders/episode01-v2/state-qa/06-beat-03.png",
+      "overflow": []
+    },
+    {
+      "chapter": "06_restore",
+      "beat": 3,
+      "time": 419.5,
+      "state": {
+        "time": 419.5,
+        "chapterId": "06_restore",
+        "chapterIndex": 5,
+        "beatIndex": 3,
+        "beatProgress": 0.56,
+        "undoProtocol": "saved caller masks/scores + ReturnChanges cells/counters",
+        "parentRestored": false,
+        "parentIntegrityBeforeNextCandidate": false,
+        "childReply": null,
+        "fullBoardCopiedPerChild": false,
+        "touchedSquares": [
+          2
+        ],
+        "stateActionsAreOriginal": true
+      },
+      "file": "renders/episode01-v2/state-qa/06-beat-04.png",
+      "overflow": []
+    },
+    {
+      "chapter": "06_restore",
+      "beat": 4,
+      "time": 432.0,
+      "state": {
+        "time": 432,
+        "chapterId": "06_restore",
+        "chapterIndex": 5,
+        "beatIndex": 4,
+        "beatProgress": 0.56,
+        "undoProtocol": "saved caller masks/scores + ReturnChanges cells/counters",
+        "parentRestored": true,
+        "parentIntegrityBeforeNextCandidate": true,
+        "childReply": null,
+        "fullBoardCopiedPerChild": false,
+        "touchedSquares": [
+          2
+        ],
+        "stateActionsAreOriginal": true
+      },
+      "file": "renders/episode01-v2/state-qa/06-beat-05.png",
+      "overflow": []
+    },
+    {
+      "chapter": "06_restore",
+      "beat": 5,
+      "time": 444.5,
+      "state": {
+        "time": 444.5,
+        "chapterId": "06_restore",
+        "chapterIndex": 5,
+        "beatIndex": 5,
+        "beatProgress": 0.56,
+        "undoProtocol": "saved caller masks/scores + ReturnChanges cells/counters",
+        "parentRestored": false,
+        "parentIntegrityBeforeNextCandidate": false,
+        "childReply": null,
+        "fullBoardCopiedPerChild": false,
+        "touchedSquares": [
+          2,
+          3,
+          4
+        ],
+        "stateActionsAreOriginal": true
+      },
+      "file": "renders/episode01-v2/state-qa/06-beat-06.png",
+      "overflow": []
+    },
+    {
+      "chapter": "07_score",
+      "beat": 0,
+      "time": 457.0,
+      "state": {
+        "time": 457,
+        "chapterId": "07_score",
+        "chapterIndex": 6,
+        "beatIndex": 0,
+        "beatProgress": 0.56,
+        "enginePerspective": true,
+        "exampleEngineColour": "white",
+        "engineDelta": 0,
+        "opponentDelta": 0,
+        "captureDifferenceDelta": 135,
+        "isSearchedPositionScore": false,
+        "leafFormula": "engineScore-opponentScore",
+        "fullBoardScanAtLeaf": false,
+        "undoRestoresScores": false
+      },
+      "file": "renders/episode01-v2/state-qa/07-beat-01.png",
+      "overflow": []
+    },
+    {
+      "chapter": "07_score",
+      "beat": 1,
+      "time": 469.5,
+      "state": {
+        "time": 469.5,
+        "chapterId": "07_score",
+        "chapterIndex": 6,
+        "beatIndex": 1,
+        "beatProgress": 0.56,
+        "enginePerspective": true,
+        "exampleEngineColour": "white",
+        "engineDelta": -7,
+        "opponentDelta": 0,
+        "captureDifferenceDelta": 135,
+        "isSearchedPositionScore": false,
+        "leafFormula": "engineScore-opponentScore",
+        "fullBoardScanAtLeaf": false,
+        "undoRestoresScores": false
+      },
+      "file": "renders/episode01-v2/state-qa/07-beat-02.png",
+      "overflow": []
+    },
+    {
+      "chapter": "07_score",
+      "beat": 2,
+      "time": 482.0,
+      "state": {
+        "time": 482,
+        "chapterId": "07_score",
+        "chapterIndex": 6,
+        "beatIndex": 2,
+        "beatProgress": 0.56,
+        "enginePerspective": true,
+        "exampleEngineColour": "white",
+        "engineDelta": 10,
+        "opponentDelta": -103,
+        "captureDifferenceDelta": 135,
+        "isSearchedPositionScore": false,
+        "leafFormula": "engineScore-opponentScore",
+        "fullBoardScanAtLeaf": false,
+        "undoRestoresScores": false
+      },
+      "file": "renders/episode01-v2/state-qa/07-beat-03.png",
+      "overflow": []
+    },
+    {
+      "chapter": "07_score",
+      "beat": 3,
+      "time": 494.5,
+      "state": {
+        "time": 494.5,
+        "chapterId": "07_score",
+        "chapterIndex": 6,
+        "beatIndex": 3,
+        "beatProgress": 0.56,
+        "enginePerspective": true,
+        "exampleEngineColour": "white",
+        "engineDelta": 10,
+        "opponentDelta": -125,
+        "captureDifferenceDelta": 135,
+        "isSearchedPositionScore": false,
+        "leafFormula": "engineScore-opponentScore",
+        "fullBoardScanAtLeaf": false,
+        "undoRestoresScores": false
+      },
+      "file": "renders/episode01-v2/state-qa/07-beat-04.png",
+      "overflow": []
+    },
+    {
+      "chapter": "07_score",
+      "beat": 4,
+      "time": 507.0,
+      "state": {
+        "time": 507,
+        "chapterId": "07_score",
+        "chapterIndex": 6,
+        "beatIndex": 4,
+        "beatProgress": 0.56,
+        "enginePerspective": true,
+        "exampleEngineColour": "white",
+        "engineDelta": 1,
+        "opponentDelta": -14,
+        "captureDifferenceDelta": 135,
+        "isSearchedPositionScore": false,
+        "leafFormula": "engineScore-opponentScore",
+        "fullBoardScanAtLeaf": false,
+        "undoRestoresScores": false
+      },
+      "file": "renders/episode01-v2/state-qa/07-beat-05.png",
+      "overflow": []
+    },
+    {
+      "chapter": "07_score",
+      "beat": 5,
+      "time": 519.5,
+      "state": {
+        "time": 519.5,
+        "chapterId": "07_score",
+        "chapterIndex": 6,
+        "beatIndex": 5,
+        "beatProgress": 0.56,
+        "enginePerspective": true,
+        "exampleEngineColour": "white",
+        "engineDelta": 10,
+        "opponentDelta": -125,
+        "captureDifferenceDelta": 135,
+        "isSearchedPositionScore": false,
+        "leafFormula": "engineScore-opponentScore",
+        "fullBoardScanAtLeaf": false,
+        "undoRestoresScores": false
+      },
+      "file": "renders/episode01-v2/state-qa/07-beat-06.png",
+      "overflow": []
+    }
+  ],
+  "pass": true
+}

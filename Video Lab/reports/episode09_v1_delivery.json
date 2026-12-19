@@ -1,0 +1,26 @@
+{
+  "state": "complete",
+  "created_utc": "2026-12-03T05:39:41.092950+00:00",
+  "file": "renders/episode09-v1/Mr_Bits_Episode09_What_a_Position_Is_Worth_Bella_1080p.mp4",
+  "bytes": 9463443,
+  "sha256": "9554887073563338f1bb82d46722237340a19508d98e82ced77ca8e2d334739c",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "decoded_frames": 2614,
+  "decoded_video_seconds": 87.13,
+  "decoded_audio_seconds": 87.13333333333334,
+  "voice_choice": "Bella",
+  "chapters": 4,
+  "caption_blocks": 28,
+  "audio_master_sha256": "bdb64bd7aac46a8d5d0ca85b414b89dab6fb187f660c74f4dafdff87bd084f32",
+  "silent_video_sha256": "64afb993f49a5a6edc3a78a6bc566af095ef33495fdbc9572e92eab9205fda4e",
+  "checks": {
+    "full_video_decode": true,
+    "full_audio_decode": true,
+    "complete_audio_duration": true,
+    "embedded_chapters": 4,
+    "embedded_captions": 28
+  },
+  "review_note": "First complete review cut. Automated checks and inspected frames do not establish that it surpasses another film or replace a human full listen/watch."
+}

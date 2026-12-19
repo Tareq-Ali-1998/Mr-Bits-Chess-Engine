@@ -1,0 +1,961 @@
+{
+  "status": "all chapter scenes implemented; ready for picture render",
+  "source_sha256": {
+    "Video Lab\\episode\\episode.css": "949e6f2775fddecf60c4ea3b02c8eb3a37483bc8b86812193881a47b0469402d",
+    "Video Lab\\episode\\episode.js": "47fb379d4ec97e9086edaaed2e33bedc04f22514db77f062eda31fff69419dbf",
+    "Video Lab\\episode\\episode_system.js": "21c0c3ce25fb2fc753515b1236d79b400a9f5dd41b99a1a2c604235f8fb57082",
+    "Video Lab\\episode\\index.html": "482f85b114cdeff63a91db6aa80ddbd138c7e763ee34e118bbd107b828547f7f"
+  },
+  "errors": [],
+  "stage_bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 1920,
+    "height": 1080
+  },
+  "deterministic_seek_failures": [],
+  "text_overflow": [],
+  "timeline_seconds": 900.0,
+  "mask_stop": {
+    "time": 194.64392333333336,
+    "chapterId": "03_position",
+    "chapterIndex": 2,
+    "beatIndex": 2,
+    "chapterStart": 141.33333333333334,
+    "chapterDuration": 79.13333333333334,
+    "chapterProgress": 0.6736805812973885,
+    "beatProgress": 0.970000000000001,
+    "beatOnscreen": "FIND \u00b7 VISIT \u00b7 CLEAR LOCAL BIT",
+    "activeBit": null,
+    "clearedLocalBits": 15,
+    "globalMaskUnchanged": true,
+    "localMaskEmpty": true
+  },
+  "parent_restored": {
+    "time": 440.50963666666667,
+    "chapterId": "06_restore",
+    "chapterIndex": 5,
+    "beatIndex": 3,
+    "chapterStart": 370.6666666666667,
+    "chapterDuration": 114.4,
+    "chapterProgress": 0.6105154720279719,
+    "beatProgress": 0.9899999999999992,
+    "beatOnscreen": "RESTORE GLOBALS + ReturnChanges",
+    "boardState": "parent",
+    "parentRestored": true,
+    "undoProtocol": "caller globals + ReturnChanges cells/counters"
+  },
+  "final_frame": {
+    "time": 899.9666666667,
+    "chapterId": "12_next",
+    "chapterIndex": 11,
+    "beatIndex": 2,
+    "chapterStart": 856.2,
+    "chapterDuration": 43.8,
+    "chapterProgress": 0.9992389649931499,
+    "beatProgress": 0.9936355095336102,
+    "beatOnscreen": "MR. BITS \u00b7 INSIDE THE SEARCH",
+    "closingHold": true,
+    "encodedMove": 2342,
+    "finalWordsMustFinish": true
+  },
+  "frames": [
+    {
+      "frame": "01-beat-01.png",
+      "time": 10.0212,
+      "state": {
+        "time": 10.0212,
+        "chapterId": "01_decision",
+        "chapterIndex": 0,
+        "beatIndex": 0,
+        "chapterStart": 0,
+        "chapterDuration": 67.4,
+        "chapterProgress": 0.14868249258160238,
+        "beatProgress": 0.56,
+        "beatOnscreen": "ONE POSITION",
+        "boardState": "moving",
+        "encodedMove": 2342
+      }
+    },
+    {
+      "frame": "01-beat-02.png",
+      "time": 26.45124,
+      "state": {
+        "time": 26.45124,
+        "chapterId": "01_decision",
+        "chapterIndex": 0,
+        "beatIndex": 1,
+        "chapterStart": 0,
+        "chapterDuration": 67.4,
+        "chapterProgress": 0.3924516320474777,
+        "beatProgress": 0.5599999999999999,
+        "beatOnscreen": "MR. BITS \u00b7 C++ CHESS ENGINE",
+        "boardState": "e2e4",
+        "encodedMove": 2342
+      }
+    },
+    {
+      "frame": "01-beat-03.png",
+      "time": 41.0084,
+      "state": {
+        "time": 41.0084,
+        "chapterId": "01_decision",
+        "chapterIndex": 0,
+        "beatIndex": 2,
+        "chapterStart": 0,
+        "chapterDuration": 67.4,
+        "chapterProgress": 0.608433234421365,
+        "beatProgress": 0.56,
+        "beatOnscreen": "Can you code a chess engine?",
+        "boardState": "e2e4",
+        "encodedMove": 2342
+      }
+    },
+    {
+      "frame": "01-beat-04.png",
+      "time": 58.49616,
+      "state": {
+        "time": 58.49616,
+        "chapterId": "01_decision",
+        "chapterIndex": 0,
+        "beatIndex": 3,
+        "chapterStart": 0,
+        "chapterDuration": 67.4,
+        "chapterProgress": 0.8678955489614243,
+        "beatProgress": 0.5599999999999999,
+        "beatOnscreen": "ONE BOARD. MANY FUTURES.",
+        "boardState": "moving",
+        "encodedMove": 2342
+      }
+    },
+    {
+      "frame": "02-beat-01.png",
+      "time": 78.78032,
+      "state": {
+        "time": 78.78032,
+        "chapterId": "02_growth",
+        "chapterIndex": 1,
+        "beatIndex": 0,
+        "chapterStart": 67.4,
+        "chapterDuration": 73.93333333333334,
+        "chapterProgress": 0.15392678088367895,
+        "beatProgress": 0.5599999999999999,
+        "beatOnscreen": "1 PLY = ONE SIDE'S MOVE",
+        "ply": 2
+      }
+    },
+    {
+      "frame": "02-beat-02.png",
+      "time": 102.20752000000002,
+      "state": {
+        "time": 102.20752000000002,
+        "chapterId": "02_growth",
+        "chapterIndex": 1,
+        "beatIndex": 1,
+        "chapterStart": 67.4,
+        "chapterDuration": 73.93333333333334,
+        "chapterProgress": 0.4707960324616773,
+        "beatProgress": 0.5600000000000004,
+        "beatOnscreen": "TOY MODEL: 30 CHOICES AT EVERY PLY",
+        "toyBranching": 30,
+        "toyLeafPaths": 810000,
+        "isBenchmark": false
+      }
+    },
+    {
+      "frame": "02-beat-03.png",
+      "time": 129.12582666666668,
+      "state": {
+        "time": 129.12582666666668,
+        "chapterId": "02_growth",
+        "chapterIndex": 1,
+        "beatIndex": 2,
+        "chapterStart": 67.4,
+        "chapterDuration": 73.93333333333334,
+        "chapterProgress": 0.8348849413886386,
+        "beatProgress": 0.5600000000000003,
+        "beatOnscreen": "SMALL COST \u00d7 MANY NODES",
+        "repeatedWork": "MAKE + RESTORE"
+      }
+    },
+    {
+      "frame": "03-beat-01.png",
+      "time": 152.86989333333335,
+      "state": {
+        "time": 152.86989333333335,
+        "chapterId": "03_position",
+        "chapterIndex": 2,
+        "beatIndex": 0,
+        "chapterStart": 141.33333333333334,
+        "chapterDuration": 79.13333333333334,
+        "chapterProgress": 0.14578635214827304,
+        "beatProgress": 0.5600000000000004,
+        "beatOnscreen": "GRID: WHAT IS ON A SQUARE?",
+        "pieceCode": 11,
+        "blackKnight": 3,
+        "boardPayloadBytes": 64
+      }
+    },
+    {
+      "frame": "03-beat-02.png",
+      "time": 168.98193333333333,
+      "state": {
+        "time": 168.98193333333333,
+        "chapterId": "03_position",
+        "chapterIndex": 2,
+        "beatIndex": 1,
+        "chapterStart": 141.33333333333334,
+        "chapterDuration": 79.13333333333334,
+        "chapterProgress": 0.3493925863521481,
+        "beatProgress": 0.559999999999999,
+        "beatOnscreen": "MASKS: WHERE ARE THE PIECES?",
+        "mapping": "a8-first",
+        "whiteMask": "0xBFE7201000000000",
+        "blackMask": "0x000000080008F3FF"
+      }
+    },
+    {
+      "frame": "03-beat-03.png",
+      "time": 186.13765333333336,
+      "state": {
+        "time": 186.13765333333336,
+        "chapterId": "03_position",
+        "chapterIndex": 2,
+        "beatIndex": 2,
+        "chapterStart": 141.33333333333334,
+        "chapterDuration": 79.13333333333334,
+        "chapterProgress": 0.5661877000842462,
+        "beatProgress": 0.5600000000000009,
+        "beatOnscreen": "FIND \u00b7 VISIT \u00b7 CLEAR LOCAL BIT",
+        "activeBit": 53,
+        "clearedLocalBits": 9,
+        "globalMaskUnchanged": true,
+        "localMaskEmpty": false
+      }
+    },
+    {
+      "frame": "03-beat-04.png",
+      "time": 209.37852,
+      "state": {
+        "time": 209.37852,
+        "chapterId": "03_position",
+        "chapterIndex": 2,
+        "beatIndex": 3,
+        "chapterStart": 141.33333333333334,
+        "chapterDuration": 79.13333333333334,
+        "chapterProgress": 0.8598802021903958,
+        "beatProgress": 0.5599999999999998,
+        "beatOnscreen": "COMPLEMENTARY VIEWS",
+        "selectedPayloadBytes": 208,
+        "totalEngineMemoryClaim": false
+      }
+    },
+    {
+      "frame": "04-beat-01.png",
+      "time": 234.33058666666668,
+      "state": {
+        "time": 234.33058666666668,
+        "chapterId": "04_move",
+        "chapterIndex": 3,
+        "beatIndex": 0,
+        "chapterStart": 220.46666666666667,
+        "chapterDuration": 78.96666666666667,
+        "chapterProgress": 0.17556673701983969,
+        "beatProgress": 0.5600000000000004,
+        "beatOnscreen": "4 COORDINATES \u00d7 3 BITS = 12 BITS",
+        "sr": 6,
+        "sc": 4,
+        "dr": 4,
+        "dc": 4
+      }
+    },
+    {
+      "frame": "04-beat-02.png",
+      "time": 248.72142666666667,
+      "state": {
+        "time": 248.72142666666667,
+        "chapterId": "04_move",
+        "chapterIndex": 3,
+        "beatIndex": 1,
+        "chapterStart": 220.46666666666667,
+        "chapterDuration": 78.96666666666667,
+        "chapterProgress": 0.35780616293794854,
+        "beatProgress": 0.5600000000000008,
+        "beatOnscreen": "0000 | 100 | 100 | 100 | 110",
+        "encodedMove": 2342,
+        "hex": "0x0926",
+        "binary": "0000100100100110",
+        "fieldWidths": [
+          4,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "frame": "04-beat-03.png",
+      "time": 263.6866266666667,
+      "state": {
+        "time": 263.6866266666667,
+        "chapterId": "04_move",
+        "chapterIndex": 3,
+        "beatIndex": 2,
+        "chapterStart": 220.46666666666667,
+        "chapterDuration": 78.96666666666667,
+        "chapterProgress": 0.5473190375685949,
+        "beatProgress": 0.5600000000000019,
+        "beatOnscreen": "e2e4 \u2192 2342 \u2192 0x0926",
+        "encodedMove": 2342,
+        "hex": "0x0926",
+        "binary": "0000100100100110",
+        "fieldWidths": [
+          4,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "frame": "04-beat-04.png",
+      "time": 287.92836,
+      "state": {
+        "time": 287.92836,
+        "chapterId": "04_move",
+        "chapterIndex": 3,
+        "beatIndex": 3,
+        "chapterStart": 220.46666666666667,
+        "chapterDuration": 78.96666666666667,
+        "chapterProgress": 0.8543059518784296,
+        "beatProgress": 0.5599999999999997,
+        "beatOnscreen": "ONE MOVE TOKEN THROUGH THE SEARCH",
+        "tokenBytes": 2
+      }
+    },
+    {
+      "frame": "05-beat-01.png",
+      "time": 307.36797333333334,
+      "state": {
+        "time": 307.36797333333334,
+        "chapterId": "05_tables",
+        "chapterIndex": 4,
+        "beatIndex": 0,
+        "chapterStart": 299.43333333333334,
+        "chapterDuration": 71.23333333333333,
+        "chapterProgress": 0.11138942442676651,
+        "beatProgress": 0.5600000000000002,
+        "beatOnscreen": "BOARD GEOMETRY",
+        "geometry": "knight",
+        "candidateSquares": [
+          "b3",
+          "b5",
+          "c2",
+          "c6",
+          "e2",
+          "e6",
+          "f3",
+          "f5"
+        ]
+      }
+    },
+    {
+      "frame": "05-beat-02.png",
+      "time": 321.4624933333333,
+      "state": {
+        "time": 321.4624933333333,
+        "chapterId": "05_tables",
+        "chapterIndex": 4,
+        "beatIndex": 1,
+        "chapterStart": 299.43333333333334,
+        "chapterDuration": 71.23333333333333,
+        "chapterProgress": 0.309253532990173,
+        "beatProgress": 0.5599999999999994,
+        "beatOnscreen": "PREPARE ONCE PER WORKER",
+        "geometry": "bishop + rook = queen",
+        "crossProcessSharing": false
+      }
+    },
+    {
+      "frame": "05-beat-03.png",
+      "time": 338.1775333333333,
+      "state": {
+        "time": 338.1775333333333,
+        "chapterId": "05_tables",
+        "chapterIndex": 4,
+        "beatIndex": 2,
+        "chapterStart": 299.43333333333334,
+        "chapterDuration": 71.23333333333333,
+        "chapterProgress": 0.5439054749649037,
+        "beatProgress": 0.5599999999999987,
+        "beatOnscreen": "THE POSITION STILL MATTERS",
+        "friendlyStop": "d6",
+        "captureAndStop": "f4",
+        "beyondBlockerVisited": false
+      }
+    },
+    {
+      "frame": "05-beat-04.png",
+      "time": 360.01500000000004,
+      "state": {
+        "time": 360.01500000000004,
+        "chapterId": "05_tables",
+        "chapterIndex": 4,
+        "beatIndex": 3,
+        "chapterStart": 299.43333333333334,
+        "chapterDuration": 71.23333333333333,
+        "chapterProgress": 0.8504679457182972,
+        "beatProgress": 0.5600000000000015,
+        "beatOnscreen": "REUSE THE ANSWER",
+        "tableRead": true
+      }
+    },
+    {
+      "frame": "06-beat-01.png",
+      "time": 379.06218666666666,
+      "state": {
+        "time": 379.06218666666666,
+        "chapterId": "06_restore",
+        "chapterIndex": 5,
+        "beatIndex": 0,
+        "chapterStart": 370.6666666666667,
+        "chapterDuration": 114.4,
+        "chapterProgress": 0.07338741258741238,
+        "beatProgress": 0.5599999999999985,
+        "beatOnscreen": "THE PARENT POSITION",
+        "boardState": "parent",
+        "parentRestored": true
+      }
+    },
+    {
+      "frame": "06-beat-02.png",
+      "time": 395.9833866666667,
+      "state": {
+        "time": 395.9833866666667,
+        "chapterId": "06_restore",
+        "chapterIndex": 5,
+        "beatIndex": 1,
+        "chapterStart": 370.6666666666667,
+        "chapterDuration": 114.4,
+        "chapterProgress": 0.22130000000000027,
+        "beatProgress": 0.5600000000000016,
+        "beatOnscreen": "REMEMBER \u2192 MAKE",
+        "boardState": "parent",
+        "rememberedFields": [
+          "captured piece",
+          "captured counter",
+          "white mask",
+          "black mask",
+          "engine score",
+          "opponent score"
+        ]
+      }
+    },
+    {
+      "frame": "06-beat-03.png",
+      "time": 411.8455066666667,
+      "state": {
+        "time": 411.8455066666667,
+        "chapterId": "06_restore",
+        "chapterIndex": 5,
+        "beatIndex": 2,
+        "chapterStart": 370.6666666666667,
+        "chapterDuration": 114.4,
+        "chapterProgress": 0.3599548951048954,
+        "beatProgress": 0.5600000000000025,
+        "beatOnscreen": "Magic(depth \u2212 1, other side, \u2026)",
+        "boardState": "explore child reply",
+        "parentRestored": false
+      }
+    },
+    {
+      "frame": "06-beat-04.png",
+      "time": 430.70434666666665,
+      "state": {
+        "time": 430.70434666666665,
+        "chapterId": "06_restore",
+        "chapterIndex": 5,
+        "beatIndex": 3,
+        "chapterStart": 370.6666666666667,
+        "chapterDuration": 114.4,
+        "chapterProgress": 0.5248048951048948,
+        "beatProgress": 0.5599999999999985,
+        "beatOnscreen": "RESTORE GLOBALS + ReturnChanges",
+        "boardState": "restoring",
+        "parentRestored": false,
+        "undoProtocol": "caller globals + ReturnChanges cells/counters"
+      }
+    },
+    {
+      "frame": "06-beat-05.png",
+      "time": 447.66150666666664,
+      "state": {
+        "time": 447.66150666666664,
+        "chapterId": "06_restore",
+        "chapterIndex": 5,
+        "beatIndex": 4,
+        "chapterStart": 370.6666666666667,
+        "chapterDuration": 114.4,
+        "chapterProgress": 0.6730318181818178,
+        "beatProgress": 0.5599999999999963,
+        "beatOnscreen": "2 SQUARES \u00b7 3 SQUARES \u00b7 4 SQUARES",
+        "touchedSquares": [
+          2,
+          3,
+          4
+        ],
+        "enPassantCapturedSquare": "d5",
+        "castleRook": [
+          "h1",
+          "f1"
+        ]
+      }
+    },
+    {
+      "frame": "06-beat-06.png",
+      "time": 471.0020666666667,
+      "state": {
+        "time": 471.0020666666667,
+        "chapterId": "06_restore",
+        "chapterIndex": 5,
+        "beatIndex": 5,
+        "chapterStart": 370.6666666666667,
+        "chapterDuration": 114.4,
+        "chapterProgress": 0.8770576923076921,
+        "beatProgress": 0.5599999999999996,
+        "beatOnscreen": "KEEP THE RETURN PATH, NOT EVERY VISITED BOARD",
+        "memoryModel": "active path + live move lists",
+        "storesEveryVisitedBoard": false
+      }
+    },
+    {
+      "frame": "07-beat-01.png",
+      "time": 494.7434666666667,
+      "state": {
+        "time": 494.7434666666667,
+        "chapterId": "07_score",
+        "chapterIndex": 6,
+        "beatIndex": 0,
+        "chapterStart": 485.06666666666666,
+        "chapterDuration": 73.16666666666667,
+        "chapterProgress": 0.13225694760820064,
+        "beatProgress": 0.5600000000000009,
+        "beatOnscreen": "MATERIAL + SQUARE CONTRIBUTIONS",
+        "scorePerspective": "engine",
+        "fullRescanAtLeaf": false
+      }
+    },
+    {
+      "frame": "07-beat-02.png",
+      "time": 511.91706666666664,
+      "state": {
+        "time": 511.91706666666664,
+        "chapterId": "07_score",
+        "chapterIndex": 6,
+        "beatIndex": 1,
+        "chapterStart": 485.06666666666666,
+        "chapterDuration": 73.16666666666667,
+        "chapterProgress": 0.3669758542141227,
+        "beatProgress": 0.5599999999999987,
+        "beatOnscreen": "UPDATE THE DELTA",
+        "engineDelta": 10,
+        "opponentDelta": -125,
+        "scoreDelta": 135,
+        "isSearchedEvaluation": false
+      }
+    },
+    {
+      "frame": "07-beat-03.png",
+      "time": 529.4617866666667,
+      "state": {
+        "time": 529.4617866666667,
+        "chapterId": "07_score",
+        "chapterIndex": 6,
+        "beatIndex": 2,
+        "chapterStart": 485.06666666666666,
+        "chapterDuration": 73.16666666666667,
+        "chapterProgress": 0.6067670159453313,
+        "beatProgress": 0.560000000000004,
+        "beatOnscreen": "engineScore \u2212 opponentScore",
+        "scoreFormula": "engineScore-opponentScore",
+        "exampleDelta": 135
+      }
+    },
+    {
+      "frame": "07-beat-04.png",
+      "time": 549.03968,
+      "state": {
+        "time": 549.03968,
+        "chapterId": "07_score",
+        "chapterIndex": 6,
+        "beatIndex": 3,
+        "chapterStart": 485.06666666666666,
+        "chapterDuration": 73.16666666666667,
+        "chapterProgress": 0.8743464236902047,
+        "beatProgress": 0.5599999999999987,
+        "beatOnscreen": "AN ESTIMATE, USED BY SEARCH",
+        "staticEvaluationIsPerfect": false
+      }
+    },
+    {
+      "frame": "08-beat-01.png",
+      "time": 571.9734933333333,
+      "state": {
+        "time": 571.9734933333333,
+        "chapterId": "08_recursion",
+        "chapterIndex": 7,
+        "beatIndex": 0,
+        "chapterStart": 558.2333333333333,
+        "chapterDuration": 79.33333333333333,
+        "chapterProgress": 0.1731952941176464,
+        "beatProgress": 0.5599999999999978,
+        "beatOnscreen": "ENGINE: HIGHER \u00b7 OPPONENT: LOWER",
+        "rootTurn": "max",
+        "replyTurn": "min"
+      }
+    },
+    {
+      "frame": "08-beat-02.png",
+      "time": 594.4139733333333,
+      "state": {
+        "time": 594.4139733333333,
+        "chapterId": "08_recursion",
+        "chapterIndex": 7,
+        "beatIndex": 1,
+        "chapterStart": 558.2333333333333,
+        "chapterDuration": 79.33333333333333,
+        "chapterProgress": 0.4560584873949571,
+        "beatProgress": 0.5599999999999963,
+        "beatOnscreen": "THE OPPONENT CAN CHOOSE 3",
+        "A": 3,
+        "B": null,
+        "opponentCanChooseLower": true
+      }
+    },
+    {
+      "frame": "08-beat-03.png",
+      "time": 609.8694933333334,
+      "state": {
+        "time": 609.8694933333334,
+        "chapterId": "08_recursion",
+        "chapterIndex": 7,
+        "beatIndex": 2,
+        "chapterStart": 558.2333333333333,
+        "chapterDuration": 79.33333333333333,
+        "chapterProgress": 0.6508759663865549,
+        "beatProgress": 0.5600000000000014,
+        "beatOnscreen": "THE SAME QUESTION, ONE LEVEL DEEPER",
+        "recursionStep": "RETURN",
+        "boardRestored": false
+      }
+    },
+    {
+      "frame": "08-beat-04.png",
+      "time": 627.5600400000001,
+      "state": {
+        "time": 627.5600400000001,
+        "chapterId": "08_recursion",
+        "chapterIndex": 7,
+        "beatIndex": 3,
+        "chapterStart": 558.2333333333333,
+        "chapterDuration": 79.33333333333333,
+        "chapterProgress": 0.8738660504201688,
+        "beatProgress": 0.5600000000000026,
+        "beatOnscreen": "VALUES RETURN THROUGH CHOICES",
+        "backedUp": {
+          "A": 3,
+          "B": 4,
+          "C": 2,
+          "root": 4
+        },
+        "selectedRootMove": "B"
+      }
+    },
+    {
+      "frame": "09-beat-01.png",
+      "time": 647.8997866666667,
+      "state": {
+        "time": 647.8997866666667,
+        "chapterId": "09_bounds",
+        "chapterIndex": 8,
+        "beatIndex": 0,
+        "chapterStart": 637.5666666666667,
+        "chapterDuration": 72.63333333333334,
+        "chapterProgress": 0.14226415787058294,
+        "beatProgress": 0.5600000000000005,
+        "beatOnscreen": "ROOT ALREADY HAS 4",
+        "alpha": 4,
+        "beta": null
+      }
+    },
+    {
+      "frame": "09-beat-02.png",
+      "time": 664.7832266666667,
+      "state": {
+        "time": 664.7832266666667,
+        "chapterId": "09_bounds",
+        "chapterIndex": 8,
+        "beatIndex": 1,
+        "chapterStart": 637.5666666666667,
+        "chapterDuration": 72.63333333333334,
+        "chapterProgress": 0.3747117026158782,
+        "beatProgress": 0.5599999999999974,
+        "beatOnscreen": "THIS MINIMUM IS NOW \u2264 2",
+        "alpha": 4,
+        "beta": 2,
+        "minimumUpperBound": 2
+      }
+    },
+    {
+      "frame": "09-beat-03.png",
+      "time": 679.2963066666666,
+      "state": {
+        "time": 679.2963066666666,
+        "chapterId": "09_bounds",
+        "chapterIndex": 8,
+        "beatIndex": 2,
+        "chapterStart": 637.5666666666667,
+        "chapterDuration": 72.63333333333334,
+        "chapterProgress": 0.5745246443322611,
+        "beatProgress": 0.5599999999999928,
+        "beatOnscreen": "\u2264 2 CANNOT BEAT 4",
+        "alpha": 4,
+        "beta": 2,
+        "cutoff": true,
+        "skippedLeaf": "C9",
+        "isSafeBoundCutoff": true
+      }
+    },
+    {
+      "frame": "09-beat-04.png",
+      "time": 699.2390133333333,
+      "state": {
+        "time": 699.2390133333333,
+        "chapterId": "09_bounds",
+        "chapterIndex": 8,
+        "beatIndex": 3,
+        "chapterStart": 637.5666666666667,
+        "chapterDuration": 72.63333333333334,
+        "chapterProgress": 0.8490915098669106,
+        "beatProgress": 0.5599999999999976,
+        "beatOnscreen": "A BOUND IN THE SEARCHED TREE",
+        "alpha": 4,
+        "beta": 2,
+        "condition": "beta <= alpha",
+        "cutoff": true,
+        "exactUnsearchedLeafValueClaim": false
+      }
+    },
+    {
+      "frame": "10-beat-01.png",
+      "time": 718.81672,
+      "state": {
+        "time": 718.81672,
+        "chapterId": "10_order_clock",
+        "chapterIndex": 9,
+        "beatIndex": 0,
+        "chapterStart": 710.2,
+        "chapterDuration": 75.5,
+        "chapterProgress": 0.11412874172185412,
+        "beatProgress": 0.5599999999999992,
+        "beatOnscreen": "SAME TREE \u00b7 EARLIER INFORMATION",
+        "sameRootValue": 4,
+        "evaluatedLeavesLessHelpful": 3,
+        "evaluatedLeavesHelpful": 2,
+        "finalLeafCounts": [
+          6,
+          4
+        ],
+        "toyTree": true
+      }
+    },
+    {
+      "frame": "10-beat-02.png",
+      "time": 735.91172,
+      "state": {
+        "time": 735.91172,
+        "chapterId": "10_order_clock",
+        "chapterIndex": 9,
+        "beatIndex": 1,
+        "chapterStart": 710.2,
+        "chapterDuration": 75.5,
+        "chapterProgress": 0.3405525827814556,
+        "beatProgress": 0.5599999999999945,
+        "beatOnscreen": "ORDERING ALSO HAS A COST",
+        "heuristicSort": "O(m log m) + O(m) scoring",
+        "usesNeuralInference": false
+      }
+    },
+    {
+      "frame": "10-beat-03.png",
+      "time": 752.13784,
+      "state": {
+        "time": 752.13784,
+        "chapterId": "10_order_clock",
+        "chapterIndex": 9,
+        "beatIndex": 2,
+        "chapterStart": 710.2,
+        "chapterDuration": 75.5,
+        "chapterProgress": 0.5554680794701978,
+        "beatProgress": 0.5599999999999954,
+        "beatOnscreen": "TOP-K IS A TRADEOFF",
+        "topKIsGuaranteedSafe": false,
+        "originalExperimentTopK": 4
+      }
+    },
+    {
+      "frame": "10-beat-04.png",
+      "time": 773.7377200000001,
+      "state": {
+        "time": 773.7377200000001,
+        "chapterId": "10_order_clock",
+        "chapterIndex": 9,
+        "beatIndex": 3,
+        "chapterStart": 710.2,
+        "chapterDuration": 75.5,
+        "chapterProgress": 0.8415592052980138,
+        "beatProgress": 0.5600000000000013,
+        "beatOnscreen": "KEEP THE LAST COMPLETED ITERATION",
+        "iterations": [
+          2,
+          4,
+          6
+        ],
+        "unfinishedDepth": 8,
+        "lastCompletedDepth": 6
+      }
+    },
+    {
+      "frame": "11-beat-01.png",
+      "time": 793.21184,
+      "state": {
+        "time": 793.21184,
+        "chapterId": "11_system",
+        "chapterIndex": 10,
+        "beatIndex": 0,
+        "chapterStart": 785.7,
+        "chapterDuration": 70.5,
+        "chapterProgress": 0.1065509219858157,
+        "beatProgress": 0.5600000000000005,
+        "beatOnscreen": "KERNEL \u2192 CONTROLLER \u2192 LICHESS BRIDGE",
+        "architecture": true,
+        "workersAreProcesses": true,
+        "upstreamBridgeCredited": true
+      }
+    },
+    {
+      "frame": "11-beat-02.png",
+      "time": 807.1696000000001,
+      "state": {
+        "time": 807.1696000000001,
+        "chapterId": "11_system",
+        "chapterIndex": 10,
+        "beatIndex": 1,
+        "chapterStart": 785.7,
+        "chapterDuration": 70.5,
+        "chapterProgress": 0.30453333333333354,
+        "beatProgress": 0.560000000000001,
+        "beatOnscreen": "DISTINCT RESPONSIBILITIES",
+        "stockfishSeparate": true,
+        "localDatabase": true,
+        "dashboard": true,
+        "isBenchmark": false
+      }
+    },
+    {
+      "frame": "11-beat-03.png",
+      "time": 820.0980400000001,
+      "state": {
+        "time": 820.0980400000001,
+        "chapterId": "11_system",
+        "chapterIndex": 10,
+        "beatIndex": 2,
+        "chapterStart": 785.7,
+        "chapterDuration": 70.5,
+        "chapterProgress": 0.48791546099290833,
+        "beatProgress": 0.5600000000000029,
+        "beatOnscreen": "EACH WORKER HAS ITS OWN STATE",
+        "workerPanels": 4,
+        "illustrativeAssignment": true,
+        "independentBoards": true,
+        "sharedMutableBoard": false
+      }
+    },
+    {
+      "frame": "11-beat-04.png",
+      "time": 842.59652,
+      "state": {
+        "time": 842.59652,
+        "chapterId": "11_system",
+        "chapterIndex": 10,
+        "beatIndex": 3,
+        "chapterStart": 785.7,
+        "chapterDuration": 70.5,
+        "chapterProgress": 0.8070428368794328,
+        "beatProgress": 0.5600000000000003,
+        "beatOnscreen": "CONFIGURATION: UP TO 28 WORKERS",
+        "configuredWorkerLimit": 28,
+        "illustrativeAvailableWorkers": 4,
+        "illustrativeRootMoves": 9,
+        "illustrativeAssignments": 4,
+        "linearSpeedupClaim": false
+      }
+    },
+    {
+      "frame": "12-beat-01.png",
+      "time": 864.8492,
+      "state": {
+        "time": 864.8492,
+        "chapterId": "12_next",
+        "chapterIndex": 11,
+        "beatIndex": 0,
+        "chapterStart": 856.2,
+        "chapterDuration": 43.8,
+        "chapterProgress": 0.19747031963470207,
+        "beatProgress": 0.5599999999999968,
+        "beatOnscreen": "LATER CHAPTERS: PARALLEL WORK \u00b7 NEURAL EXPERIMENTS",
+        "originalCoreDistinguished": true,
+        "laterSearchAndNeuralExperiments": true
+      }
+    },
+    {
+      "frame": "12-beat-02.png",
+      "time": 884.5908603174604,
+      "state": {
+        "time": 884.5908603174604,
+        "chapterId": "12_next",
+        "chapterIndex": 11,
+        "beatIndex": 1,
+        "chapterStart": 856.2,
+        "chapterDuration": 43.8,
+        "chapterProgress": 0.6481931579328848,
+        "beatProgress": 0.5600000000000014,
+        "beatOnscreen": "ONE BOARD. MANY FUTURES.",
+        "closingBoard": "moving",
+        "reversibleState": true
+      }
+    },
+    {
+      "frame": "12-beat-03.png",
+      "time": 897.6955473922902,
+      "state": {
+        "time": 897.6955473922902,
+        "chapterId": "12_next",
+        "chapterIndex": 11,
+        "beatIndex": 2,
+        "chapterStart": 856.2,
+        "chapterDuration": 43.8,
+        "chapterProgress": 0.947386926764616,
+        "beatProgress": 0.5599999999999861,
+        "beatOnscreen": "MR. BITS \u00b7 INSIDE THE SEARCH",
+        "closingHold": true,
+        "encodedMove": 2342,
+        "finalWordsMustFinish": true
+      }
+    }
+  ],
+  "boundary_verification": "episode_boundary_verification.json",
+  "minor_polish": "Castling rook follows a separate arc outside the board edge; file labels fade during transit to prevent overlap."
+}

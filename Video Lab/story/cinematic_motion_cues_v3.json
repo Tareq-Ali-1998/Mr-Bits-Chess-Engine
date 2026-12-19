@@ -1,0 +1,31 @@
+{
+  "revision": "v3",
+  "note": "Causal action sounds follow visual completion fractions; complete narration remains untouched.",
+  "chapters": {
+    "01_decision": {
+      "1": {"sound_effect": [{"asset": "commit", "effect_progress": 0.14}]},
+      "2": {"sound_effect": [{"asset": "commit", "effect_progress": 0.40}]},
+      "3": {"sound_effect": [{"asset": "commit", "effect_progress": 0.35}, {"asset": "commit", "effect_progress": 0.65}]},
+      "5": {"sound_effect": [{"asset": "restore", "effect_progress": 0.0}, {"asset": "commit", "effect_progress": 0.38}]}
+    },
+    "04_state": {"2": {"effect_progress": 0.40}},
+    "05_locate": {"4": {"effect_progress": 0.92}},
+    "06_move": {
+      "3": {"effect_progress": 0.80},
+      "4": {"effect_progress": 0.84},
+      "5": {"sound_effect": "commit", "effect_progress": 0.88}
+    },
+    "07_geometry": {"1": {"effect_progress": 0.45}, "5": {"effect_progress": 0.50}},
+    "08_restore": {"1": {"effect_progress": 0.76}, "3": {"effect_progress": 0.88}},
+    "09_score": {"3": {"effect_progress": 0.88}, "4": {"effect_progress": 0.75}},
+    "10_bounds": {"4": {"effect_progress": 0.08}},
+    "11_order": {"5": {"sound_effect": "commit", "effect_progress": 0.56}},
+    "12_architecture": {"4": {"effect_progress": 0.40}},
+    "13_workers": {"0": {"effect_progress": 0.775}},
+    "14_next": {
+      "0": {"effect_progress": 0.72},
+      "2": {"effect_progress": 0.40},
+      "5": {"sound_effect": "whoosh", "effect_progress": 0.12}
+    }
+  }
+}

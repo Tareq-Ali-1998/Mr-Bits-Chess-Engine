@@ -1,0 +1,123 @@
+{
+  "schema": "mrbits.video.narration-cues.v1",
+  "source": "episode10.storyboard.json",
+  "contract": "Every visual beat begins with its own recorded paragraph.",
+  "chapters": [
+    {
+      "id": "01_game",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "The black king steps back.",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Mr. Bits has White against",
+          "original_character_index": 67,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "The engine gets the starting",
+          "original_character_index": 150,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "Then the clock arrives. White",
+          "original_character_index": 217,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "02_split",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "White has fifty one legal",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Twenty eight workers share the",
+          "original_character_index": 62,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "Worker nine compares two bishop",
+          "original_character_index": 123,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "Try that square. Black can",
+          "original_character_index": 193,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "03_answer",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Go back. Take the other",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Can the king capture it?",
+          "original_character_index": 67,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "The queen covers the other",
+          "original_character_index": 134,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "Four deeper passes agree. In",
+          "original_character_index": 211,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "04_receipt",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Open this game in the",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Open worker nine. Its two",
+          "original_character_index": 57,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "The database kept the search.",
+          "original_character_index": 132,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "Watch it once more. The",
+          "original_character_index": 207,
+          "trigger": "phrase_start"
+        }
+      ]
+    }
+  ]
+}

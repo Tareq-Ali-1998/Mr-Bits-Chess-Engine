@@ -1,0 +1,263 @@
+{
+  "schema": "mrbits.video.storyboard.v1",
+  "episode": "episode06",
+  "series_episode_number": 6,
+  "revision": "v1",
+  "title": "Mr. Bits - The Only Legal Reply",
+  "status": "Frozen for Bella narration",
+  "language": "English",
+  "narrative_person": "Third-person engineering narration with invitations to solve the board",
+  "audience": "Curious chess viewers and programmers",
+  "voice_status": "Bella retained",
+  "preserve_prior_episodes": true,
+  "target_duration": 337.66,
+  "timing_status": "Final timing follows recorded chapter audio.",
+  "audio_contract": {
+    "narration_lead_seconds": 0.45,
+    "minimum_tail_seconds": 0.35,
+    "planned_tail_seconds": 1.5,
+    "never_crop_utterances": true,
+    "never_overlap_narration": true
+  },
+  "narration_word_count": 860,
+  "narration_characters": 4745,
+  "chapters": [
+    {
+      "id": "01_alarm",
+      "title": "When the counter reaches zero",
+      "start": 0,
+      "target_duration": 79.44,
+      "pause_budget": 1.5,
+      "narration": "Freeze the board here. Black has just taken the white queen. White answers by taking a pawn with the bishop, and suddenly Black is in check. If a computer counted the pieces right now, which side would you expect it to like? Hold that answer for a moment.\n\nLet's put a counter beside the board. It measures how many more moves this part of the search is supposed to look ahead. Give it one move. Play the bishop capture again and the counter reaches zero, right as the bishop points straight at the king.\n\nThe old kernel gave us a reason to pause here. After the bishop check, its generator offered thirty seven candidates. On a chessboard Black has exactly one legal reply. If you're judging Black's chances, imagine how different the outlook would be if you could simply ignore the bishop and keep the extra queen.\n\nThis is where version three point zero of Mr. Bits takes a different route. At ordinary depth zero, it hands the board to a short follow-up search called quiescence. Its first questions are simple enough to answer by hand. Is the king in check? And can the side to move do anything legal about it?",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 18.59,
+          "action": "Replay the queen capture and White's Bxf7+, then hold the checked king.",
+          "onscreen": "Black won a queen. White gives check.",
+          "cue_phrase": "Freeze the board here. Black has just",
+          "sound_effect": "commit",
+          "effect_progress": 0.48
+        },
+        {
+          "offset": 18.59,
+          "duration": 17.83,
+          "action": "Follow the single ordinary ply into the checked child and stop the counter.",
+          "onscreen": "One move left → depth zero",
+          "cue_phrase": "Let's put a counter beside the board."
+        },
+        {
+          "offset": 36.42,
+          "duration": 20.5,
+          "action": "Distinguish the original native generator count from actual legal replies at this checked node.",
+          "onscreen": "37 original candidates · 1 legal reply",
+          "cue_phrase": "The old kernel gave us a reason"
+        },
+        {
+          "offset": 56.92,
+          "duration": 22.52,
+          "action": "Pass the ordinary search frontier to quiescence and reveal its first two decisions.",
+          "onscreen": "In check? Any legal reply?",
+          "cue_phrase": "This is where version three point zero",
+          "sound_effect": "encode",
+          "effect_progress": 0.48
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernels/V7 Search.hpp",
+          "line": 176
+        },
+        {
+          "file": "Video Lab/research/episode05_legal_line.json"
+        },
+        {
+          "file": "Video Lab/research/episode06_native_trace.json"
+        },
+        {
+          "file": "Video Lab/research/episode06_rules_trace.json"
+        }
+      ],
+      "narration_word_count": 202,
+      "estimated_spoken_wpm": 157,
+      "narration_lead_seconds": 0.45,
+      "minimum_tail_seconds": 0.35,
+      "planned_tail_seconds": 1.5
+    },
+    {
+      "id": "02_escape",
+      "title": "An escape can be quiet",
+      "start": 79.44,
+      "target_duration": 79.45,
+      "pause_budget": 1.5,
+      "narration": "Black's king can step one square forward. Watch the bishop's diagonal. The king leaves that line and lands on an empty square. It hasn't won anything back. It hasn't taken a piece. Yet cross that quiet move off the list and you've just declared a perfectly escapable check to be mate.\n\nTry a different board. Four pieces, Black to move. The white rook on the left attacks along the entire back rank. Black's king is in the corner. The white king covers the two squares below it. Staying on the back rank would leave the black king in the rook's line. Where can Black go?\n\nLook at the black bishop. It can slide one square, right into the beam. Now the rook attacks the bishop and the king is safe behind it. Again, the destination was empty. Again, this was the only legal reply. The king didn't even have to move.\n\nThat's why, in check, this kernel keeps every legal escape eligible while there's room to search. Watch what happens after the block. The white rook takes the bishop and delivers checkmate. A quiet defense, then a capture to finish. Would the same short search see a finish on an empty square?",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 19.74,
+          "action": "Animate ...Ke7; retain original and destination square markers.",
+          "onscreen": "One legal king move",
+          "cue_phrase": "Black's king can step one square forward."
+        },
+        {
+          "offset": 19.74,
+          "duration": 20.89,
+          "action": "Replace the board with Ra8, Kg6 versus Kh8 and Bg7. Highlight the rook ray and king-controlled squares.",
+          "onscreen": "The king has no safe step",
+          "cue_phrase": "Try a different board. Four pieces, Black"
+        },
+        {
+          "offset": 40.63,
+          "duration": 17.83,
+          "action": "Animate ...Bf8 between a8 and h8; stop the ray at f8.",
+          "onscreen": "One legal block",
+          "cue_phrase": "Look at the black bishop. It can",
+          "sound_effect": "commit",
+          "effect_progress": 0.48
+        },
+        {
+          "offset": 58.46,
+          "duration": 20.99,
+          "action": "Show all legal evasions eligible; White rook a8xf8#; contrast empty f8 on defense with a real capture on the finish.",
+          "onscreen": "A quiet defense and a capturing mate",
+          "cue_phrase": "That's why, in check, this kernel keeps",
+          "sound_effect": "commit",
+          "effect_progress": 0.48
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernels/V7 Position.hpp",
+          "line": 151
+        },
+        {
+          "file": "Video Lab/research/episode06_native_trace.json"
+        },
+        {
+          "file": "Video Lab/research/episode06_rules_trace.json"
+        }
+      ],
+      "narration_word_count": 202,
+      "estimated_spoken_wpm": 157,
+      "narration_lead_seconds": 0.45,
+      "minimum_tail_seconds": 0.35,
+      "planned_tail_seconds": 1.5
+    },
+    {
+      "id": "03_horizon",
+      "title": "The move beyond the horizon",
+      "start": 158.89,
+      "target_duration": 87.48,
+      "pause_budget": 1.5,
+      "narration": "Return to the first board, just after Black's king stepped out of check. Now it's White's turn. See the knight on the left? Jump two squares up and one to the right. That's checkmate. Keep your eye on the destination. This knight won the game without taking a thing.\n\nRewind the knight. Suppose the ordinary search ends on this board. White's king is safe, so the follow-up search takes a static reading. The kernel blends its own board score with its small neural network, half from each. This reading is called stand pat. Think of it as the score a tactical continuation has to improve.\n\nIf it keeps looking from here, the follow-up tries only captures and promotions. White has thirty nine legal moves. Four are captures. Our mating knight jump belongs to the other thirty five. Giving check doesn't get it onto that shorter list. Give the regular search one more move, though, and the knight jump is eligible.\n\nWe ran both calls on that board, with Black as the engine. At ordinary depth zero, the shorter search came back favoring Black by three hundred and sixty three centipawns. That's a little over three and a half pawns. At depth one, it found White's mate in one. A single extra move changed the answer from a Black advantage to a forced loss.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 18.98,
+          "action": "Show the position after ...Ke7, then animate Nc3-d5# into the empty square; disclose mate on arrival.",
+          "onscreen": "White has a quiet mate",
+          "cue_phrase": "Return to the first board, just after"
+        },
+        {
+          "offset": 18.98,
+          "duration": 21.65,
+          "action": "Rewind to White after ...Ke7; show running evaluator and Small network combining into the stand-pat score.",
+          "onscreen": "Stand pat · 50% handcrafted + 50% Small",
+          "cue_phrase": "Rewind the knight. Suppose the ordinary search",
+          "sound_effect": "restore",
+          "effect_progress": 0.48
+        },
+        {
+          "offset": 40.63,
+          "duration": 21.27,
+          "action": "Show the quiet knight excluded from the safe quiescence continuation and present in full-depth legal search.",
+          "onscreen": "Safe quiescence: captures and promotions",
+          "cue_phrase": "If it keeps looking from here, the"
+        },
+        {
+          "offset": 61.9,
+          "duration": 25.58,
+          "action": "Compare native outputs from direct depth-zero and one-ply calls on the same position, same Black POV.",
+          "onscreen": "One regular ply changes what is visible",
+          "cue_phrase": "We ran both calls on that board,"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernels/V7 Search.hpp",
+          "line": 112
+        },
+        {
+          "file": "Video Lab/research/episode06_native_trace.json"
+        },
+        {
+          "file": "Video Lab/research/episode06_rules_trace.json"
+        }
+      ],
+      "narration_word_count": 223,
+      "estimated_spoken_wpm": 157,
+      "narration_lead_seconds": 0.45,
+      "minimum_tail_seconds": 0.35,
+      "planned_tail_seconds": 1.5
+    },
+    {
+      "id": "04_quiet",
+      "title": "Knowing when to stop",
+      "start": 246.37,
+      "target_duration": 91.29,
+      "pause_budget": 1.5,
+      "narration": "Why stop at all? Every new move may uncover more replies. Version three point zero allows up to six extra moves along a line. At the limit it still checks for legal moves. If one exists, it takes a static reading, even in check. There's a counter for those checked positions so the programmer can see how often that compromise is used.\n\nHere's a test for the order of those decisions. Black to play in the corner again. White's king and queen cover every exit, but the black king's own square is safe. There are no legal moves. That's stalemate, a draw. The kernel returns zero, even with a whole queen more for White.\n\nSet up the same test with the white queen one square higher. Keep Black to move. The queen now attacks the king's square as well. No exits, and this time it's checkmate. We ran both positions with the extra search budget already spent. Across the two tests, how many static evaluations did the kernel need? Zero.\n\nBack on our board, two pieces stepped onto empty squares. Black's quiet king move was the only way to survive check. White's quiet knight move was the way to give mate. One enters the short search because the king is in danger. The other needs a regular ply to be seen from there. That's how much can hinge on where the search ends.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 23.94,
+          "action": "Light six possible extra plies, shorten a terminating line, show checked cap counter as bounded exception.",
+          "onscreen": "At most six extra plies",
+          "cue_phrase": "Why stop at all? Every new move"
+        },
+        {
+          "offset": 23.94,
+          "duration": 20.12,
+          "action": "Show Qg6/Kf7 versus Kh8, black to move; indicate three attacked exit squares and no attack on h8.",
+          "onscreen": "No legal move + safe king = stalemate",
+          "cue_phrase": "Here's a test for the order of"
+        },
+        {
+          "offset": 44.06,
+          "duration": 21.65,
+          "action": "As a separate position put Qg7/Kf7 versus Kh8, label check and mate with zero static calls.",
+          "onscreen": "No legal move + checked king = checkmate",
+          "cue_phrase": "Set up the same test with the",
+          "sound_effect": "cutoff",
+          "effect_progress": 0.48
+        },
+        {
+          "offset": 65.71,
+          "duration": 25.58,
+          "action": "Close on the two original empty-square moves and their different eligibility at this horizon.",
+          "onscreen": "Two quiet moves, two different jobs",
+          "cue_phrase": "Back on our board, two pieces stepped"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernels/V7 Search.hpp",
+          "line": 105
+        },
+        {
+          "file": "Video Lab/research/episode06_native_trace.json"
+        },
+        {
+          "file": "Video Lab/research/episode06_rules_trace.json"
+        }
+      ],
+      "narration_word_count": 233,
+      "estimated_spoken_wpm": 157,
+      "narration_lead_seconds": 0.45,
+      "minimum_tail_seconds": 0.35,
+      "planned_tail_seconds": 1.5
+    }
+  ],
+  "audit": "research/EPISODE_06_ENGINE_AUDIT.md",
+  "native_trace": "research/episode06_native_trace.json"
+}

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="mrbits-source" content="1:97fb32f86e2d2fae5de931580141b10bcfcc1a398a63d9f5e063afebea892d35">
+<title>EPISODE_06_SCRIPT.md</title>
+<style>
+
+body{font-family:Segoe UI,Arial,sans-serif;font-size:15px;line-height:1.65;
+  color:#243247;background:white;max-width:1100px;margin:2rem auto;padding:0 26px;
+  overflow-wrap:break-word}
+h1,h2,h3,h4{line-height:1.3}h1,h2{color:#2354a5}
+a{color:#2563eb}table{border-collapse:collapse;max-width:100%;margin:1em 0}
+th,td{border:1px solid #cbd5e1;padding:.45em .65em;text-align:left;vertical-align:top}
+th{background:#edf3fc}blockquote{border-left:4px solid #60a5fa;margin:1em 0;
+  padding:.2em 1em;background:#eff6ff}pre{padding:1em;overflow:auto;background:#f3f5f8;
+  border-radius:6px;line-height:1.45}code{font-family:Consolas,monospace;font-size:.9em}
+img{max-width:100%}pre code{font-size:inherit}.mermaid{background:transparent}
+@media print{body{max-width:none;margin:0;font-size:10.5pt}h1,h2,h3{break-after:avoid}
+  pre,blockquote{break-inside:avoid}a{color:inherit}}
+
+pre { line-height: 125%; }
+td.linenos .normal { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+span.linenos { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+td.linenos .special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+pre .hll { background-color: #ffffcc }
+pre { background: #f8f8f8; }
+pre .c { color: #3D7B7B; font-style: italic } /* Comment */
+pre .err { border: 1px solid #F00 } /* Error */
+pre .k { color: #008000; font-weight: bold } /* Keyword */
+pre .o { color: #666 } /* Operator */
+pre .ch { color: #3D7B7B; font-style: italic } /* Comment.Hashbang */
+pre .cm { color: #3D7B7B; font-style: italic } /* Comment.Multiline */
+pre .cp { color: #9C6500 } /* Comment.Preproc */
+pre .cpf { color: #3D7B7B; font-style: italic } /* Comment.PreprocFile */
+pre .c1 { color: #3D7B7B; font-style: italic } /* Comment.Single */
+pre .cs { color: #3D7B7B; font-style: italic } /* Comment.Special */
+pre .gd { color: #A00000 } /* Generic.Deleted */
+pre .ge { font-style: italic } /* Generic.Emph */
+pre .ges { font-weight: bold; font-style: italic } /* Generic.EmphStrong */
+pre .gr { color: #E40000 } /* Generic.Error */
+pre .gh { color: #000080; font-weight: bold } /* Generic.Heading */
+pre .gi { color: #008400 } /* Generic.Inserted */
+pre .go { color: #717171 } /* Generic.Output */
+pre .gp { color: #000080; font-weight: bold } /* Generic.Prompt */
+pre .gs { font-weight: bold } /* Generic.Strong */
+pre .gu { color: #800080; font-weight: bold } /* Generic.Subheading */
+pre .gt { color: #04D } /* Generic.Traceback */
+pre .kc { color: #008000; font-weight: bold } /* Keyword.Constant */
+pre .kd { color: #008000; font-weight: bold } /* Keyword.Declaration */
+pre .kn { color: #008000; font-weight: bold } /* Keyword.Namespace */
+pre .kp { color: #008000 } /* Keyword.Pseudo */
+pre .kr { color: #008000; font-weight: bold } /* Keyword.Reserved */
+pre .kt { color: #B00040 } /* Keyword.Type */
+pre .m { color: #666 } /* Literal.Number */
+pre .s { color: #BA2121 } /* Literal.String */
+pre .na { color: #687822 } /* Name.Attribute */
+pre .nb { color: #008000 } /* Name.Builtin */
+pre .nc { color: #00F; font-weight: bold } /* Name.Class */
+pre .no { color: #800 } /* Name.Constant */
+pre .nd { color: #A2F } /* Name.Decorator */
+pre .ni { color: #717171; font-weight: bold } /* Name.Entity */
+pre .ne { color: #CB3F38; font-weight: bold } /* Name.Exception */
+pre .nf { color: #00F } /* Name.Function */
+pre .nl { color: #767600 } /* Name.Label */
+pre .nn { color: #00F; font-weight: bold } /* Name.Namespace */
+pre .nt { color: #008000; font-weight: bold } /* Name.Tag */
+pre .nv { color: #19177C } /* Name.Variable */
+pre .ow { color: #A2F; font-weight: bold } /* Operator.Word */
+pre .w { color: #BBB } /* Text.Whitespace */
+pre .mb { color: #666 } /* Literal.Number.Bin */
+pre .mf { color: #666 } /* Literal.Number.Float */
+pre .mh { color: #666 } /* Literal.Number.Hex */
+pre .mi { color: #666 } /* Literal.Number.Integer */
+pre .mo { color: #666 } /* Literal.Number.Oct */
+pre .sa { color: #BA2121 } /* Literal.String.Affix */
+pre .sb { color: #BA2121 } /* Literal.String.Backtick */
+pre .sc { color: #BA2121 } /* Literal.String.Char */
+pre .dl { color: #BA2121 } /* Literal.String.Delimiter */
+pre .sd { color: #BA2121; font-style: italic } /* Literal.String.Doc */
+pre .s2 { color: #BA2121 } /* Literal.String.Double */
+pre .se { color: #AA5D1F; font-weight: bold } /* Literal.String.Escape */
+pre .sh { color: #BA2121 } /* Literal.String.Heredoc */
+pre .si { color: #A45A77; font-weight: bold } /* Literal.String.Interpol */
+pre .sx { color: #008000 } /* Literal.String.Other */
+pre .sr { color: #A45A77 } /* Literal.String.Regex */
+pre .s1 { color: #BA2121 } /* Literal.String.Single */
+pre .ss { color: #19177C } /* Literal.String.Symbol */
+pre .bp { color: #008000 } /* Name.Builtin.Pseudo */
+pre .fm { color: #00F } /* Name.Function.Magic */
+pre .vc { color: #19177C } /* Name.Variable.Class */
+pre .vg { color: #19177C } /* Name.Variable.Global */
+pre .vi { color: #19177C } /* Name.Variable.Instance */
+pre .vm { color: #19177C } /* Name.Variable.Magic */
+pre .il { color: #666 } /* Literal.Number.Integer.Long */
+</style>
+</head>
+<body>
+<h1 id="episode-06--the-only-legal-reply">Episode 06 · The Only Legal Reply</h1>
+<p><strong>5:09 · four chapters · narrated by Bella · English captions</strong><br />
+<a href="../WATCH_EPISODE_06.html">Watch Episode 06</a> · <a href="../WATCH_PLAYLIST.html">Open the playlist</a></p>
+<p>A check reaches the end of the ordinary C++ search. Play two short positions alongside the film and see if you can predict which quiet moves version 3.0 will examine. In the measured search example, scores are from Black’s side. <a href="../research/EPISODE_06_ENGINE_AUDIT.html">Engineering audit</a></p>
+<h2 id="1-when-the-counter-reaches-zero">1. When the counter reaches zero</h2>
+<p>Freeze the board here. Black has just taken the white queen. White answers by taking a pawn with the bishop, and suddenly Black is in check. If a computer counted the pieces right now, which side would you expect it to like? Hold that answer for a moment.</p>
+<p>Let's put a counter beside the board. It measures how many more moves this part of the search is supposed to look ahead. Give it one move. Play the bishop capture again and the counter reaches zero, right as the bishop points straight at the king.</p>
+<p>The old kernel gave us a reason to pause here. After the bishop check, its generator offered thirty seven candidates. On a chessboard Black has exactly one legal reply. If you're judging Black's chances, imagine how different the outlook would be if you could simply ignore the bishop and keep the extra queen.</p>
+<p>This is where version three point zero of Mr. Bits takes a different route. At ordinary depth zero, it hands the board to a short follow-up search called quiescence. Its first questions are simple enough to answer by hand. Is the king in check? And can the side to move do anything legal about it?</p>
+<h2 id="2-an-escape-can-be-quiet">2. An escape can be quiet</h2>
+<p>Black's king can step one square forward. Watch the bishop's diagonal. The king leaves that line and lands on an empty square. It hasn't won anything back. It hasn't taken a piece. Yet cross that quiet move off the list and you've just declared a perfectly escapable check to be mate.</p>
+<p>Try a different board. Four pieces, Black to move. The white rook on the left attacks along the entire back rank. Black's king is in the corner. The white king covers the two squares below it. Staying on the back rank would leave the black king in the rook's line. Where can Black go?</p>
+<p>Look at the black bishop. It can slide one square, right into the beam. Now the rook attacks the bishop and the king is safe behind it. Again, the destination was empty. Again, this was the only legal reply. The king didn't even have to move.</p>
+<p>That's why, in check, this kernel keeps every legal escape eligible while there's room to search. Watch what happens after the block. The white rook takes the bishop and delivers checkmate. A quiet defense, then a capture to finish. Would the same short search see a finish on an empty square?</p>
+<h2 id="3-the-move-beyond-the-horizon">3. The move beyond the horizon</h2>
+<p>Return to the first board, just after Black's king stepped out of check. Now it's White's turn. See the knight on the left? Jump two squares up and one to the right. That's checkmate. Keep your eye on the destination. This knight won the game without taking a thing.</p>
+<p>Rewind the knight. Suppose the ordinary search ends on this board. White's king is safe, so the follow-up search takes a static reading. The kernel blends its own board score with its small neural network, half from each. This reading is called stand pat. Think of it as the score a tactical continuation has to improve.</p>
+<p>If it keeps looking from here, the follow-up tries only captures and promotions. White has thirty nine legal moves. Four are captures. Our mating knight jump belongs to the other thirty five. Giving check doesn't get it onto that shorter list. Give the regular search one more move, though, and the knight jump is eligible.</p>
+<p>We ran both calls on that board, with Black as the engine. At ordinary depth zero, the shorter search came back favoring Black by three hundred and sixty three centipawns. That's a little over three and a half pawns. At depth one, it found White's mate in one. A single extra move changed the answer from a Black advantage to a forced loss.</p>
+<h2 id="4-knowing-when-to-stop">4. Knowing when to stop</h2>
+<p>Why stop at all? Every new move may uncover more replies. Version three point zero allows up to six extra moves along a line. At the limit it still checks for legal moves. If one exists, it takes a static reading, even in check. There's a counter for those checked positions so the programmer can see how often that compromise is used.</p>
+<p>Here's a test for the order of those decisions. Black to play in the corner again. White's king and queen cover every exit, but the black king's own square is safe. There are no legal moves. That's stalemate, a draw. The kernel returns zero, even with a whole queen more for White.</p>
+<p>Set up the same test with the white queen one square higher. Keep Black to move. The queen now attacks the king's square as well. No exits, and this time it's checkmate. We ran both positions with the extra search budget already spent. Across the two tests, how many static evaluations did the kernel need? Zero.</p>
+<p>Back on our board, two pieces stepped onto empty squares. Black's quiet king move was the only way to survive check. White's quiet knight move was the way to give mate. One enters the short search because the king is in danger. The other needs a regular ply to be seen from there. That's how much can hinge on where the search ends.</p>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <title>White rook</title>
+  <defs>
+    <linearGradient id="wR" x1="0" y1="0" x2="0.93" y2="0.47">
+      <stop stop-color="#fffef8"/>
+      <stop offset=".48" stop-color="#f9f9f4"/>
+      <stop offset="1" stop-color="#dce3e4"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#wR)" stroke="#202831" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 40H70L72 68L78 74Q80 77 77 79H23Q20 77 22 74L28 68Z"/>
+    <path d="M57 43H68L70 69L77 76H65L60 68Z" fill="#aab8c1" stroke="none" opacity=".60"/>
+    <path d="M34 47L33 65" fill="none" stroke="#ffffff" stroke-width="2.8" opacity=".86"/>
+    <path d="M19 14H32V25H43V14H57V25H68V14H81V34L71 43H29L19 34Z"/>
+    <path d="M69.5 27H77V16H79V33L70 41H60L67 34Z" fill="#aab8c1" stroke="none" opacity=".60"/>
+    <path d="M23 19V31" fill="none" stroke="#ffffff" stroke-width="2.8" opacity=".86"/>
+    <path d="M21.5 34H78.5" fill="none" stroke="#28323b" stroke-width="2.7"/>
+    <path d="M29 43H71V49H29Z" stroke-width="3.1"/>
+    <path d="M32 45.8H66" fill="none" stroke="#ffffff" stroke-width="1.5" opacity=".86"/>
+    <path d="M29 68H71" fill="none" stroke="#28323b" stroke-width="2.7"/>
+    <path d="M23 77Q50 75 77 77 Q82 77 82 83 L83 88Q83 91 80 91 H20Q17 91 17 88 L18 83 Q18 77 23 77Z"/>
+    <path d="M71 78.5Q79 78.5 80 83L81 89H19L19.5 86H72Q76 86 71 78.5Z" fill="#aab8c1" stroke="none" opacity=".60"/>
+    <path d="M23 83Q23.5 80 27 80L68 80" fill="none" stroke="#ffffff" stroke-width="2.25" opacity=".86"/>
+  </g>
+</svg>

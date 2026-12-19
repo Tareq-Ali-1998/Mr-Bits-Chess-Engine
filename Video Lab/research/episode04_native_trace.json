@@ -1,0 +1,207 @@
+{
+  "depthPlies": 2,
+  "engineColour": "black",
+  "historyUci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "d7d6",
+    "f1c4",
+    "c8g4",
+    "b1c3",
+    "b8c6",
+    "f3e5"
+  ],
+  "scope": "Three selected legal root candidates with the original candidate generator underneath.",
+  "sharedWindowOrders": [
+    {
+      "countedStates": 46,
+      "cutoffEvents": 2,
+      "leaves": 43,
+      "moves": [
+        {
+          "exactFlag": true,
+          "move": "g4d1",
+          "scoreCp": 415
+        },
+        {
+          "exactFlag": false,
+          "move": "c6e5",
+          "scoreCp": 165
+        },
+        {
+          "exactFlag": false,
+          "move": "d6e5",
+          "scoreCp": 175
+        }
+      ],
+      "scoreCp": 415,
+      "selected": "g4d1"
+    },
+    {
+      "countedStates": 46,
+      "cutoffEvents": 2,
+      "leaves": 43,
+      "moves": [
+        {
+          "exactFlag": true,
+          "move": "g4d1",
+          "scoreCp": 415
+        },
+        {
+          "exactFlag": false,
+          "move": "d6e5",
+          "scoreCp": 175
+        },
+        {
+          "exactFlag": false,
+          "move": "c6e5",
+          "scoreCp": 165
+        }
+      ],
+      "scoreCp": 415,
+      "selected": "g4d1"
+    },
+    {
+      "countedStates": 79,
+      "cutoffEvents": 1,
+      "leaves": 76,
+      "moves": [
+        {
+          "exactFlag": true,
+          "move": "c6e5",
+          "scoreCp": -145
+        },
+        {
+          "exactFlag": true,
+          "move": "g4d1",
+          "scoreCp": 415
+        },
+        {
+          "exactFlag": false,
+          "move": "d6e5",
+          "scoreCp": 175
+        }
+      ],
+      "scoreCp": 415,
+      "selected": "g4d1"
+    },
+    {
+      "countedStates": 112,
+      "cutoffEvents": 0,
+      "leaves": 109,
+      "moves": [
+        {
+          "exactFlag": true,
+          "move": "c6e5",
+          "scoreCp": -145
+        },
+        {
+          "exactFlag": true,
+          "move": "d6e5",
+          "scoreCp": -135
+        },
+        {
+          "exactFlag": true,
+          "move": "g4d1",
+          "scoreCp": 415
+        }
+      ],
+      "scoreCp": 415,
+      "selected": "g4d1"
+    },
+    {
+      "countedStates": 79,
+      "cutoffEvents": 1,
+      "leaves": 76,
+      "moves": [
+        {
+          "exactFlag": true,
+          "move": "d6e5",
+          "scoreCp": -135
+        },
+        {
+          "exactFlag": true,
+          "move": "g4d1",
+          "scoreCp": 415
+        },
+        {
+          "exactFlag": false,
+          "move": "c6e5",
+          "scoreCp": 165
+        }
+      ],
+      "scoreCp": 415,
+      "selected": "g4d1"
+    },
+    {
+      "countedStates": 86,
+      "cutoffEvents": 1,
+      "leaves": 83,
+      "moves": [
+        {
+          "exactFlag": true,
+          "move": "d6e5",
+          "scoreCp": -135
+        },
+        {
+          "exactFlag": false,
+          "move": "c6e5",
+          "scoreCp": -145
+        },
+        {
+          "exactFlag": true,
+          "move": "g4d1",
+          "scoreCp": 415
+        }
+      ],
+      "scoreCp": 415,
+      "selected": "g4d1"
+    }
+  ],
+  "singleCandidateFullWindows": [
+    {
+      "countedStates": 35,
+      "cutoffEvents": 0,
+      "leaves": 34,
+      "moves": [
+        {
+          "exactFlag": true,
+          "move": "c6e5",
+          "scoreCp": -145
+        }
+      ],
+      "scoreCp": -145,
+      "selected": "c6e5"
+    },
+    {
+      "countedStates": 35,
+      "cutoffEvents": 0,
+      "leaves": 34,
+      "moves": [
+        {
+          "exactFlag": true,
+          "move": "d6e5",
+          "scoreCp": -135
+        }
+      ],
+      "scoreCp": -135,
+      "selected": "d6e5"
+    },
+    {
+      "countedStates": 42,
+      "cutoffEvents": 0,
+      "leaves": 41,
+      "moves": [
+        {
+          "exactFlag": true,
+          "move": "g4d1",
+          "scoreCp": 415
+        }
+      ],
+      "scoreCp": 415,
+      "selected": "g4d1"
+    }
+  ],
+  "status": "pass"
+}

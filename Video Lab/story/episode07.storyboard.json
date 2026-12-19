@@ -1,0 +1,235 @@
+{
+  "schema": "mrbits.video.storyboard.v1",
+  "episode": "episode07",
+  "series_episode_number": 7,
+  "revision": "v1",
+  "title": "Mr. Bits - One More Depth?",
+  "status": "Frozen for Bella narration",
+  "language": "English",
+  "narrative_person": "Third-person engineering narration with board and clock decisions for the viewer",
+  "audience": "Curious chess viewers and programmers",
+  "voice_status": "Bella retained",
+  "preserve_prior_episodes": true,
+  "target_duration": 316.57,
+  "timing_status": "Final timing follows recorded chapter audio.",
+  "audio_contract": {
+    "narration_lead_seconds": 0.45,
+    "minimum_tail_seconds": 0.35,
+    "planned_tail_seconds": 1.5,
+    "never_crop_utterances": true,
+    "never_overlap_narration": true
+  },
+  "narration_word_count": 808,
+  "narration_characters": 4472,
+  "chapters": [
+    {
+      "id": "01_clock",
+      "title": "A move in hand",
+      "start": 0,
+      "target_duration": 81.82,
+      "pause_budget": 1.5,
+      "narration": "You're playing Black. A bishop can take the white queen. A knight can take the white knight in the center. You've looked at both and have a favorite. You look again, but the first move sends you down a long line. The clock rings before you get back to the second move. Which answer do you trust?\n\nPut the clock beside the board. Mr. Bits gives one kernel worker a time allowance and a list of moves to compare. Two arrows are lit here. There are forty one legal choices on this board. Some lead to a quiet position. Others begin a fight that takes the worker much longer to settle.\n\nVersion three point zero starts at depth two. A move by Black and a reply by White make two plies. The tactical follow-up from last episode can keep a line going. Once the worker finishes its assigned list in time, it puts away the move, the score, and the depth together.\n\nReturn to the same board and allow four plies. Black gets to answer White, and White gets to answer back. The worker searches from the root again. While the new comparison is running, the answer from depth two stays available. Let's try it on those two captures.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 21.93,
+          "action": "Highlight the c6 knight and g4 bishop as candidate arrows from one parent board.",
+          "onscreen": "Bishop takes queen or knight takes knight?",
+          "cue_phrase": "You're playing Black. A bishop can"
+        },
+        {
+          "offset": 21.93,
+          "duration": 20.79,
+          "action": "Count two featured moves inside a set of 41 legal Black roots.",
+          "onscreen": "One worker, one move budget",
+          "cue_phrase": "Put the clock beside the board."
+        },
+        {
+          "offset": 42.72,
+          "duration": 19.64,
+          "action": "Count two regular plies followed by a bounded tactical tail. Save the complete depth card.",
+          "onscreen": "Depth 2 completed",
+          "cue_phrase": "Version three point zero starts at",
+          "sound_effect": "encode",
+          "effect_progress": 0.5
+        },
+        {
+          "offset": 62.36,
+          "duration": 19.46,
+          "action": "Return to the identical root and extend the search horizon to four plies.",
+          "onscreen": "Depth 4 in progress",
+          "cue_phrase": "Return to the same board and"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernels/v3.0/Kernel-v3.0.cpp",
+          "line": 2492
+        }
+      ],
+      "narration_word_count": 209,
+      "estimated_spoken_wpm": 157,
+      "narration_lead_seconds": 0.45,
+      "minimum_tail_seconds": 0.35,
+      "planned_tail_seconds": 1.5
+    },
+    {
+      "id": "02_iteration",
+      "title": "When the favorite changes",
+      "start": 81.82,
+      "target_duration": 81.05,
+      "pause_budget": 1.5,
+      "narration": "For this experiment we gave one worker all forty one moves and asked it to finish depth four with its clock limit switched off. Same pieces, same side to move. That lets us see what the worker would have in hand if it stopped after the first pass or finished the second.\n\nAt depth two, the bishop takes the queen. The worker scores that choice at plus three hundred and sixty three centipawns for Black. Its first pass visited four hundred and eighty nine positions. Write the bishop move and score beside depth two. That card is complete.\n\nAt depth four, watch the other arrow. The black knight takes the white knight instead. That choice scores plus a hundred and forty one for Black. Those numbers belong to different depths. The worker keeps the knight move because it won the new comparison, even though the earlier card carried a bigger number.\n\nThe second pass made fifteen thousand eight hundred and thirty three visits. Count both passes and you get sixteen thousand three hundred and twenty two. A position can be visited more than once. In a timed game the worker must decide whether it can afford another pass before it knows how big that pass will be.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 20.02,
+          "action": "Set up the fixed-depth native worker experiment with all legal moves assigned.",
+          "onscreen": "41 legal moves · fixed depth 4",
+          "cue_phrase": "For this experiment we gave one"
+        },
+        {
+          "offset": 20.02,
+          "duration": 17.73,
+          "action": "Play the bishop capture on a branch and store its depth-two result.",
+          "onscreen": "2 plies · Bxd1 · +363 cp",
+          "cue_phrase": "At depth two, the bishop takes",
+          "sound_effect": "commit",
+          "effect_progress": 0.5
+        },
+        {
+          "offset": 37.75,
+          "duration": 20.4,
+          "action": "Replay the root, move the knight, and replace the saved depth-two card when the deeper pass finishes.",
+          "onscreen": "4 plies · Nxe5 · +141 cp",
+          "cue_phrase": "At depth four, watch the other",
+          "sound_effect": "commit",
+          "effect_progress": 0.5
+        },
+        {
+          "offset": 58.15,
+          "duration": 22.9,
+          "action": "Split the node counter into visits in each pass and combine them.",
+          "onscreen": "489 + 15,833 = 16,322 visits",
+          "cue_phrase": "The second pass made fifteen thousand"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "Video Lab/research/episode07_clock_trace.json"
+        }
+      ],
+      "narration_word_count": 207,
+      "estimated_spoken_wpm": 157,
+      "narration_lead_seconds": 0.45,
+      "minimum_tail_seconds": 0.35,
+      "planned_tail_seconds": 1.5
+    },
+    {
+      "id": "03_forecast",
+      "title": "Would you start another pass?",
+      "start": 162.87,
+      "target_duration": 77.62,
+      "pause_budget": 1.5,
+      "narration": "Suppose the worker has a one second budget. Here are two example readings from its clock. An earlier pass took twenty milliseconds. The one that just finished took eighty. At that rate, how much time would you set aside for the next pass?\n\nEighty divided by twenty gives a growth factor of four. Multiply eighty by four and the forecast is three hundred and twenty milliseconds. The code adds a quarter for uncertainty, bringing that to four hundred. It wants five milliseconds in reserve. That puts the bar at four hundred and five.\n\nSlide the clock to halfway through the second. Five hundred milliseconds remain, and the worker needs four hundred and five. It starts another pass. Now give it those same two readings with only four hundred milliseconds left. Five milliseconds short. This time it sends back the answer it already has.\n\nThere's another reason to stop. Once eighty percent of the allowance has elapsed, this version stops starting deeper passes, even if the last one was cheap. For the first forecast it has just one reading and uses a growth factor of sixteen. After that it uses the measured growth, bounded between two and sixty four.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 16.58,
+          "action": "Place hypothetical 20 and 80 ms passes on a one-second worker budget.",
+          "onscreen": "Earlier 20 ms · latest 80 ms",
+          "cue_phrase": "Suppose the worker has a one"
+        },
+        {
+          "offset": 16.58,
+          "duration": 19.26,
+          "action": "Grow 80 by four, then pad the forecast and reserve 5 ms.",
+          "onscreen": "320 × 1.25 + 5 = 405 ms",
+          "cue_phrase": "Eighty divided by twenty gives a",
+          "sound_effect": "encode",
+          "effect_progress": 0.5
+        },
+        {
+          "offset": 35.84,
+          "duration": 19.26,
+          "action": "Slide between 500 and 400 ms left, comparing them to the same forecast.",
+          "onscreen": "500 ms: start · 400 ms: stop",
+          "cue_phrase": "Slide the clock to halfway through"
+        },
+        {
+          "offset": 55.1,
+          "duration": 22.52,
+          "action": "Mark the 80 percent stop line and the initial growth assumption.",
+          "onscreen": "80% soft stop · first forecast ×16",
+          "cue_phrase": "There's another reason to stop. Once"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernels/V7 Search.hpp",
+          "line": 19
+        }
+      ],
+      "narration_word_count": 198,
+      "estimated_spoken_wpm": 157,
+      "narration_lead_seconds": 0.45,
+      "minimum_tail_seconds": 0.35,
+      "planned_tail_seconds": 1.5
+    },
+    {
+      "id": "04_answer",
+      "title": "What the worker sends back",
+      "start": 240.49,
+      "target_duration": 76.08,
+      "pause_budget": 1.5,
+      "narration": "A forecast can be wrong. A reply can open a whole line of captures that the last pass never had to settle. We wanted to see exactly what the worker would send back if time ran out, so we tested a copy with a clock we could control.\n\nWe let depth two finish. At depth four, one root move had been scored when we made the clock reach its deadline. The interrupted pass still got a row in the record, with its time and work. Look for its move and score. Those two fields are absent.\n\nIf an earlier pass finished, its move, its score and its depth travel together. If time expires during the very first pass, there's no completed depth to report. Then the worker sends an empty move, an empty score, and depth zero. Its caller can tell the difference.\n\nPut the two runs side by side. Stop the second comparison early, and the worker sends back the bishop capture from depth two. Let depth four finish, and it sends the knight capture. Both answers came from this same board. What happens when several workers hand back moves of their own?",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 18.49,
+          "action": "Show the admitted pass expanding until a clock check interrupts it.",
+          "onscreen": "The clock can still expire",
+          "cue_phrase": "A forecast can be wrong. A",
+          "sound_effect": "cutoff",
+          "effect_progress": 0.5
+        },
+        {
+          "offset": 18.49,
+          "duration": 18.49,
+          "action": "Keep duration and node counts in an incomplete attempt row.",
+          "onscreen": "Incomplete row: elapsed time and work",
+          "cue_phrase": "We let depth two finish. At"
+        },
+        {
+          "offset": 36.98,
+          "duration": 18.11,
+          "action": "Display the completed result and the alternate case with no completed pass.",
+          "onscreen": "No completed depth: null move, null score, depth 0",
+          "cue_phrase": "If an earlier pass finished, its"
+        },
+        {
+          "offset": 55.09,
+          "duration": 20.99,
+          "action": "Compare an illustrative interruption against the recorded completed case.",
+          "onscreen": "Last completed comparison · one worker’s answer",
+          "cue_phrase": "Put the two runs side by",
+          "sound_effect": "restore",
+          "effect_progress": 0.5
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernels/v3.0/Kernel-v3.0.cpp",
+          "line": 2616
+        }
+      ],
+      "narration_word_count": 194,
+      "estimated_spoken_wpm": 157,
+      "narration_lead_seconds": 0.45,
+      "minimum_tail_seconds": 0.35,
+      "planned_tail_seconds": 1.5
+    }
+  ],
+  "audit": "research/EPISODE_07_ENGINE_AUDIT.md",
+  "native_trace": "research/episode07_clock_trace.json"
+}

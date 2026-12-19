@@ -1,0 +1,239 @@
+{
+  "schema": "mrbits.video.narration-cues.v1",
+  "source": "episode04.storyboard.json",
+  "contract": "Each visual beat begins at the corresponding paragraph's recorded opening words.",
+  "chapters": [
+    {
+      "id": "01_choice",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Suppose you have a move you would be",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Give White three moves to choose from. Call",
+          "original_character_index": 242,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "Read every number from White's side of the",
+          "original_character_index": 502,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "For this little tree, looking ahead ends after",
+          "original_character_index": 762,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "02_reply",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Start with A. For a moment, follow just",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Black's first reply leaves White with plus thirty.",
+          "original_character_index": 260,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "The other reply leaves White with plus fifty.",
+          "original_character_index": 511,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "We can write plus thirty beside A itself.",
+          "original_character_index": 794,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "03_bound",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Come back up to White's turn. The entire",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Put a marker at plus thirty. Its name",
+          "original_character_index": 256,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "Inside B, it is Black's turn again. Read",
+          "original_character_index": 485,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "There is a second marker called beta. At",
+          "original_character_index": 754,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "04_cut",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Turn over Black's first reply under B. Plus",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "The sign beside the ten matters. B is",
+          "original_character_index": 249,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "Move beta down to ten. Alpha is still",
+          "original_character_index": 540,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "What should White write down for B? At",
+          "original_character_index": 794,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "05_winner",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "White tries C. Its first reply gives plus",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Black's second reply gives plus forty-five. Black compares",
+          "original_character_index": 278,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "White chooses C. Count the leaf scores the",
+          "original_character_index": 553,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "Lift the last cover. Black's second reply under",
+          "original_character_index": 812,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "06_order",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Keep the six scores exactly where they were",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "C takes two leaf evaluations again. Black chooses",
+          "original_character_index": 262,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "Thirty. With forty-five available elsewhere, that first reply",
+          "original_character_index": 523,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "Try a less fortunate order. B first, then",
+          "original_character_index": 783,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "07_kernel",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "In the original Mr. Bits kernel, follow the",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "For one candidate, Magic saves the fields it",
+          "original_character_index": 332,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "Only then does the caller use the returned",
+          "original_character_index": 621,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "The root code records whether a move's score",
+          "original_character_index": 910,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "08_limits",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Reset the very same position. Put that bishop",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "In the original Magic function, at six levels",
+          "original_character_index": 359,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "For a move removed at that stage, the",
+          "original_character_index": 630,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "Go back to the face-down card and leave",
+          "original_character_index": 950,
+          "trigger": "phrase_start"
+        }
+      ]
+    }
+  ]
+}

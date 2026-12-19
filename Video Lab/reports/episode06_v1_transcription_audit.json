@@ -1,0 +1,78 @@
+{
+  "chapters": [
+    {
+      "chapter": "01_alarm",
+      "state": "complete",
+      "token_similarity": 0.9951,
+      "expected_words": 206,
+      "transcribed_words": 206,
+      "differences": [
+        {
+          "kind": "replace",
+          "expected": "kernel",
+          "transcribed": "colonel"
+        }
+      ],
+      "last_eight_words_match": true,
+      "note": "Independent ASR diagnostic; spelling/numeric formatting differences may be harmless. No human listening is claimed."
+    },
+    {
+      "chapter": "02_escape",
+      "state": "complete",
+      "token_similarity": 1.0,
+      "expected_words": 212,
+      "transcribed_words": 212,
+      "differences": [],
+      "last_eight_words_match": true,
+      "note": "Independent ASR diagnostic; spelling/numeric formatting differences may be harmless. No human listening is claimed."
+    },
+    {
+      "chapter": "03_horizon",
+      "state": "complete",
+      "token_similarity": 0.963,
+      "expected_words": 233,
+      "transcribed_words": 226,
+      "differences": [
+        {
+          "kind": "replace",
+          "expected": "stand pat",
+          "transcribed": "standpat"
+        },
+        {
+          "kind": "replace",
+          "expected": "thirty nine",
+          "transcribed": "39"
+        },
+        {
+          "kind": "replace",
+          "expected": "thirty five",
+          "transcribed": "35"
+        },
+        {
+          "kind": "replace",
+          "expected": "three hundred and sixty three centipawns",
+          "transcribed": "363 centipons"
+        }
+      ],
+      "last_eight_words_match": true,
+      "note": "Independent ASR diagnostic; spelling/numeric formatting differences may be harmless. No human listening is claimed."
+    },
+    {
+      "chapter": "04_quiet",
+      "state": "complete",
+      "token_similarity": 0.9897,
+      "expected_words": 243,
+      "transcribed_words": 242,
+      "differences": [
+        {
+          "kind": "replace",
+          "expected": "three point zero",
+          "transcribed": "3 0"
+        }
+      ],
+      "last_eight_words_match": true,
+      "note": "Independent ASR diagnostic; spelling/numeric formatting differences may be harmless. No human listening is claimed."
+    }
+  ],
+  "note": "ASR checks help find missing words; they do not prove pronunciation or artistic quality."
+}

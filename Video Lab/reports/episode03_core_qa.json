@@ -1,0 +1,27 @@
+{
+  "runtime_samples": 144,
+  "page_errors": [],
+  "visible_text_overflow": [
+    {
+      "chapter": "03_steps",
+      "beat": 1,
+      "items": [
+        {
+          "text": "2 in-bounds destinations",
+          "r": {
+            "x": 850,
+            "y": 614,
+            "width": 1144.359375,
+            "height": 110,
+            "top": 614,
+            "right": 1994.359375,
+            "bottom": 724,
+            "left": 850
+          }
+        }
+      ]
+    }
+  ],
+  "actual_audio_timing": false,
+  "contact_chapters": 6
+}

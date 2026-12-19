@@ -1,0 +1,26 @@
+{
+  "state": "complete",
+  "created_utc": "2026-12-03T02:05:23.898114+00:00",
+  "file": "renders/episode06-v1/Mr_Bits_Episode06_The_Only_Legal_Reply_Bella_1080p.mp4",
+  "bytes": 27791522,
+  "sha256": "ff29c87899d6636d926a61062c4dcc58303c1e738bf7e8011c5cc1719061383f",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "decoded_frames": 9266,
+  "decoded_video_seconds": 308.86,
+  "decoded_audio_seconds": 308.8666666666667,
+  "voice_choice": "Bella",
+  "chapters": 4,
+  "caption_blocks": 92,
+  "audio_master_sha256": "3f540effabe23fa35038cf5715c931cd2f7042a077e389e459aacc63b2e4dc9c",
+  "silent_video_sha256": "7ebd2c3d2d636573916bafcf94223b2f4b3ec3c2e4aadea7ae2d8850a9c0237f",
+  "checks": {
+    "full_video_decode": true,
+    "full_audio_decode": true,
+    "complete_audio_duration": true,
+    "embedded_chapters": 4,
+    "embedded_captions": 92
+  },
+  "review_note": "First complete review cut. Automated checks and inspected frames do not establish that it surpasses another film or replace a human full listen/watch."
+}

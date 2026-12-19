@@ -1,0 +1,251 @@
+{
+  "chapters": {
+    "01_alarm": {
+      "0": {
+        "speech_landmarks": [
+          {
+            "design": 0.24,
+            "phrase": "taken the white queen"
+          },
+          {
+            "design": 0.67,
+            "phrase": "taking a pawn with the bishop",
+            "sync_effect": true
+          },
+          {
+            "design": 0.82,
+            "phrase": "Black is in check"
+          }
+        ]
+      },
+      "1": {
+        "speech_landmarks": [
+          {
+            "design": 0.24,
+            "phrase": "Give it one move."
+          },
+          {
+            "design": 0.53,
+            "phrase": "counter reaches zero"
+          }
+        ]
+      },
+      "2": {
+        "speech_landmarks": [
+          {
+            "design": 0.3,
+            "phrase": "thirty seven candidates"
+          },
+          {
+            "design": 0.69,
+            "phrase": "one legal reply"
+          }
+        ]
+      },
+      "3": {
+        "speech_landmarks": [
+          {
+            "design": 0.18,
+            "phrase": "called quiescence",
+            "sync_effect": true
+          },
+          {
+            "design": 0.41,
+            "phrase": "Is the king in check?"
+          },
+          {
+            "design": 0.65,
+            "phrase": "do anything legal about it"
+          }
+        ]
+      }
+    },
+    "02_escape": {
+      "0": {
+        "speech_landmarks": [
+          {
+            "design": 0.38,
+            "phrase": "Watch the bishop's diagonal."
+          },
+          {
+            "design": 0.73,
+            "phrase": "lands on an empty square"
+          }
+        ]
+      },
+      "1": {
+        "speech_landmarks": [
+          {
+            "design": 0.3,
+            "phrase": "entire back rank"
+          },
+          {
+            "design": 0.51,
+            "phrase": "two squares below it"
+          }
+        ]
+      },
+      "2": {
+        "speech_landmarks": [
+          {
+            "design": 0.48,
+            "phrase": "right into the beam",
+            "sync_effect": true
+          },
+          {
+            "design": 0.76,
+            "phrase": "only legal reply"
+          }
+        ]
+      },
+      "3": {
+        "speech_landmarks": [
+          {
+            "design": 0.24,
+            "phrase": "after the block"
+          },
+          {
+            "design": 0.65,
+            "phrase": "takes the bishop",
+            "sync_effect": true
+          },
+          {
+            "design": 0.82,
+            "phrase": "delivers checkmate"
+          }
+        ]
+      }
+    },
+    "03_horizon": {
+      "0": {
+        "sound_effect": {
+          "asset": "commit",
+          "gain_db": -4
+        },
+        "speech_landmarks": [
+          {
+            "design": 0.35,
+            "phrase": "knight on the left"
+          },
+          {
+            "design": 0.7,
+            "phrase": "one to the right",
+            "sync_effect": true
+          },
+          {
+            "design": 0.82,
+            "phrase": "That's checkmate"
+          }
+        ]
+      },
+      "1": {
+        "speech_landmarks": [
+          {
+            "design": 0.22,
+            "phrase": "Rewind the knight",
+            "sync_effect": true
+          },
+          {
+            "design": 0.52,
+            "phrase": "half from each"
+          },
+          {
+            "design": 0.73,
+            "phrase": "called stand pat"
+          }
+        ]
+      },
+      "2": {
+        "speech_landmarks": [
+          {
+            "design": 0.35,
+            "phrase": "thirty nine legal moves"
+          },
+          {
+            "design": 0.54,
+            "phrase": "Four are captures"
+          },
+          {
+            "design": 0.68,
+            "phrase": "other thirty five"
+          },
+          {
+            "design": 0.85,
+            "phrase": "knight jump is eligible"
+          }
+        ]
+      },
+      "3": {
+        "speech_landmarks": [
+          {
+            "design": 0.42,
+            "phrase": "three hundred and sixty three centipawns"
+          },
+          {
+            "design": 0.73,
+            "phrase": "White's mate in one"
+          }
+        ]
+      }
+    },
+    "04_quiet": {
+      "0": {
+        "speech_landmarks": [
+          {
+            "design": 0.33,
+            "phrase": "six extra moves"
+          },
+          {
+            "design": 0.64,
+            "phrase": "even in check"
+          }
+        ]
+      },
+      "1": {
+        "speech_landmarks": [
+          {
+            "design": 0.42,
+            "phrase": "own square is safe"
+          },
+          {
+            "design": 0.67,
+            "phrase": "stalemate, a draw"
+          }
+        ]
+      },
+      "2": {
+        "speech_landmarks": [
+          {
+            "design": 0.28,
+            "phrase": "one square higher"
+          },
+          {
+            "design": 0.44,
+            "phrase": "attacks the king's square"
+          },
+          {
+            "design": 0.65,
+            "phrase": "it's checkmate",
+            "sync_effect": true
+          },
+          {
+            "design": 0.92,
+            "phrase": "Zero."
+          }
+        ]
+      },
+      "3": {
+        "speech_landmarks": [
+          {
+            "design": 0.31,
+            "phrase": "only way to survive check"
+          },
+          {
+            "design": 0.57,
+            "phrase": "way to give mate"
+          }
+        ]
+      }
+    }
+  }
+}

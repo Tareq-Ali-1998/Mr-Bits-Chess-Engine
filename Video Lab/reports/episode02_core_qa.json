@@ -1,0 +1,545 @@
+{
+  "errors": [],
+  "runtime_samples": 288,
+  "all_runtime_pass": true,
+  "overflow": [
+    {
+      "frame": "09-05.png",
+      "texts": [
+        {
+          "s": "",
+          "r": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        {
+          "s": "",
+          "r": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        }
+      ]
+    }
+  ],
+  "frames": [
+    {
+      "frame": "01-01.png",
+      "state": {
+        "time": 8.39852,
+        "chapterId": "01_promise",
+        "chapterIndex": 0,
+        "beatIndex": 0,
+        "beatProgress": 0.62,
+        "oneWorkingBoard": true,
+        "selectedTrace": true,
+        "engineColour": "Black",
+        "moves": [
+          2258,
+          1822
+        ],
+        "parentRestored": true
+      }
+    },
+    {
+      "frame": "01-02.png",
+      "state": {
+        "time": 22.23406,
+        "chapterId": "01_promise",
+        "chapterIndex": 0,
+        "beatIndex": 1,
+        "beatProgress": 0.6199999999999999,
+        "oneWorkingBoard": true,
+        "selectedTrace": true,
+        "engineColour": "Black",
+        "moves": [
+          2258,
+          1822
+        ],
+        "parentRestored": true
+      }
+    },
+    {
+      "frame": "01-03.png",
+      "state": {
+        "time": 35.62086000000001,
+        "chapterId": "01_promise",
+        "chapterIndex": 0,
+        "beatIndex": 2,
+        "beatProgress": 0.6200000000000003,
+        "oneWorkingBoard": true,
+        "selectedTrace": true,
+        "engineColour": "Black",
+        "moves": [
+          2258,
+          1822
+        ],
+        "parentRestored": false
+      }
+    },
+    {
+      "frame": "01-04.png",
+      "state": {
+        "time": 48.746,
+        "chapterId": "01_promise",
+        "chapterIndex": 0,
+        "beatIndex": 3,
+        "beatProgress": 0.62,
+        "oneWorkingBoard": true,
+        "selectedTrace": true,
+        "engineColour": "Black",
+        "moves": [
+          2258,
+          1822
+        ],
+        "parentRestored": false
+      }
+    },
+    {
+      "frame": "01-05.png",
+      "state": {
+        "time": 61.99622000000001,
+        "chapterId": "01_promise",
+        "chapterIndex": 0,
+        "beatIndex": 4,
+        "beatProgress": 0.6200000000000003,
+        "oneWorkingBoard": true,
+        "selectedTrace": true,
+        "engineColour": "Black",
+        "moves": [
+          2258,
+          1822
+        ],
+        "parentRestored": true
+      }
+    },
+    {
+      "frame": "01-06.png",
+      "state": {
+        "time": 78.11434,
+        "chapterId": "01_promise",
+        "chapterIndex": 0,
+        "beatIndex": 5,
+        "beatProgress": 0.6199999999999996,
+        "oneWorkingBoard": true,
+        "selectedTrace": true,
+        "engineColour": "Black",
+        "moves": [
+          2258,
+          1822
+        ],
+        "parentRestored": true
+      }
+    },
+    {
+      "frame": "03-01.png",
+      "state": {
+        "time": 176.48869333333332,
+        "chapterId": "03_save",
+        "chapterIndex": 2,
+        "beatIndex": 0,
+        "beatProgress": 0.6199999999999998,
+        "capturedPiece": 11,
+        "capturedCounter": 2,
+        "movingCounterBefore": 1,
+        "movingCounterAfter": 2,
+        "recordContainsBoardCopy": false,
+        "savedRootValuesUnchanged": true
+      }
+    },
+    {
+      "frame": "03-02.png",
+      "state": {
+        "time": 189.6044333333333,
+        "chapterId": "03_save",
+        "chapterIndex": 2,
+        "beatIndex": 1,
+        "beatProgress": 0.6199999999999988,
+        "capturedPiece": 11,
+        "capturedCounter": 2,
+        "movingCounterBefore": 1,
+        "movingCounterAfter": 2,
+        "recordContainsBoardCopy": false,
+        "savedRootValuesUnchanged": true
+      }
+    },
+    {
+      "frame": "03-03.png",
+      "state": {
+        "time": 201.7892333333333,
+        "chapterId": "03_save",
+        "chapterIndex": 2,
+        "beatIndex": 2,
+        "beatProgress": 0.6199999999999983,
+        "capturedPiece": 11,
+        "capturedCounter": 2,
+        "movingCounterBefore": 1,
+        "movingCounterAfter": 2,
+        "recordContainsBoardCopy": false,
+        "savedRootValuesUnchanged": true
+      }
+    },
+    {
+      "frame": "03-04.png",
+      "state": {
+        "time": 214.29999333333333,
+        "chapterId": "03_save",
+        "chapterIndex": 2,
+        "beatIndex": 3,
+        "beatProgress": 0.6200000000000009,
+        "capturedPiece": 11,
+        "capturedCounter": 2,
+        "movingCounterBefore": 1,
+        "movingCounterAfter": 2,
+        "recordContainsBoardCopy": false,
+        "savedRootValuesUnchanged": true
+      }
+    },
+    {
+      "frame": "03-05.png",
+      "state": {
+        "time": 225.61867333333333,
+        "chapterId": "03_save",
+        "chapterIndex": 2,
+        "beatIndex": 4,
+        "beatProgress": 0.6200000000000012,
+        "capturedPiece": 11,
+        "capturedCounter": 2,
+        "movingCounterBefore": 1,
+        "movingCounterAfter": 2,
+        "recordContainsBoardCopy": false,
+        "savedRootValuesUnchanged": true
+      }
+    },
+    {
+      "frame": "03-06.png",
+      "state": {
+        "time": 236.75497333333334,
+        "chapterId": "03_save",
+        "chapterIndex": 2,
+        "beatIndex": 5,
+        "beatProgress": 0.6200000000000013,
+        "capturedPiece": 11,
+        "capturedCounter": 2,
+        "movingCounterBefore": 1,
+        "movingCounterAfter": 2,
+        "recordContainsBoardCopy": false,
+        "savedRootValuesUnchanged": true
+      }
+    },
+    {
+      "frame": "04-01.png",
+      "state": {
+        "time": 248.27945333333332,
+        "chapterId": "04_commit",
+        "chapterIndex": 3,
+        "beatIndex": 0,
+        "beatProgress": 0.6199999999999997,
+        "originalUpdateOrder": [
+          "masks",
+          "scores",
+          "cells/counters"
+        ],
+        "transitionInProgress": false,
+        "stableChild": false,
+        "evaluationAtStableChild": 165
+      }
+    },
+    {
+      "frame": "04-02.png",
+      "state": {
+        "time": 260.58417333333335,
+        "chapterId": "04_commit",
+        "chapterIndex": 3,
+        "beatIndex": 1,
+        "beatProgress": 0.6200000000000022,
+        "originalUpdateOrder": [
+          "masks",
+          "scores",
+          "cells/counters"
+        ],
+        "transitionInProgress": true,
+        "stableChild": false,
+        "evaluationAtStableChild": 165
+      }
+    },
+    {
+      "frame": "04-03.png",
+      "state": {
+        "time": 274.6768533333333,
+        "chapterId": "04_commit",
+        "chapterIndex": 3,
+        "beatIndex": 2,
+        "beatProgress": 0.62,
+        "originalUpdateOrder": [
+          "masks",
+          "scores",
+          "cells/counters"
+        ],
+        "transitionInProgress": true,
+        "stableChild": false,
+        "evaluationAtStableChild": 165
+      }
+    },
+    {
+      "frame": "04-04.png",
+      "state": {
+        "time": 289.27773333333334,
+        "chapterId": "04_commit",
+        "chapterIndex": 3,
+        "beatIndex": 3,
+        "beatProgress": 0.6200000000000012,
+        "originalUpdateOrder": [
+          "masks",
+          "scores",
+          "cells/counters"
+        ],
+        "transitionInProgress": true,
+        "stableChild": false,
+        "evaluationAtStableChild": 165
+      }
+    },
+    {
+      "frame": "04-05.png",
+      "state": {
+        "time": 300.53077333333334,
+        "chapterId": "04_commit",
+        "chapterIndex": 3,
+        "beatIndex": 4,
+        "beatProgress": 0.6200000000000018,
+        "originalUpdateOrder": [
+          "masks",
+          "scores",
+          "cells/counters"
+        ],
+        "transitionInProgress": true,
+        "stableChild": false,
+        "evaluationAtStableChild": 165
+      }
+    },
+    {
+      "frame": "04-06.png",
+      "state": {
+        "time": 313.36767999999995,
+        "chapterId": "04_commit",
+        "chapterIndex": 3,
+        "beatIndex": 5,
+        "beatProgress": 0.619999999999997,
+        "originalUpdateOrder": [
+          "masks",
+          "scores",
+          "cells/counters"
+        ],
+        "transitionInProgress": false,
+        "stableChild": true,
+        "evaluationAtStableChild": 165
+      }
+    },
+    {
+      "frame": "07-01.png",
+      "state": {
+        "time": 479.24536666666665,
+        "chapterId": "07_leaf",
+        "chapterIndex": 6,
+        "beatIndex": 0,
+        "beatProgress": 0.6199999999999993,
+        "depth": 0,
+        "selectedLeafScore": 125,
+        "completeWhiteNodeValueClaim": false,
+        "newCandidateVectorConstructed": false,
+        "scorePerspective": "Black",
+        "replyMoveStillCommitted": true
+      }
+    },
+    {
+      "frame": "07-02.png",
+      "state": {
+        "time": 492.52440666666666,
+        "chapterId": "07_leaf",
+        "chapterIndex": 6,
+        "beatIndex": 1,
+        "beatProgress": 0.6200000000000001,
+        "depth": 0,
+        "selectedLeafScore": 125,
+        "completeWhiteNodeValueClaim": false,
+        "newCandidateVectorConstructed": false,
+        "scorePerspective": "Black",
+        "replyMoveStillCommitted": true
+      }
+    },
+    {
+      "frame": "07-03.png",
+      "state": {
+        "time": 506.5746066666666,
+        "chapterId": "07_leaf",
+        "chapterIndex": 6,
+        "beatIndex": 2,
+        "beatProgress": 0.6199999999999973,
+        "depth": 0,
+        "selectedLeafScore": 125,
+        "completeWhiteNodeValueClaim": false,
+        "newCandidateVectorConstructed": false,
+        "scorePerspective": "Black",
+        "replyMoveStillCommitted": true
+      }
+    },
+    {
+      "frame": "07-04.png",
+      "state": {
+        "time": 519.8694266666666,
+        "chapterId": "07_leaf",
+        "chapterIndex": 6,
+        "beatIndex": 3,
+        "beatProgress": 0.619999999999998,
+        "depth": 0,
+        "selectedLeafScore": 125,
+        "completeWhiteNodeValueClaim": false,
+        "newCandidateVectorConstructed": false,
+        "scorePerspective": "Black",
+        "replyMoveStillCommitted": true
+      }
+    },
+    {
+      "frame": "07-05.png",
+      "state": {
+        "time": 532.5163666666666,
+        "chapterId": "07_leaf",
+        "chapterIndex": 6,
+        "beatIndex": 4,
+        "beatProgress": 0.6199999999999959,
+        "depth": 0,
+        "selectedLeafScore": 125,
+        "completeWhiteNodeValueClaim": false,
+        "newCandidateVectorConstructed": false,
+        "scorePerspective": "Black",
+        "replyMoveStillCommitted": true
+      }
+    },
+    {
+      "frame": "07-06.png",
+      "state": {
+        "time": 543.8508266666666,
+        "chapterId": "07_leaf",
+        "chapterIndex": 6,
+        "beatIndex": 5,
+        "beatProgress": 0.6199999999999989,
+        "depth": 0,
+        "selectedLeafScore": 125,
+        "completeWhiteNodeValueClaim": false,
+        "newCandidateVectorConstructed": false,
+        "scorePerspective": "Black",
+        "replyMoveStillCommitted": true
+      }
+    },
+    {
+      "frame": "09-01.png",
+      "state": {
+        "time": 637.0122733333333,
+        "chapterId": "09_undo_candidate",
+        "chapterIndex": 8,
+        "beatIndex": 0,
+        "beatProgress": 0.6199999999999992,
+        "resumingFrame": "Black depth2",
+        "returnedWhiteCallValue": "r_child (symbolic)",
+        "selectedLeaf125UsedAsNodeResult": false,
+        "parentRestored": false,
+        "cutoffTestAfterRestoration": false
+      }
+    },
+    {
+      "frame": "09-02.png",
+      "state": {
+        "time": 651.0737133333332,
+        "chapterId": "09_undo_candidate",
+        "chapterIndex": 8,
+        "beatIndex": 1,
+        "beatProgress": 0.6199999999999957,
+        "resumingFrame": "Black depth2",
+        "returnedWhiteCallValue": "r_child (symbolic)",
+        "selectedLeaf125UsedAsNodeResult": false,
+        "parentRestored": false,
+        "cutoffTestAfterRestoration": false
+      }
+    },
+    {
+      "frame": "09-03.png",
+      "state": {
+        "time": 663.4728533333332,
+        "chapterId": "09_undo_candidate",
+        "chapterIndex": 8,
+        "beatIndex": 2,
+        "beatProgress": 0.6199999999999933,
+        "resumingFrame": "Black depth2",
+        "returnedWhiteCallValue": "r_child (symbolic)",
+        "selectedLeaf125UsedAsNodeResult": false,
+        "parentRestored": false,
+        "cutoffTestAfterRestoration": false
+      }
+    },
+    {
+      "frame": "09-04.png",
+      "state": {
+        "time": 676.1297533333333,
+        "chapterId": "09_undo_candidate",
+        "chapterIndex": 8,
+        "beatIndex": 3,
+        "beatProgress": 0.6199999999999991,
+        "resumingFrame": "Black depth2",
+        "returnedWhiteCallValue": "r_child (symbolic)",
+        "selectedLeaf125UsedAsNodeResult": false,
+        "parentRestored": true,
+        "cutoffTestAfterRestoration": false
+      }
+    },
+    {
+      "frame": "09-05.png",
+      "state": {
+        "time": 690.3622733333333,
+        "chapterId": "09_undo_candidate",
+        "chapterIndex": 8,
+        "beatIndex": 4,
+        "beatProgress": 0.6200000000000006,
+        "resumingFrame": "Black depth2",
+        "returnedWhiteCallValue": "r_child (symbolic)",
+        "selectedLeaf125UsedAsNodeResult": false,
+        "parentRestored": true,
+        "cutoffTestAfterRestoration": true
+      }
+    },
+    {
+      "frame": "09-06.png",
+      "state": {
+        "time": 703.5011333333333,
+        "chapterId": "09_undo_candidate",
+        "chapterIndex": 8,
+        "beatIndex": 5,
+        "beatProgress": 0.6200000000000024,
+        "resumingFrame": "Black depth2",
+        "returnedWhiteCallValue": "r_child (symbolic)",
+        "selectedLeaf125UsedAsNodeResult": false,
+        "parentRestored": true,
+        "cutoffTestAfterRestoration": false
+      }
+    }
+  ],
+  "source_sha256": {
+    "Video Lab\\episode02\\episode.css": "37c79bb86bdf2426b3005b1cfda28eb4a118dcb4ad62c1929c69b10252cc9600",
+    "Video Lab\\episode02\\episode.js": "7f6fdb4de191b8471bf2a8ecee3e54726c210cf500bed0eb93565506abc83adf",
+    "Video Lab\\episode02\\index.html": "b9b646201eae21080bd0e493a3ca8f358a70a2d6761936d2808bbc512af124b3",
+    "Video Lab\\episode02\\state.js": "80253adf8f8fc94941ea653125c0e0c6fd99f9adf4beb0ce33675bde0c7c642c",
+    "Video Lab\\episode02\\system.js": "621e9e1307430e4b8666cd43e0d3855d88d04ab5782d4f9b937bf80ed2439fff"
+  }
+}

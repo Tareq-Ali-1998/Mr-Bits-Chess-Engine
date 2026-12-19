@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="session" content="{{session}}">
+  <meta name="theme-color" content="#15171b">
+  <title>Mr. Bits · Play Room</title>
+  <link rel="icon" href="/mark.svg">
+  <link rel="stylesheet" href="/room.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="mast"><div class="mast-inner">
+    <a href="/" class="brand"><img src="/mark.svg" alt="">Mr. Bits</a>
+    <nav aria-label="Workspace">
+      <button id="playTab" aria-current="page"><i data-icon="play"></i>Play</button>
+      <button id="historyTab"><i data-icon="history"></i>History</button>
+    </nav>
+    <div class="tools">
+      <span id="connection"><span class="led"></span>Local</span>
+      <button id="volume" class="icon" title="Mute sounds" aria-label="Mute sounds"><i data-icon="volume"></i></button>
+      <button id="palette" class="icon" title="Board theme" aria-label="Board theme"><i data-icon="palette"></i></button>
+      <button id="settings" class="icon" title="Game settings" aria-label="Game settings"><i data-icon="settings"></i></button>
+    </div>
+  </div></header>
+  <main id="room" class="room">
+    <section class="table" aria-label="Chess game">
+      <div class="player" id="topPlayer"></div>
+      <div id="board" aria-label="Chessboard" role="group"></div>
+      <div class="player" id="bottomPlayer"></div>
+    </section>
+    <aside class="sidebar">
+      <section class="card controls" id="controls">
+        <div class="heading">
+          <h2><i data-icon="cpu"></i>Engine controls</h2>
+          <button id="moreSettings" class="icon" title="Search settings" aria-label="Search settings"><i data-icon="sliders"></i></button>
+        </div>
+        <div class="parameters">
+          <label>Kernel<span class="select-control"><select id="kernel"></select><i data-icon="down"></i></span></label>
+          <div class="field"><label for="coreValue">Cores</label><span class="stepper" id="cores"></span></div>
+        </div>
+        <div class="parameters">
+          <div class="field"><span class="next-label"><span id="limitScope">Next engine move</span><button id="resetLimit" hidden title="Use the default move time">Reset</button></span>
+            <div id="mode" class="segmented">
+              <button value="seconds" aria-pressed="true" title="Use the normal time budget. Change seconds for one reply."><i data-icon="watch"></i>Time</button>
+              <button value="depth" aria-pressed="false" title="Keep this depth for every reply until you select Time"><i data-icon="layers"></i>Depth</button>
+            </div>
+          </div>
+          <div class="field"><label id="budgetLabel" for="limitValue">Seconds</label><span class="stepper" id="limit"></span></div>
+        </div>
+        <label class="switch-line" title="Let Stockfish play the engine side until you switch back">
+          <span><i data-icon="fish"></i>Stockfish takeover</span><input id="takeover" type="checkbox" role="switch">
+        </label>
+      </section>
+      <section id="outcome" class="card" hidden>
+        <div id="outcomeDetail"></div>
+        <h2 id="outcomeTitle"></h2>
+        <div class="reviewActions">
+          <button class="secondary" id="reviewGame"><i data-icon="history"></i>Review game</button>
+          <button class="primary" id="rematch" title="Same settings, opposite colors"><i data-icon="flip"></i>Swap &amp; play</button>
+        </div>
+      </section>
+      <section class="card review" id="review" hidden>
+        <div class="heading"><h2><i data-icon="history"></i>Game review</h2><button class="icon" id="exitReview" title="Close review"><i data-icon="close"></i></button></div>
+        <div id="reviewInfo"></div>
+        <div id="chart"></div>
+        <div class="reviewActions"><button id="continueGame" class="secondary">Resume</button><button class="secondary" id="fork">Play from here</button></div>
+      </section>
+      <section class="card evaluations">
+        <div class="heading"><h2><i data-icon="activity"></i>Evaluation</h2><button id="evalInfo" class="icon" title="How to read the evaluations" aria-label="How to read the evaluations"><i data-icon="info"></i></button></div>
+        <div id="scores"></div>
+        <div id="blind" hidden>Evaluations will appear after the game.</div>
+      </section>
+      <section class="card moves">
+        <div class="heading"><h2><i data-icon="list"></i>Moves</h2>
+          <div class="inline">
+            <button class="icon" id="undo" title="Undo one move (Ctrl+Z)" aria-label="Undo one move"><i data-icon="undo"></i></button>
+            <a class="icon" id="pgn" title="Download PGN" aria-label="Download PGN" download><i data-icon="download"></i></a>
+          </div>
+        </div>
+        <div id="moveList" aria-label="Moves" tabindex="0"></div>
+        <div class="transport">
+          <button id="first" title="Start position" aria-label="Start position"><i data-icon="first"></i></button>
+          <button id="previous" title="Previous half-move" aria-label="Previous half-move"><i data-icon="left"></i></button>
+          <button id="next" title="Next half-move" aria-label="Next half-move"><i data-icon="right"></i></button>
+          <button id="last" title="Latest position" aria-label="Latest position"><i data-icon="last"></i></button>
+        </div>
+      </section>
+      <div class="game-actions">
+        <button class="primary" id="newGame"><i data-icon="plus"></i>New game</button>
+        <button class="secondary" id="flip" title="Flip board (F)" aria-label="Flip board"><i data-icon="flip"></i></button>
+        <button class="secondary" id="pause" title="Pause game" aria-label="Pause game"><i data-icon="pause"></i></button>
+        <button class="secondary" id="resign" title="Resign" aria-label="Resign"><i data-icon="flag"></i></button>
+      </div>
+    </aside>
+  </main>
+  <main id="history" hidden>
+    <div class="history-title"><h1>Game history</h1><button class="primary" id="historyNew"><i data-icon="plus"></i>New game</button></div>
+    <div class="history-tools"><label class="search"><i data-icon="search"></i><input id="query" placeholder="Search by player, date or kernel" type="search" maxlength="100" aria-label="Search history"></label>
+      <div class="select-control scope-control">
+        <select id="scope" aria-label="Game sample">
+          <option value="all">All games</option>
+          <option value="clean">Kernel tests</option>
+          <option value="original">Original games</option>
+          <option value="branches">Branches only</option>
+        </select><i data-icon="down"></i>
+      </div>
+      <div class="segmented" id="grouping"><button aria-pressed="true" value="games">Games</button><button aria-pressed="false" value="kernels">By kernel</button><button aria-pressed="false" value="players">By player</button></div>
+    </div>
+    <p id="scopeDetail" class="hint" hidden></p>
+    <div id="totals"></div>
+    <div class="card history-results" id="results"></div>
+    <div class="history-footer"><span id="resultCount"></span><button class="icon" id="prevPage" aria-label="Previous page"><i data-icon="left"></i></button><button class="icon" id="nextPage" aria-label="Next page"><i data-icon="right"></i></button></div>
+  </main>
+  <div id="notice" role="status" hidden></div>
+  <dialog id="modal"><form id="form"><div class="heading"><h2 id="modalTitle"></h2><button class="icon" id="closeModal" type="button" aria-label="Close"><i data-icon="close"></i></button></div><div id="content"></div><div id="formError" role="alert"></div></form></dialog>
+</body>
+</html>

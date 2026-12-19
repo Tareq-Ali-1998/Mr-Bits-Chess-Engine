@@ -1,0 +1,540 @@
+{
+  "schema": "mrbits.video.narration-cues.v1",
+  "source": "episode03.storyboard.json",
+  "contract": "All78 exact unique paragraph-start cues follow complete recorded utterances. Opening matches its already-recorded checkpoint exactly.",
+  "chapters": [
+    {
+      "id": "01_route",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "White is choosing here. Black's bishop on g",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "A White knight occupies f three. Bishops cannot",
+          "original_character_index": 157,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "White plays a legal knight capture. The knight",
+          "original_character_index": 322,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "Now the route reaches the queen. That is",
+          "original_character_index": 525,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 4,
+          "start_phrase": "Search encounters this separation repeatedly: fixed geometry, changing",
+          "original_character_index": 739,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 5,
+          "start_phrase": "Follow the boundary from prepared geometry to usable",
+          "original_character_index": 958,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "02_repeat",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Every visited position needs candidate moves. One approach",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Mr. Bits separates fixed geometry from changing state.",
+          "original_character_index": 223,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "Preparation spends time once and retains data. Search",
+          "original_character_index": 445,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "This is a memory-for-repeated-work trade. The entries, vectors",
+          "original_character_index": 658,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 4,
+          "start_phrase": "Each persistent worker currently owns its own prepared",
+          "original_character_index": 862,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 5,
+          "start_phrase": "The tables provide candidates, not finished chess decisions.",
+          "original_character_index": 1083,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "03_steps",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "A knight on c six has eight geometric",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Near an edge, some offsets leave the board.",
+          "original_character_index": 172,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "The stored token still names a source and",
+          "original_character_index": 380,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "A knight can jump over intervening pieces. It",
+          "original_character_index": 581,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 4,
+          "start_phrase": "A king also has a short neighboring-square pattern.",
+          "original_character_index": 762,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 5,
+          "start_phrase": "For these pieces, preparation produces short step lists.",
+          "original_character_index": 934,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "04_rays",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Return to the bishop's diagonal. A ray is",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "An empty square can be a destination, and",
+          "original_character_index": 191,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "An opposing piece can supply a capture destination,",
+          "original_character_index": 381,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "Rooks use straight rays. Bishops use diagonals. Queens",
+          "original_character_index": 591,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 4,
+          "start_phrase": "The route stays fixed when a blocker moves",
+          "original_character_index": 800,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 5,
+          "start_phrase": "This occupancy filter is already more precise than",
+          "original_character_index": 979,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "05_context",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Two boards can look identical while allowing different",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "En passant has a different memory requirement. Its",
+          "original_character_index": 198,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "The original Kernel uses movement counters and the",
+          "original_character_index": 405,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "The compact move tag identifies a special operation",
+          "original_character_index": 600,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 4,
+          "start_phrase": "Keep three questions separate: what route exists, what",
+          "original_character_index": 809,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 5,
+          "start_phrase": "The special moves now make that context tangible.",
+          "original_character_index": 1027,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "06_promotion",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "A pawn reaching its final rank must become",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "The destination therefore needs more than coordinates. Mr.",
+          "original_character_index": 186,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "The ordinary two-square footprint remains: the source becomes",
+          "original_character_index": 390,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "Evaluation must reflect the new material and square",
+          "original_character_index": 578,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 4,
+          "start_phrase": "Undo must recover the pawn, not merely move",
+          "original_character_index": 764,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 5,
+          "start_phrase": "The earlier return contract still applies, but identity",
+          "original_character_index": 972,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "07_enpassant",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "White's pawn stands on e five. Black has",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "The captured pawn is on d five, beside",
+          "original_character_index": 150,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "Three cells change: e five becomes empty, d",
+          "original_character_index": 367,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "White's mask changes at source and destination. Black's",
+          "original_character_index": 552,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 4,
+          "start_phrase": "The reverse operation needs enough context to recover",
+          "original_character_index": 764,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 5,
+          "start_phrase": "The return contract is familiar, but its footprint",
+          "original_character_index": 996,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "08_ep_safety",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Consider this focused position: White's king is on",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "The two pawns interrupt the rook's line toward",
+          "original_character_index": 164,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "If applied, it would remove both blockers from",
+          "original_character_index": 350,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "The king has not moved, yet it would",
+          "original_character_index": 518,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 4,
+          "start_phrase": "The original candidate generator offers this route. The",
+          "original_character_index": 710,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 5,
+          "start_phrase": "An illegal candidate need not wait for an",
+          "original_character_index": 937,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "09_castling",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "In standard short castling, White's king travels from",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Four cells change: the two sources become empty,",
+          "original_character_index": 163,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "The pieces must retain the right to castle.",
+          "original_character_index": 355,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "The occupancy mask changes at four squares without",
+          "original_character_index": 561,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 4,
+          "start_phrase": "Undo must put both pieces and their required",
+          "original_character_index": 772,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 5,
+          "start_phrase": "The four-square update remains bounded work. Permission to",
+          "original_character_index": 972,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "10_castle_safety",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "The squares between the king and rook must",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "The king cannot castle while in check, cross",
+          "original_character_index": 193,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "Here a Black bishop attacks f one along",
+          "original_character_index": 381,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "Attack detection must describe attacks, not just forward",
+          "original_character_index": 567,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 4,
+          "start_phrase": "The original Kernel has dedicated castling safety checks.",
+          "original_character_index": 781,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 5,
+          "start_phrase": "Castling joins history, occupancy and attack conditions in",
+          "original_character_index": 975,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "11_legality",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Geometry offers destinations. Occupancy and special-move conditions narrow",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "An ordinary piece can expose its king by",
+          "original_character_index": 216,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "The later implementation generates its own candidates. It",
+          "original_character_index": 404,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "That final-position test works alongside special conditions. En",
+          "original_character_index": 635,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 4,
+          "start_phrase": "These are two implementations, rather than one prepared",
+          "original_character_index": 855,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 5,
+          "start_phrase": "Legality is still not strength. A permitted move",
+          "original_character_index": 1057,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "12_restore",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Episode Two established the original manual return contract.",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Promotion touches two squares, en passant three, and",
+          "original_character_index": 229,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "Our checks exercise the actual original functions, then",
+          "original_character_index": 468,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "Both colors need testing. The source audit found",
+          "original_character_index": 715,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 4,
+          "start_phrase": "Restoration and forward correctness are therefore separate obligations.",
+          "original_character_index": 919,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 5,
+          "start_phrase": "The later touched-cell guard implements recovery differently, saving",
+          "original_character_index": 1168,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "13_source",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "The source now has a clear map. Original",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "These responsibilities meet in the compact move token.",
+          "original_character_index": 275,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "The tables spend storage to remove repeated geometric",
+          "original_character_index": 522,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "This separation also makes an audit useful. A",
+          "original_character_index": 750,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 4,
+          "start_phrase": "Return to the bishop and queen. A changing",
+          "original_character_index": 976,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 5,
+          "start_phrase": "The board changes; the geometry remains ready. Context",
+          "original_character_index": 1201,
+          "trigger": "phrase_start"
+        }
+      ]
+    }
+  ]
+}

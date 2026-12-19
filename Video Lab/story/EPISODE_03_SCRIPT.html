@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="mrbits-source" content="1:142a287edc9d8c73055ebb451697aba84a2156eb14c8646f75e9b1490dfc030f">
+<title>EPISODE_03_SCRIPT.md</title>
+<style>
+
+body{font-family:Segoe UI,Arial,sans-serif;font-size:15px;line-height:1.65;
+  color:#243247;background:white;max-width:1100px;margin:2rem auto;padding:0 26px;
+  overflow-wrap:break-word}
+h1,h2,h3,h4{line-height:1.3}h1,h2{color:#2354a5}
+a{color:#2563eb}table{border-collapse:collapse;max-width:100%;margin:1em 0}
+th,td{border:1px solid #cbd5e1;padding:.45em .65em;text-align:left;vertical-align:top}
+th{background:#edf3fc}blockquote{border-left:4px solid #60a5fa;margin:1em 0;
+  padding:.2em 1em;background:#eff6ff}pre{padding:1em;overflow:auto;background:#f3f5f8;
+  border-radius:6px;line-height:1.45}code{font-family:Consolas,monospace;font-size:.9em}
+img{max-width:100%}pre code{font-size:inherit}.mermaid{background:transparent}
+@media print{body{max-width:none;margin:0;font-size:10.5pt}h1,h2,h3{break-after:avoid}
+  pre,blockquote{break-inside:avoid}a{color:inherit}}
+
+pre { line-height: 125%; }
+td.linenos .normal { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+span.linenos { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+td.linenos .special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+pre .hll { background-color: #ffffcc }
+pre { background: #f8f8f8; }
+pre .c { color: #3D7B7B; font-style: italic } /* Comment */
+pre .err { border: 1px solid #F00 } /* Error */
+pre .k { color: #008000; font-weight: bold } /* Keyword */
+pre .o { color: #666 } /* Operator */
+pre .ch { color: #3D7B7B; font-style: italic } /* Comment.Hashbang */
+pre .cm { color: #3D7B7B; font-style: italic } /* Comment.Multiline */
+pre .cp { color: #9C6500 } /* Comment.Preproc */
+pre .cpf { color: #3D7B7B; font-style: italic } /* Comment.PreprocFile */
+pre .c1 { color: #3D7B7B; font-style: italic } /* Comment.Single */
+pre .cs { color: #3D7B7B; font-style: italic } /* Comment.Special */
+pre .gd { color: #A00000 } /* Generic.Deleted */
+pre .ge { font-style: italic } /* Generic.Emph */
+pre .ges { font-weight: bold; font-style: italic } /* Generic.EmphStrong */
+pre .gr { color: #E40000 } /* Generic.Error */
+pre .gh { color: #000080; font-weight: bold } /* Generic.Heading */
+pre .gi { color: #008400 } /* Generic.Inserted */
+pre .go { color: #717171 } /* Generic.Output */
+pre .gp { color: #000080; font-weight: bold } /* Generic.Prompt */
+pre .gs { font-weight: bold } /* Generic.Strong */
+pre .gu { color: #800080; font-weight: bold } /* Generic.Subheading */
+pre .gt { color: #04D } /* Generic.Traceback */
+pre .kc { color: #008000; font-weight: bold } /* Keyword.Constant */
+pre .kd { color: #008000; font-weight: bold } /* Keyword.Declaration */
+pre .kn { color: #008000; font-weight: bold } /* Keyword.Namespace */
+pre .kp { color: #008000 } /* Keyword.Pseudo */
+pre .kr { color: #008000; font-weight: bold } /* Keyword.Reserved */
+pre .kt { color: #B00040 } /* Keyword.Type */
+pre .m { color: #666 } /* Literal.Number */
+pre .s { color: #BA2121 } /* Literal.String */
+pre .na { color: #687822 } /* Name.Attribute */
+pre .nb { color: #008000 } /* Name.Builtin */
+pre .nc { color: #00F; font-weight: bold } /* Name.Class */
+pre .no { color: #800 } /* Name.Constant */
+pre .nd { color: #A2F } /* Name.Decorator */
+pre .ni { color: #717171; font-weight: bold } /* Name.Entity */
+pre .ne { color: #CB3F38; font-weight: bold } /* Name.Exception */
+pre .nf { color: #00F } /* Name.Function */
+pre .nl { color: #767600 } /* Name.Label */
+pre .nn { color: #00F; font-weight: bold } /* Name.Namespace */
+pre .nt { color: #008000; font-weight: bold } /* Name.Tag */
+pre .nv { color: #19177C } /* Name.Variable */
+pre .ow { color: #A2F; font-weight: bold } /* Operator.Word */
+pre .w { color: #BBB } /* Text.Whitespace */
+pre .mb { color: #666 } /* Literal.Number.Bin */
+pre .mf { color: #666 } /* Literal.Number.Float */
+pre .mh { color: #666 } /* Literal.Number.Hex */
+pre .mi { color: #666 } /* Literal.Number.Integer */
+pre .mo { color: #666 } /* Literal.Number.Oct */
+pre .sa { color: #BA2121 } /* Literal.String.Affix */
+pre .sb { color: #BA2121 } /* Literal.String.Backtick */
+pre .sc { color: #BA2121 } /* Literal.String.Char */
+pre .dl { color: #BA2121 } /* Literal.String.Delimiter */
+pre .sd { color: #BA2121; font-style: italic } /* Literal.String.Doc */
+pre .s2 { color: #BA2121 } /* Literal.String.Double */
+pre .se { color: #AA5D1F; font-weight: bold } /* Literal.String.Escape */
+pre .sh { color: #BA2121 } /* Literal.String.Heredoc */
+pre .si { color: #A45A77; font-weight: bold } /* Literal.String.Interpol */
+pre .sx { color: #008000 } /* Literal.String.Other */
+pre .sr { color: #A45A77 } /* Literal.String.Regex */
+pre .s1 { color: #BA2121 } /* Literal.String.Single */
+pre .ss { color: #19177C } /* Literal.String.Symbol */
+pre .bp { color: #008000 } /* Name.Builtin.Pseudo */
+pre .fm { color: #00F } /* Name.Function.Magic */
+pre .vc { color: #19177C } /* Name.Variable.Class */
+pre .vg { color: #19177C } /* Name.Variable.Global */
+pre .vi { color: #19177C } /* Name.Variable.Instance */
+pre .vm { color: #19177C } /* Name.Variable.Magic */
+pre .il { color: #666 } /* Literal.Number.Integer.Long */
+</style>
+</head>
+<body>
+<h1 id="episode-03--the-rules-behind-every-move">Episode 03 — The Rules Behind Every Move</h1>
+<div style="border-left:5px solid #53DDFF;background:#091621;color:#E6F3FF;padding:14px 18px"><strong>Fixed routes. Changing positions. Rules that still matter.</strong> This episode follows prepared geometry through occupancy, history, special moves and king safety. Bella and the established dark identity continue. Every earlier episode and cut is preserved.</div>
+<p><strong>Complete Episode 03 film.</strong> <strong><a href="../WATCH_EPISODE_03.html">Watch Episode 03</a></strong> or use the <strong><a href="../WATCH_PLAYLIST.html">ordered playlist</a></strong> and <strong><a href="../WATCH_SERIES.html">series library</a></strong>. The film runs <strong>17:35</strong>, with thirteen chapters, 284 English caption blocks and 78 phrase-aligned beats. Bella narrates <strong>2,480 words</strong>, supported by music and 21 causal effects. Full audio/video decoding and narration-ending checks passed. The recorded paragraphs below remain unchanged. Original and later candidate generators remain distinct; this film documents tested behavior without editing the engine.</p>
+<h2 id="01_route--a-route-is-not-yet-a-move">01_route — A route is not yet a move</h2>
+<p>White is choosing here. Black's bishop on g four points along a diagonal toward White's queen on d one. But a direction is not yet permission to reach her.</p>
+<p>A White knight occupies f three. Bishops cannot jump over pieces. For this bishop, an opposing piece could be captured on that square, but the ray must stop there.</p>
+<p>White plays a legal knight capture. The knight leaves f three and lands on the E-file at rank five. It vacates the diagonal. The route remains g four, f three, e two, d one; its occupants have changed.</p>
+<p>Now the route reaches the queen. That is a movement fact, not a recommendation. The introduction followed the dangerous reply after that tempting capture. Finding a route does not decide whether using it is wise.</p>
+<p>Search encounters this separation repeatedly: fixed geometry, changing occupants, and rules that may depend on history or king safety. Reconstructing every route at every position would repeat work that cannot change.</p>
+<p>Follow the boundary from prepared geometry to usable moves. Knights, sliding pieces, promotion, en passant and castling will explain why a move is more than a line between two squares.</p>
+<h2 id="02_repeat--prepare-what-cannot-change">02_repeat — Prepare what cannot change</h2>
+<p>Every visited position needs candidate moves. One approach would rebuild each knight's offsets, test the board edges, and construct each sliding direction again. New occupants do not make those geometric calculations new.</p>
+<p>Mr. Bits separates fixed geometry from changing state. Its original Kernel prepares tables indexed by piece type, source square and color context. The stored entries are compact move tokens, arranged for later traversal.</p>
+<p>Preparation spends time once and retains data. Search then reuses that work instead of constructing the same routes at every visit. A table is useful because its contents remain valid while the position changes.</p>
+<p>This is a memory-for-repeated-work trade. The entries, vectors and their allocations occupy storage. The gain comes from doing less reconstruction during search, not from making the data cost disappear.</p>
+<p>Each persistent worker currently owns its own prepared tables. Reuse happens within that process. Several workers therefore need several sets of storage; parallel execution does not turn them into one shared allocation.</p>
+<p>The tables provide candidates, not finished chess decisions. Their meaning becomes clearer by following two different shapes: a knight's bounded jumps and a bishop's ordered ray.</p>
+<h2 id="03_steps--some-pieces-use-short-step-lists">03_steps — Some pieces use short step lists</h2>
+<p>A knight on c six has eight geometric destinations on an empty board. Its two-and-one pattern produces those squares regardless of which pieces currently stand elsewhere.</p>
+<p>Near an edge, some offsets leave the board. A knight on a eight has only two geometric destinations. Preparation removes out-of-board results once, rather than rediscovering the same boundary on each visit.</p>
+<p>The stored token still names a source and destination using the row and column fields introduced earlier. A compact integer carries the candidate; the board supplies the pieces occupying its squares.</p>
+<p>A knight can jump over intervening pieces. It still cannot land on a friendly piece. Whether its own king would remain safe is another question, beyond the geometric jump pattern.</p>
+<p>A king also has a short neighboring-square pattern. That pattern does not grant permission to enter attack. The route list and the safety test answer different questions.</p>
+<p>For these pieces, preparation produces short step lists. Sliding pieces need ordered directions because an occupant can stop the route before its furthest destination.</p>
+<h2 id="04_rays--occupancy-decides-where-a-ray-stops">04_rays — Occupancy decides where a ray stops</h2>
+<p>Return to the bishop's diagonal. A ray is an ordered sequence of squares along one direction. During generation, the current board determines how far along that sequence a piece may travel.</p>
+<p>An empty square can be a destination, and the route can continue. A friendly piece blocks the route before its square: the moving bishop cannot capture its own teammate or pass through it.</p>
+<p>An opposing piece can supply a capture destination, then the ray stops. Squares behind that occupant are unavailable along this route. Capturing one piece does not allow a second capture during the same move.</p>
+<p>Rooks use straight rays. Bishops use diagonals. Queens combine the straight and diagonal directions. Their long reach is handled by the same idea: prepared order, current occupancy, then a stopping decision.</p>
+<p>The route stays fixed when a blocker moves away. That was the opening's knight jump: f three became empty, exposing the following squares without changing the bishop's geometry.</p>
+<p>This occupancy filter is already more precise than an empty-board drawing. Yet a board arrangement alone cannot answer every rule question. Some permissions depend on how the position was reached.</p>
+<h2 id="05_context--the-picture-does-not-contain-every-permission">05_context — The picture does not contain every permission</h2>
+<p>Two boards can look identical while allowing different moves. A king and rook may return to their starting squares after moving. Their appearance is restored, but their castling permission is not.</p>
+<p>En passant has a different memory requirement. Its opportunity depends on the immediately preceding double pawn move. Waiting for another move loses that opportunity, even if the same pieces remain nearby.</p>
+<p>The original Kernel uses movement counters and the previous-move argument alongside its board checks. Those fields carry information that cannot be recovered by examining piece locations alone.</p>
+<p>The compact move tag identifies a special operation once a candidate is formed. It does not prove the operation was permitted. A castling tag, for example, cannot replace testing the conditions for castling.</p>
+<p>Keep three questions separate: what route exists, what the position and history permit, and whether the king remains safe. A fast representation helps carry the answer; it cannot supply missing rule checks by itself.</p>
+<p>The special moves now make that context tangible. Promotion changes a piece's identity. En passant removes a piece from a third square. Castling moves two pieces in one operation.</p>
+<h2 id="06_promotion--two-squares-a-different-piece">06_promotion — Two squares, a different piece</h2>
+<p>A pawn reaching its final rank must become a queen, rook, bishop or knight. Choosing a knight is allowed even when a queen is available. Remaining a pawn on that rank is not an option.</p>
+<p>The destination therefore needs more than coordinates. Mr. Bits uses separate promotion tags to distinguish the four choices. The same source and destination can produce different resulting piece codes.</p>
+<p>The ordinary two-square footprint remains: the source becomes empty and the chosen piece occupies the destination. A capturing promotion also removes the opposing piece that stood there.</p>
+<p>Evaluation must reflect the new material and square contribution. Counting a queen while leaving a pawn code on the board would make the cached score and the visible position disagree.</p>
+<p>Undo must recover the pawn, not merely move the promoted queen backward. If a capture occurred, its saved destination piece and counter must also return. The tag selects the corresponding reverse operation.</p>
+<p>The earlier return contract still applies, but identity is now part of the change. Two touched squares do not mean every two-square move has the same effects.</p>
+<h2 id="07_enpassant--the-captured-piece-is-somewhere-else">07_enpassant — The captured piece is somewhere else</h2>
+<p>White's pawn stands on e five. Black has just moved a pawn from d seven to d five. White may capture en passant by moving to the empty square d six.</p>
+<p>The captured pawn is on d five, beside the source, not on the destination. This permission applies immediately after that opposing pawn's two-square advance. The pawn's rank, adjacency and preceding move all matter.</p>
+<p>Three cells change: e five becomes empty, d six receives White's pawn, and d five becomes empty. Reading only the destination would find no captured piece and miss the actual removal.</p>
+<p>White's mask changes at source and destination. Black's mask loses the victim square. Evaluation removes the Black pawn's material and square contribution from d five, rather than from the empty landing square.</p>
+<p>The reverse operation needs enough context to recover that third-square pawn too. The destination's earlier empty cell cannot supply all that information. The operation tag and the relevant state must identify the complete effect.</p>
+<p>The return contract is familiar, but its footprint has grown. A move can land on an empty square and still capture. It can also reveal a king-safety problem that its destination alone cannot explain.</p>
+<h2 id="08_ep_safety--removing-two-blockers-can-expose-the-king">08_ep_safety — Removing two blockers can expose the king</h2>
+<p>Consider this focused position: White's king is on h five, its pawn on g five. Black's pawn on f five has just advanced two squares. A Black rook waits on a five.</p>
+<p>The two pawns interrupt the rook's line toward the White king. The en passant candidate g five to f six appears to satisfy the pawn's movement pattern and its recent-history condition.</p>
+<p>If applied, it would remove both blockers from rank five: White's pawn leaves g five, and Black's pawn disappears from f five. The rook's line to h five becomes open.</p>
+<p>The king has not moved, yet it would be attacked. That makes this candidate illegal. Inspecting only the pawn's destination cannot detect every consequence of changing three different cells.</p>
+<p>The original candidate generator offers this route. The later legal-position layer rejects it after considering the resulting attack on the moving side's king. These are different responsibilities in the engine's development.</p>
+<p>An illegal candidate need not wait for an opponent's next turn to be rejected. King safety is a condition for entering the search as a legal move, rather than a preference that a favorable score can outweigh.</p>
+<h2 id="09_castling--one-move-changes-four-squares">09_castling — One move changes four squares</h2>
+<p>In standard short castling, White's king travels from e one to g one while its rook travels from h one to f one. The pair moves as one chess move, using one ply.</p>
+<p>Four cells change: the two sources become empty, and the king and rook occupy their destinations. One compact castling tag tells the commitment routine to perform that coordinated operation.</p>
+<p>The pieces must retain the right to castle. Returning them to their starting squares after earlier moves does not restore that permission. Their movement history matters alongside their current locations.</p>
+<p>The occupancy mask changes at four squares without changing the number of pieces. Evaluation adjusts both pieces' placement contributions. Castling does not create a rook or award material for moving the king.</p>
+<p>Undo must put both pieces and their required movement state back, together with the saved masks and totals. Reversing only the king's journey would leave a different position for the next candidate.</p>
+<p>The four-square update remains bounded work. Permission to perform it requires more than locating a king, a rook and two apparently available destinations. The route between them must satisfy additional rules.</p>
+<h2 id="10_castle_safety--empty-squares-are-not-sufficient">10_castle_safety — Empty squares are not sufficient</h2>
+<p>The squares between the king and rook must be clear. In short castling, the king crosses f one and lands on g one. Empty cells make that travel possible, but do not establish that it is safe.</p>
+<p>The king cannot castle while in check, cross an attacked square, or finish on an attacked square. Its starting square, transit square and destination each need the relevant safety check.</p>
+<p>Here a Black bishop attacks f one along a diagonal. White's king is not currently in check, and g one may be unattacked. Castling is still forbidden because the king would cross f one.</p>
+<p>Attack detection must describe attacks, not just forward movement. Pawns attack diagonally, including empty squares. A list of ordinary pawn advances would answer the wrong question about a king's transit square.</p>
+<p>The original Kernel has dedicated castling safety checks. On the long side, its extra attack test on b one is stricter than required: b one must be empty, but the king crosses d one and c one.</p>
+<p>Castling joins history, occupancy and attack conditions in one operation. The compact tag is useful after those questions have been answered. It cannot compress the need to answer them away.</p>
+<h2 id="11_legality--a-candidate-still-needs-a-legal-answer">11_legality — A candidate still needs a legal answer</h2>
+<p>Geometry offers destinations. Occupancy and special-move conditions narrow them. A legal move must also leave the moving side's king safe. These layers explain why a candidate list and a legal-move list can differ.</p>
+<p>An ordinary piece can expose its king by moving away from a blocking line. The same principle made en passant surprising: the consequence may occur on a line far from the landing square.</p>
+<p>The later implementation generates its own candidates. It applies one, checks whether that side's king is attacked, and restores the position. A rejected temporary position is an inspection step, not an accepted move in the game.</p>
+<p>That final-position test works alongside special conditions. En passant eligibility needs valid pawn history. Castling needs its transit checks; safety after landing alone does not prove the king crossed a safe square.</p>
+<p>These are two implementations, rather than one prepared list flowing through both. The original uses its tables and dedicated castling tests. The later generator builds and filters its own candidates.</p>
+<p>Legality is still not strength. A permitted move may lose material or allow mate. Search and evaluation compare the consequences of legal choices, with the opponent allowed its own replies.</p>
+<h2 id="12_restore--recover-every-affected-view">12_restore — Recover every affected view</h2>
+<p>Episode Two established the original manual return contract. The caller restores saved masks and scores, while Return Changes recovers board cells and counters. Special operations add conditions to what that recovery must mean.</p>
+<p>Promotion touches two squares, en passant three, and standard castling four. Piece identity, capture location and movement history can change too. A square count describes the footprint, rather than the complete meaning of the operation.</p>
+<p>Our checks exercise the actual original functions, then compare the position before and after restoration. Independent chess-rule checks establish which examples are legal. Source-derived evaluation totals provide another view of the same state.</p>
+<p>Both colors need testing. The source audit found a Black en passant score mismatch in the current original code. A position can return correctly while a forward cached total still requires a correction.</p>
+<p>Restoration and forward correctness are therefore separate obligations. Cells, masks, counters and scores must describe the intended child, then recover the intended parent. Testing only the final rewind can overlook a wrong intermediate estimate.</p>
+<p>The later touched-cell guard implements recovery differently, saving the affected cells and shared views for its lifetime. Its safeguards remain distinct from the original manual code. Neither mechanism replaces the chess-rule tests that decide permission.</p>
+<h2 id="13_source--put-each-responsibility-in-its-place">13_source — Put each responsibility in its place</h2>
+<p>The source now has a clear map. Original movement preparation stores fixed geometry; generation consults occupancy and context. Special branches commit and return their effects. The later generator independently constructs candidates and checks the king's resulting safety.</p>
+<p>These responsibilities meet in the compact move token. Its coordinates identify squares, while its tag selects an operation. The board and surrounding state supply information that would be wasteful or insufficient to infer from the token alone.</p>
+<p>The tables spend storage to remove repeated geometric construction. Runtime still pays for occupied-square tests, special conditions and king safety. A prepared route saves one kind of work without completing every other kind.</p>
+<p>This separation also makes an audit useful. A wrong condition, missed third-square effect or mismatched score can be traced to a responsibility, instead of being hidden beneath a claim that the engine simply generates moves.</p>
+<p>Return to the bishop and queen. A changing blocker altered the available ray. A rule can reject a candidate, and search can reject a legal temptation. Geometry, legality and judgment answer successively different questions.</p>
+<p>The board changes; the geometry remains ready. Context travels with the position. Every permitted move must leave a state the search can explore and recover. Those boundaries turn small bit-level operations into a coherent chess engine.</p>
+<h2 id="source-and-production-boundaries">Source and production boundaries</h2>
+<ul>
+<li>The rich opening begins with White to move. The Black bishop's route is a geometric illustration, not an out-of-turn Black move. White's selected Nf3xe5 is legal; no best-move recommendation is made.</li>
+<li>Original table preparation and GetMovesForThisPiece are distinct from V7's independent candidate generator and its king-safety filtering. The latter does not simply consume the original prepared vector.</li>
+<li>Chess rules, candidate generation, commitment, restoration and evaluation are checked as separate responsibilities. A successful rewind does not establish forward score correctness.</li>
+<li>The retained native audit found the original Black en passant example at <strong>40 cached cp versus 55 cp after full recomputation</strong>. Its tested undo restored the parent. The film documents this finding without editing the engine.</li>
+<li>Long castling requires an empty b1 between king and rook, but an attack on b1 alone does not prohibit it. The king's e1-d1-c1 path is the relevant attack path. The retained original-versus-later fixture demonstrates the current original over-restriction.</li>
+<li><a href="../research/EPISODE_03_ENGINE_AUDIT.html">Source audit</a>, <a href="episode03_fixtures.json">native and legal fixtures</a>, <a href="../../lichess-bot-master/engines/Kernel.cpp">original Kernel.cpp</a>, <a href="../../lichess-bot-master/engines/Kernels/V7%20Position.hpp">later position implementation</a>.</li>
+</ul>
+</body>
+</html>

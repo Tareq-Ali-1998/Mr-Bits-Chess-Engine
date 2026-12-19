@@ -1,0 +1,61 @@
+{
+  "state": "pass_with_raster_tolerance",
+  "runtime_samples": 90,
+  "page_errors": [],
+  "overflow": [],
+  "deterministic_seeks": 18,
+  "all_seeks_match": false,
+  "pixel_differences": [
+    {
+      "chapter": "11_legality",
+      "beat": 2,
+      "bbox": [
+        188,
+        790,
+        472,
+        853
+      ],
+      "max_channel_delta": 1,
+      "changed_pixels": 4
+    },
+    {
+      "chapter": "11_legality",
+      "beat": 5,
+      "bbox": [
+        188,
+        790,
+        472,
+        853
+      ],
+      "max_channel_delta": 1,
+      "changed_pixels": 4
+    },
+    {
+      "chapter": "12_restore",
+      "beat": 5,
+      "bbox": [
+        1212,
+        651,
+        1220,
+        715
+      ],
+      "max_channel_delta": 1,
+      "changed_pixels": 128
+    },
+    {
+      "chapter": "13_source",
+      "beat": 4,
+      "bbox": [
+        185,
+        471,
+        586,
+        542
+      ],
+      "max_channel_delta": 1,
+      "changed_pixels": 21
+    }
+  ],
+  "proofs": "renders\\episode03-v1\\system-qa",
+  "backward_seek_pixels_within_one_level": true,
+  "note": "The exact PNG comparison found at most one RGB-level antialiasing differences at a few pixels; no state or position discrepancy. Exact byte-identical raster output is not claimed."
+}

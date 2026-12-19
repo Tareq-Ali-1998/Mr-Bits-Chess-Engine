@@ -1,0 +1,26 @@
+{
+  "state": "complete",
+  "created_utc": "2026-12-01T12:31:58.548031+00:00",
+  "file": "renders/episode01-v2/Mr_Bits_One_Capture_Many_Futures_Bella_V2_1080p.mp4",
+  "bytes": 353163186,
+  "sha256": "ed09add5213b7ec93cb275c7a4fb997050c1bd0e6852c33630622e0235204a1d",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "decoded_frames": 26683,
+  "decoded_video_seconds": 889.43,
+  "decoded_audio_seconds": 889.4333333333333,
+  "voice_choice": "Bella",
+  "chapters": 12,
+  "caption_blocks": 252,
+  "audio_master_sha256": "1607502565acc323d53962d9015d8525639517cc369d937365932cb552c63292",
+  "silent_video_sha256": "ea129b37f6e59e505de51b052e203ce1bc97a47dfe087c4d54a083bdc4298ec0",
+  "checks": {
+    "full_video_decode": true,
+    "full_audio_decode": true,
+    "complete_audio_duration": true,
+    "embedded_chapters": 12,
+    "embedded_captions": 252
+  },
+  "review_note": "First complete review cut. Automated checks and inspected frames do not establish that it surpasses another film or replace a human full listen/watch."
+}

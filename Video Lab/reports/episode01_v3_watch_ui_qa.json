@@ -1,0 +1,153 @@
+{
+  "state": "pass",
+  "browser": "isolated Microsoft Edge with normal local-file restrictions",
+  "watch_page": "WATCH_EPISODE.html",
+  "initial": {
+    "duration": 1065.2,
+    "width": 1920,
+    "height": 1080,
+    "paused": true,
+    "autoplay": false,
+    "hasAutoplayAttribute": false,
+    "captions": 287,
+    "captionMode": "showing",
+    "chapterCount": 14,
+    "colorScheme": "dark",
+    "voice": "BELLA \u00b7 NARRATION",
+    "source": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode01-v3/Mr_Bits_What_Makes_A_Move_Good_Bella_V3_1080p.mp4",
+    "poster": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode01-v3/final-checks/poster.png",
+    "overflow": false,
+    "mediaError": false
+  },
+  "preserved_versions": [
+    {
+      "href": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_V1.html",
+      "label": "V1 \u00b7 original",
+      "current": null
+    },
+    {
+      "href": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_V2.html",
+      "label": "V2 \u00b7 dark motion",
+      "current": null
+    },
+    {
+      "href": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_V3.html",
+      "label": "V3 \u00b7 clearer teaching",
+      "current": "page"
+    }
+  ],
+  "all_chapter_seeks": [
+    {
+      "chapter": 1,
+      "expected": 0,
+      "actual": 0,
+      "paused": true,
+      "active": 0
+    },
+    {
+      "chapter": 2,
+      "expected": 71.166667,
+      "actual": 71.166667,
+      "paused": true,
+      "active": 1
+    },
+    {
+      "chapter": 3,
+      "expected": 144.866667,
+      "actual": 144.866667,
+      "paused": true,
+      "active": 2
+    },
+    {
+      "chapter": 4,
+      "expected": 221.7,
+      "actual": 221.7,
+      "paused": true,
+      "active": 3
+    },
+    {
+      "chapter": 5,
+      "expected": 299.6,
+      "actual": 299.6,
+      "paused": true,
+      "active": 4
+    },
+    {
+      "chapter": 6,
+      "expected": 369.533333,
+      "actual": 369.533333,
+      "paused": true,
+      "active": 5
+    },
+    {
+      "chapter": 7,
+      "expected": 452.2,
+      "actual": 452.2,
+      "paused": true,
+      "active": 6
+    },
+    {
+      "chapter": 8,
+      "expected": 528.266667,
+      "actual": 528.266667,
+      "paused": true,
+      "active": 7
+    },
+    {
+      "chapter": 9,
+      "expected": 609.766667,
+      "actual": 609.766667,
+      "paused": true,
+      "active": 8
+    },
+    {
+      "chapter": 10,
+      "expected": 685.066667,
+      "actual": 685.066667,
+      "paused": true,
+      "active": 9
+    },
+    {
+      "chapter": 11,
+      "expected": 757.133333,
+      "actual": 757.133333,
+      "paused": true,
+      "active": 10
+    },
+    {
+      "chapter": 12,
+      "expected": 833.333333,
+      "actual": 833.333333,
+      "paused": true,
+      "active": 11
+    },
+    {
+      "chapter": 13,
+      "expected": 903.7,
+      "actual": 903.7,
+      "paused": true,
+      "active": 12
+    },
+    {
+      "chapter": 14,
+      "expected": 982.8,
+      "actual": 982.8,
+      "paused": true,
+      "active": 13
+    }
+  ],
+  "playing_state_preserved_after_jump": true,
+  "mobile": {
+    "overflow": false,
+    "visibleButtons": 14,
+    "videoWidth": 354,
+    "viewport": 390,
+    "paused": true,
+    "captions": 287
+  },
+  "screenshots": [
+    "reports\\episode01_v3_watch_desktop.png",
+    "reports\\episode01_v3_watch_mobile.png"
+  ],
+  "review_note": "Muted playback and UI checks; no full human listening/viewing claim."
+}

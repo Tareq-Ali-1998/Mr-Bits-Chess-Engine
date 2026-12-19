@@ -1,0 +1,499 @@
+{
+  "schema": "mrbits.video.narration-cues.v1",
+  "source": "episode02.storyboard.json",
+  "contract": "Everyfirstphraseatindex0. Matchall72exactstartphrasesusingactualspeechalignment. Onlycompleteutterances; nostackednarration orforcedruntime. Recordedopeningmustremainexactcheckpointtext.",
+  "chapters": [
+    {
+      "id": "01_promise",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Black's knight is about to capture on e",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Returning a number is only half the job.",
+          "original_character_index": 212,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "Follow two moves: Black's knight from c six",
+          "original_character_index": 436,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "Pause at each boundary. See what changes, what",
+          "original_character_index": 624,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 4,
+          "start_phrase": "There is one working board. Ghosted earlier positions",
+          "original_character_index": 829,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 5,
+          "start_phrase": "This is the original Kernel's manual loop: remember,",
+          "original_character_index": 1040,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "02_inventory",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "The working position uses shared global data inside",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "The calls also have their own information. Depth",
+          "original_character_index": 230,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "A call frame holds one invocation's parameters and",
+          "original_character_index": 453,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "A searching call builds its own candidate vector:",
+          "original_character_index": 624,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 4,
+          "start_phrase": "The restoration target is the position and its",
+          "original_character_index": 809,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 5,
+          "start_phrase": "That distinction is essential. Undo a candidate's effects",
+          "original_character_index": 1031,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "03_save",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "At the parent, the selected move token identifies",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "The ordinary move token does not contain the",
+          "original_character_index": 210,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "The loop also copies both occupancy masks and",
+          "original_character_index": 416,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "White's captured knight has moved twice. Black's knight",
+          "original_character_index": 612,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 4,
+          "start_phrase": "Keep saved destination data separate from the current",
+          "original_character_index": 819,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 5,
+          "start_phrase": "Now show the destination reads and six saved",
+          "original_character_index": 988,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "04_commit",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Make Changes decodes the token and selects the",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Black's occupancy mask clears c six and sets",
+          "original_character_index": 167,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "The original function adjusts evaluation next. Black's knight",
+          "original_character_index": 360,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "Then the board cells change. Black's piece code",
+          "original_character_index": 596,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 4,
+          "start_phrase": "Instructions execute in sequence. A mask may change",
+          "original_character_index": 802,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 5,
+          "start_phrase": "At that boundary, the board, counters, masks and",
+          "original_character_index": 944,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "05_call",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "The parent calls Magic with one less depth,",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Turn needs careful reading. True means the engine",
+          "original_character_index": 200,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "Our parent has depth two and engine turn",
+          "original_character_index": 403,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "The parent remains suspended with its vector and",
+          "original_character_index": 595,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 4,
+          "start_phrase": "Alpha and beta are passed by value in",
+          "original_character_index": 753,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 5,
+          "start_phrase": "The shared board now describes the child's active",
+          "original_character_index": 952,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "06_reply",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "The White call reaches the same candidate-generation machinery.",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Follow the pawn from d two to d",
+          "original_character_index": 204,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "Before making it, this frame saves its own",
+          "original_character_index": 339,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "The pawn leaves d two and arrives on",
+          "original_character_index": 542,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 4,
+          "start_phrase": "The pawn's square contribution changes White's total. The",
+          "original_character_index": 739,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 5,
+          "start_phrase": "White calls Magic again: depth zero, turn true,",
+          "original_character_index": 942,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "07_leaf",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "At depth zero, the ordinary leaf returns the",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "The engine is Black, so a positive result",
+          "original_character_index": 191,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "Before White's pawn move the estimate was positive",
+          "original_character_index": 409,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "The displayed ledgers can omit equal king constants",
+          "original_character_index": 641,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 4,
+          "start_phrase": "The number returns to White's caller. It is",
+          "original_character_index": 838,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 5,
+          "start_phrase": "Do not lift the sample leaf straight to",
+          "original_character_index": 1036,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "08_undo_reply",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "White's frame resumes after its recursive call. Its",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "The caller restores both masks and both running",
+          "original_character_index": 168,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "Return Changes moves the White pawn back to",
+          "original_character_index": 382,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "Now compare against this frame's own parent snapshot.",
+          "original_character_index": 580,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 4,
+          "start_phrase": "Only after that restoration does the original loop",
+          "original_character_index": 796,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 5,
+          "start_phrase": "That loop may explore more White replies. Our",
+          "original_character_index": 1019,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "09_undo_candidate",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "When the White call eventually returns its result,",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Black now restores the masks and scores saved",
+          "original_character_index": 216,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "Return Changes moves Black's knight back from e",
+          "original_character_index": 438,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "The parent position now agrees across cells, counters,",
+          "original_character_index": 613,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 4,
+          "start_phrase": "Notice where the cutoff check appears. The original",
+          "original_character_index": 825,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 5,
+          "start_phrase": "The next candidate need not know which descendants",
+          "original_character_index": 1060,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "10_sibling",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Take another legal Black candidate: the pawn on",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "This is a sibling, a different child of",
+          "original_character_index": 199,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "The loop saves the destination piece and counter",
+          "original_character_index": 393,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "The pawn's square contribution changes differently from the",
+          "original_character_index": 600,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 4,
+          "start_phrase": "Descendants must still be searched. Immediate static pictures",
+          "original_character_index": 871,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 5,
+          "start_phrase": "When this sibling finishes, it too must return",
+          "original_character_index": 1039,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "11_memory",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "The picture may show many visited positions, but",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Call frames hold local variables and vector objects.",
+          "original_character_index": 195,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "At a simplified level, live move-list memory depends",
+          "original_character_index": 411,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "That saving is a trade. The manual protocol",
+          "original_character_index": 618,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 4,
+          "start_phrase": "The deadline guard may return zero early; the",
+          "original_character_index": 825,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 5,
+          "start_phrase": "Profiling counters, elapsed time and search knowledge continue",
+          "original_character_index": 993,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "12_source_loop",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Here is the actual source beside the completed",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Watch the matching source lines follow the motion.",
+          "original_character_index": 222,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "For the ordinary two-square moves in this episode,",
+          "original_character_index": 467,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "The original depth-zero leaf and bound updates belong",
+          "original_character_index": 702,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 4,
+          "start_phrase": "En passant, castling and promotion impose additional restoration",
+          "original_character_index": 947,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 5,
+          "start_phrase": "The board is back. The caller keeps what",
+          "original_character_index": 1205,
+          "trigger": "phrase_start"
+        }
+      ]
+    }
+  ]
+}

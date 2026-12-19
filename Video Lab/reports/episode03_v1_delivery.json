@@ -1,0 +1,26 @@
+{
+  "state": "complete",
+  "created_utc": "2026-12-02T11:56:31.398270+00:00",
+  "file": "renders/episode03-v1/Mr_Bits_Episode03_The_Rules_Behind_Every_Move_Bella_1080p.mp4",
+  "bytes": 197860840,
+  "sha256": "87347618d2bd0e0bba187ec3431c9e97937514e9427e5a94811f7f97fcb02b62",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "decoded_frames": 31659,
+  "decoded_video_seconds": 1055.3,
+  "decoded_audio_seconds": 1055.3,
+  "voice_choice": "Bella",
+  "chapters": 13,
+  "caption_blocks": 284,
+  "audio_master_sha256": "a660a4e14ffde2a6de5a43289fc6ea5f67f93252a6330dc90a727c561c23fbe1",
+  "silent_video_sha256": "94458d2e55f1b716ddb742f24534d6a7d10b507e931117c48838a506d74650bd",
+  "checks": {
+    "full_video_decode": true,
+    "full_audio_decode": true,
+    "complete_audio_duration": true,
+    "embedded_chapters": 13,
+    "embedded_captions": 284
+  },
+  "review_note": "First complete review cut. Automated checks and inspected frames do not establish that it surpasses another film or replace a human full listen/watch."
+}

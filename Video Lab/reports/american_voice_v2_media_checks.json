@@ -1,0 +1,126 @@
+{
+  "note": "Signal diagnostic only. Pitch does not establish perceived gender or accent. This script cannot listen to a voice.",
+  "previews_checked": 10,
+  "rows": [
+    {
+      "choice": "M1",
+      "variation": 1,
+      "file": "audio/generated/voice-design/M1/usv1/M11.mp3",
+      "decode": "pass",
+      "checksum": "pass",
+      "decoded_seconds": 26.201,
+      "analyzed_periodic_frames": 372,
+      "approx_median_f0_hz": 110.0,
+      "approx_q25_f0_hz": 100.0,
+      "approx_q75_f0_hz": 123.3
+    },
+    {
+      "choice": "M2",
+      "variation": 1,
+      "file": "audio/generated/voice-design/M2/usv1/M21.mp3",
+      "decode": "pass",
+      "checksum": "pass",
+      "decoded_seconds": 24.607,
+      "analyzed_periodic_frames": 296,
+      "approx_median_f0_hz": 127.5,
+      "approx_q25_f0_hz": 115.9,
+      "approx_q75_f0_hz": 152.4
+    },
+    {
+      "choice": "M3",
+      "variation": 1,
+      "file": "audio/generated/voice-design/M3/usv1/M31.mp3",
+      "decode": "pass",
+      "checksum": "pass",
+      "decoded_seconds": 26.828,
+      "analyzed_periodic_frames": 404,
+      "approx_median_f0_hz": 103.6,
+      "approx_q25_f0_hz": 93.6,
+      "approx_q75_f0_hz": 116.2
+    },
+    {
+      "choice": "M4",
+      "variation": 1,
+      "file": "audio/generated/voice-design/M4/usv1/M41.mp3",
+      "decode": "pass",
+      "checksum": "pass",
+      "decoded_seconds": 26.358,
+      "analyzed_periodic_frames": 291,
+      "approx_median_f0_hz": 115.9,
+      "approx_q25_f0_hz": 104.6,
+      "approx_q75_f0_hz": 126.0
+    },
+    {
+      "choice": "M5",
+      "variation": 1,
+      "file": "audio/generated/voice-design/M5/usv1/M51.mp3",
+      "decode": "pass",
+      "checksum": "pass",
+      "decoded_seconds": 25.078,
+      "analyzed_periodic_frames": 291,
+      "approx_median_f0_hz": 115.1,
+      "approx_q25_f0_hz": 104.9,
+      "approx_q75_f0_hz": 132.2
+    },
+    {
+      "choice": "F1",
+      "variation": 1,
+      "file": "audio/generated/voice-design/F1/usv2/F11.mp3",
+      "decode": "pass",
+      "checksum": "pass",
+      "decoded_seconds": 27.559,
+      "analyzed_periodic_frames": 476,
+      "approx_median_f0_hz": 198.8,
+      "approx_q25_f0_hz": 161.6,
+      "approx_q75_f0_hz": 250.0
+    },
+    {
+      "choice": "F2",
+      "variation": 1,
+      "file": "audio/generated/voice-design/F2/usv2/F21.mp3",
+      "decode": "pass",
+      "checksum": "pass",
+      "decoded_seconds": 26.358,
+      "analyzed_periodic_frames": 521,
+      "approx_median_f0_hz": 202.5,
+      "approx_q25_f0_hz": 177.8,
+      "approx_q75_f0_hz": 242.4
+    },
+    {
+      "choice": "F3",
+      "variation": 1,
+      "file": "audio/generated/voice-design/F3/usv2/F31.mp3",
+      "decode": "pass",
+      "checksum": "pass",
+      "decoded_seconds": 27.794,
+      "analyzed_periodic_frames": 547,
+      "approx_median_f0_hz": 195.1,
+      "approx_q25_f0_hz": 164.9,
+      "approx_q75_f0_hz": 222.2
+    },
+    {
+      "choice": "F4",
+      "variation": 1,
+      "file": "audio/generated/voice-design/F4/usv2/F41.mp3",
+      "decode": "pass",
+      "checksum": "pass",
+      "decoded_seconds": 28.682,
+      "analyzed_periodic_frames": 492,
+      "approx_median_f0_hz": 190.5,
+      "approx_q25_f0_hz": 159.6,
+      "approx_q75_f0_hz": 246.2
+    },
+    {
+      "choice": "F5",
+      "variation": 1,
+      "file": "audio/generated/voice-design/F5/usv2/F51.mp3",
+      "decode": "pass",
+      "checksum": "pass",
+      "decoded_seconds": 26.436,
+      "analyzed_periodic_frames": 484,
+      "approx_median_f0_hz": 186.0,
+      "approx_q25_f0_hz": 163.3,
+      "approx_q75_f0_hz": 222.2
+    }
+  ]
+}

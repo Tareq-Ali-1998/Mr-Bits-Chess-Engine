@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mr. Bits · American voice auditions</title>
+<style>
+:root{--ink:#14202b;--muted:#63717e;--paper:#f5f1e8;--blue:#2b59ff;--teal:#0b8f83;--line:#14202b20}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 'Segoe UI',Arial,sans-serif}
+body:before{content:'';position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(#14202b0b .7px,transparent .7px);background-size:10px 10px}
+main{position:relative;max-width:1280px;margin:auto;padding:43px 38px 42px}
+.brand{display:flex;align-items:center;gap:14px;font-weight:700;letter-spacing:.13em;font-size:12px}
+.mark{display:grid;grid-template-columns:repeat(4,5px);gap:3px}.mark b{width:5px;height:5px;background:var(--blue)}.mark b:nth-child(3n){background:#b77918}
+.eyebrow{margin:47px 0 12px;font:11px/1.5 Consolas,monospace;letter-spacing:.19em;color:var(--teal)}
+h1{font-size:clamp(38px,5vw,66px);font-weight:550;letter-spacing:-.055em;line-height:1.04;margin:0 0 19px;max-width:900px}
+.intro{max-width:800px;color:var(--muted);font-size:17px;line-height:1.65;margin:0 0 18px}
+.revision{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 18px}.revision>span{border:1px solid #2b59ff2e;color:var(--blue);background:#edf1ff;padding:5px 9px;border-radius:6px;font:10px/1.5 Consolas,monospace;letter-spacing:.08em}.revision p{margin:0;color:var(--muted);font-size:12px}
+.chosen-note{display:flex;align-items:flex-start;gap:14px;margin:0 0 20px;padding:15px 18px;border:1px solid #0b8f8338;border-left:4px solid var(--teal);background:#e7f2eb;border-radius:9px}.chosen-note>strong{white-space:nowrap;color:#08776c;font:700 13px/1.8 Consolas,monospace}.chosen-note p{font-size:12px;line-height:1.8;margin:0;color:#315b54}
+.listening-note{display:flex;align-items:center;gap:9px;color:var(--teal);font-size:12px;margin:0 0 29px}.listening-note:before{content:'';width:6px;height:6px;border-radius:50%;background:var(--teal)}
+.toolbar{display:flex;justify-content:space-between;align-items:center;gap:20px;margin:0 0 19px}
+.filters{display:flex;gap:6px;padding:5px;background:#eae5da;border:1px solid #14202b0b;border-radius:13px}
+.filters button{display:flex;align-items:center;gap:9px;border:0;border-radius:9px;background:transparent;color:var(--muted);padding:10px 15px;font:600 13px/1.3 'Segoe UI',Arial,sans-serif;cursor:pointer}
+.filters button[aria-pressed=true]{background:#fffdfa;color:var(--ink);box-shadow:0 2px 6px #14202b0c}
+.filters button span{font:11px Consolas,monospace;color:var(--muted)}
+.filters button:focus-visible,audio:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.count{color:var(--muted);font:12px/1.5 Consolas,monospace}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.voice-group{margin:0 0 30px}.group-header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0 0 15px;padding:8px 0 0}.group-header h2{display:flex;align-items:center;gap:11px;font-size:23px;font-weight:600;letter-spacing:-.03em;line-height:1.2;margin:0}.group-header h2 span{font:11px/1.4 Consolas,monospace;color:var(--muted);letter-spacing:0}.group-header p{margin:0;color:var(--teal);font:11px/1.5 Consolas,monospace;letter-spacing:.025em}
+.card{display:flex;flex-direction:column;background:#fffdfa;border:1px solid var(--line);border-radius:19px;padding:24px 23px 22px;box-shadow:0 10px 32px #14202b04;transition:border-color .2s,box-shadow .2s}
+.card.playing{border-color:var(--blue);box-shadow:0 10px 34px #2b59ff16}
+.card.selected{border:2px solid var(--teal);padding:23px 22px 21px;box-shadow:0 10px 32px #0b8f8310}.card.selected.playing{border-color:var(--blue)}.chosen-badge{align-self:flex-start;border-radius:5px;background:#e7f2eb;color:#08776c;padding:4px 7px;margin:-4px 0 13px;font:700 9px/1.6 Consolas,monospace;letter-spacing:.045em}
+.card-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:17px}
+.letter{display:grid;place-items:center;min-width:52px;height:46px;padding:0 8px;background:#edf1ff;color:var(--blue);border-radius:12px;font:24px/1 Consolas,monospace}
+.duration{font:11px/1.4 Consolas,monospace;color:var(--muted)}
+.badges{display:flex;gap:7px;align-items:center;flex-wrap:wrap;margin-bottom:15px}.badges span{font-size:10px;line-height:1.5}
+.accent{display:inline-flex;align-items:center;gap:5px;padding:4px 8px;color:#08776c;background:#e9f4f0;border-radius:6px}.accent span{font-size:7px}.gender{color:var(--muted);padding:4px 6px}
+.card h3{font-size:24px;line-height:1.17;font-weight:600;letter-spacing:-.035em;margin:0 0 11px}
+.direction{color:var(--muted);font-size:13px;line-height:1.65;margin:0 0 15px;overflow-wrap:anywhere}.preview-wrap{margin-top:auto}
+.soundline{height:33px;display:flex;align-items:center;gap:4px;margin:7px 0 0}.soundline i{flex:1;background:#d6dcef;border-radius:3px;height:var(--bar)}.playing .soundline i{background:var(--blue)}
+audio{display:block;width:100%;height:43px;margin:15px 0 14px;accent-color:var(--blue)}
+.pick{font-size:11px;color:var(--muted);margin:0}.pick strong{color:var(--blue);font:700 13px Consolas,monospace}
+.script{margin-top:27px;padding:24px 27px;background:#ece8dd;border-radius:15px;display:grid;grid-template-columns:153px 1fr;gap:22px}
+.script h3{margin:0;color:var(--teal);font:11px/1.8 Consolas,monospace;text-transform:uppercase;letter-spacing:.08em}.script p{margin:0;font-size:14px;line-height:1.9}
+footer{margin-top:21px;display:flex;justify-content:space-between;gap:24px;font-size:11px;color:var(--muted)}footer p{margin:0;max-width:785px}footer span{white-space:nowrap}
+@media(max-width:1050px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){main{padding:27px 19px 32px}.grid{grid-template-columns:1fr}.eyebrow{margin-top:34px}.intro{font-size:15px}.toolbar{align-items:flex-start;flex-direction:column;gap:10px}.filters{width:100%}.filters button{justify-content:center;flex:1;padding:10px 9px}.group-header{align-items:flex-start;flex-direction:column;gap:7px}.script{grid-template-columns:1fr;gap:12px;padding:22px}footer{display:block}footer span{display:block;margin-top:12px}.card{padding:23px}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}}
+</style></head><body><main>
+<div class="brand"><div class="mark" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div><span>MR. BITS / VOICE STUDIO</span></div>
+<p class="eyebrow">TEN ORIGINAL AMERICAN VOICE DESIGNS</p><h1>The voice<br>of Mr. Bits.</h1>
+<p class="intro">F5 has been chosen for the channel. The complete audition set stays here for reference: five male and five female American-accent designs, all reading the same passage.</p>
+<div class="revision"><span>REVISION 2</span><p>Five refreshed female auditions · Male auditions unchanged · F1–F5 all included</p></div>
+<div class="chosen-note" role="status"><strong>F5 selected</strong><p>Expressive Female Storyteller · usv2. Saved as the reusable channel voice for English, third-person narration.</p></div>
+<p class="listening-note">No music. No autoplay. Starting one voice pauses the others.</p>
+<div class="toolbar"><div class="filters" role="group" aria-label="Filter voice designs">
+<button type="button" data-filter="all" aria-pressed="true">All <span>10</span></button>
+<button type="button" data-filter="male" aria-pressed="false">Men <span>5</span></button>
+<button type="button" data-filter="female" aria-pressed="false">Women <span>5</span></button>
+</div><span class="count" role="status" aria-live="polite">Showing 10 of 10 voices</span></div>
+<div class="voice-choices" aria-label="Voice audition previews"><section class="voice-group" data-group="male" aria-labelledby="group-male">
+          <div class="group-header"><h2 id="group-male">Men <span>5 voices</span></h2><p>M1 · M2 · M3 · M4 · M5</p></div>
+          <div class="grid"><article class="card" data-design="M1" data-gender="male" data-selected="false">
+          <div class="card-top"><span class="letter">M1</span><span class="duration">26.2 sec</span></div>
+          
+          <div class="badges"><span class="accent"><span aria-hidden="true">●</span> American accent</span><span class="gender">Male voice</span></div>
+          <h3>Warm Storyteller</h3><p class="direction">Warm baritone; reassuring, curious and composed.</p>
+          <div class="preview-wrap"><div class="soundline" aria-hidden="true"><i style="--bar:10px"></i><i style="--bar:24px"></i><i style="--bar:15px"></i><i style="--bar:33px"></i><i style="--bar:28px"></i><i style="--bar:25px"></i><i style="--bar:24px"></i><i style="--bar:25px"></i><i style="--bar:28px"></i><i style="--bar:33px"></i><i style="--bar:15px"></i><i style="--bar:24px"></i><i style="--bar:10px"></i><i style="--bar:23px"></i><i style="--bar:13px"></i><i style="--bar:30px"></i><i style="--bar:24px"></i><i style="--bar:20px"></i><i style="--bar:18px"></i><i style="--bar:18px"></i><i style="--bar:20px"></i><i style="--bar:24px"></i><i style="--bar:30px"></i><i style="--bar:13px"></i><i style="--bar:23px"></i></div>
+          <audio controls preload="metadata" src="audio/generated/voice-design/M1/usv1/M11.mp3" aria-label="Listen to M1: Warm Storyteller"></audio>
+          <p class="pick">Audition <strong>M1</strong> remains available for comparison.</p></div>
+        </article><article class="card" data-design="M2" data-gender="male" data-selected="false">
+          <div class="card-top"><span class="letter">M2</span><span class="duration">24.6 sec</span></div>
+          
+          <div class="badges"><span class="accent"><span aria-hidden="true">●</span> American accent</span><span class="gender">Male voice</span></div>
+          <h3>Curious Builder</h3><p class="direction">Clear tenor; friendly energy and crisp explanations.</p>
+          <div class="preview-wrap"><div class="soundline" aria-hidden="true"><i style="--bar:10px"></i><i style="--bar:24px"></i><i style="--bar:15px"></i><i style="--bar:33px"></i><i style="--bar:28px"></i><i style="--bar:25px"></i><i style="--bar:24px"></i><i style="--bar:25px"></i><i style="--bar:28px"></i><i style="--bar:33px"></i><i style="--bar:15px"></i><i style="--bar:24px"></i><i style="--bar:10px"></i><i style="--bar:23px"></i><i style="--bar:13px"></i><i style="--bar:30px"></i><i style="--bar:24px"></i><i style="--bar:20px"></i><i style="--bar:18px"></i><i style="--bar:18px"></i><i style="--bar:20px"></i><i style="--bar:24px"></i><i style="--bar:30px"></i><i style="--bar:13px"></i><i style="--bar:23px"></i></div>
+          <audio controls preload="metadata" src="audio/generated/voice-design/M2/usv1/M21.mp3" aria-label="Listen to M2: Curious Builder"></audio>
+          <p class="pick">Audition <strong>M2</strong> remains available for comparison.</p></div>
+        </article><article class="card" data-design="M3" data-gender="male" data-selected="false">
+          <div class="card-top"><span class="letter">M3</span><span class="duration">26.8 sec</span></div>
+          
+          <div class="badges"><span class="accent"><span aria-hidden="true">●</span> American accent</span><span class="gender">Male voice</span></div>
+          <h3>Quiet Documentarian</h3><p class="direction">Deep mature voice; measured, intimate documentary delivery.</p>
+          <div class="preview-wrap"><div class="soundline" aria-hidden="true"><i style="--bar:10px"></i><i style="--bar:24px"></i><i style="--bar:15px"></i><i style="--bar:33px"></i><i style="--bar:28px"></i><i style="--bar:25px"></i><i style="--bar:24px"></i><i style="--bar:25px"></i><i style="--bar:28px"></i><i style="--bar:33px"></i><i style="--bar:15px"></i><i style="--bar:24px"></i><i style="--bar:10px"></i><i style="--bar:23px"></i><i style="--bar:13px"></i><i style="--bar:30px"></i><i style="--bar:24px"></i><i style="--bar:20px"></i><i style="--bar:18px"></i><i style="--bar:18px"></i><i style="--bar:20px"></i><i style="--bar:24px"></i><i style="--bar:30px"></i><i style="--bar:13px"></i><i style="--bar:23px"></i></div>
+          <audio controls preload="metadata" src="audio/generated/voice-design/M3/usv1/M31.mp3" aria-label="Listen to M3: Quiet Documentarian"></audio>
+          <p class="pick">Audition <strong>M3</strong> remains available for comparison.</p></div>
+        </article><article class="card" data-design="M4" data-gender="male" data-selected="false">
+          <div class="card-top"><span class="letter">M4</span><span class="duration">26.4 sec</span></div>
+          
+          <div class="badges"><span class="accent"><span aria-hidden="true">●</span> American accent</span><span class="gender">Male voice</span></div>
+          <h3>Analytical Companion</h3><p class="direction">Textured mid-low voice; grounded and conversational.</p>
+          <div class="preview-wrap"><div class="soundline" aria-hidden="true"><i style="--bar:10px"></i><i style="--bar:24px"></i><i style="--bar:15px"></i><i style="--bar:33px"></i><i style="--bar:28px"></i><i style="--bar:25px"></i><i style="--bar:24px"></i><i style="--bar:25px"></i><i style="--bar:28px"></i><i style="--bar:33px"></i><i style="--bar:15px"></i><i style="--bar:24px"></i><i style="--bar:10px"></i><i style="--bar:23px"></i><i style="--bar:13px"></i><i style="--bar:30px"></i><i style="--bar:24px"></i><i style="--bar:20px"></i><i style="--bar:18px"></i><i style="--bar:18px"></i><i style="--bar:20px"></i><i style="--bar:24px"></i><i style="--bar:30px"></i><i style="--bar:13px"></i><i style="--bar:23px"></i></div>
+          <audio controls preload="metadata" src="audio/generated/voice-design/M4/usv1/M41.mp3" aria-label="Listen to M4: Analytical Companion"></audio>
+          <p class="pick">Audition <strong>M4</strong> remains available for comparison.</p></div>
+        </article><article class="card" data-design="M5" data-gender="male" data-selected="false">
+          <div class="card-top"><span class="letter">M5</span><span class="duration">25.1 sec</span></div>
+          
+          <div class="badges"><span class="accent"><span aria-hidden="true">●</span> American accent</span><span class="gender">Male voice</span></div>
+          <h3>Friendly Mentor</h3><p class="direction">Natural mid-range voice; patient, confident teaching.</p>
+          <div class="preview-wrap"><div class="soundline" aria-hidden="true"><i style="--bar:10px"></i><i style="--bar:24px"></i><i style="--bar:15px"></i><i style="--bar:33px"></i><i style="--bar:28px"></i><i style="--bar:25px"></i><i style="--bar:24px"></i><i style="--bar:25px"></i><i style="--bar:28px"></i><i style="--bar:33px"></i><i style="--bar:15px"></i><i style="--bar:24px"></i><i style="--bar:10px"></i><i style="--bar:23px"></i><i style="--bar:13px"></i><i style="--bar:30px"></i><i style="--bar:24px"></i><i style="--bar:20px"></i><i style="--bar:18px"></i><i style="--bar:18px"></i><i style="--bar:20px"></i><i style="--bar:24px"></i><i style="--bar:30px"></i><i style="--bar:13px"></i><i style="--bar:23px"></i></div>
+          <audio controls preload="metadata" src="audio/generated/voice-design/M5/usv1/M51.mp3" aria-label="Listen to M5: Friendly Mentor"></audio>
+          <p class="pick">Audition <strong>M5</strong> remains available for comparison.</p></div>
+        </article></div>
+        </section><section class="voice-group" data-group="female" aria-labelledby="group-female">
+          <div class="group-header"><h2 id="group-female">Women <span>5 voices</span></h2><p>F1 · F2 · F3 · F4 · F5</p></div>
+          <div class="grid"><article class="card" data-design="F1" data-gender="female" data-selected="false">
+          <div class="card-top"><span class="letter">F1</span><span class="duration">27.6 sec</span></div>
+          
+          <div class="badges"><span class="accent"><span aria-hidden="true">●</span> American accent</span><span class="gender">Female voice</span></div>
+          <h3>Warm Female Guide</h3><p class="direction">Warm, clear feminine voice; gentle storytelling.</p>
+          <div class="preview-wrap"><div class="soundline" aria-hidden="true"><i style="--bar:10px"></i><i style="--bar:24px"></i><i style="--bar:15px"></i><i style="--bar:33px"></i><i style="--bar:28px"></i><i style="--bar:25px"></i><i style="--bar:24px"></i><i style="--bar:25px"></i><i style="--bar:28px"></i><i style="--bar:33px"></i><i style="--bar:15px"></i><i style="--bar:24px"></i><i style="--bar:10px"></i><i style="--bar:23px"></i><i style="--bar:13px"></i><i style="--bar:30px"></i><i style="--bar:24px"></i><i style="--bar:20px"></i><i style="--bar:18px"></i><i style="--bar:18px"></i><i style="--bar:20px"></i><i style="--bar:24px"></i><i style="--bar:30px"></i><i style="--bar:13px"></i><i style="--bar:23px"></i></div>
+          <audio controls preload="metadata" src="audio/generated/voice-design/F1/usv2/F11.mp3" aria-label="Listen to F1: Warm Female Guide"></audio>
+          <p class="pick">Audition <strong>F1</strong> remains available for comparison.</p></div>
+        </article><article class="card" data-design="F2" data-gender="female" data-selected="false">
+          <div class="card-top"><span class="letter">F2</span><span class="duration">26.4 sec</span></div>
+          
+          <div class="badges"><span class="accent"><span aria-hidden="true">●</span> American accent</span><span class="gender">Female voice</span></div>
+          <h3>Bright Female Explainer</h3><p class="direction">Bright feminine voice; curious and articulate.</p>
+          <div class="preview-wrap"><div class="soundline" aria-hidden="true"><i style="--bar:10px"></i><i style="--bar:24px"></i><i style="--bar:15px"></i><i style="--bar:33px"></i><i style="--bar:28px"></i><i style="--bar:25px"></i><i style="--bar:24px"></i><i style="--bar:25px"></i><i style="--bar:28px"></i><i style="--bar:33px"></i><i style="--bar:15px"></i><i style="--bar:24px"></i><i style="--bar:10px"></i><i style="--bar:23px"></i><i style="--bar:13px"></i><i style="--bar:30px"></i><i style="--bar:24px"></i><i style="--bar:20px"></i><i style="--bar:18px"></i><i style="--bar:18px"></i><i style="--bar:20px"></i><i style="--bar:24px"></i><i style="--bar:30px"></i><i style="--bar:13px"></i><i style="--bar:23px"></i></div>
+          <audio controls preload="metadata" src="audio/generated/voice-design/F2/usv2/F21.mp3" aria-label="Listen to F2: Bright Female Explainer"></audio>
+          <p class="pick">Audition <strong>F2</strong> remains available for comparison.</p></div>
+        </article><article class="card" data-design="F3" data-gender="female" data-selected="false">
+          <div class="card-top"><span class="letter">F3</span><span class="duration">27.8 sec</span></div>
+          
+          <div class="badges"><span class="accent"><span aria-hidden="true">●</span> American accent</span><span class="gender">Female voice</span></div>
+          <h3>Clear Female Narrator</h3><p class="direction">Clear feminine voice; composed documentary delivery.</p>
+          <div class="preview-wrap"><div class="soundline" aria-hidden="true"><i style="--bar:10px"></i><i style="--bar:24px"></i><i style="--bar:15px"></i><i style="--bar:33px"></i><i style="--bar:28px"></i><i style="--bar:25px"></i><i style="--bar:24px"></i><i style="--bar:25px"></i><i style="--bar:28px"></i><i style="--bar:33px"></i><i style="--bar:15px"></i><i style="--bar:24px"></i><i style="--bar:10px"></i><i style="--bar:23px"></i><i style="--bar:13px"></i><i style="--bar:30px"></i><i style="--bar:24px"></i><i style="--bar:20px"></i><i style="--bar:18px"></i><i style="--bar:18px"></i><i style="--bar:20px"></i><i style="--bar:24px"></i><i style="--bar:30px"></i><i style="--bar:13px"></i><i style="--bar:23px"></i></div>
+          <audio controls preload="metadata" src="audio/generated/voice-design/F3/usv2/F31.mp3" aria-label="Listen to F3: Clear Female Narrator"></audio>
+          <p class="pick">Audition <strong>F3</strong> remains available for comparison.</p></div>
+        </article><article class="card" data-design="F4" data-gender="female" data-selected="false">
+          <div class="card-top"><span class="letter">F4</span><span class="duration">28.7 sec</span></div>
+          
+          <div class="badges"><span class="accent"><span aria-hidden="true">●</span> American accent</span><span class="gender">Female voice</span></div>
+          <h3>Confident Female Teacher</h3><p class="direction">Full feminine voice; calm, patient teaching.</p>
+          <div class="preview-wrap"><div class="soundline" aria-hidden="true"><i style="--bar:10px"></i><i style="--bar:24px"></i><i style="--bar:15px"></i><i style="--bar:33px"></i><i style="--bar:28px"></i><i style="--bar:25px"></i><i style="--bar:24px"></i><i style="--bar:25px"></i><i style="--bar:28px"></i><i style="--bar:33px"></i><i style="--bar:15px"></i><i style="--bar:24px"></i><i style="--bar:10px"></i><i style="--bar:23px"></i><i style="--bar:13px"></i><i style="--bar:30px"></i><i style="--bar:24px"></i><i style="--bar:20px"></i><i style="--bar:18px"></i><i style="--bar:18px"></i><i style="--bar:20px"></i><i style="--bar:24px"></i><i style="--bar:30px"></i><i style="--bar:13px"></i><i style="--bar:23px"></i></div>
+          <audio controls preload="metadata" src="audio/generated/voice-design/F4/usv2/F41.mp3" aria-label="Listen to F4: Confident Female Teacher"></audio>
+          <p class="pick">Audition <strong>F4</strong> remains available for comparison.</p></div>
+        </article><article class="card selected" data-design="F5" data-gender="female" data-selected="true">
+          <div class="card-top"><span class="letter">F5</span><span class="duration">26.4 sec</span></div>
+          <span class="chosen-badge">CHOSEN CHANNEL VOICE</span>
+          <div class="badges"><span class="accent"><span aria-hidden="true">●</span> American accent</span><span class="gender">Female voice</span></div>
+          <h3>Expressive Female Storyteller</h3><p class="direction">Expressive feminine voice; natural and conversational.</p>
+          <div class="preview-wrap"><div class="soundline" aria-hidden="true"><i style="--bar:10px"></i><i style="--bar:24px"></i><i style="--bar:15px"></i><i style="--bar:33px"></i><i style="--bar:28px"></i><i style="--bar:25px"></i><i style="--bar:24px"></i><i style="--bar:25px"></i><i style="--bar:28px"></i><i style="--bar:33px"></i><i style="--bar:15px"></i><i style="--bar:24px"></i><i style="--bar:10px"></i><i style="--bar:23px"></i><i style="--bar:13px"></i><i style="--bar:30px"></i><i style="--bar:24px"></i><i style="--bar:20px"></i><i style="--bar:18px"></i><i style="--bar:18px"></i><i style="--bar:20px"></i><i style="--bar:24px"></i><i style="--bar:30px"></i><i style="--bar:13px"></i><i style="--bar:23px"></i></div>
+          <audio controls preload="metadata" src="audio/generated/voice-design/F5/usv2/F51.mp3" aria-label="Listen to F5: Expressive Female Storyteller"></audio>
+          <p class="pick"><strong>F5</strong> is the chosen voice for Mr. Bits.</p></div>
+        </article></div>
+        </section></div>
+<section class="script"><h3>The shared<br>audition passage</h3><p>Before a chess engine can choose a move, it has to imagine what comes next. A move. A reply. Another possibility. Mr. Bits is a chess engine built in C plus plus. It explores those futures by changing one board, following a branch, and returning exactly to where it started. Every move fits into sixteen bits. The story is how those small decisions make a much larger search possible.</p></section>
+<footer><p>The selected preview has been saved as the reusable ElevenLabs channel voice. These are audition recordings; the episode narration is recorded separately.</p><span>English · Third-person narration</span></footer>
+</main><script>
+const cards=[...document.querySelectorAll('.card')];
+const players=[...document.querySelectorAll('audio')];
+const filters=[...document.querySelectorAll('[data-filter]')];
+const groups=[...document.querySelectorAll('[data-group]')];
+for(const audio of players){
+  audio.addEventListener('play',()=>{
+    for(const other of players){
+      if(other!==audio)other.pause();
+      other.closest('.card').classList.toggle('playing',other===audio);
+    }
+  });
+  for(const event of ['pause','ended'])audio.addEventListener(event,()=>audio.closest('.card').classList.remove('playing'));
+}
+for(const button of filters){
+  button.addEventListener('click',()=>{
+    const gender=button.dataset.filter;
+    for(const filter of filters)filter.setAttribute('aria-pressed',String(filter===button));
+    for(const group of groups)group.hidden=gender!=='all'&&group.dataset.group!==gender;
+    let visible=0;
+    for(const card of cards){
+      card.hidden=gender!=='all'&&card.dataset.gender!==gender;
+      if(card.hidden)card.querySelector('audio').pause();
+      else visible++;
+    }
+    document.querySelector('.count').textContent=`Showing ${visible} of ${cards.length} voices`;
+  });
+}
+</script></body></html>

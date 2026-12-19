@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="mrbits-source" content="1:09c44bf0282447327ebb14c9486eee067f216a69669552f6b9458ebc564dce7a">
+<title>EPISODE_01_SCRIPT.md</title>
+<style>
+
+body{font-family:Segoe UI,Arial,sans-serif;font-size:15px;line-height:1.65;
+  color:#243247;background:white;max-width:1100px;margin:2rem auto;padding:0 26px;
+  overflow-wrap:break-word}
+h1,h2,h3,h4{line-height:1.3}h1,h2{color:#2354a5}
+a{color:#2563eb}table{border-collapse:collapse;max-width:100%;margin:1em 0}
+th,td{border:1px solid #cbd5e1;padding:.45em .65em;text-align:left;vertical-align:top}
+th{background:#edf3fc}blockquote{border-left:4px solid #60a5fa;margin:1em 0;
+  padding:.2em 1em;background:#eff6ff}pre{padding:1em;overflow:auto;background:#f3f5f8;
+  border-radius:6px;line-height:1.45}code{font-family:Consolas,monospace;font-size:.9em}
+img{max-width:100%}pre code{font-size:inherit}.mermaid{background:transparent}
+@media print{body{max-width:none;margin:0;font-size:10.5pt}h1,h2,h3{break-after:avoid}
+  pre,blockquote{break-inside:avoid}a{color:inherit}}
+
+pre { line-height: 125%; }
+td.linenos .normal { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+span.linenos { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+td.linenos .special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+pre .hll { background-color: #ffffcc }
+pre { background: #f8f8f8; }
+pre .c { color: #3D7B7B; font-style: italic } /* Comment */
+pre .err { border: 1px solid #F00 } /* Error */
+pre .k { color: #008000; font-weight: bold } /* Keyword */
+pre .o { color: #666 } /* Operator */
+pre .ch { color: #3D7B7B; font-style: italic } /* Comment.Hashbang */
+pre .cm { color: #3D7B7B; font-style: italic } /* Comment.Multiline */
+pre .cp { color: #9C6500 } /* Comment.Preproc */
+pre .cpf { color: #3D7B7B; font-style: italic } /* Comment.PreprocFile */
+pre .c1 { color: #3D7B7B; font-style: italic } /* Comment.Single */
+pre .cs { color: #3D7B7B; font-style: italic } /* Comment.Special */
+pre .gd { color: #A00000 } /* Generic.Deleted */
+pre .ge { font-style: italic } /* Generic.Emph */
+pre .ges { font-weight: bold; font-style: italic } /* Generic.EmphStrong */
+pre .gr { color: #E40000 } /* Generic.Error */
+pre .gh { color: #000080; font-weight: bold } /* Generic.Heading */
+pre .gi { color: #008400 } /* Generic.Inserted */
+pre .go { color: #717171 } /* Generic.Output */
+pre .gp { color: #000080; font-weight: bold } /* Generic.Prompt */
+pre .gs { font-weight: bold } /* Generic.Strong */
+pre .gu { color: #800080; font-weight: bold } /* Generic.Subheading */
+pre .gt { color: #04D } /* Generic.Traceback */
+pre .kc { color: #008000; font-weight: bold } /* Keyword.Constant */
+pre .kd { color: #008000; font-weight: bold } /* Keyword.Declaration */
+pre .kn { color: #008000; font-weight: bold } /* Keyword.Namespace */
+pre .kp { color: #008000 } /* Keyword.Pseudo */
+pre .kr { color: #008000; font-weight: bold } /* Keyword.Reserved */
+pre .kt { color: #B00040 } /* Keyword.Type */
+pre .m { color: #666 } /* Literal.Number */
+pre .s { color: #BA2121 } /* Literal.String */
+pre .na { color: #687822 } /* Name.Attribute */
+pre .nb { color: #008000 } /* Name.Builtin */
+pre .nc { color: #00F; font-weight: bold } /* Name.Class */
+pre .no { color: #800 } /* Name.Constant */
+pre .nd { color: #A2F } /* Name.Decorator */
+pre .ni { color: #717171; font-weight: bold } /* Name.Entity */
+pre .ne { color: #CB3F38; font-weight: bold } /* Name.Exception */
+pre .nf { color: #00F } /* Name.Function */
+pre .nl { color: #767600 } /* Name.Label */
+pre .nn { color: #00F; font-weight: bold } /* Name.Namespace */
+pre .nt { color: #008000; font-weight: bold } /* Name.Tag */
+pre .nv { color: #19177C } /* Name.Variable */
+pre .ow { color: #A2F; font-weight: bold } /* Operator.Word */
+pre .w { color: #BBB } /* Text.Whitespace */
+pre .mb { color: #666 } /* Literal.Number.Bin */
+pre .mf { color: #666 } /* Literal.Number.Float */
+pre .mh { color: #666 } /* Literal.Number.Hex */
+pre .mi { color: #666 } /* Literal.Number.Integer */
+pre .mo { color: #666 } /* Literal.Number.Oct */
+pre .sa { color: #BA2121 } /* Literal.String.Affix */
+pre .sb { color: #BA2121 } /* Literal.String.Backtick */
+pre .sc { color: #BA2121 } /* Literal.String.Char */
+pre .dl { color: #BA2121 } /* Literal.String.Delimiter */
+pre .sd { color: #BA2121; font-style: italic } /* Literal.String.Doc */
+pre .s2 { color: #BA2121 } /* Literal.String.Double */
+pre .se { color: #AA5D1F; font-weight: bold } /* Literal.String.Escape */
+pre .sh { color: #BA2121 } /* Literal.String.Heredoc */
+pre .si { color: #A45A77; font-weight: bold } /* Literal.String.Interpol */
+pre .sx { color: #008000 } /* Literal.String.Other */
+pre .sr { color: #A45A77 } /* Literal.String.Regex */
+pre .s1 { color: #BA2121 } /* Literal.String.Single */
+pre .ss { color: #19177C } /* Literal.String.Symbol */
+pre .bp { color: #008000 } /* Name.Builtin.Pseudo */
+pre .fm { color: #00F } /* Name.Function.Magic */
+pre .vc { color: #19177C } /* Name.Variable.Class */
+pre .vg { color: #19177C } /* Name.Variable.Global */
+pre .vi { color: #19177C } /* Name.Variable.Instance */
+pre .vm { color: #19177C } /* Name.Variable.Magic */
+pre .il { color: #666 } /* Literal.Number.Integer.Long */
+</style>
+</head>
+<body>
+<h1 id="mr-bits---episode-01-one-board-many-futures">Mr. Bits - Episode 01: One Board, Many Futures</h1>
+<div style="border-left:5px solid #B77918;background:#FFF3DB;color:#5A411B;padding:12px 16px"><strong>Preserved V1 script - earlier ivory direction.</strong> The first cut, its narration and source material remain available. The <a href="EPISODE_01_V3_SCRIPT.html">V3 teaching cut</a> expands the explanation. The text below records the earlier production.</div>
+<div style="border-left:5px solid #2B59FF;background:#EDF1FF;color:#18244A;padding:12px 16px"><strong>English narration. Curious programmers. Third-person, engine-focused storytelling.</strong> Mr. Bits is a C++ chess engine; this is a film about its engineering, not a C++ language tutorial.</div>
+<p><strong>Complete episode review cut — 1 December 2026.</strong> The approved <strong>F5 · usv2</strong> voice narrates the rendered fifteen-minute episode: <strong><a href="../WATCH_EPISODE_V1.html">watch the preserved V1 cut</a></strong>. This reference contains <strong>1931 spoken words</strong> and twelve chapters. The tables below preserve the original editorial planning windows; actual playback follows the <a href="../renders/episode01/timeline.json">measured final timeline</a>. Full-file decoding and automated audio/caption checks passed. A full human listening review has not been claimed.</p>
+<h2 id="timing-and-audio-contract">Timing and audio contract</h2>
+<p>The chapter starts, visual cues and pause budgets below are the original proposed edit. The completed film aligns its animation to measured F5 narration; the watch page uses those actual chapter starts. The rules remain the same for revisions: never crop a final word or phoneme to force a target duration, and never overlap two narration clips. Preserve at least 0.35 seconds after the complete utterance; listen to the actual tail, rather than assuming waveform silence proves completion. If a section exceeds its window, revise the edit or narration before locking the final timeline.</p>
+<p>The cumulative proposed visual-pause allowance is <strong>102 seconds</strong>. Estimated speaking rates are planning values, not a direction to accelerate generated audio. Music and effects may continue underneath speech at suitable levels, but narration remains one unbroken, intelligible voice at a time.</p>
+<p><strong>Source of truth:</strong> <a href="episode01.storyboard.json">episode01.storyboard.json</a>. This readable script is generated from that storyboard, so chapter narration, timing and sources agree.</p>
+<h2 id="at-a-glance">At a glance</h2>
+<table>
+<thead>
+<tr>
+<th>Target interval</th>
+<th>Chapter</th>
+<th style="text-align:right">Spoken words</th>
+<th style="text-align:right">Visual-pause allowance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>00:00-01:05</td>
+<td>A decision hidden inside a board</td>
+<td style="text-align:right">142</td>
+<td style="text-align:right">8 s</td>
+</tr>
+<tr>
+<td>01:05-02:15</td>
+<td>Why another ply changes the problem</td>
+<td style="text-align:right">154</td>
+<td style="text-align:right">8 s</td>
+</tr>
+<tr>
+<td>02:15-03:40</td>
+<td>What is there, and where is it?</td>
+<td style="text-align:right">175</td>
+<td style="text-align:right">9 s</td>
+</tr>
+<tr>
+<td>03:40-04:55</td>
+<td>A move in sixteen bits</td>
+<td style="text-align:right">163</td>
+<td style="text-align:right">7 s</td>
+</tr>
+<tr>
+<td>04:55-06:05</td>
+<td>Prepare geometry once</td>
+<td style="text-align:right">161</td>
+<td style="text-align:right">7 s</td>
+</tr>
+<tr>
+<td>06:05-08:10</td>
+<td>Borrow a future, then return it</td>
+<td style="text-align:right">238</td>
+<td style="text-align:right">18 s</td>
+</tr>
+<tr>
+<td>08:10-09:25</td>
+<td>Update what changed</td>
+<td style="text-align:right">169</td>
+<td style="text-align:right">8 s</td>
+</tr>
+<tr>
+<td>09:25-10:45</td>
+<td>The opponent gets a vote</td>
+<td style="text-align:right">174</td>
+<td style="text-align:right">8 s</td>
+</tr>
+<tr>
+<td>10:45-12:05</td>
+<td>A reason to stop</td>
+<td style="text-align:right">173</td>
+<td style="text-align:right">9 s</td>
+</tr>
+<tr>
+<td>12:05-13:20</td>
+<td>Order the work, respect the clock</td>
+<td style="text-align:right">162</td>
+<td style="text-align:right">8 s</td>
+</tr>
+<tr>
+<td>13:20-14:25</td>
+<td>One search unit in a larger system</td>
+<td style="text-align:right">144</td>
+<td style="text-align:right">7 s</td>
+</tr>
+<tr>
+<td>14:25-15:00</td>
+<td>The next questions</td>
+<td style="text-align:right">76</td>
+<td style="text-align:right">5 s</td>
+</tr>
+</tbody>
+</table>
+<h2 id="authorship-and-fact-boundaries">Authorship and fact boundaries</h2>
+<p>The main technical story follows the original custom <code>Kernel.cpp</code>: compact move representation, masks, tables, manual make/search/return restoration, incremental scoring and search bounds. The current persistent-worker protocol is introduced as a later architectural evolution. Legal-search refinements, quiescence and trained neural variants receive a brief, explicitly later chapter card. Their code must not be presented as the original 2022-2023 implementation.</p>
+<p>No rating, six-opening-move claim, human-rating conversion, memory-free claim, universal speed ranking or invented benchmark appears in this narration. The opening configuration and historical rating need separate verification before any achievement graphic is added. Stockfish support is acknowledged without making current testing settings the subject of this introductory film.</p>
+<p>The visual identity proposed in <a href="../research/CREATIVE_DIRECTION.html">Creative direction</a> remains a production direction to validate in a pilot. Technical values and source details follow <a href="../research/ENGINE_FACTS.html">Engine facts</a>.</p>
+<h2 id="01---a-decision-hidden-inside-a-board">01 - A decision hidden inside a board</h2>
+<p><strong>Target: 00:00-01:05 | 142 words | 8 s visual-pause allowance.</strong></p>
+<h3 id="narration">Narration</h3>
+<p>A chessboard can look completely still. But ask a computer to choose its next move, and that quiet position opens into a crowd of possible futures. A promising move. An awkward reply. A capture that looks brilliant until something captures back.</p>
+<p>This is Mr. Bits, a chess engine written in C plus plus. Its story is about the engineering inside that decision: how a position is represented, how a future is explored, and how the program returns to try another one.</p>
+<p>The project began around 2022 and 2023, when its creator was doing competitive programming beside a friend who had started playing chess. The friend asked a simple question: could he code a chess engine?</p>
+<p>What followed became a long-running personal project. And its most revealing idea is surprisingly small: explore another future, without needing another complete world to keep it in.</p>
+<h3 id="what-the-viewer-sees">What the viewer sees</h3>
+<table>
+<thead>
+<tr>
+<th>Relative cue</th>
+<th>Picture / action</th>
+<th>On-screen text</th>
+<th>Production check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>+00:00-00:15</td>
+<td>Hold a correctly oriented board; one candidate route opens into possible replies.</td>
+<td>ONE POSITION</td>
+<td>Illustrative candidates, not claimed engine rankings. White at bottom; a1 dark.</td>
+</tr>
+<tr>
+<td>+00:15-00:31</td>
+<td>The active route becomes the Mr. Bits coordinate-to-bit motif; reveal the engine title.</td>
+<td>MR. BITS · C++ CHESS ENGINE</td>
+<td>Keep the title compact and the board present.</td>
+</tr>
+<tr>
+<td>+00:31-00:50</td>
+<td>Brief abstract split between chess and competitive programming; show the friend's question.</td>
+<td>Can you code a chess engine?</td>
+<td>No fabricated personal photographs; use an abstract scene unless creator supplies assets.</td>
+</tr>
+<tr>
+<td>+00:50-01:05</td>
+<td>Return to one board and several translucent futures; establish the teal parent-state bracket.</td>
+<td>ONE BOARD. MANY FUTURES.</td>
+<td>Let the last phrase finish before the next chapter.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="source-notes">Source notes</h3>
+<ul>
+<li><a href="../../README.html">README.md</a>: Creator-reported origin story, 2022–2023 period and original-engine ownership.</li>
+<li><a href="../../lichess-bot-master/engines/Kernel.cpp#L2603">Kernel.cpp:2603</a>: Original make/search/restore loop.</li>
+</ul>
+<h2 id="02---why-another-ply-changes-the-problem">02 - Why another ply changes the problem</h2>
+<p><strong>Target: 01:05-02:15 | 154 words | 8 s visual-pause allowance.</strong></p>
+<h3 id="narration-1">Narration</h3>
+<p>Start with a familiar move: the White pawn goes from e two to e four. Black gets a reply, and White gets another choice after that. One move by one side is called a ply. Searching six plies means looking through six alternating choices, rather than six complete White-and-Black pairs.</p>
+<p>Now imagine a simplified tree where every position offers thirty choices. One level has thirty branches. Two levels have nine hundred. After six levels, there are seven hundred and twenty-nine million paths to the leaves. Real chess does not keep a fixed branching factor, and this is not a measured Mr. Bits node count. It is an illustration of the pressure.</p>
+<p>Every operation repeated at a node joins that multiplication. Finding the pieces. Carrying a move. Updating a score. Copying state. Saving a little work once may be unremarkable. Saving it throughout a search can change how much useful thinking fits inside the clock.</p>
+<h3 id="what-the-viewer-sees-1">What the viewer sees</h3>
+<table>
+<thead>
+<tr>
+<th>Relative cue</th>
+<th>Picture / action</th>
+<th>On-screen text</th>
+<th>Production check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>+00:00-00:18</td>
+<td>Animate e2e4 and the legal reply c7c5; label alternating levels as plies.</td>
+<td>1 PLY = ONE SIDE'S MOVE</td>
+<td>Validate this line in the production chess fixture.</td>
+</tr>
+<tr>
+<td>+00:18-00:46</td>
+<td>Grow a stylized tree from 30 to 900 to 30^6; expand density without pretending every drawn line is present.</td>
+<td>TOY MODEL: 30 CHOICES AT EVERY PLY</td>
+<td>Label 729,000,000 leaf paths as illustrative, not benchmark telemetry.</td>
+</tr>
+<tr>
+<td>+00:46-01:10</td>
+<td>Zoom into one visited node; show four small work tokens repeating across the tree.</td>
+<td>SMALL COST × MANY NODES</td>
+<td>The camera settles before explaining the four tokens.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="source-notes-1">Source notes</h3>
+<ul>
+<li><a href="../../lichess-bot-master/engines/Kernel.cpp#L2450">Kernel.cpp:2450</a>: Recursive search decreases remaining depth per move.</li>
+<li><a href="../../Video%20Lab/research/ENGINE_FACTS.html">ENGINE_FACTS.md</a>: Growth illustration is editorial mathematics, not an engine measurement.</li>
+</ul>
+<h2 id="03---what-is-there-and-where-is-it">03 - What is there, and where is it?</h2>
+<p><strong>Target: 02:15-03:40 | 175 words | 9 s visual-pause allowance.</strong></p>
+<h3 id="narration-2">Narration</h3>
+<p>Mr. Bits keeps two complementary views of the position. The first is a grid: eight rows, eight columns, with a byte-sized cell for each square. A small piece code identifies the type, and another bit distinguishes White. The grid answers a direct question: what is on this square?</p>
+<p>Two more integers answer a different question: where are White's pieces, and where are Black's? Each is a sixty-four-bit occupancy mask. A set bit marks an occupied square for that color.</p>
+<p>To visit the moving side's pieces, the search copies its mask, finds the most significant set bit, and clears that bit from the local copy. Lookup tables translate the bit into a row and column. The loop continues until no occupied bits remain. It does not need to inspect every empty square just to locate pieces.</p>
+<p>The grid still matters: occupancy alone cannot tell a rook from a pawn. Movement counters and the surrounding state also retain information that a board image cannot show. These structures work together; none is a complete chess position by itself.</p>
+<h3 id="what-the-viewer-sees-2">What the viewer sees</h3>
+<table>
+<thead>
+<tr>
+<th>Relative cue</th>
+<th>Picture / action</th>
+<th>On-screen text</th>
+<th>Production check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>+00:00-00:22</td>
+<td>Lift a grid square into a byte tile; highlight type and color fields, then return it to the board.</td>
+<td>GRID: WHAT IS ON A SQUARE?</td>
+<td>Use original low-four-bit piece codes: White knight 1011; Black knight 0011.</td>
+</tr>
+<tr>
+<td>+00:22-00:42</td>
+<td>Slide aligned White and Black 64-lamp panels beside the board.</td>
+<td>MASKS: WHERE ARE THE PIECES?</td>
+<td>Actual engine mapping is a8=bit0 and h1=bit63; do not use library a1-first indexing.</td>
+</tr>
+<tr>
+<td>+00:42-01:09</td>
+<td>Highlight the local mask's highest set bit, connect it to its square, clear the local copy and repeat.</td>
+<td>FIND · VISIT · CLEAR LOCAL BIT</td>
+<td>Do not clear the live position mask; while(nonzero) protects the MSB operation.</td>
+</tr>
+<tr>
+<td>+01:09-01:25</td>
+<td>Connect grid, masks and movement counters into one compact state panel.</td>
+<td>COMPLEMENTARY VIEWS</td>
+<td>Do not label the small payload as total engine memory.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="source-notes-2">Source notes</h3>
+<ul>
+<li><a href="../../lichess-bot-master/engines/Kernel.cpp#L23">Kernel.cpp:23</a>: Board, counters and occupancy-mask declarations.</li>
+<li><a href="../../lichess-bot-master/engines/Kernel.cpp#L533">Kernel.cpp:533</a>: Piece codes and board initialization.</li>
+<li><a href="../../lichess-bot-master/engines/Kernel.cpp#L574">Kernel.cpp:574</a>: a8-first bit/square lookup tables.</li>
+<li><a href="../../lichess-bot-master/engines/Kernel.cpp#L2457">Kernel.cpp:2457</a>: Occupied-piece iteration through the copied mask.</li>
+</ul>
+<h2 id="04---a-move-in-sixteen-bits">04 - A move in sixteen bits</h2>
+<p><strong>Target: 03:40-04:55 | 163 words | 7 s visual-pause allowance.</strong></p>
+<h3 id="narration-3">Narration</h3>
+<p>A move does not need to travel through the search as a sentence. Mr. Bits packs it into sixteen bits: two bytes.</p>
+<p>A row has eight possible values, so three bits are enough. The same is true of a column. A source row, source column, destination row and destination column therefore take twelve bits altogether. Four more are reserved for the move type, including promotions, castling and en passant.</p>
+<p>Return to e two to e four. In this engine's top-to-bottom row convention, those coordinates are six, four, four, four. With the ordinary-move tag, they become hexadecimal zero nine two six. Each colored section of the ribbon still points back to the coordinate it represents.</p>
+<p>Shifts and masks recover the fields when the program needs them. That compact token can sit inside a move list, enter a recursive call, and identify the move that must later be reversed. The benefit is not a magical number. It is a consistent representation used throughout the work.</p>
+<h3 id="what-the-viewer-sees-3">What the viewer sees</h3>
+<table>
+<thead>
+<tr>
+<th>Relative cue</th>
+<th>Picture / action</th>
+<th>On-screen text</th>
+<th>Production check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>+00:00-00:16</td>
+<td>Pull four coordinate labels from e2e4 into four groups of three cells.</td>
+<td>4 COORDINATES × 3 BITS = 12 BITS</td>
+<td>Source row6,col4; destination row4,col4.</td>
+</tr>
+<tr>
+<td>+00:16-00:39</td>
+<td>Add the four-bit move tag and resolve the complete ribbon.</td>
+<td>0000  /  100  /  100  /  100  /  110</td>
+<td>High-to-low: tag, destination column, destination row, source column, source row. Ordinary tag=0.</td>
+</tr>
+<tr>
+<td>+00:39-00:59</td>
+<td>Decode the ribbon into e2 and e4, then show decimal and hexadecimal values.</td>
+<td>e2e4 → 2342 → 0x0926</td>
+<td>No alternate 6-bit-from/6-bit-to encoding.</td>
+</tr>
+<tr>
+<td>+00:59-01:15</td>
+<td>Carry the same two-byte token through a move list into the active search path.</td>
+<td>ONE MOVE TOKEN THROUGH THE SEARCH</td>
+<td>No large code listing; a short verified encoding expression may annotate the final hold.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="source-notes-3">Source notes</h3>
+<ul>
+<li><a href="../../lichess-bot-master/engines/Kernel.cpp#L594">Kernel.cpp:594</a>: Packed move construction in precomputation.</li>
+<li><a href="../../lichess-bot-master/engines/Kernel.cpp#L1529">Kernel.cpp:1529</a>: Move-field decoding and move-tag handling.</li>
+</ul>
+<h2 id="05---prepare-geometry-once">05 - Prepare geometry once</h2>
+<p><strong>Target: 04:55-06:05 | 161 words | 7 s visual-pause allowance.</strong></p>
+<h3 id="narration-4">Narration</h3>
+<p>Some questions depend on the position. Others depend only on the geometry of the board. A knight's possible jumps from a square do not need to be rediscovered every time a new position reaches that square.</p>
+<p>Before searching, Mr. Bits prepares movement tables. Knights and kings have short step lists. Rooks and bishops have directional rays. Queens combine the two kinds of sliding movement. Pawn candidates account for their direction.</p>
+<p>These are possibilities on an otherwise empty board, not a precalculated chess game. During search, the actual position still decides what a ray can reach. A friendly piece blocks it. An enemy piece can be captured, and then the ray stops. Special moves need their own state-dependent checks.</p>
+<p>The prepared information is reused inside a worker. That is a deliberate memory trade: keep useful geometry available, and remove repeated construction from a much more frequently executed path. Preparing the table once matters just as much as having the table at all.</p>
+<h3 id="what-the-viewer-sees-4">What the viewer sees</h3>
+<table>
+<thead>
+<tr>
+<th>Relative cue</th>
+<th>Picture / action</th>
+<th>On-screen text</th>
+<th>Production check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>+00:00-00:18</td>
+<td>Show a knight's fixed jumps from one square; stamp them onto a preparation card.</td>
+<td>BOARD GEOMETRY</td>
+<td>Potential geometric steps are distinct from legal moves in a full position.</td>
+</tr>
+<tr>
+<td>+00:18-00:42</td>
+<td>Build bishop/rook ray cards, then combine them into queen geometry.</td>
+<td>PREPARE ONCE PER WORKER</td>
+<td>No animation that suggests the entire future game tree is stored.</td>
+</tr>
+<tr>
+<td>+00:42-01:00</td>
+<td>Restore occupied pieces; stop a ray at a friendly blocker, then demonstrate capture-and-stop.</td>
+<td>THE POSITION STILL MATTERS</td>
+<td>Use legal fixture arrangements.</td>
+</tr>
+<tr>
+<td>+01:00-01:10</td>
+<td>Show prepared cards being read repeatedly as nodes change.</td>
+<td>REUSE THE ANSWER</td>
+<td>Avoid invented timing or speedup counters.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="source-notes-4">Source notes</h3>
+<ul>
+<li><a href="../../lichess-bot-master/engines/Kernel.cpp#L594">Kernel.cpp:594</a>: Empty-board move geometry tables.</li>
+<li><a href="../../lichess-bot-master/engines/Kernel.cpp#L1229">Kernel.cpp:1229</a>: Runtime occupancy and special-move logic.</li>
+<li><a href="../../lichess-bot-master/engines/Kernel.cpp#L2863">Kernel.cpp:2863</a>: One-time table construction guard.</li>
+</ul>
+<h2 id="06---borrow-a-future-then-return-it">06 - Borrow a future, then return it</h2>
+<p><strong>Target: 06:05-08:10 | 238 words | 18 s visual-pause allowance.</strong></p>
+<h3 id="narration-5">Narration</h3>
+<p>Now comes the loop at the heart of the original Kernel. Suppose a candidate move captures a piece. The search needs to see the resulting position, explore replies, and then try a different candidate from exactly the same parent.</p>
+<p>One approach would be to copy a complete board for each child. The original recursive hot path takes another approach. Before changing the current board, it remembers the information needed for the return: the destination's piece and movement counter, the occupancy masks, and the two running scores.</p>
+<p>Then Make Changes commits the move. The program calls its recursive search, named Magic, for the other side with one less ply remaining. For a moment, this board belongs to that possible future.</p>
+<p>When the call returns, the caller restores the saved masks and scores. Return Changes restores the board cells and counters. Those two parts together complete the undo. Calling Return Changes alone is not the whole restoration protocol.</p>
+<p>The next candidate therefore starts from the same parent, rather than from the previous candidate's leftovers. An ordinary move or capture involves two board squares. En passant touches a third square, and castling involves four. Those special cases are why reversible state deserves so much attention.</p>
+<p>Memory is still being used for saved values, move lists, tables and the active call stack. The important saving is more precise: this path does not keep a separate complete board for every future it visits.</p>
+<h3 id="what-the-viewer-sees-5">What the viewer sees</h3>
+<table>
+<thead>
+<tr>
+<th>Relative cue</th>
+<th>Picture / action</th>
+<th>On-screen text</th>
+<th>Production check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>+00:00-00:18</td>
+<td>Settle on one validated capture position; retain a teal parent bracket throughout.</td>
+<td>THE PARENT POSITION</td>
+<td>Use the original manual restoration protocol, not the later RAII guard. Fixture: hero_knight_capture (f3d4), prepared by its explicit legal history.</td>
+</tr>
+<tr>
+<td>+00:18-00:42</td>
+<td>Save captured piece/counter, masks and scores onto a small state rail; animate commitment.</td>
+<td>REMEMBER → MAKE</td>
+<td>The rail represents the actual saved information, not a whole-board snapshot.</td>
+</tr>
+<tr>
+<td>+00:42-01:06</td>
+<td>Follow one child reply down the active path; keep siblings faint and waiting.</td>
+<td>Magic(depth − 1, other side, …)</td>
+<td>A short source-label annotation appears only after the visual mechanism is clear.</td>
+</tr>
+<tr>
+<td>+01:06-01:31</td>
+<td>Return from the child, restore masks/scores, then restore cells/counters; compare with the saved parent.</td>
+<td>RESTORE GLOBALS + ReturnChanges</td>
+<td>Animate data restoration explicitly; do not reverse the entire movie as a substitute.</td>
+</tr>
+<tr>
+<td>+01:31-01:51</td>
+<td>Show compact en-passant and castling touched-square examples.</td>
+<td>2 SQUARES · 3 SQUARES · 4 SQUARES</td>
+<td>Use white_en_passant and white_castling fixtures. Promotion uses white_promotion if shown; it retains a two-square footprint. Do not silently use the later Black EP fix as original code.</td>
+</tr>
+<tr>
+<td>+01:51-02:05</td>
+<td>Pull back to one board and an active-path stack, while previously visited branches fade away.</td>
+<td>KEEP THE RETURN PATH, NOT EVERY VISITED BOARD</td>
+<td>Do not display total RAM or claim zero memory.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="source-notes-5">Source notes</h3>
+<ul>
+<li><a href="../../lichess-bot-master/engines/Kernel.cpp#L2603">Kernel.cpp:2603</a>: Saved values and make/search/restore sequence in original recursion.</li>
+<li><a href="../../lichess-bot-master/engines/Kernel.cpp#L1529">Kernel.cpp:1529</a>: MakeChanges branches.</li>
+<li><a href="../../lichess-bot-master/engines/Kernel.cpp#L2071">Kernel.cpp:2071</a>: ReturnChanges restores board/counter cells; caller restores masks/scores.</li>
+</ul>
+<h2 id="07---update-what-changed">07 - Update what changed</h2>
+<p><strong>Target: 08:10-09:25 | 169 words | 8 s visual-pause allowance.</strong></p>
+<h3 id="narration-6">Narration</h3>
+<p>The same principle appears in the original evaluation. A position has material on the board, but it also matters where that material stands. Mr. Bits combines piece values with piece-square contributions, and keeps running totals for the engine and its opponent.</p>
+<p>Move a knight from one square to another. Its old square contribution leaves the total, and its new contribution enters. If the move captures something, the captured piece's material and square contribution leave the opponent's total. A promotion changes the material as well.</p>
+<p>The initial totals are calculated when the state is set up. They are then maintained as moves are made. At an ordinary leaf in the original Kernel, the static score is simply the engine's total minus the opponent's. The leaf does not recount every piece just to reconstruct that sum.</p>
+<p>This is an estimate of the position, not a proof of its eventual result. The search still has to discover what each side can do next. Efficient bookkeeping makes those repeated estimates cheaper to obtain.</p>
+<h3 id="what-the-viewer-sees-6">What the viewer sees</h3>
+<table>
+<thead>
+<tr>
+<th>Relative cue</th>
+<th>Picture / action</th>
+<th>On-screen text</th>
+<th>Production check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>+00:00-00:18</td>
+<td>Reveal two running balance panels beside the board: engine and opponent.</td>
+<td>MATERIAL + SQUARE CONTRIBUTIONS</td>
+<td>Use actual table contributions if numbers are displayed.</td>
+</tr>
+<tr>
+<td>+00:18-00:43</td>
+<td>Move a knight; subtract the old square tile and add the new one. Follow with a capture adjustment.</td>
+<td>UPDATE THE DELTA</td>
+<td>Contribution amounts must follow the selected engine color and audited table.</td>
+</tr>
+<tr>
+<td>+00:43-01:03</td>
+<td>Resolve the maintained totals into their difference at a leaf.</td>
+<td>engineScore − opponentScore</td>
+<td>Original handcrafted score is engine-perspective; do not label it universally White-perspective.</td>
+</tr>
+<tr>
+<td>+01:03-01:15</td>
+<td>Return the estimate to a tree leaf; keep the opponent's reply visible beyond it.</td>
+<td>AN ESTIMATE, USED BY SEARCH</td>
+<td>No win-probability label.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="source-notes-6">Source notes</h3>
+<ul>
+<li><a href="../../lichess-bot-master/engines/Kernel.cpp#L497">Kernel.cpp:497</a>: Initial running-score construction.</li>
+<li><a href="../../lichess-bot-master/engines/Kernel.cpp#L1549">Kernel.cpp:1549</a>: Incremental movement/capture contributions.</li>
+<li><a href="../../lichess-bot-master/engines/Kernel.cpp#L2452">Kernel.cpp:2452</a>: Original ordinary static leaf expression.</li>
+</ul>
+<h2 id="08---the-opponent-gets-a-vote">08 - The opponent gets a vote</h2>
+<p><strong>Target: 09:25-10:45 | 174 words | 8 s visual-pause allowance.</strong></p>
+<h3 id="narration-7">Narration</h3>
+<p>A collection of good-looking positions is not yet a chess decision. The opponent is allowed to choose the reply that causes the most trouble.</p>
+<p>That is the alternating logic inside Magic. On the engine's turn, a larger engine-perspective score is preferred. On the opponent's turn, a smaller one is preferred. Values travel back up the tree through those alternating choices.</p>
+<p>Take a small illustrative branch. One move offers outcomes of three and eight, depending on the opponent's reply. The engine cannot count on eight. An opponent minimizing its score can choose three. Another move might reliably offer four. Looking at the largest leaf alone would have selected the wrong branch.</p>
+<p>Recursion turns this repeated rule into a reusable procedure. Make one candidate. Ask the same question from the child. Receive a score. Restore the parent. Continue.</p>
+<p>The diagram shows many possibilities at once so the reasoning is visible. The depth-first program follows an active path through them. Its display can look like a whole tree while its working state follows a much narrower route.</p>
+<h3 id="what-the-viewer-sees-7">What the viewer sees</h3>
+<table>
+<thead>
+<tr>
+<th>Relative cue</th>
+<th>Picture / action</th>
+<th>On-screen text</th>
+<th>Production check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>+00:00-00:20</td>
+<td>Build a small alternating tree using explicit engine/max and opponent/min labels.</td>
+<td>ENGINE: HIGHER · OPPONENT: LOWER</td>
+<td>Toy search values, not analysis of the visible chess position.</td>
+</tr>
+<tr>
+<td>+00:20-00:46</td>
+<td>Back up min(3,8)=3; compare that branch with a branch returning4.</td>
+<td>THE OPPONENT CAN CHOOSE 3</td>
+<td>Animate the opponent choice before lifting its score toward the root.</td>
+</tr>
+<tr>
+<td>+00:46-01:08</td>
+<td>Trace make/call/return/restore through the tree; reveal only the current path at full opacity.</td>
+<td>THE SAME QUESTION, ONE LEVEL DEEPER</td>
+<td>Keep exact turn alternation.</td>
+</tr>
+<tr>
+<td>+01:08-01:20</td>
+<td>Resolve the backed-up choice at the root and retain the alternative branch for the next bounds example.</td>
+<td>VALUES RETURN THROUGH CHOICES</td>
+<td>Explain this as the minimax model, not a claim that every deployed variant searches every branch.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="source-notes-7">Source notes</h3>
+<ul>
+<li><a href="../../lichess-bot-master/engines/Kernel.cpp#L2450">Kernel.cpp:2450</a>: Recursive Magic entry.</li>
+<li><a href="../../lichess-bot-master/engines/Kernel.cpp#L2621">Kernel.cpp:2621</a>: Max/min score and bound updates.</li>
+</ul>
+<h2 id="09---a-reason-to-stop">09 - A reason to stop</h2>
+<p><strong>Target: 10:45-12:05 | 173 words | 9 s visual-pause allowance.</strong></p>
+<h3 id="narration-8">Narration</h3>
+<p>Once useful information has returned from one branch, it can limit how much work another branch deserves. This is the idea behind alpha-beta pruning.</p>
+<p>Suppose the root already has a candidate returning four in this illustrative search. Another candidate leads to an opponent's choice. The first reply examined there returns two.</p>
+<p>That branch is a minimum: after seeing two, its final value can only be two or lower. Looking at more opponent replies might make it worse for the engine. It cannot turn that minimum into something above four. The root already has a better option, so the remaining replies in that branch do not need to be examined.</p>
+<p>The visible cutoff is the consequence of a bound. It is not a prediction that the unexplored moves look boring.</p>
+<p>Mr. Bits updates alpha and beta as values return, and stops a branch when the bounds meet. This reasoning belongs to the tree being searched, with its evaluation and depth limits. It does not turn a finite search into a proof of perfect chess.</p>
+<h3 id="what-the-viewer-sees-8">What the viewer sees</h3>
+<table>
+<thead>
+<tr>
+<th>Relative cue</th>
+<th>Picture / action</th>
+<th>On-screen text</th>
+<th>Production check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>+00:00-00:18</td>
+<td>Pin the root's known4 to a brass threshold bar; begin the second branch.</td>
+<td>ROOT ALREADY HAS 4</td>
+<td>All values explicitly marked illustrative.</td>
+</tr>
+<tr>
+<td>+00:18-00:43</td>
+<td>Reveal the minimizing reply2; lower that branch's upper bound to≤2.</td>
+<td>THIS MINIMUM IS NOW ≤ 2</td>
+<td>Pause before the cutoff so the viewer can predict it.</td>
+</tr>
+<tr>
+<td>+00:43-01:06</td>
+<td>Terminate the remaining sibling edges with dashed rose stops while preserving the proof labels.</td>
+<td>≤ 2 CANNOT BEAT 4</td>
+<td>Do not show unknown leaves as measured losing scores.</td>
+</tr>
+<tr>
+<td>+01:06-01:20</td>
+<td>Show the alpha/beta interval meeting, then return to the board and its finite horizon.</td>
+<td>A BOUND IN THE SEARCHED TREE</td>
+<td>No claim that experimental top-K deletion has this guarantee.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="source-notes-8">Source notes</h3>
+<ul>
+<li><a href="../../lichess-bot-master/engines/Kernel.cpp#L2621">Kernel.cpp:2621</a>: Alpha/beta updates and beta&lt;=alpha cutoff.</li>
+<li><a href="../../Video%20Lab/research/ENGINE_FACTS.html">ENGINE_FACTS.md</a>: Illustrative4-versus2 bound proof and selective-search distinction.</li>
+</ul>
+<h2 id="10---order-the-work-respect-the-clock">10 - Order the work, respect the clock</h2>
+<p><strong>Target: 12:05-13:20 | 162 words | 8 s visual-pause allowance.</strong></p>
+<h3 id="narration-9">Narration</h3>
+<p>A bound is more useful when it arrives early. Examine promising moves first, and a strong result may end later branches sooner. Change only the order of the same search tree, and the amount of work can change substantially.</p>
+<p>The original heuristic uses information such as captures, material differences and piece-square changes. It computes candidate scores and sorts them. Other ordering paths spend shallow searches to learn which moves to try first. Those two approaches have different costs.</p>
+<p>Some experimental policies also keep only a short list of candidates. That can reduce the tree, but it can remove a hidden tactical resource. Hard move-count reduction must remain distinct from a cutoff justified by alpha-beta bounds.</p>
+<p>The clock adds another constraint. Mr. Bits tries successive even depths, retaining completed work. If a deeper attempt runs out of time, its incomplete result is discarded. The aim is useful search finished before the deadline, rather than an impressive depth label attached to an unfinished decision.</p>
+<h3 id="what-the-viewer-sees-9">What the viewer sees</h3>
+<table>
+<thead>
+<tr>
+<th>Relative cue</th>
+<th>Picture / action</th>
+<th>On-screen text</th>
+<th>Production check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>+00:00-00:22</td>
+<td>Reorder the same toy leaves and replay the proof; reveal earlier cutoffs without changing leaf values.</td>
+<td>SAME TREE · EARLIER INFORMATION</td>
+<td>Toy visited-node counts may be shown only if derived from this exact replay.</td>
+</tr>
+<tr>
+<td>+00:22-00:42</td>
+<td>Show cheap heuristic tokens, then a separate shallow-search ordering pass.</td>
+<td>ORDERING ALSO HAS A COST</td>
+<td>No neural inference attributed to the original cheap heuristic.</td>
+</tr>
+<tr>
+<td>+00:42-00:58</td>
+<td>Introduce a visibly separate experimental shortlist card with a dotted omitted branch.</td>
+<td>TOP-K IS A TRADEOFF</td>
+<td>The original currently has top-four deletions at selected depths; do not depict all original pruning as safe bounds.</td>
+</tr>
+<tr>
+<td>+00:58-01:15</td>
+<td>Complete depths2,4,6; stop an unfinished later attempt and return to the last completed result.</td>
+<td>KEEP THE LAST COMPLETED ITERATION</td>
+<td>Do not use the later v3.0 measured-growth policy as original code.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="source-notes-9">Source notes</h3>
+<ul>
+<li><a href="../../lichess-bot-master/engines/Kernel.cpp#L1434">Kernel.cpp:1434</a>: Original cheap move heuristic.</li>
+<li><a href="../../lichess-bot-master/engines/Kernel.cpp#L2388">Kernel.cpp:2388</a>: Shallow-search ordering.</li>
+<li><a href="../../lichess-bot-master/engines/Kernel.cpp#L2517">Kernel.cpp:2517</a>: Experimental ordinary top-four candidate reduction.</li>
+<li><a href="../../lichess-bot-master/engines/Kernel.cpp#L2939">Kernel.cpp:2939</a>: Even-depth iterative deepening and incomplete-iteration handling.</li>
+</ul>
+<h2 id="11---one-search-unit-in-a-larger-system">11 - One search unit in a larger system</h2>
+<p><strong>Target: 13:20-14:25 | 144 words | 7 s visual-pause allowance.</strong></p>
+<h3 id="narration-10">Narration</h3>
+<p>So far, the explanation has followed one search unit. Around it sits an application that connects the engine to real games.</p>
+<p>An upstream Lichess bridge handles communication with the chess platform. The C plus plus UCI controller coordinates the custom Kernel workers and configured Stockfish support. A local database records game and search information for a browser dashboard. Each has a distinct job.</p>
+<p>Persistent Kernel processes exchange requests through pipes. Each worker owns its own board and search state. It is not a collection of threads all changing one shared board.</p>
+<p>The current configuration allows up to twenty-eight workers, with actual assignments limited by available workers and root moves. Splitting that root work introduces coordination, deadlines and uneven branches. More workers do not automatically mean a matching multiple of speed. That is the next layer of engineering, built around the search already explored here.</p>
+<h3 id="what-the-viewer-sees-10">What the viewer sees</h3>
+<table>
+<thead>
+<tr>
+<th>Relative cue</th>
+<th>Picture / action</th>
+<th>On-screen text</th>
+<th>Production check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>+00:00-00:19</td>
+<td>Pull outward from the single Kernel to the controller, upstream Lichess adapter and platform.</td>
+<td>KERNEL → CONTROLLER → LICHESS BRIDGE</td>
+<td>Use actual direction arrows for bidirectional protocol; credit the upstream bridge.</td>
+</tr>
+<tr>
+<td>+00:19-00:35</td>
+<td>Add configured Stockfish support and SQLite/dashboard paths as separate labeled components.</td>
+<td>DISTINCT RESPONSIBILITIES</td>
+<td>No six-opening-move or rating claim; assistance settings remain outside this conceptual benchmark-free story.</td>
+</tr>
+<tr>
+<td>+00:35-00:53</td>
+<td>Replicate the understood search unit into independent process panels connected by pipes.</td>
+<td>EACH WORKER HAS ITS OWN STATE</td>
+<td>Show root buckets, not one globally shared mutable board or shared alpha/beta bound.</td>
+</tr>
+<tr>
+<td>+00:53-01:05</td>
+<td>Show a configuration card with up-to28 and a smaller actual assignment example.</td>
+<td>CONFIGURATION: UP TO 28 WORKERS</td>
+<td>Not a measured speedup or a requirement to use28 active workers.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="source-notes-10">Source notes</h3>
+<ul>
+<li><a href="../../lichess-bot-master/engines/Engine%20UCI.cpp#L42">Engine UCI.cpp:42</a>: Current configured worker count.</li>
+<li><a href="../../lichess-bot-master/engines/Kernel%20Workers.hpp#L16">Kernel Workers.hpp:16</a>: Persistent worker processes and pipe I/O.</li>
+<li><a href="../../lichess-bot-master/engines/Chess%20State.hpp#L319">Chess State.hpp:319</a>: Root work assignment and available-worker limits.</li>
+<li><a href="../../README.html">README.md</a>: Outer architecture and upstream component credits.</li>
+</ul>
+<h2 id="12---the-next-questions">12 - The next questions</h2>
+<p><strong>Target: 14:25-15:00 | 76 words | 5 s visual-pause allowance.</strong></p>
+<h3 id="narration-11">Narration</h3>
+<p>Later versions add another chapter: legal-search refinements, tactical extensions, and experiments with trained neural evaluation. Those later additions should stay distinguishable from the creator's original engine.</p>
+<p>For now, the board returns to where this story began. A position. A choice. Many possible futures.</p>
+<p>Mr. Bits makes that choice through representations, prepared work, reversible changes and carefully ordered search. The next chapter can follow those same ideas outward: from one worker thinking, to a system coordinating many.</p>
+<h3 id="what-the-viewer-sees-11">What the viewer sees</h3>
+<table>
+<thead>
+<tr>
+<th>Relative cue</th>
+<th>Picture / action</th>
+<th>On-screen text</th>
+<th>Production check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>+00:00-00:12</td>
+<td>Show a compact timeline: original custom engine, then later search/neural/tooling experiments.</td>
+<td>LATER CHAPTERS: PARALLEL WORK · NEURAL EXPERIMENTS</td>
+<td>Respect authorship boundaries; do not imply later assisted code was part of the2022–2023 original.</td>
+</tr>
+<tr>
+<td>+00:12-00:30</td>
+<td>Resolve all panels back into the original board and the coordinate-to-bit motif.</td>
+<td>ONE BOARD. MANY FUTURES.</td>
+<td>Make the ending feel like a completed explanation, not a sudden interruption.</td>
+</tr>
+<tr>
+<td>+00:30-00:35</td>
+<td>Hold Mr. Bits title with concise source/component credits and next-chapter line.</td>
+<td>MR. BITS · INSIDE THE SEARCH</td>
+<td>Preserve the complete final utterance and measured audio tail; never fade or cut the last phoneme.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="source-notes-11">Source notes</h3>
+<ul>
+<li><a href="../../README.html">README.md</a>: Original versus later-assisted layers and component authorship.</li>
+<li><a href="../../lichess-bot-master/engines/Kernels/v3.0/HOW_V3_0_WORKS.html">HOW_V3_0_WORKS.md</a>: Later legal/quiescence/neural foundation, distinct from original Kernel.</li>
+</ul>
+<h2 id="validated-chess-fixtures">Validated chess fixtures</h2>
+<p>The storyboard contains machine-readable fixture histories and parent/result FENs, validated with python-chess. They illustrate legal moves rather than claimed engine rankings or benchmark results.</p>
+<table>
+<thead>
+<tr>
+<th>Fixture</th>
+<th>Action</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>opening</code></td>
+<td><code>e2e4 c7c5</code></td>
+<td>Alternating plies</td>
+</tr>
+<tr>
+<td><code>hero_knight_capture</code></td>
+<td><code>f3d4</code> after the recorded Sicilian-line history</td>
+<td>Make/restore and incremental knight/capture contributions</td>
+</tr>
+<tr>
+<td><code>white_en_passant</code></td>
+<td><code>e5d6</code></td>
+<td>Three touched squares</td>
+</tr>
+<tr>
+<td><code>white_castling</code></td>
+<td><code>e1g1</code></td>
+<td>Four touched squares</td>
+</tr>
+<tr>
+<td><code>white_promotion</code></td>
+<td><code>a7a8q</code></td>
+<td>Two squares and changed piece identity</td>
+</tr>
+</tbody>
+</table>
+<p>Use a clearly introduced illustrative position when moving from the opening to a later fixture. The original implementation's known Black en-passant scoring issue must not be hidden by silently showing later corrected code; the introductory en-passant illustration uses White.</p>
+<h2 id="voice-and-caption-preparation">Voice and caption preparation</h2>
+<ul>
+<li>Read <code>C plus plus</code> naturally; show <code>C++</code> in graphics. The film describes Mr. Bits rather than teaching the syntax of the language.</li>
+<li>Speak chess coordinates clearly: <code>e two to e four</code>; captions and board labels may use <code>e2e4</code>.</li>
+<li>Pronounce <code>0x0926</code> as <code>hexadecimal zero nine two six</code>, matching the audited packed move.</li>
+<li>Keep <code>MakeChanges</code>, <code>Magic</code>, and <code>ReturnChanges</code> consistent with the named source functions. Spoken text separates the words where that improves pronunciation.</li>
+<li>Use a pronunciation rehearsal for <code>en passant</code>, <code>minimax</code>, <code>UCI</code> and <code>alpha-beta</code> before full narration generation.</li>
+<li>Generate captions from the final approved narration and measured timings. Editorial chapter windows are not subtitle timestamps.</li>
+<li>The final end card starts only after the narrator has completed the last sentence, with an intact tail and a deliberate hold.</li>
+</ul>
+</body>
+</html>

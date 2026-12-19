@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="mrbits-source" content="1:841363f089107fb6d0e6f800d2ab0c26b8548b98999841d671083ce8c101c40b">
+<title>ENGINE_FACTS.md</title>
+<style>
+
+body{font-family:Segoe UI,Arial,sans-serif;font-size:15px;line-height:1.65;
+  color:#243247;background:white;max-width:1100px;margin:2rem auto;padding:0 26px;
+  overflow-wrap:break-word}
+h1,h2,h3,h4{line-height:1.3}h1,h2{color:#2354a5}
+a{color:#2563eb}table{border-collapse:collapse;max-width:100%;margin:1em 0}
+th,td{border:1px solid #cbd5e1;padding:.45em .65em;text-align:left;vertical-align:top}
+th{background:#edf3fc}blockquote{border-left:4px solid #60a5fa;margin:1em 0;
+  padding:.2em 1em;background:#eff6ff}pre{padding:1em;overflow:auto;background:#f3f5f8;
+  border-radius:6px;line-height:1.45}code{font-family:Consolas,monospace;font-size:.9em}
+img{max-width:100%}pre code{font-size:inherit}.mermaid{background:transparent}
+@media print{body{max-width:none;margin:0;font-size:10.5pt}h1,h2,h3{break-after:avoid}
+  pre,blockquote{break-inside:avoid}a{color:inherit}}
+
+pre { line-height: 125%; }
+td.linenos .normal { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+span.linenos { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+td.linenos .special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+pre .hll { background-color: #ffffcc }
+pre { background: #f8f8f8; }
+pre .c { color: #3D7B7B; font-style: italic } /* Comment */
+pre .err { border: 1px solid #F00 } /* Error */
+pre .k { color: #008000; font-weight: bold } /* Keyword */
+pre .o { color: #666 } /* Operator */
+pre .ch { color: #3D7B7B; font-style: italic } /* Comment.Hashbang */
+pre .cm { color: #3D7B7B; font-style: italic } /* Comment.Multiline */
+pre .cp { color: #9C6500 } /* Comment.Preproc */
+pre .cpf { color: #3D7B7B; font-style: italic } /* Comment.PreprocFile */
+pre .c1 { color: #3D7B7B; font-style: italic } /* Comment.Single */
+pre .cs { color: #3D7B7B; font-style: italic } /* Comment.Special */
+pre .gd { color: #A00000 } /* Generic.Deleted */
+pre .ge { font-style: italic } /* Generic.Emph */
+pre .ges { font-weight: bold; font-style: italic } /* Generic.EmphStrong */
+pre .gr { color: #E40000 } /* Generic.Error */
+pre .gh { color: #000080; font-weight: bold } /* Generic.Heading */
+pre .gi { color: #008400 } /* Generic.Inserted */
+pre .go { color: #717171 } /* Generic.Output */
+pre .gp { color: #000080; font-weight: bold } /* Generic.Prompt */
+pre .gs { font-weight: bold } /* Generic.Strong */
+pre .gu { color: #800080; font-weight: bold } /* Generic.Subheading */
+pre .gt { color: #04D } /* Generic.Traceback */
+pre .kc { color: #008000; font-weight: bold } /* Keyword.Constant */
+pre .kd { color: #008000; font-weight: bold } /* Keyword.Declaration */
+pre .kn { color: #008000; font-weight: bold } /* Keyword.Namespace */
+pre .kp { color: #008000 } /* Keyword.Pseudo */
+pre .kr { color: #008000; font-weight: bold } /* Keyword.Reserved */
+pre .kt { color: #B00040 } /* Keyword.Type */
+pre .m { color: #666 } /* Literal.Number */
+pre .s { color: #BA2121 } /* Literal.String */
+pre .na { color: #687822 } /* Name.Attribute */
+pre .nb { color: #008000 } /* Name.Builtin */
+pre .nc { color: #00F; font-weight: bold } /* Name.Class */
+pre .no { color: #800 } /* Name.Constant */
+pre .nd { color: #A2F } /* Name.Decorator */
+pre .ni { color: #717171; font-weight: bold } /* Name.Entity */
+pre .ne { color: #CB3F38; font-weight: bold } /* Name.Exception */
+pre .nf { color: #00F } /* Name.Function */
+pre .nl { color: #767600 } /* Name.Label */
+pre .nn { color: #00F; font-weight: bold } /* Name.Namespace */
+pre .nt { color: #008000; font-weight: bold } /* Name.Tag */
+pre .nv { color: #19177C } /* Name.Variable */
+pre .ow { color: #A2F; font-weight: bold } /* Operator.Word */
+pre .w { color: #BBB } /* Text.Whitespace */
+pre .mb { color: #666 } /* Literal.Number.Bin */
+pre .mf { color: #666 } /* Literal.Number.Float */
+pre .mh { color: #666 } /* Literal.Number.Hex */
+pre .mi { color: #666 } /* Literal.Number.Integer */
+pre .mo { color: #666 } /* Literal.Number.Oct */
+pre .sa { color: #BA2121 } /* Literal.String.Affix */
+pre .sb { color: #BA2121 } /* Literal.String.Backtick */
+pre .sc { color: #BA2121 } /* Literal.String.Char */
+pre .dl { color: #BA2121 } /* Literal.String.Delimiter */
+pre .sd { color: #BA2121; font-style: italic } /* Literal.String.Doc */
+pre .s2 { color: #BA2121 } /* Literal.String.Double */
+pre .se { color: #AA5D1F; font-weight: bold } /* Literal.String.Escape */
+pre .sh { color: #BA2121 } /* Literal.String.Heredoc */
+pre .si { color: #A45A77; font-weight: bold } /* Literal.String.Interpol */
+pre .sx { color: #008000 } /* Literal.String.Other */
+pre .sr { color: #A45A77 } /* Literal.String.Regex */
+pre .s1 { color: #BA2121 } /* Literal.String.Single */
+pre .ss { color: #19177C } /* Literal.String.Symbol */
+pre .bp { color: #008000 } /* Name.Builtin.Pseudo */
+pre .fm { color: #00F } /* Name.Function.Magic */
+pre .vc { color: #19177C } /* Name.Variable.Class */
+pre .vg { color: #19177C } /* Name.Variable.Global */
+pre .vi { color: #19177C } /* Name.Variable.Instance */
+pre .vm { color: #19177C } /* Name.Variable.Magic */
+pre .il { color: #666 } /* Literal.Number.Integer.Long */
+</style>
+</head>
+<body>
+<h1 id="engine-facts-for-the-mr-bits-film">Engine facts for the Mr. Bits film</h1>
+<p><strong>Production research, 1 December 2026.</strong> This is a source-based fact sheet for the animated introduction. The primary subject is the author's original <code>engines/Kernel.cpp</code>; later legal-search, worker-protocol, neural and documentation additions must remain distinguishable in the story. No engine files were changed, and no credentials were read for this audit.</p>
+<h2 id="the-strongest-truthful-central-idea">The strongest truthful central idea</h2>
+<blockquote>
+<p>The search explores many possible futures, but it does not need to keep a separate board for every future. It changes one board, remembers the small amount needed to reverse the change, explores, and comes back.</p>
+</blockquote>
+<p>That idea connects recursion, compact moves, occupancy masks, incremental scoring and memory discipline. It is stronger and more concrete than saying the engine uses ?no memory? or is ?optimal.? The engine absolutely uses memory for lookup tables, move vectors, histories, stack frames, model weights in neural variants, and process/runtime overhead.</p>
+<h2 id="1-two-complementary-views-of-one-position">1. Two complementary views of one position</h2>
+<table>
+<thead>
+<tr>
+<th>Fact</th>
+<th>Exact source evidence</th>
+<th>Suggested visual</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>int8_t board[8][8]</code>: 64 byte-sized cells</td>
+<td><a href="../../lichess-bot-master/engines/Kernel.cpp#L23">Kernel.cpp:23</a></td>
+<td>Lift one square into an eight-bit tile; pull back to the full 64-cell board.</td>
+</tr>
+<tr>
+<td><code>int16_t numberOfMovesOfThePieceOnThisSquare[8][8]</code>: 128 bytes of counters</td>
+<td><a href="../../lichess-bot-master/engines/Kernel.cpp#L24">Kernel.cpp:24</a></td>
+<td>A small counter travels with a moving piece and rewinds on undo. These counters help retain movement/castling state.</td>
+</tr>
+<tr>
+<td>Separate White and Black occupancy masks</td>
+<td><a href="../../lichess-bot-master/engines/Kernel.cpp#L27">Kernel.cpp:27</a></td>
+<td>Two transparent 64-lamp panels align with the same board. The masks say where pieces are; the cell says what each piece is.</td>
+</tr>
+<tr>
+<td>Piece type is <code>piece &amp; 7</code>; bit 3 (<code>&amp; 8</code>) means White</td>
+<td><a href="../../lichess-bot-master/engines/Kernel.cpp#L533">Board initialization:533</a></td>
+<td>Highlight the three type bits and one color bit. Do not invent active high-bit flags: this original board initialization/move writer uses low-four-bit piece codes.</td>
+</tr>
+<tr>
+<td>Original piece codes: pawn 1, unused 2, knight 3, bishop 4, rook 5, queen 6, king 7; White adds 8</td>
+<td><a href="../../lichess-bot-master/engines/Kernel.cpp#L533">Board initialization:533</a></td>
+<td>White knight = <code>1011</code>; Black knight = <code>0011</code>. Empty cell = 0.</td>
+</tr>
+<tr>
+<td>Square mapping is a8-first: row 0 is rank 8, column 0 is file a; bit = row*8+column</td>
+<td><a href="../../lichess-bot-master/engines/Kernel.cpp#L574">Mapping initialization:574</a>, <a href="../../lichess-bot-master/engines/Kernel.cpp#L252">UCI conversion:252</a></td>
+<td>Animate a8 to bit 0, h8 to 7, a1 to 56 and h1 to 63. This differs from a1-first chess-library conventions.</td>
+</tr>
+</tbody>
+</table>
+<p>The 64+128+16 = <strong>208 bytes</strong> above count only these board/counter/mask payloads on the current 64-bit implementation. They are <strong>not the engine's total memory usage</strong>, nor the complete game state. Two 32-bit scores add eight more payload bytes; lookup tables, vectors, runtime and histories are additional.</p>
+<h3 id="why-the-masks-help">Why the masks help</h3>
+<p><code>Magic</code> copies the moving side's occupancy mask, finds its most-significant set bit, clears it in the local copy, and generates moves for that occupied square. <a href="../../lichess-bot-master/engines/Kernel.cpp#L2457">Kernel.cpp:2457</a>.</p>
+<p>The macro is <code>63 - __builtin_clzll(mask)</code> at <a href="../../lichess-bot-master/engines/Kernel.cpp#L13">line 13</a>; the surrounding <code>while(mask)</code> prevents calling it on zero. This visits <strong>p occupied squares</strong> to enumerate p pieces, rather than checking all 64 board cells to locate them. Move generation still does its own work after finding each piece.</p>
+<p>For a fixed chess board both 64 and p are bounded constants. Say ?avoid repeatedly inspecting empty squares just to find the pieces,? not ?turn an unbounded linear board scan into O(1).? Also avoid presenting the original signed <code>1ll</code> shifts as universally portable bit-manipulation best practice; the film can show the unsigned 64-bit concept without making that source-level claim.</p>
+<h2 id="2-a-move-occupies-two-bytes">2. A move occupies two bytes</h2>
+<p>The encoding in <a href="../../lichess-bot-master/engines/Kernel.cpp#L594">MovesPreCalculation:594</a> and <a href="../../lichess-bot-master/engines/Kernel.cpp#L1529">MakeChanges:1529</a> is:</p>
+<pre><code class="language-text">bit positions  15......12  11....9  8.....6  5.....3  2.....0
+meaning        move tag    to col  to row   from col from row
+width          4 bits      3 bits  3 bits   3 bits   3 bits
+
+move = sr | (sc &lt;&lt; 3) | (dr &lt;&lt; 6) | (dc &lt;&lt; 9) | (tag &lt;&lt; 12)
+</code></pre>
+<p>Four three-bit coordinates consume twelve bits; four bits are allocated to the move tag. Only tags 0-7 are currently used, so the top allocated bit remains spare for those moves.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:right">Tag</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">0</td>
+<td>Ordinary move, including ordinary captures</td>
+</tr>
+<tr>
+<td style="text-align:right">1</td>
+<td>Promote to queen</td>
+</tr>
+<tr>
+<td style="text-align:right">2</td>
+<td>Promote to knight</td>
+</tr>
+<tr>
+<td style="text-align:right">3</td>
+<td>En passant</td>
+</tr>
+<tr>
+<td style="text-align:right">4</td>
+<td>Short castling</td>
+</tr>
+<tr>
+<td style="text-align:right">5</td>
+<td>Long castling</td>
+</tr>
+<tr>
+<td style="text-align:right">6</td>
+<td>Promote to rook</td>
+</tr>
+<tr>
+<td style="text-align:right">7</td>
+<td>Promote to bishop</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Concrete animation anchor:</strong> e2-e4 is <code>(sr,sc,dr,dc,tag)=(6,4,4,4,0)</code>, encoded as <strong>2342 / 0x0926</strong>. Decode each three-bit field back into its square. The coordinates live as separate row/column bit groups; do not substitute another engine's 6-bit-from/6-bit-to illustration without labeling it as a different convention.</p>
+<h2 id="3-precalculate-geometry-not-the-whole-game-tree">3. Precalculate geometry, not the whole game tree</h2>
+<p><a href="../../lichess-bot-master/engines/Kernel.cpp#L594">MovesPreCalculation:594-882</a> builds potential piece movement on an otherwise empty board:</p>
+<ul>
+<li>Pawn candidates have color-specific direction.</li>
+<li>Knights and kings have bounded step lists.</li>
+<li>Bishops and rooks have separate directional ray vectors.</li>
+<li>Queens combine bishop and rook rays.</li>
+<li>Runtime generation walks a ray until occupancy blocks it, including an opponent capture before stopping.</li>
+<li>Castling, en passant and promotion require position-dependent logic in <a href="../../lichess-bot-master/engines/Kernel.cpp#L1229">GetMovesForThisPiece:1229</a>, not the empty-board precompute alone.</li>
+</ul>
+<p>The nested table has <strong>1,024 outer vector objects</strong> from <code>[8][8][8][2]</code>. Translating the exact geometry-building loops into a separate Python count yields <strong>7,660 encoded move entries / 15,320 bytes of int16 payload</strong>: pawns324, knights672, bishops1120, rooks1792, queens2912, kings840. This is a derived payload count, not a measured heap/RSS figure. Vector objects, capacities, empty rays, allocations and allocator overhead are extra. The construction contains 2,432 inner ray/step vectors, including empty rays.</p>
+<p><a href="../../lichess-bot-master/engines/Kernel.cpp#L2863">BuildTheTablesOnce:2863</a> protects the one-time setup per persistent worker process. Calling the append-based precompute twice would duplicate its contents. Different worker processes currently keep their own tables; they are not one shared cross-process allocation.</p>
+<p>Piece-square score tables are initialized at <a href="../../lichess-bot-master/engines/Kernel.cpp#L884">line884</a>. Black tables are generated by copying and reversing the White table's rows at <a href="../../lichess-bot-master/engines/Kernel.cpp#L973">lines973-974</a>. Their fixed array payload is separate from movement tables.</p>
+<h2 id="4-make-recurse-restore-the-heart-of-the-original-kernel">4. Make, recurse, restore: the heart of the original kernel</h2>
+<p>The original loop at <a href="../../lichess-bot-master/engines/Kernel.cpp#L2603">Kernel.cpp:2603-2619</a> does this:</p>
+<pre><code class="language-text">remember destination piece + its move counter
+remember White mask, Black mask, engine score, opponent score
+MakeChanges(move)
+    Magic(depth - 1, opposite side, move, alpha, beta)
+restore the two masks and two scores
+ReturnChanges(move, captured piece, captured move counter)
+continue with the next sibling
+</code></pre>
+<p>This recursive hot path does <strong>not</strong> copy all 64 board cells for every child. Root/history conversion does contain some full-board copying elsewhere, so avoid ?the program never copies the board.?</p>
+<p><a href="../../lichess-bot-master/engines/Kernel.cpp#L1529">MakeChanges:1529</a> updates occupied squares, move counters, occupancy masks and running scores using fixed branches for each move tag. <a href="../../lichess-bot-master/engines/Kernel.cpp#L2071">ReturnChanges:2071</a> restores board/counter cells; the caller separately restores masks and running scores. Calling ReturnChanges alone is not the whole undo protocol.</p>
+<p>Logical touched-square counts:</p>
+<table>
+<thead>
+<tr>
+<th>Move</th>
+<th style="text-align:right">Board cells involved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ordinary move / capture / promotion</td>
+<td style="text-align:right">2</td>
+</tr>
+<tr>
+<td>En passant</td>
+<td style="text-align:right">3</td>
+</tr>
+<tr>
+<td>Castling</td>
+<td style="text-align:right">4</td>
+</tr>
+</tbody>
+</table>
+<p>With this fixed board and fixed set of move types, commitment/rollback use a bounded amount of work and constant-size per-edge undo information. Move lists at recursive nodes still take memory proportional to their sizes. A depth-first search keeps the active path and its pending siblings, not the entire visited tree: a useful simplified bound is <strong>O(depth ? maximum live move-list size)</strong> plus fixed tables and game state, not O(number of positions visited).</p>
+<p><strong>Authorship boundary:</strong> later <a href="../../lichess-bot-master/engines/Kernels/V7%20Position.hpp#L79">V7 Position.hpp:79</a>, used by canonical v3.x, introduces an exact RAII touched-cell undo guard. It saves the actual two/three/four cells and global masks/scores, restoring them in its destructor. Do not credit that later guard as the original ReturnChanges implementation or describe both as the same code. The underlying author-designed make/recurse/undo approach is present in the original Kernel.</p>
+<h2 id="5-incremental-evaluation-update-what-changed">5. Incremental evaluation: update what changed</h2>
+<p><a href="../../lichess-bot-master/engines/Kernel.cpp#L497">InitializeEngineScore:497</a> and its opponent counterpart scan the initial board to sum material and piece-square values. Piece values are in units where a pawn=100, knight/bishop=300, rook=500 and queen=900; the original king uses a large sentinel-like value of10,000,000 at <a href="../../lichess-bot-master/engines/Kernel.cpp#L17">line17</a>.</p>
+<p>An ordinary MakeChanges operation subtracts the captured piece's value and square contribution and updates the moving piece's square contribution. Promotions add the material upgrade; en passant removes a pawn on a third square; castling updates both king and rook contributions. See <a href="../../lichess-bot-master/engines/Kernel.cpp#L1549">lines1549-1593</a>.</p>
+<p>Original static leaf score = <strong><code>engineScore - opponentScore</code></strong> at <a href="../../lichess-bot-master/engines/Kernel.cpp#L2452">Magic:2452-2454</a>. It is from the engine's perspective, not always White's perspective. The leaf does not rescan all pieces just to recompute that material/position sum.</p>
+<p><strong>Good visual:</strong> move a knight, remove its old square-table contribution, add the new one, and rewind the same two adjustments on undo. Follow with a capture so viewers see both sides' running totals change.</p>
+<h2 id="6-minimax-bounds-and-ordering-keep-distinct-ideas-distinct">6. Minimax, bounds and ordering: keep distinct ideas distinct</h2>
+<p><code>Magic</code> maximizes on the engine's turn and minimizes on the opponent's turn; <a href="../../lichess-bot-master/engines/Kernel.cpp#L2621">lines2621-2634</a> update alpha/beta and stop when beta&lt;=alpha.</p>
+<p>Use a small illustrative proof: the root already has a candidate worth4. A new opponent/minimizing branch reveals a reply worth2. That branch's final minimum can only be2 or lower, so it cannot beat the root's existing4; its remaining siblings can be skipped. Label these numbers as illustrative search values, not actual analysis of a displayed chess position.</p>
+<p><a href="../../lichess-bot-master/engines/Kernel.cpp#L1434">Heuristic ordering:1434</a> uses capture/material differences, piece-square deltas and explicit special-move priorities, then sorts cached move scores. It costs O(m log m) for m candidate moves plus O(m) scoring work; inference is not used in that original heuristic.</p>
+<p><a href="../../lichess-bot-master/engines/Kernel.cpp#L2388">SortTheMovesAccordingToIterativeDeepening:2388</a> does shallow searches to order moves. It is a different cost from a cheap heuristic sort.</p>
+<p><strong>Critical current-original-policy distinction:</strong> original Magic at remaining depths6+ orders with shallow search and then keeps at most four candidates (<a href="../../lichess-bot-master/engines/Kernel.cpp#L2517">lines2517-2529</a>). Root preparation also has top-four deletions at selected depths (<a href="../../lichess-bot-master/engines/Kernel.cpp#L2801">lines2801-2835</a>). This is selective search, not a mathematically safe alpha-beta cutoff. The film should distinguish safe bound-based cutoffs from experimental hard move-count reductions. Do not imply every original branch deletion is proved safe or that the original engine searches a full-width minimax tree at all depths.</p>
+<h2 id="7-iterative-deepening-and-the-clock">7. Iterative deepening and the clock</h2>
+<p>Original <a href="../../lichess-bot-master/engines/Kernel.cpp#L2939">RunIterativeDeepening:2939</a> tries completed depths2,4,6,... up to30. A deadline aborts/discards incomplete work. Its experimental5% threshold is an admission rule for starting another iteration; it does not mean every in-progress search stops after using only5% of the total allowed time.</p>
+<p>Canonical v3.0 later uses measured-growth iteration admission and a check-aware quiescence extension of up to six extra plies (<a href="../../lichess-bot-master/engines/Kernels/V7%20Search.hpp">V7 Search.hpp</a>). These are later changes. For an original-core film, show the original design first and use a later-version card rather than quietly mixing their algorithms.</p>
+<h2 id="8-outer-architecture-a-short-final-reveal-not-the-initial-burden">8. Outer architecture: a short final reveal, not the initial burden</h2>
+<p>The current coordinator sets <strong>28 worker processes</strong> (<a href="../../lichess-bot-master/engines/Engine%20UCI.cpp#L42">Engine UCI.cpp:42-43</a>), capped for each position by available ready workers and root move count (<a href="../../lichess-bot-master/engines/Chess%20State.hpp#L319">Chess State.hpp:319</a>). It shuffles root moves, distributes them round-robin, sends one JSON line per bucket and gathers answers (<a href="../../lichess-bot-master/engines/Chess%20State.hpp#L332">lines332-359</a>).</p>
+<p><a href="../../lichess-bot-master/engines/Kernel%20Workers.hpp#L16">Kernel Workers.hpp:16-23</a> documents persistent processes with stdin/stdout pipes, rather than per-move temporary JSON files and shell-spawned kernels. Reader threads manage blocking pipe I/O. Each search worker has its own global board/state; this is <strong>not 28 threads mutating one shared board</strong>.</p>
+<p>A suitable closing shot duplicates the already-understood single-worker search into several independent worker panels, then pulls back to Lichess adapter -&gt; UCI coordinator -&gt; worker pool -&gt; recorded game/dashboard. Do not promise linear speedup or a globally shared alpha/beta bound: the current root buckets and isolated processes do not establish either.</p>
+<h2 id="9-editorial-fact-checks-still-needed-before-the-final-narration">9. Editorial fact checks still needed before the final narration</h2>
+<ul>
+<li>The user reports a bot rating around2000 in Rapid, Blitz and Bullet. Treat this as a user-reported achievement until the exact public account/profile, relevant dates and assistance configuration are verified. Bot-pool ratings do not justify claiming a higher human rating.</li>
+<li>The user recalls a successful six-opening-move Stockfish configuration. Current source <a href="../../lichess-bot-master/engines/Engine%20UCI.cpp#L211">Engine UCI.cpp:211</a> sets the opening parameter to8, compared against completed plies as parameter*2. Distinguish the historical rated configuration from today's test settings. ?Six moves? also needs clarification: six plies or six full White/Black pairs?</li>
+<li>We need not include the current experimental endgame handoff in this introduction, but should not falsely claim this running configuration has no assistance anywhere. Current code also checks Kernel moves for tie/stalemate behavior and can override one with Stockfish (<a href="../../lichess-bot-master/engines/Engine%20UCI.cpp#L294">Engine UCI.cpp:294-307</a>). A film about the author's search design can keep current testing details out of scope without inventing performance attribution.</li>
+<li>The origin story and early depth6/depth8 milestones are author-reported historical memories, not results measured by this audit. Preserve that distinction in production notes.</li>
+<li>?Fast,? ?memory-conscious? and ?carefully engineered? can be illustrated concretely. ?No memory,? ?fastest engine,? ?optimal speed? and ?guaranteed stronger? are unsupported.</li>
+</ul>
+<h2 id="proposed-dependency-order-for-a-fifteen-minute-introduction">Proposed dependency order for a fifteen-minute introduction</h2>
+<table>
+<thead>
+<tr>
+<th>Approximate interval</th>
+<th>Audience question</th>
+<th>Visual answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0:00-0:45</td>
+<td>Why is deciding one move hard?</td>
+<td>One board opens into competing futures; one decisive move lands.</td>
+</tr>
+<tr>
+<td>0:45-1:30</td>
+<td>Why did a competitive programmer build this?</td>
+<td>Author's friend/challenge story, then the search question returns.</td>
+</tr>
+<tr>
+<td>1:30-2:50</td>
+<td>Why consider the opponent?</td>
+<td>Small alternating max/min tree, no code wall.</td>
+</tr>
+<tr>
+<td>2:50-4:15</td>
+<td>What does the machine remember?</td>
+<td>Byte cells and the two occupancy masks, linked views.</td>
+</tr>
+<tr>
+<td>4:15-5:30</td>
+<td>How small can a move be?</td>
+<td>e2-e4 becomes0x0926 in a16-bit ribbon.</td>
+</tr>
+<tr>
+<td>5:30-6:40</td>
+<td>What work can happen before search?</td>
+<td>Precomputed rays; blocker stops a ray; queen combines bishop+rook.</td>
+</tr>
+<tr>
+<td>6:40-8:10</td>
+<td>How can it explore without storing every future?</td>
+<td>One board, small undo record, recursive descent, exact visual rewind.</td>
+</tr>
+<tr>
+<td>8:10-9:20</td>
+<td>Why recount the whole position?</td>
+<td>Incremental score deltas with capture/promotion examples.</td>
+</tr>
+<tr>
+<td>9:20-10:40</td>
+<td>Which work can we prove unnecessary?</td>
+<td>Alpha/beta cutoff demonstrated through a tiny numeric tree.</td>
+</tr>
+<tr>
+<td>10:40-11:50</td>
+<td>Why does search order matter?</td>
+<td>Same candidates, different visit order and earlier cutoffs; distinguish top-K experiments.</td>
+</tr>
+<tr>
+<td>11:50-13:00</td>
+<td>How does thinking fit the clock?</td>
+<td>Completed2/4/6 iterations and a stopped unfinished branch.</td>
+</tr>
+<tr>
+<td>13:00-14:15</td>
+<td>How does one worker fit the application?</td>
+<td>UCI boundary, compact worker contract, game recording and dashboard.</td>
+</tr>
+<tr>
+<td>14:15-15:00</td>
+<td>What comes after understanding one worker?</td>
+<td>Independent process panels reveal parallel root work; later neural variants remain a separate future chapter.</td>
+</tr>
+</tbody>
+</table>
+<p>This is a research-backed ordering proposal, not final approved narration. The motion identity, narrative voice and exact durations still need to match the creative decisions made with the user.</p>
+</body>
+</html>

@@ -1,0 +1,123 @@
+{
+  "duration_seconds": 900.0,
+  "sample_rate": 48000,
+  "channels": 2,
+  "voice_choice": "F5-usv2",
+  "narration_clips": [
+    {
+      "chapter": "01_decision",
+      "start_sample": 57600,
+      "source_samples": 2779708,
+      "full_source_retained": true,
+      "peak_dbfs": -1.379
+    },
+    {
+      "chapter": "02_growth",
+      "start_sample": 3292800,
+      "source_samples": 3094013,
+      "full_source_retained": true,
+      "peak_dbfs": -1.194
+    },
+    {
+      "chapter": "03_position",
+      "start_sample": 6841600,
+      "source_samples": 3294633,
+      "full_source_retained": true,
+      "peak_dbfs": -1.566
+    },
+    {
+      "chapter": "04_move",
+      "start_sample": 10640000,
+      "source_samples": 3383798,
+      "full_source_retained": true,
+      "peak_dbfs": -1.265
+    },
+    {
+      "chapter": "05_tables",
+      "start_sample": 14430400,
+      "source_samples": 3011536,
+      "full_source_retained": true,
+      "peak_dbfs": -1.47
+    },
+    {
+      "chapter": "06_restore",
+      "start_sample": 17849600,
+      "source_samples": 4556313,
+      "full_source_retained": true,
+      "peak_dbfs": -1.292
+    },
+    {
+      "chapter": "07_score",
+      "start_sample": 23340800,
+      "source_samples": 3056118,
+      "full_source_retained": true,
+      "peak_dbfs": -1.783
+    },
+    {
+      "chapter": "08_recursion",
+      "start_sample": 26852800,
+      "source_samples": 3352590,
+      "full_source_retained": true,
+      "peak_dbfs": -1.643
+    },
+    {
+      "chapter": "09_bounds",
+      "start_sample": 30660800,
+      "source_samples": 2984786,
+      "full_source_retained": true,
+      "peak_dbfs": -1.478
+    },
+    {
+      "chapter": "10_order_clock",
+      "start_sample": 34147200,
+      "source_samples": 3169803,
+      "full_source_retained": true,
+      "peak_dbfs": -1.628
+    },
+    {
+      "chapter": "11_system",
+      "start_sample": 37771200,
+      "source_samples": 2978099,
+      "full_source_retained": true,
+      "peak_dbfs": -1.067
+    },
+    {
+      "chapter": "12_next",
+      "start_sample": 41155200,
+      "source_samples": 1776606,
+      "full_source_retained": true,
+      "peak_dbfs": -1.46
+    }
+  ],
+  "music": "Original procedural instrumental score defined in mix_episode_audio.py; reduced during narration",
+  "speech_time_stretched": false,
+  "speech_trimmed": false,
+  "narration_overlap": false,
+  "loudness_pass1": {
+    "input_i": "-17.91",
+    "input_tp": "-3.84",
+    "input_lra": "2.70",
+    "input_thresh": "-28.68",
+    "output_i": "-16.10",
+    "output_tp": "-1.97",
+    "output_lra": "2.70",
+    "output_thresh": "-26.86",
+    "normalization_type": "dynamic",
+    "target_offset": "0.10"
+  },
+  "loudness_pass2": {
+    "input_i": "-17.87",
+    "input_tp": "-4.06",
+    "input_lra": "2.70",
+    "input_thresh": "-28.64",
+    "output_i": "-15.97",
+    "output_tp": "-2.15",
+    "output_lra": "2.70",
+    "output_thresh": "-26.73",
+    "normalization_type": "linear",
+    "target_offset": "-0.03"
+  },
+  "master_file": "renders/episode01/episode01_audio_master.wav",
+  "master_sha256": "884f06fe769b0da1bb24e2a8f32447d0d3399bf20ee8c75c03af3da07e973869",
+  "note": "Measured mix checks and ASR are not a human listening or artistic review."
+}

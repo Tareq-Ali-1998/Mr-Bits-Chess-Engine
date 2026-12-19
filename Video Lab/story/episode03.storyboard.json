@@ -1,0 +1,1058 @@
+{
+  "schema": "mrbits.video.storyboard.v1",
+  "episode": "episode03",
+  "series_episode_number": 3,
+  "revision": "v1",
+  "title": "Mr. Bits - The Rules Behind Every Move",
+  "status": "All thirteen narration chapters frozen for synthesis; no delivery claim",
+  "language": "English",
+  "narrative_person": "third person",
+  "audience": "Curious viewers following Episodes01and02; geometric candidates, rules, and legal choice explained separately",
+  "voice_status": "Bella retained",
+  "preserve_prior_episodes": true,
+  "target_duration": 983.29,
+  "timing_status": "Natural estimate at155wpm; complete measured Bella audio sets the final timeline; no forced runtime.",
+  "audio_contract": {
+    "voice_status": "Bella approved",
+    "narration_lead_seconds": 0.8,
+    "minimum_tail_seconds": 1.0,
+    "planned_tail_seconds": 1.2,
+    "never_crop_utterances": true,
+    "never_overlap_narration": true
+  },
+  "narration_word_count": 2480,
+  "narration_characters": 15808,
+  "chapters": [
+    {
+      "id": "01_route",
+      "title": "A route is not yet a move",
+      "start": 0,
+      "target_duration": 73.613,
+      "pause_budget": 2.0,
+      "narration": "White is choosing here. Black's bishop on g four points along a diagonal toward White's queen on d one. But a direction is not yet permission to reach her.\n\nA White knight occupies f three. Bishops cannot jump over pieces. For this bishop, an opposing piece could be captured on that square, but the ray must stop there.\n\nWhite plays a legal knight capture. The knight leaves f three and lands on the E-file at rank five. It vacates the diagonal. The route remains g four, f three, e two, d one; its occupants have changed.\n\nNow the route reaches the queen. That is a movement fact, not a recommendation. The introduction followed the dangerous reply after that tempting capture. Finding a route does not decide whether using it is wise.\n\nSearch encounters this separation repeatedly: fixed geometry, changing occupants, and rules that may depend on history or king safety. Reconstructing every route at every position would repeat work that cannot change.\n\nFollow the boundary from prepared geometry to usable moves. Knights, sliding pieces, promotion, en passant and castling will explain why a move is more than a line between two squares.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 11.226,
+          "action": "WHITE TO MOVE / A BLACK BISHOP ROUTE. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "WHITE TO MOVE / A BLACK BISHOP ROUTE",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "White is choosing here. Black's bishop on g"
+        },
+        {
+          "offset": 11.226,
+          "duration": 11.226,
+          "action": "BLOCKED AT f3. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "BLOCKED AT f3",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "A White knight occupies f three. Bishops cannot"
+        },
+        {
+          "offset": 22.452,
+          "duration": 12.0,
+          "action": "Nf3xe5 OPENS THE ROUTE. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "Nf3xe5 OPENS THE ROUTE",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "White plays a legal knight capture. The knight",
+          "sound_effect": "commit",
+          "effect_progress": 0.45
+        },
+        {
+          "offset": 34.452,
+          "duration": 13.548,
+          "action": "REACHABLE / NOT RECOMMENDED. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "REACHABLE / NOT RECOMMENDED",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "Now the route reaches the queen. That is"
+        },
+        {
+          "offset": 48.0,
+          "duration": 12.0,
+          "action": "FIXED GEOMETRY / CHANGING STATE. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "FIXED GEOMETRY / CHANGING STATE",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "Search encounters this separation repeatedly: fixed geometry, changing"
+        },
+        {
+          "offset": 60.0,
+          "duration": 13.613,
+          "action": "GEOMETRY / RULES / JUDGMENT. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "GEOMETRY / RULES / JUDGMENT",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "Follow the boundary from prepared geometry to usable"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 594
+        },
+        {
+          "file": "Video Lab/story/episode03_fixtures.json"
+        }
+      ],
+      "fixture_ids": [
+        "route_open"
+      ],
+      "narration_word_count": 192,
+      "estimated_spoken_wpm": 155,
+      "narration_lead_seconds": 0.8,
+      "minimum_tail_seconds": 1.0,
+      "planned_tail_seconds": 1.2
+    },
+    {
+      "id": "02_repeat",
+      "title": "Prepare what cannot change",
+      "start": 73.613,
+      "target_duration": 74.0,
+      "pause_budget": 2.0,
+      "narration": "Every visited position needs candidate moves. One approach would rebuild each knight's offsets, test the board edges, and construct each sliding direction again. New occupants do not make those geometric calculations new.\n\nMr. Bits separates fixed geometry from changing state. Its original Kernel prepares tables indexed by piece type, source square and color context. The stored entries are compact move tokens, arranged for later traversal.\n\nPreparation spends time once and retains data. Search then reuses that work instead of constructing the same routes at every visit. A table is useful because its contents remain valid while the position changes.\n\nThis is a memory-for-repeated-work trade. The entries, vectors and their allocations occupy storage. The gain comes from doing less reconstruction during search, not from making the data cost disappear.\n\nEach persistent worker currently owns its own prepared tables. Reuse happens within that process. Several workers therefore need several sets of storage; parallel execution does not turn them into one shared allocation.\n\nThe tables provide candidates, not finished chess decisions. Their meaning becomes clearer by following two different shapes: a knight's bounded jumps and a bishop's ordered ray.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 12.387,
+          "action": "REPEATED GEOMETRIC WORK. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "REPEATED GEOMETRIC WORK",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "Every visited position needs candidate moves. One approach"
+        },
+        {
+          "offset": 12.387,
+          "duration": 12.774,
+          "action": "PREPARE BY TYPE / SQUARE / COLOR. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "PREPARE BY TYPE / SQUARE / COLOR",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "Mr. Bits separates fixed geometry from changing state."
+        },
+        {
+          "offset": 25.161,
+          "duration": 13.161,
+          "action": "PREPARE ONCE / REUSE. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "PREPARE ONCE / REUSE",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "Preparation spends time once and retains data. Search",
+          "sound_effect": "encode",
+          "effect_progress": 0.5
+        },
+        {
+          "offset": 38.323,
+          "duration": 11.226,
+          "action": "MEMORY FOR LESS RECONSTRUCTION. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "MEMORY FOR LESS RECONSTRUCTION",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "This is a memory-for-repeated-work trade. The entries, vectors"
+        },
+        {
+          "offset": 49.548,
+          "duration": 12.387,
+          "action": "EACH WORKER OWNS ITS TABLES. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "EACH WORKER OWNS ITS TABLES",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "Each persistent worker currently owns its own prepared"
+        },
+        {
+          "offset": 61.935,
+          "duration": 12.065,
+          "action": "CANDIDATES STILL NEED CHECKS. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "CANDIDATES STILL NEED CHECKS",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "The tables provide candidates, not finished chess decisions."
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 594
+        },
+        {
+          "file": "Video Lab/story/episode03_fixtures.json"
+        }
+      ],
+      "fixture_ids": [],
+      "narration_word_count": 186,
+      "estimated_spoken_wpm": 155,
+      "narration_lead_seconds": 0.8,
+      "minimum_tail_seconds": 1.0,
+      "planned_tail_seconds": 1.2
+    },
+    {
+      "id": "03_steps",
+      "title": "Some pieces use short step lists",
+      "start": 147.613,
+      "target_duration": 67.806,
+      "pause_budget": 2.0,
+      "narration": "A knight on c six has eight geometric destinations on an empty board. Its two-and-one pattern produces those squares regardless of which pieces currently stand elsewhere.\n\nNear an edge, some offsets leave the board. A knight on a eight has only two geometric destinations. Preparation removes out-of-board results once, rather than rediscovering the same boundary on each visit.\n\nThe stored token still names a source and destination using the row and column fields introduced earlier. A compact integer carries the candidate; the board supplies the pieces occupying its squares.\n\nA knight can jump over intervening pieces. It still cannot land on a friendly piece. Whether its own king would remain safe is another question, beyond the geometric jump pattern.\n\nA king also has a short neighboring-square pattern. That pattern does not grant permission to enter attack. The route list and the safety test answer different questions.\n\nFor these pieces, preparation produces short step lists. Sliding pieces need ordered directions because an occupant can stop the route before its furthest destination.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 10.065,
+          "action": "KNIGHT c6 / EIGHT GEOMETRIC DESTINATIONS. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "KNIGHT c6 / EIGHT GEOMETRIC DESTINATIONS",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "A knight on c six has eight geometric"
+        },
+        {
+          "offset": 10.065,
+          "duration": 12.387,
+          "action": "KNIGHT a8 / TWO GEOMETRIC DESTINATIONS. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "KNIGHT a8 / TWO GEOMETRIC DESTINATIONS",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "Near an edge, some offsets leave the board.",
+          "sound_effect": "encode",
+          "effect_progress": 0.5
+        },
+        {
+          "offset": 22.452,
+          "duration": 12.0,
+          "action": "COMPACT SOURCE / DESTINATION TOKEN. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "COMPACT SOURCE / DESTINATION TOKEN",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "The stored token still names a source and"
+        },
+        {
+          "offset": 34.452,
+          "duration": 11.613,
+          "action": "JUMP OVER / DO NOT LAND ON FRIEND. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "JUMP OVER / DO NOT LAND ON FRIEND",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "A knight can jump over intervening pieces. It"
+        },
+        {
+          "offset": 46.065,
+          "duration": 10.452,
+          "action": "KING PATTERN IS NOT KING SAFETY. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "KING PATTERN IS NOT KING SAFETY",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "A king also has a short neighboring-square pattern."
+        },
+        {
+          "offset": 56.516,
+          "duration": 11.29,
+          "action": "STEP LISTS / ORDERED RAYS. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "STEP LISTS / ORDERED RAYS",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "For these pieces, preparation produces short step lists."
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 594
+        },
+        {
+          "file": "Video Lab/story/episode03_fixtures.json"
+        }
+      ],
+      "fixture_ids": [],
+      "narration_word_count": 170,
+      "estimated_spoken_wpm": 155,
+      "narration_lead_seconds": 0.8,
+      "minimum_tail_seconds": 1.0,
+      "planned_tail_seconds": 1.2
+    },
+    {
+      "id": "04_rays",
+      "title": "Occupancy decides where a ray stops",
+      "start": 215.419,
+      "target_duration": 74.387,
+      "pause_budget": 2.0,
+      "narration": "Return to the bishop's diagonal. A ray is an ordered sequence of squares along one direction. During generation, the current board determines how far along that sequence a piece may travel.\n\nAn empty square can be a destination, and the route can continue. A friendly piece blocks the route before its square: the moving bishop cannot capture its own teammate or pass through it.\n\nAn opposing piece can supply a capture destination, then the ray stops. Squares behind that occupant are unavailable along this route. Capturing one piece does not allow a second capture during the same move.\n\nRooks use straight rays. Bishops use diagonals. Queens combine the straight and diagonal directions. Their long reach is handled by the same idea: prepared order, current occupancy, then a stopping decision.\n\nThe route stays fixed when a blocker moves away. That was the opening's knight jump: f three became empty, exposing the following squares without changing the bishop's geometry.\n\nThis occupancy filter is already more precise than an empty-board drawing. Yet a board arrangement alone cannot answer every rule question. Some permissions depend on how the position was reached.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 12.0,
+          "action": "FOLLOW AN ORDERED RAY. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "FOLLOW AN ORDERED RAY",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "Return to the bishop's diagonal. A ray is"
+        },
+        {
+          "offset": 12.0,
+          "duration": 12.774,
+          "action": "EMPTY / CONTINUE; FRIEND / STOP BEFORE. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "EMPTY / CONTINUE; FRIEND / STOP BEFORE",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "An empty square can be a destination, and"
+        },
+        {
+          "offset": 24.774,
+          "duration": 13.161,
+          "action": "CAPTURE OPPONENT / THEN STOP. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "CAPTURE OPPONENT / THEN STOP",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "An opposing piece can supply a capture destination,",
+          "sound_effect": "encode",
+          "effect_progress": 0.55
+        },
+        {
+          "offset": 37.935,
+          "duration": 12.0,
+          "action": "ROOK + BISHOP DIRECTIONS / QUEEN. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "ROOK + BISHOP DIRECTIONS / QUEEN",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "Rooks use straight rays. Bishops use diagonals. Queens"
+        },
+        {
+          "offset": 49.935,
+          "duration": 10.839,
+          "action": "SAME GEOMETRY / NEW OCCUPANTS. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "SAME GEOMETRY / NEW OCCUPANTS",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "The route stays fixed when a blocker moves"
+        },
+        {
+          "offset": 60.774,
+          "duration": 13.613,
+          "action": "OCCUPANCY IS NOT EVERY RULE. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "OCCUPANCY IS NOT EVERY RULE",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "This occupancy filter is already more precise than"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 1229
+        },
+        {
+          "file": "Video Lab/story/episode03_fixtures.json"
+        }
+      ],
+      "fixture_ids": [
+        "route_open"
+      ],
+      "narration_word_count": 187,
+      "estimated_spoken_wpm": 155,
+      "narration_lead_seconds": 0.8,
+      "minimum_tail_seconds": 1.0,
+      "planned_tail_seconds": 1.2
+    },
+    {
+      "id": "05_context",
+      "title": "The picture does not contain every permission",
+      "start": 289.806,
+      "target_duration": 73.613,
+      "pause_budget": 2.0,
+      "narration": "Two boards can look identical while allowing different moves. A king and rook may return to their starting squares after moving. Their appearance is restored, but their castling permission is not.\n\nEn passant has a different memory requirement. Its opportunity depends on the immediately preceding double pawn move. Waiting for another move loses that opportunity, even if the same pieces remain nearby.\n\nThe original Kernel uses movement counters and the previous-move argument alongside its board checks. Those fields carry information that cannot be recovered by examining piece locations alone.\n\nThe compact move tag identifies a special operation once a candidate is formed. It does not prove the operation was permitted. A castling tag, for example, cannot replace testing the conditions for castling.\n\nKeep three questions separate: what route exists, what the position and history permit, and whether the king remains safe. A fast representation helps carry the answer; it cannot supply missing rule checks by itself.\n\nThe special moves now make that context tangible. Promotion changes a piece's identity. En passant removes a piece from a third square. Castling moves two pieces in one operation.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 12.0,
+          "action": "SAME PICTURE / DIFFERENT CASTLING RIGHTS. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "SAME PICTURE / DIFFERENT CASTLING RIGHTS",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "Two boards can look identical while allowing different"
+        },
+        {
+          "offset": 12.0,
+          "duration": 12.0,
+          "action": "EN PASSANT EXPIRES AFTER THE NEXT MOVE. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "EN PASSANT EXPIRES AFTER THE NEXT MOVE",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "En passant has a different memory requirement. Its",
+          "sound_effect": "whoosh",
+          "effect_progress": 0.4
+        },
+        {
+          "offset": 24.0,
+          "duration": 10.452,
+          "action": "COUNTERS + PREVIOUS MOVE + BOARD. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "COUNTERS + PREVIOUS MOVE + BOARD",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "The original Kernel uses movement counters and the"
+        },
+        {
+          "offset": 34.452,
+          "duration": 12.774,
+          "action": "A TAG SELECTS AN OPERATION. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "A TAG SELECTS AN OPERATION",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "The compact move tag identifies a special operation"
+        },
+        {
+          "offset": 47.226,
+          "duration": 13.161,
+          "action": "ROUTE / CONTEXT / KING SAFETY. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "ROUTE / CONTEXT / KING SAFETY",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "Keep three questions separate: what route exists, what"
+        },
+        {
+          "offset": 60.387,
+          "duration": 13.226,
+          "action": "IDENTITY / THIRD SQUARE / FOUR SQUARES. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "IDENTITY / THIRD SQUARE / FOUR SQUARES",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "The special moves now make that context tangible."
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 1229
+        },
+        {
+          "file": "Video Lab/story/episode03_fixtures.json"
+        }
+      ],
+      "fixture_ids": [
+        "white_ep_expired"
+      ],
+      "narration_word_count": 185,
+      "estimated_spoken_wpm": 155,
+      "narration_lead_seconds": 0.8,
+      "minimum_tail_seconds": 1.0,
+      "planned_tail_seconds": 1.2
+    },
+    {
+      "id": "06_promotion",
+      "title": "Two squares, a different piece",
+      "start": 363.419,
+      "target_duration": 71.677,
+      "pause_budget": 2.0,
+      "narration": "A pawn reaching its final rank must become a queen, rook, bishop or knight. Choosing a knight is allowed even when a queen is available. Remaining a pawn on that rank is not an option.\n\nThe destination therefore needs more than coordinates. Mr. Bits uses separate promotion tags to distinguish the four choices. The same source and destination can produce different resulting piece codes.\n\nThe ordinary two-square footprint remains: the source becomes empty and the chosen piece occupies the destination. A capturing promotion also removes the opposing piece that stood there.\n\nEvaluation must reflect the new material and square contribution. Counting a queen while leaving a pawn code on the board would make the cached score and the visible position disagree.\n\nUndo must recover the pawn, not merely move the promoted queen backward. If a capture occurred, its saved destination piece and counter must also return. The tag selects the corresponding reverse operation.\n\nThe earlier return contract still applies, but identity is now part of the change. Two touched squares do not mean every two-square move has the same effects.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 13.548,
+          "action": "QUEEN / ROOK / BISHOP / KNIGHT. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "QUEEN / ROOK / BISHOP / KNIGHT",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "A pawn reaching its final rank must become"
+        },
+        {
+          "offset": 13.548,
+          "duration": 11.226,
+          "action": "FOUR PROMOTION TAGS. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "FOUR PROMOTION TAGS",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "The destination therefore needs more than coordinates. Mr."
+        },
+        {
+          "offset": 24.774,
+          "duration": 10.452,
+          "action": "TWO AFFECTED SQUARES. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "TWO AFFECTED SQUARES",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "The ordinary two-square footprint remains: the source becomes",
+          "sound_effect": "commit",
+          "effect_progress": 0.6
+        },
+        {
+          "offset": 35.226,
+          "duration": 11.613,
+          "action": "UPDATE PIECE CODE AND EVALUATION. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "UPDATE PIECE CODE AND EVALUATION",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "Evaluation must reflect the new material and square"
+        },
+        {
+          "offset": 46.839,
+          "duration": 12.387,
+          "action": "UNDO RECOVERS THE PAWN. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "UNDO RECOVERS THE PAWN",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "Undo must recover the pawn, not merely move",
+          "sound_effect": "restore",
+          "effect_progress": 0.6
+        },
+        {
+          "offset": 59.226,
+          "duration": 12.452,
+          "action": "FOOTPRINT IS NOT COMPLETE MEANING. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "FOOTPRINT IS NOT COMPLETE MEANING",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "The earlier return contract still applies, but identity"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 1529
+        },
+        {
+          "file": "Video Lab/story/episode03_fixtures.json"
+        }
+      ],
+      "fixture_ids": [
+        "promotion_q",
+        "promotion_n",
+        "promotion_r",
+        "promotion_b"
+      ],
+      "narration_word_count": 180,
+      "estimated_spoken_wpm": 155,
+      "narration_lead_seconds": 0.8,
+      "minimum_tail_seconds": 1.0,
+      "planned_tail_seconds": 1.2
+    },
+    {
+      "id": "07_enpassant",
+      "title": "The captured piece is somewhere else",
+      "start": 435.097,
+      "target_duration": 77.484,
+      "pause_budget": 2.0,
+      "narration": "White's pawn stands on e five. Black has just moved a pawn from d seven to d five. White may capture en passant by moving to the empty square d six.\n\nThe captured pawn is on d five, beside the source, not on the destination. This permission applies immediately after that opposing pawn's two-square advance. The pawn's rank, adjacency and preceding move all matter.\n\nThree cells change: e five becomes empty, d six receives White's pawn, and d five becomes empty. Reading only the destination would find no captured piece and miss the actual removal.\n\nWhite's mask changes at source and destination. Black's mask loses the victim square. Evaluation removes the Black pawn's material and square contribution from d five, rather than from the empty landing square.\n\nThe reverse operation needs enough context to recover that third-square pawn too. The destination's earlier empty cell cannot supply all that information. The operation tag and the relevant state must identify the complete effect.\n\nThe return contract is familiar, but its footprint has grown. A move can land on an empty square and still capture. It can also reveal a king-safety problem that its destination alone cannot explain.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 12.0,
+          "action": "PREVIOUS MOVE d7-d5 / e5xd6 EN PASSANT. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "PREVIOUS MOVE d7-d5 / e5xd6 EN PASSANT",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "White's pawn stands on e five. Black has"
+        },
+        {
+          "offset": 12.0,
+          "duration": 12.774,
+          "action": "VICTIM ON d5 / DESTINATION d6 EMPTY. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "VICTIM ON d5 / DESTINATION d6 EMPTY",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "The captured pawn is on d five, beside"
+        },
+        {
+          "offset": 24.774,
+          "duration": 12.0,
+          "action": "THREE CHANGING CELLS. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "THREE CHANGING CELLS",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "Three cells change: e five becomes empty, d",
+          "sound_effect": "commit",
+          "effect_progress": 0.6
+        },
+        {
+          "offset": 36.774,
+          "duration": 12.387,
+          "action": "CAPTURE SCORE COMES FROM VICTIM SQUARE. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "CAPTURE SCORE COMES FROM VICTIM SQUARE",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "White's mask changes at source and destination. Black's"
+        },
+        {
+          "offset": 49.161,
+          "duration": 13.161,
+          "action": "THIRD-SQUARE RETURN CONTEXT. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "THIRD-SQUARE RETURN CONTEXT",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "The reverse operation needs enough context to recover",
+          "sound_effect": "restore",
+          "effect_progress": 0.6
+        },
+        {
+          "offset": 62.323,
+          "duration": 15.161,
+          "action": "EMPTY LANDING CAN STILL CAPTURE. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "EMPTY LANDING CAN STILL CAPTURE",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "The return contract is familiar, but its footprint"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 1529
+        },
+        {
+          "file": "Video Lab/story/episode03_fixtures.json"
+        }
+      ],
+      "fixture_ids": [
+        "white_ep"
+      ],
+      "narration_word_count": 195,
+      "estimated_spoken_wpm": 155,
+      "narration_lead_seconds": 0.8,
+      "minimum_tail_seconds": 1.0,
+      "planned_tail_seconds": 1.2
+    },
+    {
+      "id": "08_ep_safety",
+      "title": "Removing two blockers can expose the king",
+      "start": 512.581,
+      "target_duration": 75.548,
+      "pause_budget": 2.0,
+      "narration": "Consider this focused position: White's king is on h five, its pawn on g five. Black's pawn on f five has just advanced two squares. A Black rook waits on a five.\n\nThe two pawns interrupt the rook's line toward the White king. The en passant candidate g five to f six appears to satisfy the pawn's movement pattern and its recent-history condition.\n\nIf applied, it would remove both blockers from rank five: White's pawn leaves g five, and Black's pawn disappears from f five. The rook's line to h five becomes open.\n\nThe king has not moved, yet it would be attacked. That makes this candidate illegal. Inspecting only the pawn's destination cannot detect every consequence of changing three different cells.\n\nThe original candidate generator offers this route. The later legal-position layer rejects it after considering the resulting attack on the moving side's king. These are different responsibilities in the engine's development.\n\nAn illegal candidate need not wait for an opponent's next turn to be rejected. King safety is a condition for entering the search as a legal move, rather than a preference that a favorable score can outweigh.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 12.387,
+          "action": "WHITE Kh5/Pg5 / BLACK Ra5/Pf5. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "WHITE Kh5/Pg5 / BLACK Ra5/Pf5",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "Consider this focused position: White's king is on"
+        },
+        {
+          "offset": 12.387,
+          "duration": 12.0,
+          "action": "TWO BLOCKERS ON RANK FIVE. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "TWO BLOCKERS ON RANK FIVE",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "The two pawns interrupt the rook's line toward"
+        },
+        {
+          "offset": 24.387,
+          "duration": 11.613,
+          "action": "HYPOTHETICAL g5xf6 REMOVES BOTH. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "HYPOTHETICAL g5xf6 REMOVES BOTH",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "If applied, it would remove both blockers from",
+          "sound_effect": "commit",
+          "effect_progress": 0.6
+        },
+        {
+          "offset": 36.0,
+          "duration": 11.226,
+          "action": "ROOK LINE OPENS / ILLEGAL. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "ROOK LINE OPENS / ILLEGAL",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "The king has not moved, yet it would"
+        },
+        {
+          "offset": 47.226,
+          "duration": 12.0,
+          "action": "ORIGINAL OFFERS / LATER GENERATOR REJECTS. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "ORIGINAL OFFERS / LATER GENERATOR REJECTS",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "The original candidate generator offers this route. The",
+          "sound_effect": "cutoff",
+          "effect_progress": 0.5
+        },
+        {
+          "offset": 59.226,
+          "duration": 16.323,
+          "action": "KING SAFETY IS A LEGALITY CONDITION. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "KING SAFETY IS A LEGALITY CONDITION",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "An illegal candidate need not wait for an"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 1229
+        },
+        {
+          "file": "Video Lab/story/episode03_fixtures.json"
+        }
+      ],
+      "fixture_ids": [
+        "ep_exposes_king"
+      ],
+      "narration_word_count": 190,
+      "estimated_spoken_wpm": 155,
+      "narration_lead_seconds": 0.8,
+      "minimum_tail_seconds": 1.0,
+      "planned_tail_seconds": 1.2
+    },
+    {
+      "id": "09_castling",
+      "title": "One move changes four squares",
+      "start": 588.129,
+      "target_duration": 74.387,
+      "pause_budget": 2.0,
+      "narration": "In standard short castling, White's king travels from e one to g one while its rook travels from h one to f one. The pair moves as one chess move, using one ply.\n\nFour cells change: the two sources become empty, and the king and rook occupy their destinations. One compact castling tag tells the commitment routine to perform that coordinated operation.\n\nThe pieces must retain the right to castle. Returning them to their starting squares after earlier moves does not restore that permission. Their movement history matters alongside their current locations.\n\nThe occupancy mask changes at four squares without changing the number of pieces. Evaluation adjusts both pieces' placement contributions. Castling does not create a rook or award material for moving the king.\n\nUndo must put both pieces and their required movement state back, together with the saved masks and totals. Reversing only the king's journey would leave a different position for the next candidate.\n\nThe four-square update remains bounded work. Permission to perform it requires more than locating a king, a rook and two apparently available destinations. The route between them must satisfy additional rules.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 12.774,
+          "action": "STANDARD O-O / KING AND ROOK / ONE PLY. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "STANDARD O-O / KING AND ROOK / ONE PLY",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "In standard short castling, White's king travels from"
+        },
+        {
+          "offset": 12.774,
+          "duration": 11.226,
+          "action": "FOUR AFFECTED CELLS. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "FOUR AFFECTED CELLS",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "Four cells change: the two sources become empty,",
+          "sound_effect": "commit",
+          "effect_progress": 0.6
+        },
+        {
+          "offset": 24.0,
+          "duration": 11.613,
+          "action": "RIGHTS REQUIRE MOVEMENT HISTORY. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "RIGHTS REQUIRE MOVEMENT HISTORY",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "The pieces must retain the right to castle."
+        },
+        {
+          "offset": 35.613,
+          "duration": 12.387,
+          "action": "FOUR MASK BITS / BOTH PLACEMENT VALUES. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "FOUR MASK BITS / BOTH PLACEMENT VALUES",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "The occupancy mask changes at four squares without"
+        },
+        {
+          "offset": 48.0,
+          "duration": 12.387,
+          "action": "UNDO BOTH PIECES AND SHARED VIEWS. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "UNDO BOTH PIECES AND SHARED VIEWS",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "Undo must put both pieces and their required",
+          "sound_effect": "restore",
+          "effect_progress": 0.6
+        },
+        {
+          "offset": 60.387,
+          "duration": 14.0,
+          "action": "PERMISSION NEEDS MORE THAN EMPTY TARGETS. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "PERMISSION NEEDS MORE THAN EMPTY TARGETS",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "The four-square update remains bounded work. Permission to"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 1529
+        },
+        {
+          "file": "Video Lab/story/episode03_fixtures.json"
+        }
+      ],
+      "fixture_ids": [
+        "castle_white_short",
+        "castle_white_long"
+      ],
+      "narration_word_count": 187,
+      "estimated_spoken_wpm": 155,
+      "narration_lead_seconds": 0.8,
+      "minimum_tail_seconds": 1.0,
+      "planned_tail_seconds": 1.2
+    },
+    {
+      "id": "10_castle_safety",
+      "title": "Empty squares are not sufficient",
+      "start": 662.516,
+      "target_duration": 79.032,
+      "pause_budget": 2.0,
+      "narration": "The squares between the king and rook must be clear. In short castling, the king crosses f one and lands on g one. Empty cells make that travel possible, but do not establish that it is safe.\n\nThe king cannot castle while in check, cross an attacked square, or finish on an attacked square. Its starting square, transit square and destination each need the relevant safety check.\n\nHere a Black bishop attacks f one along a diagonal. White's king is not currently in check, and g one may be unattacked. Castling is still forbidden because the king would cross f one.\n\nAttack detection must describe attacks, not just forward movement. Pawns attack diagonally, including empty squares. A list of ordinary pawn advances would answer the wrong question about a king's transit square.\n\nThe original Kernel has dedicated castling safety checks. On the long side, its extra attack test on b one is stricter than required: b one must be empty, but the king crosses d one and c one.\n\nCastling joins history, occupancy and attack conditions in one operation. The compact tag is useful after those questions have been answered. It cannot compress the need to answer them away.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 14.323,
+          "action": "EMPTY KING-ROOK PATH. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "EMPTY KING-ROOK PATH",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "The squares between the king and rook must"
+        },
+        {
+          "offset": 14.323,
+          "duration": 11.613,
+          "action": "START / TRANSIT / DESTINATION SAFE. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "START / TRANSIT / DESTINATION SAFE",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "The king cannot castle while in check, cross"
+        },
+        {
+          "offset": 25.935,
+          "duration": 13.161,
+          "action": "BISHOP c4 ATTACKS f1 / NO O-O. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "BISHOP c4 ATTACKS f1 / NO O-O",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "Here a Black bishop attacks f one along",
+          "sound_effect": "cutoff",
+          "effect_progress": 0.5
+        },
+        {
+          "offset": 39.097,
+          "duration": 12.0,
+          "action": "PAWN ATTACKS ARE DIAGONAL. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "PAWN ATTACKS ARE DIAGONAL",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "Attack detection must describe attacks, not just forward"
+        },
+        {
+          "offset": 51.097,
+          "duration": 14.323,
+          "action": "LONG CASTLE: b1 EMPTY; KING PATH e1-d1-c1. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "LONG CASTLE: b1 EMPTY; KING PATH e1-d1-c1",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "The original Kernel has dedicated castling safety checks."
+        },
+        {
+          "offset": 65.419,
+          "duration": 13.613,
+          "action": "HISTORY + OCCUPANCY + ATTACK TESTS. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "HISTORY + OCCUPANCY + ATTACK TESTS",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "Castling joins history, occupancy and attack conditions in"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 1229
+        },
+        {
+          "file": "Video Lab/story/episode03_fixtures.json"
+        }
+      ],
+      "fixture_ids": [
+        "castle_transit_attack",
+        "castle_rook_path_attacked_audit"
+      ],
+      "narration_word_count": 199,
+      "estimated_spoken_wpm": 155,
+      "narration_lead_seconds": 0.8,
+      "minimum_tail_seconds": 1.0,
+      "planned_tail_seconds": 1.2
+    },
+    {
+      "id": "11_legality",
+      "title": "A candidate still needs a legal answer",
+      "start": 741.548,
+      "target_duration": 77.097,
+      "pause_budget": 2.0,
+      "narration": "Geometry offers destinations. Occupancy and special-move conditions narrow them. A legal move must also leave the moving side's king safe. These layers explain why a candidate list and a legal-move list can differ.\n\nAn ordinary piece can expose its king by moving away from a blocking line. The same principle made en passant surprising: the consequence may occur on a line far from the landing square.\n\nThe later implementation generates its own candidates. It applies one, checks whether that side's king is attacked, and restores the position. A rejected temporary position is an inspection step, not an accepted move in the game.\n\nThat final-position test works alongside special conditions. En passant eligibility needs valid pawn history. Castling needs its transit checks; safety after landing alone does not prove the king crossed a safe square.\n\nThese are two implementations, rather than one prepared list flowing through both. The original uses its tables and dedicated castling tests. The later generator builds and filters its own candidates.\n\nLegality is still not strength. A permitted move may lose material or allow mate. Search and evaluation compare the consequences of legal choices, with the opponent allowed its own replies.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 12.774,
+          "action": "GEOMETRY / CONTEXT / LEGALITY. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "GEOMETRY / CONTEXT / LEGALITY",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "Geometry offers destinations. Occupancy and special-move conditions narrow"
+        },
+        {
+          "offset": 12.774,
+          "duration": 12.774,
+          "action": "A PIECE CAN UNCOVER ITS OWN KING. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "A PIECE CAN UNCOVER ITS OWN KING",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "An ordinary piece can expose its king by"
+        },
+        {
+          "offset": 25.548,
+          "duration": 13.935,
+          "action": "LATER GENERATOR: APPLY / CHECK / RESTORE. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "LATER GENERATOR: APPLY / CHECK / RESTORE",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "The later implementation generates its own candidates. It",
+          "sound_effect": "restore",
+          "effect_progress": 0.65
+        },
+        {
+          "offset": 39.484,
+          "duration": 12.387,
+          "action": "EP ELIGIBILITY + CASTLING TRANSIT STILL MATTER. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "EP ELIGIBILITY + CASTLING TRANSIT STILL MATTER",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "That final-position test works alongside special conditions. En"
+        },
+        {
+          "offset": 51.871,
+          "duration": 11.613,
+          "action": "TWO IMPLEMENTATIONS / OWN CANDIDATES. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "TWO IMPLEMENTATIONS / OWN CANDIDATES",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "These are two implementations, rather than one prepared"
+        },
+        {
+          "offset": 63.484,
+          "duration": 13.613,
+          "action": "LEGAL DOES NOT MEAN STRONG. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "LEGAL DOES NOT MEAN STRONG",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "Legality is still not strength. A permitted move"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 1229
+        },
+        {
+          "file": "Video Lab/story/episode03_fixtures.json"
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernels/V7 Position.hpp"
+        }
+      ],
+      "fixture_ids": [
+        "pinned_rook",
+        "ep_exposes_king"
+      ],
+      "narration_word_count": 194,
+      "estimated_spoken_wpm": 155,
+      "narration_lead_seconds": 0.8,
+      "minimum_tail_seconds": 1.0,
+      "planned_tail_seconds": 1.2
+    },
+    {
+      "id": "12_restore",
+      "title": "Recover every affected view",
+      "start": 818.645,
+      "target_duration": 80.581,
+      "pause_budget": 2.0,
+      "narration": "Episode Two established the original manual return contract. The caller restores saved masks and scores, while Return Changes recovers board cells and counters. Special operations add conditions to what that recovery must mean.\n\nPromotion touches two squares, en passant three, and standard castling four. Piece identity, capture location and movement history can change too. A square count describes the footprint, rather than the complete meaning of the operation.\n\nOur checks exercise the actual original functions, then compare the position before and after restoration. Independent chess-rule checks establish which examples are legal. Source-derived evaluation totals provide another view of the same state.\n\nBoth colors need testing. The source audit found a Black en passant score mismatch in the current original code. A position can return correctly while a forward cached total still requires a correction.\n\nRestoration and forward correctness are therefore separate obligations. Cells, masks, counters and scores must describe the intended child, then recover the intended parent. Testing only the final rewind can overlook a wrong intermediate estimate.\n\nThe later touched-cell guard implements recovery differently, saving the affected cells and shared views for its lifetime. Its safeguards remain distinct from the original manual code. Neither mechanism replaces the chess-rule tests that decide permission.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 12.774,
+          "action": "ORIGINAL CALLER + ReturnChanges. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "ORIGINAL CALLER + ReturnChanges",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "Episode Two established the original manual return contract."
+        },
+        {
+          "offset": 12.774,
+          "duration": 13.548,
+          "action": "TWO / THREE / FOUR AFFECTED CELLS. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "TWO / THREE / FOUR AFFECTED CELLS",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "Promotion touches two squares, en passant three, and"
+        },
+        {
+          "offset": 26.323,
+          "duration": 12.774,
+          "action": "NATIVE SOURCE + INDEPENDENT RULE CHECKS. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "NATIVE SOURCE + INDEPENDENT RULE CHECKS",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "Our checks exercise the actual original functions, then",
+          "sound_effect": "encode",
+          "effect_progress": 0.5
+        },
+        {
+          "offset": 39.097,
+          "duration": 12.774,
+          "action": "BLACK EP AUDIT: CACHED 40 / RECOMPUTED 55 cp. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "BLACK EP AUDIT: CACHED 40 / RECOMPUTED 55 cp",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "Both colors need testing. The source audit found",
+          "sound_effect": "encode",
+          "effect_progress": 0.5
+        },
+        {
+          "offset": 51.871,
+          "duration": 13.161,
+          "action": "FORWARD CORRECTNESS + EXACT RETURN. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "FORWARD CORRECTNESS + EXACT RETURN",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "Restoration and forward correctness are therefore separate obligations."
+        },
+        {
+          "offset": 65.032,
+          "duration": 15.548,
+          "action": "LATER GUARD / DIFFERENT RECOVERY IMPLEMENTATION. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "LATER GUARD / DIFFERENT RECOVERY IMPLEMENTATION",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "The later touched-cell guard implements recovery differently, saving"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2071
+        },
+        {
+          "file": "Video Lab/story/episode03_fixtures.json"
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernels/V7 Position.hpp"
+        }
+      ],
+      "fixture_ids": [
+        "black_ep_audit"
+      ],
+      "narration_word_count": 203,
+      "estimated_spoken_wpm": 155,
+      "narration_lead_seconds": 0.8,
+      "minimum_tail_seconds": 1.0,
+      "planned_tail_seconds": 1.2
+    },
+    {
+      "id": "13_source",
+      "title": "Put each responsibility in its place",
+      "start": 899.226,
+      "target_duration": 84.065,
+      "pause_budget": 2.0,
+      "narration": "The source now has a clear map. Original movement preparation stores fixed geometry; generation consults occupancy and context. Special branches commit and return their effects. The later generator independently constructs candidates and checks the king's resulting safety.\n\nThese responsibilities meet in the compact move token. Its coordinates identify squares, while its tag selects an operation. The board and surrounding state supply information that would be wasteful or insufficient to infer from the token alone.\n\nThe tables spend storage to remove repeated geometric construction. Runtime still pays for occupied-square tests, special conditions and king safety. A prepared route saves one kind of work without completing every other kind.\n\nThis separation also makes an audit useful. A wrong condition, missed third-square effect or mismatched score can be traced to a responsibility, instead of being hidden beneath a claim that the engine simply generates moves.\n\nReturn to the bishop and queen. A changing blocker altered the available ray. A rule can reject a candidate, and search can reject a legal temptation. Geometry, legality and judgment answer successively different questions.\n\nThe board changes; the geometry remains ready. Context travels with the position. Every permitted move must leave a state the search can explore and recover. Those boundaries turn small bit-level operations into a coherent chess engine.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 14.323,
+          "action": "MAP THE RESPONSIBILITIES. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "MAP THE RESPONSIBILITIES",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "The source now has a clear map. Original"
+        },
+        {
+          "offset": 14.323,
+          "duration": 14.323,
+          "action": "TOKEN + BOARD + CONTEXT. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "TOKEN + BOARD + CONTEXT",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "These responsibilities meet in the compact move token."
+        },
+        {
+          "offset": 28.645,
+          "duration": 12.774,
+          "action": "STORAGE SAVES ONE KIND OF REPEATED WORK. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "STORAGE SAVES ONE KIND OF REPEATED WORK",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "The tables spend storage to remove repeated geometric"
+        },
+        {
+          "offset": 41.419,
+          "duration": 13.548,
+          "action": "TEST EACH RESPONSIBILITY. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "TEST EACH RESPONSIBILITY",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "This separation also makes an audit useful. A"
+        },
+        {
+          "offset": 54.968,
+          "duration": 13.161,
+          "action": "GEOMETRY / LEGALITY / JUDGMENT. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "GEOMETRY / LEGALITY / JUDGMENT",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "Return to the bishop and queen. A changing"
+        },
+        {
+          "offset": 68.129,
+          "duration": 15.935,
+          "action": "READY GEOMETRY / COHERENT POSITION / SEARCH. Explain the corresponding recorded paragraph through a source-verified causal diagram.",
+          "onscreen": "READY GEOMETRY / COHERENT POSITION / SEARCH",
+          "notes": "Original prepared generator and later independent V7 generator are separate implementations. Rule permissions, forward score correctness, and restoration are independently tested. No best-move or strength claim.",
+          "cue_phrase": "The board changes; the geometry remains ready. Context",
+          "sound_effect": "whoosh",
+          "effect_progress": 0.12
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 594
+        },
+        {
+          "file": "Video Lab/story/episode03_fixtures.json"
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernels/V7 Position.hpp"
+        }
+      ],
+      "fixture_ids": [
+        "route_open"
+      ],
+      "narration_word_count": 212,
+      "estimated_spoken_wpm": 155,
+      "narration_lead_seconds": 0.8,
+      "minimum_tail_seconds": 1.0,
+      "planned_tail_seconds": 1.2
+    }
+  ],
+  "audit": "research/EPISODE_03_ENGINE_AUDIT.md",
+  "fixtures": "story/episode03_fixtures.json",
+  "critical_boundaries": [
+    "Before opening move White is choosing; Black bishop ray is geometric illustration.",
+    "Original GetMovesForThisPiece and V7 LegalMoves independently generate their candidates.",
+    "Dedicated original castling safety exists but includes current queenside over-restriction.",
+    "Original Black EP selected cached score40 versus recomputed55cp; tested undo exact; no engine edits.",
+    "All selected fixtures verified; not a proof for every position or search strength."
+  ]
+}

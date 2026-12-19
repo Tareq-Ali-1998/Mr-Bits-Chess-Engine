@@ -1,0 +1,2023 @@
+{
+  "errors": [],
+  "samples": 288,
+  "all_runtime_pass": true,
+  "checks": [
+    {
+      "chapter": "01_decision",
+      "beat": 0,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "01_decision",
+      "beat": 0,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "01_decision",
+      "beat": 0,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "01_decision",
+      "beat": 0,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "01_decision",
+      "beat": 1,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "01_decision",
+      "beat": 1,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "01_decision",
+      "beat": 1,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "01_decision",
+      "beat": 1,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "01_decision",
+      "beat": 2,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "01_decision",
+      "beat": 2,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "01_decision",
+      "beat": 2,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "01_decision",
+      "beat": 2,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "01_decision",
+      "beat": 3,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "01_decision",
+      "beat": 3,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "01_decision",
+      "beat": 3,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "01_decision",
+      "beat": 3,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "01_decision",
+      "beat": 4,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "01_decision",
+      "beat": 4,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "01_decision",
+      "beat": 4,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "01_decision",
+      "beat": 4,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "01_decision",
+      "beat": 5,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "01_decision",
+      "beat": 5,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "01_decision",
+      "beat": 5,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "01_decision",
+      "beat": 5,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "02_growth",
+      "beat": 0,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "02_growth",
+      "beat": 0,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "02_growth",
+      "beat": 0,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "02_growth",
+      "beat": 0,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "02_growth",
+      "beat": 1,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "02_growth",
+      "beat": 1,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "02_growth",
+      "beat": 1,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "02_growth",
+      "beat": 1,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "02_growth",
+      "beat": 2,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "02_growth",
+      "beat": 2,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "02_growth",
+      "beat": 2,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "02_growth",
+      "beat": 2,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "02_growth",
+      "beat": 3,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "02_growth",
+      "beat": 3,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "02_growth",
+      "beat": 3,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "02_growth",
+      "beat": 3,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "02_growth",
+      "beat": 4,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "02_growth",
+      "beat": 4,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "02_growth",
+      "beat": 4,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "02_growth",
+      "beat": 4,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "02_growth",
+      "beat": 5,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "02_growth",
+      "beat": 5,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "02_growth",
+      "beat": 5,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "02_growth",
+      "beat": 5,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "03_position",
+      "beat": 0,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "03_position",
+      "beat": 0,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "03_position",
+      "beat": 0,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "03_position",
+      "beat": 0,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "03_position",
+      "beat": 1,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "03_position",
+      "beat": 1,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "03_position",
+      "beat": 1,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "03_position",
+      "beat": 1,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "03_position",
+      "beat": 2,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "03_position",
+      "beat": 2,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "03_position",
+      "beat": 2,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "03_position",
+      "beat": 2,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "03_position",
+      "beat": 3,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "03_position",
+      "beat": 3,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "03_position",
+      "beat": 3,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "03_position",
+      "beat": 3,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "03_position",
+      "beat": 4,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "03_position",
+      "beat": 4,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "03_position",
+      "beat": 4,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "03_position",
+      "beat": 4,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "03_position",
+      "beat": 5,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "03_position",
+      "beat": 5,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "03_position",
+      "beat": 5,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "03_position",
+      "beat": 5,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "04_move",
+      "beat": 0,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "04_move",
+      "beat": 0,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "04_move",
+      "beat": 0,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "04_move",
+      "beat": 0,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "04_move",
+      "beat": 1,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "04_move",
+      "beat": 1,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "04_move",
+      "beat": 1,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "04_move",
+      "beat": 1,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "04_move",
+      "beat": 2,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "04_move",
+      "beat": 2,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "04_move",
+      "beat": 2,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "04_move",
+      "beat": 2,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "04_move",
+      "beat": 3,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "04_move",
+      "beat": 3,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "04_move",
+      "beat": 3,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "04_move",
+      "beat": 3,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "04_move",
+      "beat": 4,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "04_move",
+      "beat": 4,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "04_move",
+      "beat": 4,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "04_move",
+      "beat": 4,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "04_move",
+      "beat": 5,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "04_move",
+      "beat": 5,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "04_move",
+      "beat": 5,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "04_move",
+      "beat": 5,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "05_tables",
+      "beat": 0,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "05_tables",
+      "beat": 0,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "05_tables",
+      "beat": 0,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "05_tables",
+      "beat": 0,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "05_tables",
+      "beat": 1,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "05_tables",
+      "beat": 1,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "05_tables",
+      "beat": 1,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "05_tables",
+      "beat": 1,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "05_tables",
+      "beat": 2,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "05_tables",
+      "beat": 2,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "05_tables",
+      "beat": 2,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "05_tables",
+      "beat": 2,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "05_tables",
+      "beat": 3,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "05_tables",
+      "beat": 3,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "05_tables",
+      "beat": 3,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "05_tables",
+      "beat": 3,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "05_tables",
+      "beat": 4,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "05_tables",
+      "beat": 4,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "05_tables",
+      "beat": 4,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "05_tables",
+      "beat": 4,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "05_tables",
+      "beat": 5,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "05_tables",
+      "beat": 5,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "05_tables",
+      "beat": 5,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "05_tables",
+      "beat": 5,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "06_restore",
+      "beat": 0,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "06_restore",
+      "beat": 0,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "06_restore",
+      "beat": 0,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "06_restore",
+      "beat": 0,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "06_restore",
+      "beat": 1,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "06_restore",
+      "beat": 1,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "06_restore",
+      "beat": 1,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "06_restore",
+      "beat": 1,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "06_restore",
+      "beat": 2,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "06_restore",
+      "beat": 2,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "06_restore",
+      "beat": 2,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "06_restore",
+      "beat": 2,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "06_restore",
+      "beat": 3,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "06_restore",
+      "beat": 3,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "06_restore",
+      "beat": 3,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "06_restore",
+      "beat": 3,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "06_restore",
+      "beat": 4,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "06_restore",
+      "beat": 4,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "06_restore",
+      "beat": 4,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "06_restore",
+      "beat": 4,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "06_restore",
+      "beat": 5,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "06_restore",
+      "beat": 5,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "06_restore",
+      "beat": 5,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "06_restore",
+      "beat": 5,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "07_score",
+      "beat": 0,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "07_score",
+      "beat": 0,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "07_score",
+      "beat": 0,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "07_score",
+      "beat": 0,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "07_score",
+      "beat": 1,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "07_score",
+      "beat": 1,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "07_score",
+      "beat": 1,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "07_score",
+      "beat": 1,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "07_score",
+      "beat": 2,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "07_score",
+      "beat": 2,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "07_score",
+      "beat": 2,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "07_score",
+      "beat": 2,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "07_score",
+      "beat": 3,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "07_score",
+      "beat": 3,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "07_score",
+      "beat": 3,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "07_score",
+      "beat": 3,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "07_score",
+      "beat": 4,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "07_score",
+      "beat": 4,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "07_score",
+      "beat": 4,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "07_score",
+      "beat": 4,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "07_score",
+      "beat": 5,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "07_score",
+      "beat": 5,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "07_score",
+      "beat": 5,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "07_score",
+      "beat": 5,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "08_recursion",
+      "beat": 0,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "08_recursion",
+      "beat": 0,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "08_recursion",
+      "beat": 0,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "08_recursion",
+      "beat": 0,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "08_recursion",
+      "beat": 1,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "08_recursion",
+      "beat": 1,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "08_recursion",
+      "beat": 1,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "08_recursion",
+      "beat": 1,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "08_recursion",
+      "beat": 2,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "08_recursion",
+      "beat": 2,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "08_recursion",
+      "beat": 2,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "08_recursion",
+      "beat": 2,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "08_recursion",
+      "beat": 3,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "08_recursion",
+      "beat": 3,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "08_recursion",
+      "beat": 3,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "08_recursion",
+      "beat": 3,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "08_recursion",
+      "beat": 4,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "08_recursion",
+      "beat": 4,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "08_recursion",
+      "beat": 4,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "08_recursion",
+      "beat": 4,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "08_recursion",
+      "beat": 5,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "08_recursion",
+      "beat": 5,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "08_recursion",
+      "beat": 5,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "08_recursion",
+      "beat": 5,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "09_bounds",
+      "beat": 0,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "09_bounds",
+      "beat": 0,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "09_bounds",
+      "beat": 0,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "09_bounds",
+      "beat": 0,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "09_bounds",
+      "beat": 1,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "09_bounds",
+      "beat": 1,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "09_bounds",
+      "beat": 1,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "09_bounds",
+      "beat": 1,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "09_bounds",
+      "beat": 2,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "09_bounds",
+      "beat": 2,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "09_bounds",
+      "beat": 2,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "09_bounds",
+      "beat": 2,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "09_bounds",
+      "beat": 3,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "09_bounds",
+      "beat": 3,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "09_bounds",
+      "beat": 3,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "09_bounds",
+      "beat": 3,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "09_bounds",
+      "beat": 4,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "09_bounds",
+      "beat": 4,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "09_bounds",
+      "beat": 4,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "09_bounds",
+      "beat": 4,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "09_bounds",
+      "beat": 5,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "09_bounds",
+      "beat": 5,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "09_bounds",
+      "beat": 5,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "09_bounds",
+      "beat": 5,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "10_order_clock",
+      "beat": 0,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "10_order_clock",
+      "beat": 0,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "10_order_clock",
+      "beat": 0,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "10_order_clock",
+      "beat": 0,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "10_order_clock",
+      "beat": 1,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "10_order_clock",
+      "beat": 1,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "10_order_clock",
+      "beat": 1,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "10_order_clock",
+      "beat": 1,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "10_order_clock",
+      "beat": 2,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "10_order_clock",
+      "beat": 2,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "10_order_clock",
+      "beat": 2,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "10_order_clock",
+      "beat": 2,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "10_order_clock",
+      "beat": 3,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "10_order_clock",
+      "beat": 3,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "10_order_clock",
+      "beat": 3,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "10_order_clock",
+      "beat": 3,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "10_order_clock",
+      "beat": 4,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "10_order_clock",
+      "beat": 4,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "10_order_clock",
+      "beat": 4,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "10_order_clock",
+      "beat": 4,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "10_order_clock",
+      "beat": 5,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "10_order_clock",
+      "beat": 5,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "10_order_clock",
+      "beat": 5,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "10_order_clock",
+      "beat": 5,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "11_system",
+      "beat": 0,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "11_system",
+      "beat": 0,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "11_system",
+      "beat": 0,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "11_system",
+      "beat": 0,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "11_system",
+      "beat": 1,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "11_system",
+      "beat": 1,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "11_system",
+      "beat": 1,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "11_system",
+      "beat": 1,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "11_system",
+      "beat": 2,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "11_system",
+      "beat": 2,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "11_system",
+      "beat": 2,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "11_system",
+      "beat": 2,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "11_system",
+      "beat": 3,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "11_system",
+      "beat": 3,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "11_system",
+      "beat": 3,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "11_system",
+      "beat": 3,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "11_system",
+      "beat": 4,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "11_system",
+      "beat": 4,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "11_system",
+      "beat": 4,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "11_system",
+      "beat": 4,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "11_system",
+      "beat": 5,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "11_system",
+      "beat": 5,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "11_system",
+      "beat": 5,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "11_system",
+      "beat": 5,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "12_next",
+      "beat": 0,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "12_next",
+      "beat": 0,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "12_next",
+      "beat": 0,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "12_next",
+      "beat": 0,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "12_next",
+      "beat": 1,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "12_next",
+      "beat": 1,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "12_next",
+      "beat": 1,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "12_next",
+      "beat": 1,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "12_next",
+      "beat": 2,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "12_next",
+      "beat": 2,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "12_next",
+      "beat": 2,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "12_next",
+      "beat": 2,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "12_next",
+      "beat": 3,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "12_next",
+      "beat": 3,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "12_next",
+      "beat": 3,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "12_next",
+      "beat": 3,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "12_next",
+      "beat": 4,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "12_next",
+      "beat": 4,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "12_next",
+      "beat": 4,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "12_next",
+      "beat": 4,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "12_next",
+      "beat": 5,
+      "fraction": 0,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "12_next",
+      "beat": 5,
+      "fraction": 0.3,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "12_next",
+      "beat": 5,
+      "fraction": 0.6,
+      "pass": true,
+      "placeholder": false
+    },
+    {
+      "chapter": "12_next",
+      "beat": 5,
+      "fraction": 0.999,
+      "pass": true,
+      "placeholder": false
+    }
+  ]
+}

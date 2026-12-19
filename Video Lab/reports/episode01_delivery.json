@@ -1,0 +1,26 @@
+{
+  "state": "complete",
+  "created_utc": "2026-12-01T00:06:25.543855+00:00",
+  "file": "renders/episode01/Mr_Bits_One_Board_Many_Futures_F5_1080p.mp4",
+  "bytes": 77059900,
+  "sha256": "b1d64d7716e7b4593e674c756dceb03f5b1be4b19b845cfc84d768f670a65b1d",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "decoded_frames": 27000,
+  "decoded_video_seconds": 900.0,
+  "decoded_audio_seconds": 900.0,
+  "voice_choice": "F5-usv2",
+  "chapters": 12,
+  "caption_blocks": 218,
+  "audio_master_sha256": "884f06fe769b0da1bb24e2a8f32447d0d3399bf20ee8c75c03af3da07e973869",
+  "silent_video_sha256": "2a22a3f10b23ba8ef4996500655c1b66362c1082c2f7d2224d5bfcaf049fbda6",
+  "checks": {
+    "full_video_decode": true,
+    "full_audio_decode": true,
+    "complete_audio_duration": true,
+    "embedded_chapters": 12,
+    "embedded_captions": 218
+  },
+  "review_note": "First complete review cut. Automated checks and inspected frames do not establish that it surpasses another film or replace a human full listen/watch."
+}

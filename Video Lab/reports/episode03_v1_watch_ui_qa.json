@@ -1,0 +1,156 @@
+{
+  "state": "pass",
+  "browser": "isolated Microsoft Edge with normal local-file restrictions",
+  "watch_page": "WATCH_EPISODE_03.html",
+  "initial": {
+    "duration": 1055.3,
+    "width": 1920,
+    "height": 1080,
+    "paused": true,
+    "autoplay": false,
+    "hasAutoplayAttribute": false,
+    "captions": 284,
+    "captionMode": "showing",
+    "chapterCount": 13,
+    "colorScheme": "dark",
+    "voice": "BELLA \u00b7 NARRATION",
+    "source": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode03-v1/Mr_Bits_Episode03_The_Rules_Behind_Every_Move_Bella_1080p.mp4",
+    "poster": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode03-v1/final-checks/poster.png",
+    "overflow": false,
+    "mediaError": false
+  },
+  "preserved_versions": [
+    {
+      "href": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_SERIES.html",
+      "label": "All episodes",
+      "current": null
+    },
+    {
+      "href": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_PLAYLIST.html",
+      "label": "Playlist player",
+      "current": null
+    },
+    {
+      "href": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE.html",
+      "label": "01 / Introduction",
+      "current": null
+    },
+    {
+      "href": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_02.html",
+      "label": "02 / The Search That Comes Back",
+      "current": null
+    },
+    {
+      "href": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_03.html",
+      "label": "03 / The Rules Behind Every Move",
+      "current": "page"
+    }
+  ],
+  "all_chapter_seeks": [
+    {
+      "chapter": 1,
+      "expected": 0,
+      "actual": 0,
+      "paused": true,
+      "active": 0
+    },
+    {
+      "chapter": 2,
+      "expected": 79.266667,
+      "actual": 79.266667,
+      "paused": true,
+      "active": 1
+    },
+    {
+      "chapter": 3,
+      "expected": 163.733333,
+      "actual": 163.733333,
+      "paused": true,
+      "active": 2
+    },
+    {
+      "chapter": 4,
+      "expected": 234.133333,
+      "actual": 234.133333,
+      "paused": true,
+      "active": 3
+    },
+    {
+      "chapter": 5,
+      "expected": 309.7,
+      "actual": 309.7,
+      "paused": true,
+      "active": 4
+    },
+    {
+      "chapter": 6,
+      "expected": 387.9,
+      "actual": 387.9,
+      "paused": true,
+      "active": 5
+    },
+    {
+      "chapter": 7,
+      "expected": 462.8,
+      "actual": 462.8,
+      "paused": true,
+      "active": 6
+    },
+    {
+      "chapter": 8,
+      "expected": 545.833333,
+      "actual": 545.833333,
+      "paused": true,
+      "active": 7
+    },
+    {
+      "chapter": 9,
+      "expected": 621.633333,
+      "actual": 621.633333,
+      "paused": true,
+      "active": 8
+    },
+    {
+      "chapter": 10,
+      "expected": 699.466667,
+      "actual": 699.466667,
+      "paused": true,
+      "active": 9
+    },
+    {
+      "chapter": 11,
+      "expected": 779.2,
+      "actual": 779.2,
+      "paused": true,
+      "active": 10
+    },
+    {
+      "chapter": 12,
+      "expected": 863.4,
+      "actual": 863.4,
+      "paused": true,
+      "active": 11
+    },
+    {
+      "chapter": 13,
+      "expected": 957.633333,
+      "actual": 957.633333,
+      "paused": true,
+      "active": 12
+    }
+  ],
+  "playing_state_preserved_after_jump": true,
+  "mobile": {
+    "overflow": false,
+    "visibleButtons": 13,
+    "videoWidth": 354,
+    "viewport": 390,
+    "paused": true,
+    "captions": 284
+  },
+  "screenshots": [
+    "reports\\episode03_v1_watch_desktop.png",
+    "reports\\episode03_v1_watch_mobile.png"
+  ],
+  "review_note": "Muted playback and UI checks; no full human listening/viewing claim."
+}

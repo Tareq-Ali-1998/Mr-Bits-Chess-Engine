@@ -1,0 +1,1408 @@
+{
+  "source_sha256": {
+    "Video Lab\\episode-v2\\episode.css": "7d1bd9d886ea9b0a379807762267dd45ed9f44a683e707bc6df3b9472f6a2ca4",
+    "Video Lab\\episode-v2\\episode.js": "c833263b7d394380a120f6236fde633328cbb09c6b433436b9e4f60284ea5d8e",
+    "Video Lab\\episode-v2\\index.html": "a94974cebe0d155682a7ffe03866aa488cb29d9693c7d2ca1122d986cc870a57",
+    "Video Lab\\episode-v2\\state.js": "1bca3cad4fdf2ce9c5adc4e3a04637a0881d43f5e20bec73d9ca3a290eb0f51f",
+    "Video Lab\\episode-v2\\system.js": "4cb2e83d8db13e0c5e6a3f4247161fdf2aa27f3d56766d819f384c6ebd28a9da"
+  },
+  "errors": [],
+  "overflow": [],
+  "seek_failures": [],
+  "boundary_checks": [
+    {
+      "chapter": "01_decision",
+      "sample": "exact_start",
+      "pass": true
+    },
+    {
+      "chapter": "01_decision",
+      "sample": "first_frame",
+      "pass": true
+    },
+    {
+      "chapter": "01_decision",
+      "sample": "last_frame",
+      "pass": true
+    },
+    {
+      "chapter": "02_growth",
+      "sample": "exact_start",
+      "pass": true
+    },
+    {
+      "chapter": "02_growth",
+      "sample": "first_frame",
+      "pass": true
+    },
+    {
+      "chapter": "02_growth",
+      "sample": "last_frame",
+      "pass": true
+    },
+    {
+      "chapter": "03_position",
+      "sample": "exact_start",
+      "pass": true
+    },
+    {
+      "chapter": "03_position",
+      "sample": "first_frame",
+      "pass": true
+    },
+    {
+      "chapter": "03_position",
+      "sample": "last_frame",
+      "pass": true
+    },
+    {
+      "chapter": "04_move",
+      "sample": "exact_start",
+      "pass": true
+    },
+    {
+      "chapter": "04_move",
+      "sample": "first_frame",
+      "pass": true
+    },
+    {
+      "chapter": "04_move",
+      "sample": "last_frame",
+      "pass": true
+    },
+    {
+      "chapter": "05_tables",
+      "sample": "exact_start",
+      "pass": true
+    },
+    {
+      "chapter": "05_tables",
+      "sample": "first_frame",
+      "pass": true
+    },
+    {
+      "chapter": "05_tables",
+      "sample": "last_frame",
+      "pass": true
+    },
+    {
+      "chapter": "06_restore",
+      "sample": "exact_start",
+      "pass": true
+    },
+    {
+      "chapter": "06_restore",
+      "sample": "first_frame",
+      "pass": true
+    },
+    {
+      "chapter": "06_restore",
+      "sample": "last_frame",
+      "pass": true
+    },
+    {
+      "chapter": "07_score",
+      "sample": "exact_start",
+      "pass": true
+    },
+    {
+      "chapter": "07_score",
+      "sample": "first_frame",
+      "pass": true
+    },
+    {
+      "chapter": "07_score",
+      "sample": "last_frame",
+      "pass": true
+    },
+    {
+      "chapter": "08_recursion",
+      "sample": "exact_start",
+      "pass": true
+    },
+    {
+      "chapter": "08_recursion",
+      "sample": "first_frame",
+      "pass": true
+    },
+    {
+      "chapter": "08_recursion",
+      "sample": "last_frame",
+      "pass": true
+    },
+    {
+      "chapter": "09_bounds",
+      "sample": "exact_start",
+      "pass": true
+    },
+    {
+      "chapter": "09_bounds",
+      "sample": "first_frame",
+      "pass": true
+    },
+    {
+      "chapter": "09_bounds",
+      "sample": "last_frame",
+      "pass": true
+    },
+    {
+      "chapter": "10_order_clock",
+      "sample": "exact_start",
+      "pass": true
+    },
+    {
+      "chapter": "10_order_clock",
+      "sample": "first_frame",
+      "pass": true
+    },
+    {
+      "chapter": "10_order_clock",
+      "sample": "last_frame",
+      "pass": true
+    },
+    {
+      "chapter": "11_system",
+      "sample": "exact_start",
+      "pass": true
+    },
+    {
+      "chapter": "11_system",
+      "sample": "first_frame",
+      "pass": true
+    },
+    {
+      "chapter": "11_system",
+      "sample": "last_frame",
+      "pass": true
+    },
+    {
+      "chapter": "12_next",
+      "sample": "exact_start",
+      "pass": true
+    },
+    {
+      "chapter": "12_next",
+      "sample": "first_frame",
+      "pass": true
+    },
+    {
+      "chapter": "12_next",
+      "sample": "last_frame",
+      "pass": true
+    }
+  ],
+  "frames": [
+    {
+      "name": "01-beat-01.png",
+      "state": {
+        "time": 7.534859999999999,
+        "chapterId": "01_decision",
+        "chapterIndex": 0,
+        "beatIndex": 0,
+        "beatProgress": 0.62,
+        "fixture": "hero_knight_capture",
+        "boardState": "captured",
+        "encodedMove": 1837,
+        "hex": "0x072D",
+        "beat": 0
+      }
+    },
+    {
+      "name": "01-beat-02.png",
+      "state": {
+        "time": 18.55202,
+        "chapterId": "01_decision",
+        "chapterIndex": 0,
+        "beatIndex": 1,
+        "beatProgress": 0.6199999999999999,
+        "fixture": "hero_knight_capture",
+        "boardState": "black reply",
+        "encodedMove": 1837,
+        "hex": "0x072D",
+        "beat": 1
+      }
+    },
+    {
+      "name": "01-beat-03.png",
+      "state": {
+        "time": 29.06026,
+        "chapterId": "01_decision",
+        "chapterIndex": 0,
+        "beatIndex": 2,
+        "beatProgress": 0.6199999999999999,
+        "fixture": "hero_knight_capture",
+        "boardState": "white defence",
+        "encodedMove": 1837,
+        "hex": "0x072D",
+        "beat": 2
+      }
+    },
+    {
+      "name": "01-beat-04.png",
+      "state": {
+        "time": 39.25174,
+        "chapterId": "01_decision",
+        "chapterIndex": 0,
+        "beatIndex": 3,
+        "beatProgress": 0.6199999999999997,
+        "fixture": "hero_knight_capture",
+        "boardState": "other candidate branches",
+        "encodedMove": 1837,
+        "hex": "0x072D",
+        "beat": 3
+      }
+    },
+    {
+      "name": "01-beat-05.png",
+      "state": {
+        "time": 51.704620000000006,
+        "chapterId": "01_decision",
+        "chapterIndex": 0,
+        "beatIndex": 4,
+        "beatProgress": 0.6200000000000001,
+        "fixture": "hero_knight_capture",
+        "boardState": "repeated search work",
+        "encodedMove": 1837,
+        "hex": "0x072D",
+        "beat": 4
+      }
+    },
+    {
+      "name": "01-beat-06.png",
+      "state": {
+        "time": 65.46216666666668,
+        "chapterId": "01_decision",
+        "chapterIndex": 0,
+        "beatIndex": 5,
+        "beatProgress": 0.6200000000000002,
+        "fixture": "hero_knight_capture",
+        "boardState": "parent",
+        "encodedMove": 1837,
+        "hex": "0x072D",
+        "beat": 5
+      }
+    },
+    {
+      "name": "02-beat-01.png",
+      "state": {
+        "time": 78.18245333333334,
+        "chapterId": "02_growth",
+        "chapterIndex": 1,
+        "beatIndex": 0,
+        "beatProgress": 0.6200000000000001,
+        "toyBranching": 30,
+        "toyLeafPaths": null,
+        "isBenchmark": false
+      }
+    },
+    {
+      "name": "02-beat-02.png",
+      "state": {
+        "time": 90.27413333333334,
+        "chapterId": "02_growth",
+        "chapterIndex": 1,
+        "beatIndex": 1,
+        "beatProgress": 0.62,
+        "toyBranching": 30,
+        "toyLeafPaths": null,
+        "isBenchmark": false
+      }
+    },
+    {
+      "name": "02-beat-03.png",
+      "state": {
+        "time": 101.81689333333334,
+        "chapterId": "02_growth",
+        "chapterIndex": 1,
+        "beatIndex": 2,
+        "beatProgress": 0.62,
+        "toyBranching": 30,
+        "toyLeafPaths": 729000000,
+        "isBenchmark": false
+      }
+    },
+    {
+      "name": "02-beat-04.png",
+      "state": {
+        "time": 112.82487333333333,
+        "chapterId": "02_growth",
+        "chapterIndex": 1,
+        "beatIndex": 3,
+        "beatProgress": 0.6199999999999987,
+        "toyBranching": 30,
+        "toyLeafPaths": null,
+        "isBenchmark": false
+      }
+    },
+    {
+      "name": "02-beat-05.png",
+      "state": {
+        "time": 124.02295333333335,
+        "chapterId": "02_growth",
+        "chapterIndex": 1,
+        "beatIndex": 4,
+        "beatProgress": 0.6200000000000004,
+        "toyBranching": 30,
+        "toyLeafPaths": null,
+        "isBenchmark": false
+      }
+    },
+    {
+      "name": "02-beat-06.png",
+      "state": {
+        "time": 135.34769333333332,
+        "chapterId": "02_growth",
+        "chapterIndex": 1,
+        "beatIndex": 5,
+        "beatProgress": 0.6199999999999987,
+        "toyBranching": 30,
+        "toyLeafPaths": null,
+        "isBenchmark": false
+      }
+    },
+    {
+      "name": "03-beat-01.png",
+      "state": {
+        "time": 146.41241333333332,
+        "chapterId": "03_position",
+        "chapterIndex": 2,
+        "beatIndex": 0,
+        "beatProgress": 0.6199999999999994,
+        "mapping": "a8-first",
+        "whiteKnight": 11,
+        "activeBit": 50,
+        "localMaskEmpty": false,
+        "liveMaskUnchanged": true
+      }
+    },
+    {
+      "name": "03-beat-02.png",
+      "state": {
+        "time": 156.65697333333333,
+        "chapterId": "03_position",
+        "chapterIndex": 2,
+        "beatIndex": 1,
+        "beatProgress": 0.62,
+        "mapping": "a8-first",
+        "whiteKnight": 11,
+        "activeBit": 50,
+        "localMaskEmpty": false,
+        "liveMaskUnchanged": true
+      }
+    },
+    {
+      "name": "03-beat-03.png",
+      "state": {
+        "time": 166.70217333333332,
+        "chapterId": "03_position",
+        "chapterIndex": 2,
+        "beatIndex": 2,
+        "beatProgress": 0.6199999999999996,
+        "mapping": "a8-first",
+        "whiteKnight": 11,
+        "activeBit": 50,
+        "localMaskEmpty": false,
+        "liveMaskUnchanged": true
+      }
+    },
+    {
+      "name": "03-beat-04.png",
+      "state": {
+        "time": 177.0639733333333,
+        "chapterId": "03_position",
+        "chapterIndex": 2,
+        "beatIndex": 3,
+        "beatProgress": 0.6199999999999981,
+        "mapping": "a8-first",
+        "whiteKnight": 11,
+        "activeBit": 50,
+        "localMaskEmpty": false,
+        "liveMaskUnchanged": true
+      }
+    },
+    {
+      "name": "03-beat-05.png",
+      "state": {
+        "time": 189.14115333333334,
+        "chapterId": "03_position",
+        "chapterIndex": 2,
+        "beatIndex": 4,
+        "beatProgress": 0.6200000000000004,
+        "mapping": "a8-first",
+        "whiteKnight": 11,
+        "activeBit": null,
+        "localMaskEmpty": true,
+        "liveMaskUnchanged": true
+      }
+    },
+    {
+      "name": "03-beat-06.png",
+      "state": {
+        "time": 203.23631333333333,
+        "chapterId": "03_position",
+        "chapterIndex": 2,
+        "beatIndex": 5,
+        "beatProgress": 0.62,
+        "mapping": "a8-first",
+        "whiteKnight": 11,
+        "activeBit": 50,
+        "localMaskEmpty": false,
+        "liveMaskUnchanged": true
+      }
+    },
+    {
+      "name": "04-beat-01.png",
+      "state": {
+        "time": 215.59815333333333,
+        "chapterId": "04_move",
+        "chapterIndex": 3,
+        "beatIndex": 0,
+        "beatProgress": 0.6199999999999988,
+        "encodedMove": 1837,
+        "hex": "0x072D",
+        "binary": "0000011100101101",
+        "fields": [
+          4,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "name": "04-beat-02.png",
+      "state": {
+        "time": 227.74109333333334,
+        "chapterId": "04_move",
+        "chapterIndex": 3,
+        "beatIndex": 1,
+        "beatProgress": 0.6199999999999997,
+        "encodedMove": 1837,
+        "hex": "0x072D",
+        "binary": "0000011100101101",
+        "fields": [
+          4,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "name": "04-beat-03.png",
+      "state": {
+        "time": 238.88325333333333,
+        "chapterId": "04_move",
+        "chapterIndex": 3,
+        "beatIndex": 2,
+        "beatProgress": 0.6199999999999986,
+        "encodedMove": 1837,
+        "hex": "0x072D",
+        "binary": "0000011100101101",
+        "fields": [
+          4,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "name": "04-beat-04.png",
+      "state": {
+        "time": 248.97839333333334,
+        "chapterId": "04_move",
+        "chapterIndex": 3,
+        "beatIndex": 3,
+        "beatProgress": 0.6200000000000001,
+        "encodedMove": 1837,
+        "hex": "0x072D",
+        "binary": "0000011100101101",
+        "fields": [
+          4,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "name": "04-beat-05.png",
+      "state": {
+        "time": 259.91847333333334,
+        "chapterId": "04_move",
+        "chapterIndex": 3,
+        "beatIndex": 4,
+        "beatProgress": 0.6199999999999996,
+        "encodedMove": 1837,
+        "hex": "0x072D",
+        "binary": "0000011100101101",
+        "fields": [
+          4,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "name": "04-beat-06.png",
+      "state": {
+        "time": 273.2366333333333,
+        "chapterId": "04_move",
+        "chapterIndex": 3,
+        "beatIndex": 5,
+        "beatProgress": 0.6199999999999979,
+        "encodedMove": 1837,
+        "hex": "0x072D",
+        "binary": "0000011100101101",
+        "fields": [
+          4,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "name": "05-beat-01.png",
+      "state": {
+        "time": 285.26007333333337,
+        "chapterId": "05_tables",
+        "chapterIndex": 4,
+        "beatIndex": 0,
+        "beatProgress": 0.6200000000000018,
+        "templateGeometry": true,
+        "knightSource": "f3",
+        "rayBlocked": false,
+        "captureAndStop": false,
+        "precomputePerWorker": true
+      }
+    },
+    {
+      "name": "05-beat-02.png",
+      "state": {
+        "time": 296.7753533333333,
+        "chapterId": "05_tables",
+        "chapterIndex": 4,
+        "beatIndex": 1,
+        "beatProgress": 0.6199999999999983,
+        "templateGeometry": true,
+        "knightSource": null,
+        "rayBlocked": false,
+        "captureAndStop": false,
+        "precomputePerWorker": true
+      }
+    },
+    {
+      "name": "05-beat-03.png",
+      "state": {
+        "time": 308.04695333333336,
+        "chapterId": "05_tables",
+        "chapterIndex": 4,
+        "beatIndex": 2,
+        "beatProgress": 0.6200000000000013,
+        "templateGeometry": true,
+        "knightSource": null,
+        "rayBlocked": true,
+        "captureAndStop": true,
+        "precomputePerWorker": true
+      }
+    },
+    {
+      "name": "05-beat-04.png",
+      "state": {
+        "time": 320.14397333333335,
+        "chapterId": "05_tables",
+        "chapterIndex": 4,
+        "beatIndex": 3,
+        "beatProgress": 0.6199999999999998,
+        "templateGeometry": true,
+        "knightSource": null,
+        "rayBlocked": false,
+        "captureAndStop": false,
+        "precomputePerWorker": true
+      }
+    },
+    {
+      "name": "05-beat-05.png",
+      "state": {
+        "time": 332.23765333333336,
+        "chapterId": "05_tables",
+        "chapterIndex": 4,
+        "beatIndex": 4,
+        "beatProgress": 0.6200000000000002,
+        "templateGeometry": true,
+        "knightSource": null,
+        "rayBlocked": false,
+        "captureAndStop": false,
+        "precomputePerWorker": true
+      }
+    },
+    {
+      "name": "05-beat-06.png",
+      "state": {
+        "time": 346.1839933333333,
+        "chapterId": "05_tables",
+        "chapterIndex": 4,
+        "beatIndex": 5,
+        "beatProgress": 0.6199999999999981,
+        "templateGeometry": true,
+        "knightSource": null,
+        "rayBlocked": false,
+        "captureAndStop": false,
+        "precomputePerWorker": true
+      }
+    },
+    {
+      "name": "06-beat-01.png",
+      "state": {
+        "time": 359.25881333333336,
+        "chapterId": "06_restore",
+        "chapterIndex": 5,
+        "beatIndex": 0,
+        "beatProgress": 0.6200000000000004,
+        "undoProtocol": "saved caller masks/scores + ReturnChanges cells/counters",
+        "parentRestored": true,
+        "parentIntegrityBeforeNextCandidate": false,
+        "childReply": null,
+        "fullBoardCopiedPerChild": false,
+        "touchedSquares": [
+          2
+        ],
+        "stateActionsAreOriginal": true
+      }
+    },
+    {
+      "name": "06-beat-02.png",
+      "state": {
+        "time": 371.12299333333334,
+        "chapterId": "06_restore",
+        "chapterIndex": 5,
+        "beatIndex": 1,
+        "beatProgress": 0.6199999999999984,
+        "undoProtocol": "saved caller masks/scores + ReturnChanges cells/counters",
+        "parentRestored": false,
+        "parentIntegrityBeforeNextCandidate": false,
+        "childReply": null,
+        "fullBoardCopiedPerChild": false,
+        "touchedSquares": [
+          2
+        ],
+        "stateActionsAreOriginal": true
+      }
+    },
+    {
+      "name": "06-beat-03.png",
+      "state": {
+        "time": 382.68385333333333,
+        "chapterId": "06_restore",
+        "chapterIndex": 5,
+        "beatIndex": 2,
+        "beatProgress": 0.6199999999999973,
+        "undoProtocol": "saved caller masks/scores + ReturnChanges cells/counters",
+        "parentRestored": false,
+        "parentIntegrityBeforeNextCandidate": false,
+        "childReply": "g8f6",
+        "fullBoardCopiedPerChild": false,
+        "touchedSquares": [
+          2
+        ],
+        "stateActionsAreOriginal": true
+      }
+    },
+    {
+      "name": "06-beat-04.png",
+      "state": {
+        "time": 395.14669333333336,
+        "chapterId": "06_restore",
+        "chapterIndex": 5,
+        "beatIndex": 3,
+        "beatProgress": 0.6199999999999998,
+        "undoProtocol": "saved caller masks/scores + ReturnChanges cells/counters",
+        "parentRestored": false,
+        "parentIntegrityBeforeNextCandidate": false,
+        "childReply": null,
+        "fullBoardCopiedPerChild": false,
+        "touchedSquares": [
+          2
+        ],
+        "stateActionsAreOriginal": true
+      }
+    },
+    {
+      "name": "06-beat-05.png",
+      "state": {
+        "time": 407.95021333333335,
+        "chapterId": "06_restore",
+        "chapterIndex": 5,
+        "beatIndex": 4,
+        "beatProgress": 0.6199999999999993,
+        "undoProtocol": "saved caller masks/scores + ReturnChanges cells/counters",
+        "parentRestored": true,
+        "parentIntegrityBeforeNextCandidate": true,
+        "childReply": null,
+        "fullBoardCopiedPerChild": false,
+        "touchedSquares": [
+          2
+        ],
+        "stateActionsAreOriginal": true
+      }
+    },
+    {
+      "name": "06-beat-06.png",
+      "state": {
+        "time": 422.92010000000005,
+        "chapterId": "06_restore",
+        "chapterIndex": 5,
+        "beatIndex": 5,
+        "beatProgress": 0.620000000000001,
+        "undoProtocol": "saved caller masks/scores + ReturnChanges cells/counters",
+        "parentRestored": false,
+        "parentIntegrityBeforeNextCandidate": false,
+        "childReply": null,
+        "fullBoardCopiedPerChild": false,
+        "touchedSquares": [
+          2,
+          3,
+          4
+        ],
+        "stateActionsAreOriginal": true
+      }
+    },
+    {
+      "name": "07-beat-01.png",
+      "state": {
+        "time": 437.31346666666667,
+        "chapterId": "07_score",
+        "chapterIndex": 6,
+        "beatIndex": 0,
+        "beatProgress": 0.6199999999999989,
+        "enginePerspective": true,
+        "exampleEngineColour": "white",
+        "engineDelta": 0,
+        "opponentDelta": 0,
+        "captureDifferenceDelta": 135,
+        "isSearchedPositionScore": false,
+        "leafFormula": "engineScore-opponentScore",
+        "fullBoardScanAtLeaf": false,
+        "undoRestoresScores": false
+      }
+    },
+    {
+      "name": "07-beat-02.png",
+      "state": {
+        "time": 450.0300066666667,
+        "chapterId": "07_score",
+        "chapterIndex": 6,
+        "beatIndex": 1,
+        "beatProgress": 0.6199999999999997,
+        "enginePerspective": true,
+        "exampleEngineColour": "white",
+        "engineDelta": -4,
+        "opponentDelta": 0,
+        "captureDifferenceDelta": 135,
+        "isSearchedPositionScore": false,
+        "leafFormula": "engineScore-opponentScore",
+        "fullBoardScanAtLeaf": false,
+        "undoRestoresScores": false
+      }
+    },
+    {
+      "name": "07-beat-03.png",
+      "state": {
+        "time": 462.8255266666667,
+        "chapterId": "07_score",
+        "chapterIndex": 6,
+        "beatIndex": 2,
+        "beatProgress": 0.6200000000000003,
+        "enginePerspective": true,
+        "exampleEngineColour": "white",
+        "engineDelta": 10,
+        "opponentDelta": -107,
+        "captureDifferenceDelta": 135,
+        "isSearchedPositionScore": false,
+        "leafFormula": "engineScore-opponentScore",
+        "fullBoardScanAtLeaf": false,
+        "undoRestoresScores": false
+      }
+    },
+    {
+      "name": "07-beat-04.png",
+      "state": {
+        "time": 474.8706266666667,
+        "chapterId": "07_score",
+        "chapterIndex": 6,
+        "beatIndex": 3,
+        "beatProgress": 0.6199999999999996,
+        "enginePerspective": true,
+        "exampleEngineColour": "white",
+        "engineDelta": 10,
+        "opponentDelta": -125,
+        "captureDifferenceDelta": 135,
+        "isSearchedPositionScore": false,
+        "leafFormula": "engineScore-opponentScore",
+        "fullBoardScanAtLeaf": false,
+        "undoRestoresScores": false
+      }
+    },
+    {
+      "name": "07-beat-05.png",
+      "state": {
+        "time": 487.4526866666667,
+        "chapterId": "07_score",
+        "chapterIndex": 6,
+        "beatIndex": 4,
+        "beatProgress": 0.6200000000000006,
+        "enginePerspective": true,
+        "exampleEngineColour": "white",
+        "engineDelta": 0,
+        "opponentDelta": -4,
+        "captureDifferenceDelta": 135,
+        "isSearchedPositionScore": false,
+        "leafFormula": "engineScore-opponentScore",
+        "fullBoardScanAtLeaf": false,
+        "undoRestoresScores": false
+      }
+    },
+    {
+      "name": "07-beat-06.png",
+      "state": {
+        "time": 499.93835333333334,
+        "chapterId": "07_score",
+        "chapterIndex": 6,
+        "beatIndex": 5,
+        "beatProgress": 0.6199999999999991,
+        "enginePerspective": true,
+        "exampleEngineColour": "white",
+        "engineDelta": 10,
+        "opponentDelta": -125,
+        "captureDifferenceDelta": 135,
+        "isSearchedPositionScore": false,
+        "leafFormula": "engineScore-opponentScore",
+        "fullBoardScanAtLeaf": false,
+        "undoRestoresScores": false
+      }
+    },
+    {
+      "name": "08-beat-01.png",
+      "state": {
+        "time": 511.73974,
+        "chapterId": "08_recursion",
+        "chapterIndex": 7,
+        "beatIndex": 0,
+        "beatProgress": 0.6199999999999986,
+        "treeValues": {
+          "A": 3,
+          "B": 4,
+          "C": 2,
+          "root": 4
+        },
+        "toyValues": true,
+        "selectedRootMove": "B"
+      }
+    },
+    {
+      "name": "08-beat-02.png",
+      "state": {
+        "time": 522.69134,
+        "chapterId": "08_recursion",
+        "chapterIndex": 7,
+        "beatIndex": 1,
+        "beatProgress": 0.6199999999999969,
+        "treeValues": {
+          "A": 3,
+          "B": 4,
+          "C": 2,
+          "root": 4
+        },
+        "toyValues": true,
+        "selectedRootMove": "B"
+      }
+    },
+    {
+      "name": "08-beat-03.png",
+      "state": {
+        "time": 534.2132799999999,
+        "chapterId": "08_recursion",
+        "chapterIndex": 7,
+        "beatIndex": 2,
+        "beatProgress": 0.6199999999999949,
+        "treeValues": {
+          "A": 3,
+          "B": 4,
+          "C": 2,
+          "root": 4
+        },
+        "toyValues": true,
+        "selectedRootMove": "B"
+      }
+    },
+    {
+      "name": "08-beat-04.png",
+      "state": {
+        "time": 545.7596,
+        "chapterId": "08_recursion",
+        "chapterIndex": 7,
+        "beatIndex": 3,
+        "beatProgress": 0.6199999999999978,
+        "treeValues": {
+          "A": 3,
+          "B": 4,
+          "C": 2,
+          "root": 4
+        },
+        "toyValues": true,
+        "selectedRootMove": "B"
+      }
+    },
+    {
+      "name": "08-beat-05.png",
+      "state": {
+        "time": 557.4294,
+        "chapterId": "08_recursion",
+        "chapterIndex": 7,
+        "beatIndex": 4,
+        "beatProgress": 0.6199999999999988,
+        "treeValues": {
+          "A": 3,
+          "B": 4,
+          "C": 2,
+          "root": 4
+        },
+        "toyValues": true,
+        "selectedRootMove": "B"
+      }
+    },
+    {
+      "name": "08-beat-06.png",
+      "state": {
+        "time": 570.91964,
+        "chapterId": "08_recursion",
+        "chapterIndex": 7,
+        "beatIndex": 5,
+        "beatProgress": 0.6199999999999969,
+        "treeValues": {
+          "A": 3,
+          "B": 4,
+          "C": 2,
+          "root": 4
+        },
+        "toyValues": true,
+        "selectedRootMove": "B"
+      }
+    },
+    {
+      "name": "09-beat-01.png",
+      "state": {
+        "time": 583.73336,
+        "chapterId": "09_bounds",
+        "chapterIndex": 8,
+        "beatIndex": 0,
+        "beatProgress": 0.6199999999999976,
+        "alpha": 4,
+        "beta": 2,
+        "cutoff": false,
+        "condition": "beta <= alpha",
+        "toySearchValues": true,
+        "orderingLeafCounts": [
+          6,
+          4
+        ],
+        "unsearchedLeafExactValueClaim": false
+      }
+    },
+    {
+      "name": "09-beat-02.png",
+      "state": {
+        "time": 594.9363999999999,
+        "chapterId": "09_bounds",
+        "chapterIndex": 8,
+        "beatIndex": 1,
+        "beatProgress": 0.6199999999999961,
+        "alpha": 4,
+        "beta": 2,
+        "cutoff": false,
+        "condition": "beta <= alpha",
+        "toySearchValues": true,
+        "orderingLeafCounts": [
+          6,
+          4
+        ],
+        "unsearchedLeafExactValueClaim": false
+      }
+    },
+    {
+      "name": "09-beat-03.png",
+      "state": {
+        "time": 606.23876,
+        "chapterId": "09_bounds",
+        "chapterIndex": 8,
+        "beatIndex": 2,
+        "beatProgress": 0.6199999999999981,
+        "alpha": 4,
+        "beta": 2,
+        "cutoff": true,
+        "condition": "beta <= alpha",
+        "toySearchValues": true,
+        "orderingLeafCounts": [
+          6,
+          4
+        ],
+        "unsearchedLeafExactValueClaim": false
+      }
+    },
+    {
+      "name": "09-beat-04.png",
+      "state": {
+        "time": 617.93844,
+        "chapterId": "09_bounds",
+        "chapterIndex": 8,
+        "beatIndex": 3,
+        "beatProgress": 0.6200000000000029,
+        "alpha": 4,
+        "beta": 2,
+        "cutoff": true,
+        "condition": "beta <= alpha",
+        "toySearchValues": true,
+        "orderingLeafCounts": [
+          6,
+          4
+        ],
+        "unsearchedLeafExactValueClaim": false
+      }
+    },
+    {
+      "name": "09-beat-05.png",
+      "state": {
+        "time": 629.63472,
+        "chapterId": "09_bounds",
+        "chapterIndex": 8,
+        "beatIndex": 4,
+        "beatProgress": 0.6200000000000031,
+        "alpha": 4,
+        "beta": 2,
+        "cutoff": true,
+        "condition": "beta <= alpha",
+        "toySearchValues": true,
+        "orderingLeafCounts": [
+          6,
+          4
+        ],
+        "unsearchedLeafExactValueClaim": false
+      }
+    },
+    {
+      "name": "09-beat-06.png",
+      "state": {
+        "time": 641.9603199999999,
+        "chapterId": "09_bounds",
+        "chapterIndex": 8,
+        "beatIndex": 5,
+        "beatProgress": 0.6199999999999944,
+        "alpha": 4,
+        "beta": 2,
+        "cutoff": true,
+        "condition": "beta <= alpha",
+        "toySearchValues": true,
+        "orderingLeafCounts": [
+          6,
+          4
+        ],
+        "unsearchedLeafExactValueClaim": false
+      }
+    },
+    {
+      "name": "10-beat-01.png",
+      "state": {
+        "time": 655.4427999999999,
+        "chapterId": "10_order_clock",
+        "chapterIndex": 9,
+        "beatIndex": 0,
+        "beatProgress": 0.6199999999999976,
+        "heuristicKeysIllustrative": true,
+        "sortComplexity": "O(m log m)",
+        "hardTopKSafe": false,
+        "lastCompletedDepth": 6
+      }
+    },
+    {
+      "name": "10-beat-02.png",
+      "state": {
+        "time": 668.15458,
+        "chapterId": "10_order_clock",
+        "chapterIndex": 9,
+        "beatIndex": 1,
+        "beatProgress": 0.6200000000000045,
+        "heuristicKeysIllustrative": true,
+        "sortComplexity": "O(m log m)",
+        "hardTopKSafe": false,
+        "lastCompletedDepth": 6
+      }
+    },
+    {
+      "name": "10-beat-03.png",
+      "state": {
+        "time": 679.7887,
+        "chapterId": "10_order_clock",
+        "chapterIndex": 9,
+        "beatIndex": 2,
+        "beatProgress": 0.6199999999999993,
+        "heuristicKeysIllustrative": true,
+        "sortComplexity": "O(m log m)",
+        "hardTopKSafe": false,
+        "lastCompletedDepth": 6
+      }
+    },
+    {
+      "name": "10-beat-04.png",
+      "state": {
+        "time": 691.7352,
+        "chapterId": "10_order_clock",
+        "chapterIndex": 9,
+        "beatIndex": 3,
+        "beatProgress": 0.6200000000000006,
+        "heuristicKeysIllustrative": true,
+        "sortComplexity": "O(m log m)",
+        "hardTopKSafe": false,
+        "lastCompletedDepth": 6
+      }
+    },
+    {
+      "name": "10-beat-05.png",
+      "state": {
+        "time": 704.175,
+        "chapterId": "10_order_clock",
+        "chapterIndex": 9,
+        "beatIndex": 4,
+        "beatProgress": 0.6199999999999997,
+        "heuristicKeysIllustrative": true,
+        "sortComplexity": "O(m log m)",
+        "hardTopKSafe": false,
+        "lastCompletedDepth": 6
+      }
+    },
+    {
+      "name": "10-beat-06.png",
+      "state": {
+        "time": 719.3120533333333,
+        "chapterId": "10_order_clock",
+        "chapterIndex": 9,
+        "beatIndex": 5,
+        "beatProgress": 0.6200000000000023,
+        "heuristicKeysIllustrative": true,
+        "sortComplexity": "O(m log m)",
+        "hardTopKSafe": false,
+        "lastCompletedDepth": 6
+      }
+    },
+    {
+      "name": "11-beat-01.png",
+      "state": {
+        "time": 733.0359866666666,
+        "chapterId": "11_system",
+        "chapterIndex": 10,
+        "beatIndex": 0,
+        "beatProgress": 0.6200000000000014,
+        "architecture": "current persistent-process design",
+        "independentBoards": true,
+        "configuredWorkerLimit": 28,
+        "illustrativeAvailableWorkers": null,
+        "illustrativeRootMoves": null,
+        "linearSpeedupClaim": false,
+        "heroMove": 1837
+      }
+    },
+    {
+      "name": "11-beat-02.png",
+      "state": {
+        "time": 745.9456066666665,
+        "chapterId": "11_system",
+        "chapterIndex": 10,
+        "beatIndex": 1,
+        "beatProgress": 0.6199999999999942,
+        "architecture": "current persistent-process design",
+        "independentBoards": true,
+        "configuredWorkerLimit": 28,
+        "illustrativeAvailableWorkers": null,
+        "illustrativeRootMoves": null,
+        "linearSpeedupClaim": false,
+        "heroMove": 1837
+      }
+    },
+    {
+      "name": "11-beat-03.png",
+      "state": {
+        "time": 760.3326266666667,
+        "chapterId": "11_system",
+        "chapterIndex": 10,
+        "beatIndex": 2,
+        "beatProgress": 0.6200000000000027,
+        "architecture": "current persistent-process design",
+        "independentBoards": true,
+        "configuredWorkerLimit": 28,
+        "illustrativeAvailableWorkers": null,
+        "illustrativeRootMoves": null,
+        "linearSpeedupClaim": false,
+        "heroMove": 1837
+      }
+    },
+    {
+      "name": "11-beat-04.png",
+      "state": {
+        "time": 773.1884266666666,
+        "chapterId": "11_system",
+        "chapterIndex": 10,
+        "beatIndex": 3,
+        "beatProgress": 0.6199999999999973,
+        "architecture": "current persistent-process design",
+        "independentBoards": true,
+        "configuredWorkerLimit": 28,
+        "illustrativeAvailableWorkers": null,
+        "illustrativeRootMoves": null,
+        "linearSpeedupClaim": false,
+        "heroMove": 1837
+      }
+    },
+    {
+      "name": "11-beat-05.png",
+      "state": {
+        "time": 786.3562666666666,
+        "chapterId": "11_system",
+        "chapterIndex": 10,
+        "beatIndex": 4,
+        "beatProgress": 0.6199999999999949,
+        "architecture": "current persistent-process design",
+        "independentBoards": true,
+        "configuredWorkerLimit": 28,
+        "illustrativeAvailableWorkers": 4,
+        "illustrativeRootMoves": 9,
+        "linearSpeedupClaim": false,
+        "heroMove": 1837
+      }
+    },
+    {
+      "name": "11-beat-06.png",
+      "state": {
+        "time": 800.7204199999999,
+        "chapterId": "11_system",
+        "chapterIndex": 10,
+        "beatIndex": 5,
+        "beatProgress": 0.6199999999999943,
+        "architecture": "current persistent-process design",
+        "independentBoards": true,
+        "configuredWorkerLimit": 28,
+        "illustrativeAvailableWorkers": null,
+        "illustrativeRootMoves": null,
+        "linearSpeedupClaim": false,
+        "heroMove": 1837
+      }
+    },
+    {
+      "name": "12-beat-01.png",
+      "state": {
+        "time": 813.0483733333333,
+        "chapterId": "12_next",
+        "chapterIndex": 11,
+        "beatIndex": 0,
+        "beatProgress": 0.6199999999999958,
+        "heroMove": 1837,
+        "heroHex": "0x072D",
+        "originalAndLaterDistinguished": true,
+        "closingParentRestored": false,
+        "noOriginStory": true,
+        "closingHoldSeconds": "measured utterance tail only"
+      }
+    },
+    {
+      "name": "12-beat-02.png",
+      "state": {
+        "time": 825.1359133333333,
+        "chapterId": "12_next",
+        "chapterIndex": 11,
+        "beatIndex": 1,
+        "beatProgress": 0.6199999999999957,
+        "heroMove": 1837,
+        "heroHex": "0x072D",
+        "originalAndLaterDistinguished": true,
+        "closingParentRestored": false,
+        "noOriginStory": true,
+        "closingHoldSeconds": "measured utterance tail only"
+      }
+    },
+    {
+      "name": "12-beat-03.png",
+      "state": {
+        "time": 838.0319333333333,
+        "chapterId": "12_next",
+        "chapterIndex": 11,
+        "beatIndex": 2,
+        "beatProgress": 0.6199999999999973,
+        "heroMove": 1837,
+        "heroHex": "0x072D",
+        "originalAndLaterDistinguished": true,
+        "closingParentRestored": false,
+        "noOriginStory": true,
+        "closingHoldSeconds": "measured utterance tail only"
+      }
+    },
+    {
+      "name": "12-beat-04.png",
+      "state": {
+        "time": 852.5451933333334,
+        "chapterId": "12_next",
+        "chapterIndex": 11,
+        "beatIndex": 3,
+        "beatProgress": 0.6200000000000013,
+        "heroMove": 1837,
+        "heroHex": "0x072D",
+        "originalAndLaterDistinguished": true,
+        "closingParentRestored": false,
+        "noOriginStory": true,
+        "closingHoldSeconds": "measured utterance tail only"
+      }
+    },
+    {
+      "name": "12-beat-05.png",
+      "state": {
+        "time": 867.2349733333333,
+        "chapterId": "12_next",
+        "chapterIndex": 11,
+        "beatIndex": 4,
+        "beatProgress": 0.6199999999999962,
+        "heroMove": 1837,
+        "heroHex": "0x072D",
+        "originalAndLaterDistinguished": true,
+        "closingParentRestored": false,
+        "noOriginStory": true,
+        "closingHoldSeconds": "measured utterance tail only"
+      }
+    },
+    {
+      "name": "12-beat-06.png",
+      "state": {
+        "time": 883.0516133333333,
+        "chapterId": "12_next",
+        "chapterIndex": 11,
+        "beatIndex": 5,
+        "beatProgress": 0.6199999999999973,
+        "heroMove": 1837,
+        "heroHex": "0x072D",
+        "originalAndLaterDistinguished": true,
+        "closingParentRestored": true,
+        "noOriginStory": true,
+        "closingHoldSeconds": "measured utterance tail only"
+      }
+    }
+  ],
+  "runtime_samples": 288,
+  "all_runtime_samples_pass": true,
+  "last_change": "Actual f3 destinations inserted into prepared list; chapter3 small-board rank labels moved fully inside safe margin.",
+  "axis_ray_fix": "Horizontal/vertical board arrows use an unfiltered bright stroke; diagonal arrows retain bloom. Cutoff bar also unfiltered."
+}

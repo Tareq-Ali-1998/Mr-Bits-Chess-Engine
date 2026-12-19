@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <title>Black queen</title>
+  <defs>
+    <linearGradient id="bQ" x1="0" y1="0" x2="0.93" y2="0.47">
+      <stop stop-color="#424953"/>
+      <stop offset=".48" stop-color="#292f39"/>
+      <stop offset="1" stop-color="#181e28"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#bQ)" stroke="#101720" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M34 54H66C65 66 72 69 76 72Q80 75 77 78H23Q20 75 24 72C28 69 35 66 34 54Z"/>
+    <path d="M57 55H64C64 67 71 70 75 73L77 76H64Q60 67 57 55Z" fill="#0e1520" stroke="none" opacity=".66"/>
+    <path d="M39 57Q39 68 30 72" fill="none" stroke="#74808b" stroke-width="2.5" opacity=".77"/>
+    <path d="M25 57L11 24L33 41L28 17L44 36L50 11L56 36L72 17L67 41L89 24L75 57Z"/>
+    <path d="M54 50L66 45L84 30L73 55H57Z" fill="#0e1520" stroke="none" opacity=".66"/>
+    <path d="M32 24L46 41L48 47L37 43Z" fill="#0e1520" stroke="none" opacity=".66"/>
+    <path d="M52 47L56 41L68 24L64 43Z" fill="#0e1520" stroke="none" opacity=".66"/>
+    <path d="M23 51Q50 41 77 51" fill="none" stroke="#bbc6d2" stroke-width="2.9"/>
+    <circle cx="11" cy="23" r="5.35" stroke-width="3.2"/>
+    <circle cx="28" cy="15" r="5.35" stroke-width="3.2"/>
+    <circle cx="50" cy="10" r="5.35" stroke-width="3.2"/>
+    <circle cx="72" cy="15" r="5.35" stroke-width="3.2"/>
+    <circle cx="89" cy="23" r="5.35" stroke-width="3.2"/>
+    <path d="M27 55Q50 52 73 55C78 55.4 78 63.5 73 63.5Q50 61.3 27 63.5C22 63.5 22 55.4 27 55Z" stroke-width="3.25"/>
+    <path d="M28 57.7Q50 55.3 71 57.6" fill="none" stroke="#74808b" stroke-width="1.8" opacity=".77"/>
+    <path d="M22 77Q50 75 78 77 Q83 77 83 83 L84 88Q84 91 81 91 H19Q16 91 16 88 L17 83 Q17 77 22 77Z"/>
+    <path d="M72 78.5Q80 78.5 81 83L82 89H18L18.5 86H73Q77 86 72 78.5Z" fill="#0e1520" stroke="none" opacity=".66"/>
+    <path d="M22 83Q22.5 80 26 80L68 80" fill="none" stroke="#74808b" stroke-width="2.25" opacity=".77"/>
+  </g>
+</svg>

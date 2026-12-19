@@ -1,0 +1,1225 @@
+{
+  "schema": "mrbits.video.storyboard.v1",
+  "revision": "v3",
+  "title": "Mr. Bits - What Makes a Move Good?",
+  "status": "V3 narration frozen for synthesis; no V3 render completion claim",
+  "language": "English",
+  "narrative_person": "third person",
+  "audience": "Nontechnical beginners; no assumed chess notation or programming knowledge",
+  "voice_status": "Bella retained by creator",
+  "preserve_prior_cuts": true,
+  "visual_direction": {
+    "name": "Dark causal teaching",
+    "continuous_position": "queen_dilemma_black",
+    "goal_before_mechanics": true,
+    "state_before_undo": true,
+    "system_architecture_chapters": [
+      12,
+      13,
+      14
+    ],
+    "no_origin_story": true,
+    "no_generic_opening": true,
+    "no_padded_runtime": true
+  },
+  "target_duration": 994.581,
+  "timing_status": "Natural estimate at155wpm plus0.8s lead/1.2s tail perchapter. Measured complete Bella speech sets final duration; clarity takes priority over old15minute target.",
+  "audio_contract": {
+    "voice_status": "Bella retained; no further auditions",
+    "narration_lead_seconds": 0.8,
+    "minimum_tail_seconds": 1.0,
+    "planned_tail_seconds": 1.2,
+    "never_crop_utterances": true,
+    "never_overlap_narration": true,
+    "retiming_policy": "Measure complete utterances,align exactphrasecues; no forcedholds. Effects follow causal visual events and remain under speech."
+  },
+  "narration_word_count": 2497,
+  "chapters": [
+    {
+      "id": "01_decision",
+      "title": "A queen, or the game?",
+      "start": 0,
+      "target_duration": 74.774,
+      "pause_budget": 2.0,
+      "narration": "Mr. Bits is a chess engine: a program that chooses moves. Here it is choosing for Black. Black's bishop has a clear diagonal to White's queen. Should it take her?\n\nThe bishop takes the queen. That looks attractive: a queen is a powerful piece, usually valued at nine pawns. Black is now far ahead if only the captured material is counted.\n\nBut White has a reply. Its bishop captures the pawn on f seven and attacks Black's king. An attack on the king is called check. Black must answer that threat.\n\nThe king has only one legal answer: move to e seven. Then White's knight jumps from c three to d five. The king is attacked again, with no legal way to escape.\n\nThat is checkmate. The game ends; the king is not actually captured. Black still has much more material, but loses. A move cannot be judged by the piece it wins alone.\n\nRestore the position. Another candidate is Black's knight capturing White's knight on e five. It removes an attacker from that trap. Now the question is how this C plus plus engine compares such continuations.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 12.413,
+          "action": "Frame verified Blackroot, bishopg4 diagonal to Whitequeen d1; label bishop/queen/turn.",
+          "onscreen": "BLACK TO MOVE / THE QUEEN IS EXPOSED",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Mr. Bits is a chess engine: a program"
+        },
+        {
+          "offset": 12.413,
+          "duration": 12.0,
+          "action": "Commit g4d1; show Queen9 and material-only Black+8 meter.",
+          "onscreen": "BISHOP TAKES QUEEN",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "The bishop takes the queen. That looks attractive:",
+          "sound_effect": "commit",
+          "effect_progress": 0.55
+        },
+        {
+          "offset": 24.413,
+          "duration": 11.613,
+          "action": "Commit Whitec4f7; highlight check on Blackking; define check.",
+          "onscreen": "CHECK: THE KING IS ATTACKED",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "But White has a reply. Its bishop captures",
+          "sound_effect": "commit",
+          "effect_progress": 0.55
+        },
+        {
+          "offset": 36.026,
+          "duration": 12.387,
+          "action": "Show onlyBlackKe7, thenWhitec3d5; mark all legal escapes closed.",
+          "onscreen": "ONLY Ke7 / THEN Nd5 CHECKMATE",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "The king has only one legal answer: move",
+          "sound_effect": "commit",
+          "effect_progress": 0.72
+        },
+        {
+          "offset": 48.413,
+          "duration": 12.0,
+          "action": "Hold attackedking and zero legalanswers, not kingcapture; material-only+7 remains.",
+          "onscreen": "MATERIAL AHEAD / GAME LOST",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "That is checkmate. The game ends; the king"
+        },
+        {
+          "offset": 60.413,
+          "duration": 14.361,
+          "action": "Restore exact Blackroot and present alternative c6e5 without best-move badge.",
+          "onscreen": "RESET / TRY Nc6xe5",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Restore the position. Another candidate is Black's knight",
+          "sound_effect": "restore",
+          "effect_progress": 0.35
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2603
+        },
+        {
+          "file": "Video Lab/story/v3_chess_fixtures.json"
+        }
+      ],
+      "narration_word_count": 188,
+      "estimated_spoken_wpm": 155,
+      "narration_lead_seconds": 0.8,
+      "minimum_tail_seconds": 1.0,
+      "planned_tail_seconds": 1.2
+    },
+    {
+      "id": "02_value",
+      "title": "What does a better position mean?",
+      "start": 74.774,
+      "target_duration": 70.516,
+      "pause_budget": 2.0,
+      "narration": "The goal is checkmate while keeping your king safe. Pieces help achieve it. Their usual values compare exchanges, but they are not the game's final verdict.\n\nA pawn counts as one, bishops and knights about three, rooks five, and queens nine. White already had an extra pawn here, so taking the queen leaves Black eight pawns ahead on material.\n\nAfter White's checking bishop capture, Black is still seven ahead. Yet checkmate follows. The material meter describes one feature of the position. It does not describe every threat or determine the winner.\n\nPlacement matters. Pieces control useful squares, support each other and join attacks. White's knights and bishop cooperate around Black's king, making the queen sacrifice possible.\n\nThe original Kernel estimates positions from material and piece-square contributions: bonuses or penalties for placement. That quick score does not describe every threat or replace search.\n\nSearch tests what can happen next. A promising estimate must survive the opponent's replies. To understand that process, begin with a small tree where each branch is one move and each node is a position.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 10.865,
+          "action": "Kinggoal first: attackedking plus nolegalanswer determinesmate.",
+          "onscreen": "GOAL: CHECKMATE / PROTECT YOUR KING",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "The goal is checkmate while keeping your king"
+        },
+        {
+          "offset": 10.865,
+          "duration": 12.774,
+          "action": "Explain usual piecevalues, rootWhite+1pawn, BlackBxd1->+8material.",
+          "onscreen": "MATERIAL: 1 / 3 / 3 / 5 / 9",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "A pawn counts as one, bishops and knights"
+        },
+        {
+          "offset": 23.639,
+          "duration": 12.387,
+          "action": "AfterBxf7+ Black+7material yetNd5mate; separate materialmeter and outcome.",
+          "onscreen": "MATERIAL ALONE DOES NOT DECIDE",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "After White's checking bishop capture, Black is still"
+        },
+        {
+          "offset": 36.026,
+          "duration": 9.677,
+          "action": "Trace actual Whiteknight/bishop cooperation aroundBlackking.",
+          "onscreen": "ACTIVITY / SUPPORT / ATTACK",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Placement matters. Pieces control useful squares, support each",
+          "sound_effect": "whoosh",
+          "effect_progress": 0.32
+        },
+        {
+          "offset": 45.703,
+          "duration": 10.065,
+          "action": "Separate material and squareterms from forcingthreats search must reveal.",
+          "onscreen": "MATERIAL + PIECE-SQUARE ESTIMATE",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "The original Kernel estimates positions from material and"
+        },
+        {
+          "offset": 55.768,
+          "duration": 14.748,
+          "action": "Rootposition opensinto childpositions, not code beforeconcept.",
+          "onscreen": "TEST THE CONTINUATIONS",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Search tests what can happen next. A promising"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 17
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 884
+        }
+      ],
+      "narration_word_count": 177,
+      "estimated_spoken_wpm": 155,
+      "narration_lead_seconds": 0.8,
+      "minimum_tail_seconds": 1.0,
+      "planned_tail_seconds": 1.2
+    },
+    {
+      "id": "03_tree",
+      "title": "A move, a reply, another choice",
+      "start": 145.29,
+      "target_duration": 70.903,
+      "pause_budget": 2.0,
+      "narration": "Here are three Black candidates: capture the queen, capture the knight with a knight, or capture it with a pawn. These are selected examples, not all available moves.\n\nShow two legal White replies below each. Three choices times two replies produce six end positions. Add the root and three intermediate positions: ten nodes.\n\nOne move by one side is called a ply. Black moves: one ply. White replies: another. A full move pairs one White move and one Black move, so it contains two plies.\n\nThe trap takes four plies from Black's capture to White's checkmate. One ply sees the queen disappear. Looking through the replies reveals the losing consequence.\n\nFor a larger model, suppose every node offers thirty choices. Two plies produce nine hundred end positions. Six produce seven hundred and twenty-nine million. Real branching varies; these numbers illustrate multiplication, not measured engine traffic.\n\nThe search needs both less work per visited position and fewer unnecessary visits. Before either optimization makes sense, define exactly what the program must know about its current position and its unfinished search.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 11.639,
+          "action": "Three legalBlackedges g4d1/c6e5/d6e5, explicitly selected examples.",
+          "onscreen": "THREE SELECTED ROOT CANDIDATES",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Here are three Black candidates: capture the queen,"
+        },
+        {
+          "offset": 11.639,
+          "duration": 9.677,
+          "action": "Show two verified legalWhitereplies each, sixleaves/tennodes total.",
+          "onscreen": "TWO SHOWN REPLIES EACH / SIX LEAVES",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Show two legal White replies below each. Three",
+          "sound_effect": "whoosh",
+          "effect_progress": 0.45
+        },
+        {
+          "offset": 21.316,
+          "duration": 12.387,
+          "action": "Alternate Black/White sidechips; define plyvsfullmove visually.",
+          "onscreen": "ONE PLY / TWO PLIES PER FULL MOVE",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "One move by one side is called a"
+        },
+        {
+          "offset": 33.703,
+          "duration": 9.677,
+          "action": "Replay trapfourplies; oneplymaterialwin vsfourplymate.",
+          "onscreen": "THE TRAP TAKES FOUR PLIES",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "The trap takes four plies from Black's capture"
+        },
+        {
+          "offset": 43.381,
+          "duration": 13.548,
+          "action": "Separate labelled30-branch toy tree,729000000 leaves at6plies.",
+          "onscreen": "TOY MODEL: 30^6 LEAVES",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "For a larger model, suppose every node offers"
+        },
+        {
+          "offset": 56.929,
+          "duration": 13.974,
+          "action": "Separate pernodework vsfrontiercount, thenzoom into completeworkingstate.",
+          "onscreen": "WORK PER NODE / NODES VISITED",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "The search needs both less work per visited"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "Video Lab/story/v3_chess_fixtures.json"
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2450
+        }
+      ],
+      "narration_word_count": 178,
+      "estimated_spoken_wpm": 155,
+      "narration_lead_seconds": 0.8,
+      "minimum_tail_seconds": 1.0,
+      "planned_tail_seconds": 1.2
+    },
+    {
+      "id": "04_state",
+      "title": "What the search must remember",
+      "start": 216.193,
+      "target_duration": 72.065,
+      "pause_budget": 2.0,
+      "narration": "State means the information needed to continue from this moment. The board tells which piece occupies each square. The side to move tells who chooses next. The picture alone does not contain every rule condition.\n\nSpecial moves need history. Castling depends on king and rook movement and current conditions. En passant depends on the previous pawn move. Counters and surrounding state retain that context.\n\nTwo occupancy masks mark occupied squares by color without identifying pieces. They are fast views of the same board, rather than independent positions that may disagree.\n\nRunning scores cache evaluation totals so they need not be reconstructed from scratch. These are derived information: when the position changes, the cached values must stay consistent with it.\n\nEach search node also has candidates still to try. A vector is a resizable list; this candidate vector stores moves. It belongs to the search's working data, not to the chess position's permanent rules.\n\nDepth and bounds guide unfinished work. Board information, rule context, cached values and local search records must remain correct when exploring a child and returning to its parent.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 14.348,
+          "action": "Position board + sidetomove, then ask whatphoto cannot show.",
+          "onscreen": "STATE: WHAT CONTINUING REQUIRES",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "State means the information needed to continue from"
+        },
+        {
+          "offset": 14.348,
+          "duration": 11.226,
+          "action": "Show king/rook movementcounters and previousmove context; no inventedcanonicalflagarray.",
+          "onscreen": "MOVEMENT HISTORY / SPECIAL RULE CONTEXT",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Special moves need history. Castling depends on king"
+        },
+        {
+          "offset": 25.574,
+          "duration": 10.065,
+          "action": "Connect two masks to same board squares; no independentboardcopy.",
+          "onscreen": "MASKS: FAST VIEWS OF THE BOARD",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Two occupancy masks mark occupied squares by color",
+          "sound_effect": "encode",
+          "effect_progress": 0.4
+        },
+        {
+          "offset": 35.639,
+          "duration": 11.226,
+          "action": "Derive two runningtotals from board, thenlockconsistency arrows.",
+          "onscreen": "SCORES: CACHED DERIVED INFORMATION",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Running scores cache evaluation totals so they need"
+        },
+        {
+          "offset": 46.865,
+          "duration": 13.161,
+          "action": "Displaylocalcandidatevector, define resizablelist; no permanentpiecevector.",
+          "onscreen": "VECTOR: LOCAL LIST OF CANDIDATES",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Each search node also has candidates still to"
+        },
+        {
+          "offset": 60.026,
+          "duration": 12.039,
+          "action": "Separate positioninformation, derivedviews, localsearchworkspace andsavedreturnrecord.",
+          "onscreen": "DEPTH / BOUNDS / RETURN RECORDS",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Depth and bounds guide unfinished work. Board information,"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 23
+        }
+      ],
+      "narration_word_count": 181,
+      "estimated_spoken_wpm": 155,
+      "narration_lead_seconds": 0.8,
+      "minimum_tail_seconds": 1.0,
+      "planned_tail_seconds": 1.2
+    },
+    {
+      "id": "05_locate",
+      "title": "Find pieces without scanning empty squares",
+      "start": 288.258,
+      "target_duration": 70.129,
+      "pause_budget": 2.0,
+      "narration": "A bit stores zero or one, like a tiny switch. Eight bits make a byte. The original board uses one byte per square, holding a compact piece code rather than a name.\n\nThree low bits identify the piece type, and another distinguishes White. Black's knight has code three; White's adds eight. The grid answers a direct question: what piece is on this square?\n\nEach occupancy mask has sixty-four bits, one per square. Black's mask lights c six, where its knight starts. The masks locate occupied squares without identifying pieces.\n\nThe mapping begins with a eight at bit zero and ends with h one at sixty-three. Here c six maps to eighteen, and e five to twenty-eight.\n\nTo enumerate pieces, the search copies the moving side's mask. It finds the highest set bit, visits that piece, then clears that bit only in the local copy. Repeat until the copy is empty.\n\nThe live board and mask stay unchanged. Empty squares need not be inspected just to locate pieces. Generating moves still requires work after finding a piece.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 13.187,
+          "action": "Introduce0/1switch andeightbitbyte, thenonebytepercell.",
+          "onscreen": "ONE BIT / EIGHT BITS PER BYTE",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "A bit stores zero or one, like a"
+        },
+        {
+          "offset": 13.187,
+          "duration": 12.0,
+          "action": "BlackN=00000011,WhiteN=00001011, typebitsandcolorbit.",
+          "onscreen": "PIECE TYPE + COLOR BIT",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Three low bits identify the piece type, and",
+          "sound_effect": "encode",
+          "effect_progress": 0.5
+        },
+        {
+          "offset": 25.187,
+          "duration": 10.065,
+          "action": "Map Blackmaskoccupiedc6 andWhiteoccupiede5 beforecapture.",
+          "onscreen": "OCCUPANCY: WHERE THE PIECES ARE",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Each occupancy mask has sixty-four bits, one per"
+        },
+        {
+          "offset": 35.252,
+          "duration": 10.452,
+          "action": "Demonstrate a8bit0/h1bit63,c6bit18,e5bit28.",
+          "onscreen": "c6 = BIT 18 / e5 = BIT 28",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "The mapping begins with a eight at bit"
+        },
+        {
+          "offset": 45.703,
+          "duration": 13.161,
+          "action": "Findhighestbit,visitpiece,clearLOCALcopy; repeatwhile nonzero.",
+          "onscreen": "HIGHEST SET BIT / CLEAR LOCAL COPY",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "To enumerate pieces, the search copies the moving",
+          "sound_effect": "encode",
+          "effect_progress": 0.35
+        },
+        {
+          "offset": 58.865,
+          "duration": 11.265,
+          "action": "Globalsunchanged; no emptysquare scan justforpieceenumeration.",
+          "onscreen": "LIVE POSITION UNCHANGED",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "The live board and mask stay unchanged. Empty"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 574
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2457
+        }
+      ],
+      "narration_word_count": 176,
+      "estimated_spoken_wpm": 155,
+      "narration_lead_seconds": 0.8,
+      "minimum_tail_seconds": 1.0,
+      "planned_tail_seconds": 1.2
+    },
+    {
+      "id": "06_move",
+      "title": "Four coordinates inside two bytes",
+      "start": 358.387,
+      "target_duration": 76.71,
+      "pause_budget": 2.0,
+      "narration": "Follow Black's knight from c six to e five. A move needs its source row, source column, destination row and destination column. A separate tag identifies special operations such as castling or promotion.\n\nRows and columns each have eight possible values, zero through seven. Three bits can represent eight values. Four coordinate fields therefore need twelve bits; the tag receives four more. Sixteen bits occupy two bytes.\n\nRows count downward from rank eight, starting at zero. Columns count from file a, also starting at zero. Square c six is row two, column two; e five is row three, column four.\n\nThe source row and column are each binary zero one zero. The destination row is zero one one; its column is one zero zero. Each three-bit group stays attached to its named coordinate.\n\nThe stored order is tag, destination column, destination row, source column, source row. Ordinary-capture tag zero gives hexadecimal zero eight D two, or decimal two thousand two hundred and fifty-eight.\n\nShifts move bits; masks select groups. The token travels through candidate lists and recursive calls. The captured knight is read from the destination square, rather than packed into the move.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 13.574,
+          "action": "Sourcec6/deste5 eachrowcolumn plus specialtag, allononeboard.",
+          "onscreen": "SOURCE ROW / COLUMN / DESTINATION / TAG",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Follow Black's knight from c six to e"
+        },
+        {
+          "offset": 13.574,
+          "duration": 13.161,
+          "action": "Four3-bit coordinatefields and4-bit tag, sixteenbits/twobytes.",
+          "onscreen": "3 + 3 + 3 + 3 + 4 = 16 BITS",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Rows and columns each have eight possible values,"
+        },
+        {
+          "offset": 26.735,
+          "duration": 12.774,
+          "action": "Zero-basedboardlabels show c6row2col2,e5row3col4.",
+          "onscreen": "c6=(2,2) / e5=(3,4)",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Rows count downward from rank eight, starting at"
+        },
+        {
+          "offset": 39.51,
+          "duration": 12.774,
+          "action": "Neighbor eachcoordinatewith ownbits010/010/011/100; never swaprowcolumn.",
+          "onscreen": "010 / 010 / 011 / 100",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "The source row and column are each binary",
+          "sound_effect": "encode",
+          "effect_progress": 0.55
+        },
+        {
+          "offset": 52.284,
+          "duration": 11.613,
+          "action": "Animate exact storedorder0000|100|011|010|010 ->0x08D2/2258.",
+          "onscreen": "0000 | 100 | 011 | 010 | 010",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "The stored order is tag, destination column, destination",
+          "sound_effect": "encode",
+          "effect_progress": 0.6
+        },
+        {
+          "offset": 63.897,
+          "duration": 12.813,
+          "action": "Decodewithshift/mask andtransporttoken; capturedWhiteN readfrome5boardcell.",
+          "onscreen": "Nc6xe5 = 2258 = 0x08D2",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Shifts move bits; masks select groups. The token"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 594
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 1529
+        }
+      ],
+      "narration_word_count": 193,
+      "estimated_spoken_wpm": 155,
+      "narration_lead_seconds": 0.8,
+      "minimum_tail_seconds": 1.0,
+      "planned_tail_seconds": 1.2
+    },
+    {
+      "id": "07_geometry",
+      "title": "Prepare what cannot change",
+      "start": 435.097,
+      "target_duration": 68.581,
+      "pause_budget": 2.0,
+      "narration": "At every new search node, the engine could rebuild the same knight jumps, test board edges again, and construct the same sliding rays. That repeats geometry which has not changed.\n\nGeometry stays fixed while occupancy changes. Store geometric candidates once: short step lists for knights and kings, directional rays for bishops and rooks. Queens combine both kinds of rays.\n\nReturn to the bishop's diagonal toward the queen. The squares between them are empty, so the ray reaches the queen. The geometric route is available even though following it leads into the trap.\n\nA friendly piece blocks a ray before its square. An opposing piece may be captured, but stops the ray there. Geometry cannot jump through occupied squares.\n\nPawn direction and special-move conditions need their own checks. Prepared geometry is therefore not a complete legal-move decision, and certainly not a judgement that a move is strategically good.\n\nTables trade memory for less repeated construction. Each persistent worker prepares its tables once. Fixed geometry stays ready; occupancy and special conditions still need checking.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 12.413,
+          "action": "Repeat sameknightjumpgeometry construction atmanynodes, then isolate repeatedwork.",
+          "onscreen": "REPEATED GEOMETRY AT EVERY NODE",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "At every new search node, the engine could"
+        },
+        {
+          "offset": 12.413,
+          "duration": 11.226,
+          "action": "Move fixedsteps/rays into preparedtables; eachnode reuseslookup.",
+          "onscreen": "PREPARE STEP LISTS AND RAYS",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Geometry stays fixed while occupancy changes. Store geometric",
+          "sound_effect": "encode",
+          "effect_progress": 0.45
+        },
+        {
+          "offset": 23.639,
+          "duration": 12.774,
+          "action": "Bishopg4 follows f3/e2 toWhitequeend1; routeavailablebuttrapremains.",
+          "onscreen": "THE BISHOP CAN REACH THE QUEEN",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Return to the bishop's diagonal toward the queen."
+        },
+        {
+          "offset": 36.413,
+          "duration": 10.065,
+          "action": "Use rootWhitequeend1 friendlypawn d2 blocker; enemycapture endsbishopray atqueen.",
+          "onscreen": "OCCUPANCY BLOCKS THE ROUTE",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "A friendly piece blocks a ray before its"
+        },
+        {
+          "offset": 46.477,
+          "duration": 11.226,
+          "action": "Currentpawn/special/legality checks aftergeometry; no strategygreenbadge.",
+          "onscreen": "GEOMETRY IS NOT LEGALITY OR STRATEGY",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Pawn direction and special-move conditions need their own"
+        },
+        {
+          "offset": 57.703,
+          "duration": 10.877,
+          "action": "Perworkerprepareonce,readmanynodes; showexplicitmemoryallocationtrade.",
+          "onscreen": "PREPARE ONCE / MEMORY TRADE / REUSE",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Tables trade memory for less repeated construction. Each",
+          "sound_effect": "encode",
+          "effect_progress": 0.5
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 594
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 1229
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2863
+        }
+      ],
+      "narration_word_count": 172,
+      "estimated_spoken_wpm": 155,
+      "narration_lead_seconds": 0.8,
+      "minimum_tail_seconds": 1.0,
+      "planned_tail_seconds": 1.2
+    },
+    {
+      "id": "08_restore",
+      "title": "Visit a future, then return",
+      "start": 503.678,
+      "target_duration": 73.226,
+      "pause_budget": 2.0,
+      "narration": "Before Black's knight captures on e five, the original Kernel saves the destination piece and movement counter, both occupancy masks, and both running scores.\n\nMake Changes commits the move. The source becomes empty; the destination holds Black's knight. The captured White knight disappears. Counters, masks and scores change with the board so the different views still agree.\n\nThe recursive function, Magic, searches that child for White with one less ply. The parent retains its candidate list. A deeper call saves another small return record.\n\nWhen that child finishes, the caller restores the saved masks and scores. Return Changes restores the board cells and counters. Those two parts together undo the original move; neither part alone is the whole restoration.\n\nBlack's next candidate now starts from the same parent. The White knight is back, the Black knight is on c six, and the masks and totals match. One candidate must never inherit another candidate's leftovers.\n\nOrdinary moves touch two squares; en passant three; castling four. Tables, move lists and stack frames still consume memory. This path avoids keeping a complete board for every visited future.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 10.09,
+          "action": "Save WhiteNe5/counter,masks,scores beforeBlackc6e5.",
+          "onscreen": "SAVE DESTINATION / COUNTER / MASKS / SCORES",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Before Black's knight captures on e five, the"
+        },
+        {
+          "offset": 10.09,
+          "duration": 12.774,
+          "action": "Commit token2258: Blackc6empty,e5BlackN,capturedWhiteNremoved,counters+viewsagree.",
+          "onscreen": "COMMIT Nc6xe5 / SYNCHRONIZE VIEWS",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Make Changes commits the move. The source becomes",
+          "sound_effect": "commit",
+          "effect_progress": 0.65
+        },
+        {
+          "offset": 22.865,
+          "duration": 10.452,
+          "action": "WhitechildMagic withlocalcandidatevector; parentpendinglist waits unchanged.",
+          "onscreen": "Magic: WHITE TO MOVE / DEPTH MINUS ONE",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "The recursive function, Magic, searches that child for"
+        },
+        {
+          "offset": 33.316,
+          "duration": 13.548,
+          "action": "Callerrestoremasks/scores,ReturnChangescells/counters; bothvisible.",
+          "onscreen": "RESTORE GLOBALS + RETURN CHANGES",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "When that child finishes, the caller restores the",
+          "sound_effect": "restore",
+          "effect_progress": 0.72
+        },
+        {
+          "offset": 46.865,
+          "duration": 13.548,
+          "action": "Compareexactparent:c6BlackN,e5WhiteN,counters,masks,scores restored.",
+          "onscreen": "EXACT PARENT / NEXT CANDIDATE",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Black's next candidate now starts from the same"
+        },
+        {
+          "offset": 60.413,
+          "duration": 12.813,
+          "action": "Ordinary2cells,EP3,castle4; stack/movelists memorystillvisible.",
+          "onscreen": "TWO / THREE / FOUR TOUCHED SQUARES",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Ordinary moves touch two squares; en passant three;"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2603
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2071
+        }
+      ],
+      "narration_word_count": 184,
+      "estimated_spoken_wpm": 155,
+      "narration_lead_seconds": 0.8,
+      "minimum_tail_seconds": 1.0,
+      "planned_tail_seconds": 1.2
+    },
+    {
+      "id": "09_score",
+      "title": "Change the score by changing its parts",
+      "start": 576.904,
+      "target_duration": 69.355,
+      "pause_budget": 2.0,
+      "narration": "Evaluation estimates a position for the engine. Here larger scores favor Black. The original ordinary leaf score is the engine total minus the opponent's total.\n\nThose totals combine piece values and square contributions. In the code's units a pawn is one hundred, a knight three hundred. The initial totals are calculated once when the state is established.\n\nWhen Black's knight moves, subtract its contribution on c six and add its contribution on e five. Its material was already counted; moving it creates no extra knight.\n\nThe captured White knight's material and square contribution leave the opponent's total. The complete score change therefore combines the moving piece's placement change and the removed piece's contribution.\n\nUndo restores the saved totals along with the position. Promotions, castling and en passant also require their appropriate updates. Board cells and cached scores must continue describing the same situation.\n\nAt a normal leaf, these totals avoid recounting the pieces. Remember the queen trap: a quick score is evidence for search, not permission to ignore forcing replies or the game's outcome.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 10.477,
+          "action": "Blackengineperspective, definitionofestimate anddifference.",
+          "onscreen": "ENGINE BLACK / ENGINE TOTAL - OPPONENT TOTAL",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Evaluation estimates a position for the engine. Here"
+        },
+        {
+          "offset": 10.477,
+          "duration": 12.387,
+          "action": "Initialmaterial/squareledgers, pawn100/knight300sourceunits.",
+          "onscreen": "MATERIAL + SQUARE CONTRIBUTIONS",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Those totals combine piece values and square contributions."
+        },
+        {
+          "offset": 22.865,
+          "duration": 10.839,
+          "action": "BlackN c6PST10->e5PST20, engineincrement+10; knightmaterialunchanged.",
+          "onscreen": "BLACK KNIGHT: REMOVE OLD / ADD NEW",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "When Black's knight moves, subtract its contribution on"
+        },
+        {
+          "offset": 33.703,
+          "duration": 10.839,
+          "action": "RemoveWhiteN300+e5PST20=320 fromopponent; engine-scoredelta+330, notsearchedscore.",
+          "onscreen": "REMOVE CAPTURED WHITE KNIGHT",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "The captured White knight's material and square contribution",
+          "sound_effect": "encode",
+          "effect_progress": 0.7
+        },
+        {
+          "offset": 44.542,
+          "duration": 11.613,
+          "action": "Restore savedtotals, specialupdatesconsistentwithboard.",
+          "onscreen": "UNDO RESTORES POSITION AND TOTALS",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Undo restores the saved totals along with the",
+          "sound_effect": "restore",
+          "effect_progress": 0.6
+        },
+        {
+          "offset": 56.155,
+          "duration": 13.2,
+          "action": "Leafreadsmaintaineddifference; recallqueenmaterial-versus-mate danger.",
+          "onscreen": "CHEAP ESTIMATE / SEARCH STILL MATTERS",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "At a normal leaf, these totals avoid recounting"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 497
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 1549
+        },
+        {
+          "file": "Video Lab/story/v3_chess_fixtures.json"
+        }
+      ],
+      "narration_word_count": 174,
+      "estimated_spoken_wpm": 155,
+      "narration_lead_seconds": 0.8,
+      "minimum_tail_seconds": 1.0,
+      "planned_tail_seconds": 1.2
+    },
+    {
+      "id": "10_bounds",
+      "title": "Use the opponent's choices",
+      "start": 646.259,
+      "target_duration": 69.355,
+      "pause_budget": 2.0,
+      "narration": "Consider a small value tree. On the engine's turn, larger scores are preferred. On the opponent's turn, smaller engine-perspective scores are preferred. A score must return through both kinds of choice.\n\nOne candidate permits replies of three and eight; the opponent can choose three. Another permits four and six, giving four. The engine compares three with four, not the largest leaf, eight.\n\nThis is minimax: choose while allowing the opponent its strongest reply. These teaching numbers are separate from the visible chess position's actual score.\n\nSuppose the root already has four. Another candidate reaches an opponent-choice node whose first reply returns two. Its final minimum can only stay at two or fall lower. It cannot rise above four.\n\nThe other replies there need not be examined to reject that candidate. Alpha and beta carry such limits through the search. When their interval closes, a bound justifies ending that branch.\n\nAn alpha-beta cutoff follows from returned values, rather than guessing that a move looks unpromising. Trying useful moves earlier can make those bounds arrive sooner.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 12.8,
+          "action": "Toyvalue tree clearlyseparatefromrealboard,MAXengine/MINopponent.",
+          "onscreen": "ENGINE MAX / OPPONENT MIN",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Consider a small value tree. On the engine's"
+        },
+        {
+          "offset": 12.8,
+          "duration": 12.0,
+          "action": "Backmin3,8 to3 andmin4,6 to4; compare3vs4 notlargestleaf8.",
+          "onscreen": "min(3,8)=3 / min(4,6)=4",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "One candidate permits replies of three and eight;"
+        },
+        {
+          "offset": 24.8,
+          "duration": 8.903,
+          "action": "Name minimaxafteractualchoice; label valuesillustrative.",
+          "onscreen": "MINIMAX: ACCOUNT FOR THE REPLY",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "This is minimax: choose while allowing the opponent"
+        },
+        {
+          "offset": 33.703,
+          "duration": 12.774,
+          "action": "Rootincumbent4,newMINfirstreply2 ->upperbound<=2.",
+          "onscreen": "ROOT HAS 4 / NEW BRANCH <=2",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Suppose the root already has four. Another candidate"
+        },
+        {
+          "offset": 46.477,
+          "duration": 12.0,
+          "action": "Skip unknownsiblings; namealpha/beta andbeta<=alpha afterproof.",
+          "onscreen": "ALPHA / BETA / CLOSE THE INTERVAL",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "The other replies there need not be examined",
+          "sound_effect": "cutoff",
+          "effect_progress": 0.55
+        },
+        {
+          "offset": 58.477,
+          "duration": 10.877,
+          "action": "Reorder identicalvalues so usefulboundsarriveearlier, notrandommoveguess.",
+          "onscreen": "PROVED CUTOFF / ORDER MATTERS",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "An alpha-beta cutoff follows from returned values, rather"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2621
+        }
+      ],
+      "narration_word_count": 174,
+      "estimated_spoken_wpm": 155,
+      "narration_lead_seconds": 0.8,
+      "minimum_tail_seconds": 1.0,
+      "planned_tail_seconds": 1.2
+    },
+    {
+      "id": "11_order",
+      "title": "Decide where to spend the clock",
+      "start": 715.614,
+      "target_duration": 70.129,
+      "pause_budget": 2.0,
+      "narration": "Move ordering means choosing which candidates to examine first. The original cheap heuristic uses captures, material differences, square-value changes and special priorities. It caches one ordering score per move, then sorts the list.\n\nWith m candidates, a comparison sort takes order m log m comparisons after obtaining those scores. A vector carries the compact moves; a separate score helps arrange them. Better ordering still has a cost.\n\nShallow searches can also learn an order. They buy information by doing extra search, a cost that matters when ordering repeats at many nodes.\n\nSome experiments keep only a short list after sorting. This cuts the tree aggressively but may discard a useful move. A hard shortlist is selective search, not the same guarantee as an alpha-beta cutoff.\n\nThe original engine tries successive even depths, retaining completed work. If a deeper iteration times out, discard its incomplete answer and keep the last finished one.\n\nRepresentations reduce repeated work. Bounds and ordering can reduce visits. Deadlines limit the attempt. Together, they help return a move supported by search that finished.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 13.574,
+          "action": "Cacheoneheuristicordering scorepercandidate,then sort.",
+          "onscreen": "HEURISTIC SCORE / CACHE / SORT",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Move ordering means choosing which candidates to examine"
+        },
+        {
+          "offset": 13.574,
+          "duration": 13.161,
+          "action": "Compactmovevectorandscorecache; O(m)+O(mlogm),notinference.",
+          "onscreen": "VECTOR OF MOVES / O(m log m) SORT",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "With m candidates, a comparison sort takes order"
+        },
+        {
+          "offset": 26.735,
+          "duration": 9.29,
+          "action": "Show shallowsearchcostfeedingordering; notfreeinformation.",
+          "onscreen": "SHALLOW SEARCH ORDERING ALSO COSTS",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Shallow searches can also learn an order. They"
+        },
+        {
+          "offset": 36.026,
+          "duration": 13.161,
+          "action": "Separate hardtopKgatefromprovedboundcutoff; usefulomittedresourceghost.",
+          "onscreen": "HARD TOP-K IS SELECTIVE",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Some experiments keep only a short list after"
+        },
+        {
+          "offset": 49.187,
+          "duration": 10.065,
+          "action": "Finishdepth2/4/6,timeoutunfinished8,retainlastfinishedresult.",
+          "onscreen": "KEEP THE LAST COMPLETED DEPTH",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "The original engine tries successive even depths, retaining",
+          "sound_effect": "cutoff",
+          "effect_progress": 0.75
+        },
+        {
+          "offset": 59.252,
+          "duration": 10.877,
+          "action": "Per-nodecost,visitedfrontier,clock convergeinto finishedanswer.",
+          "onscreen": "REPRESENTATION / SEARCH / DEADLINE",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Representations reduce repeated work. Bounds and ordering can"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 1434
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2388
+        },
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2939
+        }
+      ],
+      "narration_word_count": 176,
+      "estimated_spoken_wpm": 155,
+      "narration_lead_seconds": 0.8,
+      "minimum_tail_seconds": 1.0,
+      "planned_tail_seconds": 1.2
+    },
+    {
+      "id": "12_architecture",
+      "title": "The application around the search",
+      "start": 785.743,
+      "target_duration": 63.935,
+      "pause_budget": 2.0,
+      "narration": "Search belongs to an application. Engine U C I is the controller: a running program that receives positions and coordinates work. Kernel executables perform the search.\n\nThe upstream Lichess bridge connects this controller to online games. It handles platform communication, while the custom C plus plus engine handles chess calculation. They communicate through a protocol.\n\nStockfish is a separate engine with configured support duties. Its work and the custom Kernel's work are distinct parts of the application.\n\nThe controller also records game and search information in a local database. A browser dashboard displays those records. Observation helps explain what happened; it is separate from making the chess decision.\n\nOne worker has searched. But root candidates lead into different subtrees. The controller can divide those assignments among several running Kernel processes, each exploring its assigned work.\n\nOne controller, many search units. Before following the messages, see what each worker owns, how candidates are divided, and why its mutable position stays separate.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 10.865,
+          "action": "Zoom oneKernelout toEngineUCI.exe coordinator, keepactualfilenames labelled.",
+          "onscreen": "ENGINE UCI CONTROLLER / KERNEL EXECUTABLES",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Search belongs to an application. Engine U C"
+        },
+        {
+          "offset": 10.865,
+          "duration": 11.226,
+          "action": "Bidirectional upstreamlichess-bot/platform communication; componentcredit.",
+          "onscreen": "UPSTREAM LICHESS BRIDGE / PLATFORM",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "The upstream Lichess bridge connects this controller to"
+        },
+        {
+          "offset": 22.09,
+          "duration": 8.516,
+          "action": "Separate Stockfish configuredsupportnode; no rating/openingclaim.",
+          "onscreen": "STOCKFISH: SEPARATE CONFIGURED SUPPORT",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Stockfish is a separate engine with configured support"
+        },
+        {
+          "offset": 30.606,
+          "duration": 12.0,
+          "action": "SQLiteeventtrailto browserdashboard, no fabricatedtelemetry.",
+          "onscreen": "DATABASE / BROWSER DASHBOARD",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "The controller also records game and search information"
+        },
+        {
+          "offset": 42.606,
+          "duration": 10.452,
+          "action": "Rootedgesfanoutintoindependentcandidate subtrees.",
+          "onscreen": "ONE ROOT / DIFFERENT SUBTREES",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "One worker has searched. But root candidates lead",
+          "sound_effect": "whoosh",
+          "effect_progress": 0.45
+        },
+        {
+          "offset": 53.058,
+          "duration": 10.877,
+          "action": "Controller/workersprocessmap setsup nextchapter, nottinyteaser.",
+          "onscreen": "ONE CONTROLLER / MANY SEARCH UNITS",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "One controller, many search units. Before following the"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Engine UCI.cpp",
+          "line": 42
+        },
+        {
+          "file": "README.md"
+        }
+      ],
+      "narration_word_count": 160,
+      "estimated_spoken_wpm": 155,
+      "narration_lead_seconds": 0.8,
+      "minimum_tail_seconds": 1.0,
+      "planned_tail_seconds": 1.2
+    },
+    {
+      "id": "13_workers",
+      "title": "Divide root work, preserve independent state",
+      "start": 849.678,
+      "target_duration": 70.903,
+      "pause_budget": 2.0,
+      "narration": "Begin with the root candidate list. A bucket is a group of assigned moves. The controller distributes candidates across worker buckets, placing successive moves into successive available groups.\n\nA worker receives the root position and its assigned candidates. It searches those subtrees. The search bounds inside one worker are local; this design does not establish one globally shared alpha-beta bound.\n\nEach process owns its board, masks, counters, scores and search data. Two workers do not take turns editing one shared board. Their independent positions can follow different futures at the same time.\n\nPrepared tables also belong to each persistent worker. Reusing them removes repeated construction within that process. Several workers require several sets of memory; parallel execution does not make that storage free.\n\nThe configuration permits up to twenty-eight workers. Assignments depend on ready workers and root moves: four ready workers with three candidates can receive only three distinct root assignments.\n\nBranches take unequal work. One worker may finish while another explores a difficult subtree. More workers do not guarantee proportional speed; results and deadlines still need coordination.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 11.639,
+          "action": "Actualrootcandidatesroundrobininto labelledworkerbuckets.",
+          "onscreen": "ROOT CANDIDATES -> WORKER BUCKETS",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Begin with the root candidate list. A bucket",
+          "sound_effect": "whoosh",
+          "effect_progress": 0.4
+        },
+        {
+          "offset": 11.639,
+          "duration": 12.387,
+          "action": "Positionandassignedrootmovesformrequest; subtreesandboundsremainlocal.",
+          "onscreen": "ROOT POSITION + ASSIGNED MOVES",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "A worker receives the root position and its"
+        },
+        {
+          "offset": 24.026,
+          "duration": 12.387,
+          "action": "Separateworkeraddressspaces, eachboard/masks/counters/scores/workspace.",
+          "onscreen": "EACH PROCESS OWNS ITS MUTABLE STATE",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Each process owns its board, masks, counters, scores"
+        },
+        {
+          "offset": 36.413,
+          "duration": 12.0,
+          "action": "Eachpersistentprocesshasownprecomputedtablebank; multipliedstoragevisible.",
+          "onscreen": "EACH WORKER HAS ITS OWN TABLE MEMORY",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Prepared tables also belong to each persistent worker."
+        },
+        {
+          "offset": 48.413,
+          "duration": 10.839,
+          "action": "28configuredslots,4readyworkers,3rootmoves->3assignments, labelledexample.",
+          "onscreen": "LIMIT 28 / READY WORKERS / ROOT MOVES",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "The configuration permits up to twenty-eight workers. Assignments"
+        },
+        {
+          "offset": 59.252,
+          "duration": 11.652,
+          "action": "Unequalbranch sizes,completedfirstworker waitswhileotherscontinue; nolinearspeedup.",
+          "onscreen": "UNEQUAL BRANCH WORK / COORDINATION",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Branches take unequal work. One worker may finish"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Chess State.hpp",
+          "line": 319
+        }
+      ],
+      "narration_word_count": 178,
+      "estimated_spoken_wpm": 155,
+      "narration_lead_seconds": 0.8,
+      "minimum_tail_seconds": 1.0,
+      "planned_tail_seconds": 1.2
+    },
+    {
+      "id": "14_next",
+      "title": "Requests, results and the final move",
+      "start": 920.581,
+      "target_duration": 74.0,
+      "pause_budget": 2.0,
+      "narration": "A pipe is a channel carrying bytes between programs. The controller writes a request; the Kernel reads it. Here requests use lines of structured text, rather than a new temporary input file for every exchange.\n\nThe process stays alive between requests, retaining its prepared tables. Different workers may reply in a different order from their assignments. Each result must remain associated with the work that produced it.\n\nReader threads let the controller wait for different replies independently. Synchronization gathers those events into one coherent decision, with each result still linked to its assignment.\n\nThe clock applies to the whole move. Completed results must remain distinguishable from unfinished attempts. The controller needs usable answers within its deadline, not merely activity from every available worker.\n\nRecords then make the move and search observable through the database and dashboard. Later neural experiments add another kind of estimate; their usefulness still requires testing inside the search.\n\nReturn to the position where the queen looked free. The goal, state and continuations now explain the engineering. Mr. Bits turns that one decision into compact data, reversible work, coordinated searches and a move.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 14.348,
+          "action": "Animate controllerwritesstructuredlinerequest throughbytepipe towaitingKernel.",
+          "onscreen": "PIPE: A BYTE CHANNEL / LINE REQUEST",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "A pipe is a channel carrying bytes between",
+          "sound_effect": "encode",
+          "effect_progress": 0.45
+        },
+        {
+          "offset": 14.348,
+          "duration": 12.387,
+          "action": "Sameprocessanswersagainwithoutrespawn; requestassignmentassociation retained.",
+          "onscreen": "PERSISTENT PROCESS / ASSOCIATED RESULT",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "The process stays alive between requests, retaining its"
+        },
+        {
+          "offset": 26.735,
+          "duration": 10.065,
+          "action": "Outoforderworkerresults arriveviareaderthreads; gatherwithoutsharedboards.",
+          "onscreen": "READER THREADS / SYNCHRONIZATION",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Reader threads let the controller wait for different",
+          "sound_effect": "encode",
+          "effect_progress": 0.55
+        },
+        {
+          "offset": 36.8,
+          "duration": 11.613,
+          "action": "Sharedmovedeadline, completedvunfinished answers distinct; chooseusablecompletedwork.",
+          "onscreen": "ONE MOVE DEADLINE / COMPLETED ANSWERS",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "The clock applies to the whole move. Completed"
+        },
+        {
+          "offset": 48.413,
+          "duration": 11.226,
+          "action": "Resultrecordflowsdatabase/dashboard; laterevaluator suppliesestimateonly.",
+          "onscreen": "RECORDING / LATER NEURAL EXPERIMENTS",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Records then make the move and search observable"
+        },
+        {
+          "offset": 59.639,
+          "duration": 14.361,
+          "action": "Return tothequeen-trap root; compactmove token+search+processesyieldonechoice.",
+          "onscreen": "RESTORE ROOT / RETURN A MOVE",
+          "notes": "Follow validated continuous Black-root fixture. Define terms before mechanics. Keep original state/undo/eval distinct from current process architecture and later neural work.",
+          "cue_phrase": "Return to the position where the queen looked",
+          "sound_effect": "restore",
+          "effect_progress": 0.4
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel Workers.hpp",
+          "line": 16
+        }
+      ],
+      "narration_word_count": 186,
+      "estimated_spoken_wpm": 155,
+      "narration_lead_seconds": 0.8,
+      "minimum_tail_seconds": 1.0,
+      "planned_tail_seconds": 1.2
+    }
+  ],
+  "chess_fixtures": {
+    "queen_dilemma_black": {
+      "id": "queen_dilemma_black",
+      "history": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "f1c4",
+        "c8g4",
+        "b1c3",
+        "b8c6",
+        "f3e5"
+      ],
+      "parent_fen": "r2qkbnr/ppp2ppp/2np4/4N3/2B1P1b1/2N5/PPPP1PPP/R1BQK2R b KQkq - 0 5",
+      "side_to_move": "Black",
+      "trap_line": [
+        {
+          "move": "g4d1",
+          "san": "Bxd1",
+          "parent_fen": "r2qkbnr/ppp2ppp/2np4/4N3/2B1P1b1/2N5/PPPP1PPP/R1BQK2R b KQkq - 0 5",
+          "result_fen": "r2qkbnr/ppp2ppp/2np4/4N3/2B1P3/2N5/PPPP1PPP/R1BbK2R w KQkq - 0 6"
+        },
+        {
+          "move": "c4f7",
+          "san": "Bxf7+",
+          "parent_fen": "r2qkbnr/ppp2ppp/2np4/4N3/2B1P3/2N5/PPPP1PPP/R1BbK2R w KQkq - 0 6",
+          "result_fen": "r2qkbnr/ppp2Bpp/2np4/4N3/4P3/2N5/PPPP1PPP/R1BbK2R b KQkq - 0 6"
+        },
+        {
+          "move": "e8e7",
+          "san": "Ke7",
+          "parent_fen": "r2qkbnr/ppp2Bpp/2np4/4N3/4P3/2N5/PPPP1PPP/R1BbK2R b KQkq - 0 6",
+          "result_fen": "r2q1bnr/ppp1kBpp/2np4/4N3/4P3/2N5/PPPP1PPP/R1BbK2R w KQ - 1 7"
+        },
+        {
+          "move": "c3d5",
+          "san": "Nd5#",
+          "parent_fen": "r2q1bnr/ppp1kBpp/2np4/4N3/4P3/2N5/PPPP1PPP/R1BbK2R w KQ - 1 7",
+          "result_fen": "r2q1bnr/ppp1kBpp/2np4/3NN3/4P3/8/PPPP1PPP/R1BbK2R b KQ - 2 7"
+        }
+      ],
+      "alternative_move": "c6e5",
+      "alternative_fen": "r2qkbnr/ppp2ppp/3p4/4n3/2B1P1b1/2N5/PPPP1PPP/R1BQK2R w KQkq - 0 6",
+      "same_forcing_line_no_longer_forced": {
+        "line": [
+          "c6e5",
+          "c4f7"
+        ],
+        "legal_black_reply": "e8f7"
+      },
+      "selected_three_by_two_tree": [
+        {
+          "move": "g4d1",
+          "result_fen": "r2qkbnr/ppp2ppp/2np4/4N3/2B1P3/2N5/PPPP1PPP/R1BbK2R w KQkq - 0 6",
+          "replies": [
+            {
+              "move": "c4f7",
+              "result_fen": "r2qkbnr/ppp2Bpp/2np4/4N3/4P3/2N5/PPPP1PPP/R1BbK2R b KQkq - 0 6"
+            },
+            {
+              "move": "d2d4",
+              "result_fen": "r2qkbnr/ppp2ppp/2np4/4N3/2BPP3/2N5/PPP2PPP/R1BbK2R b KQkq - 0 6"
+            }
+          ]
+        },
+        {
+          "move": "c6e5",
+          "result_fen": "r2qkbnr/ppp2ppp/3p4/4n3/2B1P1b1/2N5/PPPP1PPP/R1BQK2R w KQkq - 0 6",
+          "replies": [
+            {
+              "move": "c4f7",
+              "result_fen": "r2qkbnr/ppp2Bpp/3p4/4n3/4P1b1/2N5/PPPP1PPP/R1BQK2R b KQkq - 0 6"
+            },
+            {
+              "move": "d2d4",
+              "result_fen": "r2qkbnr/ppp2ppp/3p4/4n3/2BPP1b1/2N5/PPP2PPP/R1BQK2R b KQkq - 0 6"
+            }
+          ]
+        },
+        {
+          "move": "d6e5",
+          "result_fen": "r2qkbnr/ppp2ppp/2n5/4p3/2B1P1b1/2N5/PPPP1PPP/R1BQK2R w KQkq - 0 6",
+          "replies": [
+            {
+              "move": "c4f7",
+              "result_fen": "r2qkbnr/ppp2Bpp/2n5/4p3/4P1b1/2N5/PPPP1PPP/R1BQK2R b KQkq - 0 6"
+            },
+            {
+              "move": "d2d4",
+              "result_fen": "r2qkbnr/ppp2ppp/2n5/4p3/2BPP1b1/2N5/PPP2PPP/R1BQK2R b KQkq - 0 6"
+            }
+          ]
+        }
+      ],
+      "shown_leaves": 6,
+      "shown_total_nodes": 10,
+      "best_move_claim": false,
+      "measured_engine_solve_claim": false,
+      "audit_file": "Video Lab/story/v3_chess_fixtures.json"
+    }
+  },
+  "move_encoding": {
+    "move": "c6e5",
+    "sr": 2,
+    "sc": 2,
+    "dr": 3,
+    "dc": 4,
+    "tag": 0,
+    "decimal": 2258,
+    "hex": "0x08D2",
+    "source_row_bits": "010",
+    "source_column_bits": "010",
+    "destination_row_bits": "011",
+    "destination_column_bits": "100",
+    "tag_bits": "0000",
+    "high_to_low_fields": [
+      "0000",
+      "100",
+      "011",
+      "010",
+      "010"
+    ]
+  }
+}

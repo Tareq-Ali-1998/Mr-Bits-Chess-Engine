@@ -1,0 +1,175 @@
+{
+  "status": "pass",
+  "score_unit": "illustrative centipawns, engine perspective",
+  "replies": {
+    "A": [
+      30,
+      50
+    ],
+    "B": [
+      10,
+      -80
+    ],
+    "C": [
+      60,
+      45
+    ]
+  },
+  "exact_branch_values": {
+    "A": 30,
+    "B": -80,
+    "C": 45
+  },
+  "eight_reply_orders_times_six_root_orders": 48,
+  "teaching_examples": [
+    {
+      "order": [
+        "A",
+        "B",
+        "C"
+      ],
+      "winner": "C",
+      "score": 45,
+      "visits": [
+        "A1",
+        "A2",
+        "B1",
+        "C1",
+        "C2"
+      ],
+      "leaves": 5,
+      "branches": [
+        {
+          "option": "A",
+          "returned": 30,
+          "replies_examined": 2,
+          "unexamined": 0,
+          "alpha_after": 30
+        },
+        {
+          "option": "B",
+          "returned": 10,
+          "replies_examined": 1,
+          "unexamined": 1,
+          "alpha_after": 30
+        },
+        {
+          "option": "C",
+          "returned": 45,
+          "replies_examined": 2,
+          "unexamined": 0,
+          "alpha_after": 45
+        }
+      ]
+    },
+    {
+      "order": [
+        "C",
+        "A",
+        "B"
+      ],
+      "winner": "C",
+      "score": 45,
+      "visits": [
+        "C1",
+        "C2",
+        "A1",
+        "B1"
+      ],
+      "leaves": 4,
+      "branches": [
+        {
+          "option": "C",
+          "returned": 45,
+          "replies_examined": 2,
+          "unexamined": 0,
+          "alpha_after": 45
+        },
+        {
+          "option": "A",
+          "returned": 30,
+          "replies_examined": 1,
+          "unexamined": 1,
+          "alpha_after": 45
+        },
+        {
+          "option": "B",
+          "returned": 10,
+          "replies_examined": 1,
+          "unexamined": 1,
+          "alpha_after": 45
+        }
+      ]
+    },
+    {
+      "order": [
+        "B",
+        "A",
+        "C"
+      ],
+      "winner": "C",
+      "score": 45,
+      "visits": [
+        "B1",
+        "B2",
+        "A1",
+        "A2",
+        "C1",
+        "C2"
+      ],
+      "leaves": 6,
+      "branches": [
+        {
+          "option": "B",
+          "returned": -80,
+          "replies_examined": 2,
+          "unexamined": 0,
+          "alpha_after": -80
+        },
+        {
+          "option": "A",
+          "returned": 30,
+          "replies_examined": 2,
+          "unexamined": 0,
+          "alpha_after": 30
+        },
+        {
+          "option": "C",
+          "returned": 45,
+          "replies_examined": 2,
+          "unexamined": 0,
+          "alpha_after": 45
+        }
+      ]
+    }
+  ],
+  "equality_example": {
+    "order": [
+      "X",
+      "Y"
+    ],
+    "winner": "X",
+    "score": 30,
+    "visits": [
+      "X1",
+      "Y1"
+    ],
+    "leaves": 2,
+    "branches": [
+      {
+        "option": "X",
+        "returned": 30,
+        "replies_examined": 1,
+        "unexamined": 0,
+        "alpha_after": 30
+      },
+      {
+        "option": "Y",
+        "returned": 30,
+        "replies_examined": 1,
+        "unexamined": 1,
+        "alpha_after": 30
+      }
+    ]
+  }
+}

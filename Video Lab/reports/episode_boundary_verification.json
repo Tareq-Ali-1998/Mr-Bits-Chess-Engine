@@ -1,0 +1,342 @@
+{
+  "all_boundaries_pass": true,
+  "checks": [
+    {
+      "chapter": "01_decision",
+      "sample": "exact_start",
+      "time": 0.0,
+      "actual": "01_decision",
+      "pass": true
+    },
+    {
+      "chapter": "01_decision",
+      "sample": "first_frame",
+      "time": 0.0,
+      "actual": "01_decision",
+      "pass": true
+    },
+    {
+      "chapter": "01_decision",
+      "sample": "last_frame",
+      "time": 67.36666666666666,
+      "actual": "01_decision",
+      "pass": true
+    },
+    {
+      "chapter": "02_growth",
+      "sample": "exact_start",
+      "time": 67.4,
+      "actual": "02_growth",
+      "pass": true
+    },
+    {
+      "chapter": "02_growth",
+      "sample": "first_frame",
+      "time": 67.4,
+      "actual": "02_growth",
+      "pass": true
+    },
+    {
+      "chapter": "02_growth",
+      "sample": "last_frame",
+      "time": 141.3,
+      "actual": "02_growth",
+      "pass": true
+    },
+    {
+      "chapter": "01_decision",
+      "sample": "previous_last_frame",
+      "time": 67.36666666666667,
+      "actual": "01_decision",
+      "pass": true
+    },
+    {
+      "chapter": "03_position",
+      "sample": "exact_start",
+      "time": 141.33333333333334,
+      "actual": "03_position",
+      "pass": true
+    },
+    {
+      "chapter": "03_position",
+      "sample": "first_frame",
+      "time": 141.33333333333334,
+      "actual": "03_position",
+      "pass": true
+    },
+    {
+      "chapter": "03_position",
+      "sample": "last_frame",
+      "time": 220.43333333333334,
+      "actual": "03_position",
+      "pass": true
+    },
+    {
+      "chapter": "02_growth",
+      "sample": "previous_last_frame",
+      "time": 141.3,
+      "actual": "02_growth",
+      "pass": true
+    },
+    {
+      "chapter": "04_move",
+      "sample": "exact_start",
+      "time": 220.46666666666667,
+      "actual": "04_move",
+      "pass": true
+    },
+    {
+      "chapter": "04_move",
+      "sample": "first_frame",
+      "time": 220.46666666666667,
+      "actual": "04_move",
+      "pass": true
+    },
+    {
+      "chapter": "04_move",
+      "sample": "last_frame",
+      "time": 299.4,
+      "actual": "04_move",
+      "pass": true
+    },
+    {
+      "chapter": "03_position",
+      "sample": "previous_last_frame",
+      "time": 220.43333333333334,
+      "actual": "03_position",
+      "pass": true
+    },
+    {
+      "chapter": "05_tables",
+      "sample": "exact_start",
+      "time": 299.43333333333334,
+      "actual": "05_tables",
+      "pass": true
+    },
+    {
+      "chapter": "05_tables",
+      "sample": "first_frame",
+      "time": 299.43333333333334,
+      "actual": "05_tables",
+      "pass": true
+    },
+    {
+      "chapter": "05_tables",
+      "sample": "last_frame",
+      "time": 370.6333333333333,
+      "actual": "05_tables",
+      "pass": true
+    },
+    {
+      "chapter": "04_move",
+      "sample": "previous_last_frame",
+      "time": 299.4,
+      "actual": "04_move",
+      "pass": true
+    },
+    {
+      "chapter": "06_restore",
+      "sample": "exact_start",
+      "time": 370.6666666666667,
+      "actual": "06_restore",
+      "pass": true
+    },
+    {
+      "chapter": "06_restore",
+      "sample": "first_frame",
+      "time": 370.6666666666667,
+      "actual": "06_restore",
+      "pass": true
+    },
+    {
+      "chapter": "06_restore",
+      "sample": "last_frame",
+      "time": 485.03333333333336,
+      "actual": "06_restore",
+      "pass": true
+    },
+    {
+      "chapter": "05_tables",
+      "sample": "previous_last_frame",
+      "time": 370.6333333333333,
+      "actual": "05_tables",
+      "pass": true
+    },
+    {
+      "chapter": "07_score",
+      "sample": "exact_start",
+      "time": 485.06666666666666,
+      "actual": "07_score",
+      "pass": true
+    },
+    {
+      "chapter": "07_score",
+      "sample": "first_frame",
+      "time": 485.06666666666666,
+      "actual": "07_score",
+      "pass": true
+    },
+    {
+      "chapter": "07_score",
+      "sample": "last_frame",
+      "time": 558.2,
+      "actual": "07_score",
+      "pass": true
+    },
+    {
+      "chapter": "06_restore",
+      "sample": "previous_last_frame",
+      "time": 485.0333333333333,
+      "actual": "06_restore",
+      "pass": true
+    },
+    {
+      "chapter": "08_recursion",
+      "sample": "exact_start",
+      "time": 558.2333333333333,
+      "actual": "08_recursion",
+      "pass": true
+    },
+    {
+      "chapter": "08_recursion",
+      "sample": "first_frame",
+      "time": 558.2333333333333,
+      "actual": "08_recursion",
+      "pass": true
+    },
+    {
+      "chapter": "08_recursion",
+      "sample": "last_frame",
+      "time": 637.5333333333333,
+      "actual": "08_recursion",
+      "pass": true
+    },
+    {
+      "chapter": "07_score",
+      "sample": "previous_last_frame",
+      "time": 558.2,
+      "actual": "07_score",
+      "pass": true
+    },
+    {
+      "chapter": "09_bounds",
+      "sample": "exact_start",
+      "time": 637.5666666666667,
+      "actual": "09_bounds",
+      "pass": true
+    },
+    {
+      "chapter": "09_bounds",
+      "sample": "first_frame",
+      "time": 637.5666666666667,
+      "actual": "09_bounds",
+      "pass": true
+    },
+    {
+      "chapter": "09_bounds",
+      "sample": "last_frame",
+      "time": 710.1666666666667,
+      "actual": "09_bounds",
+      "pass": true
+    },
+    {
+      "chapter": "08_recursion",
+      "sample": "previous_last_frame",
+      "time": 637.5333333333334,
+      "actual": "08_recursion",
+      "pass": true
+    },
+    {
+      "chapter": "10_order_clock",
+      "sample": "exact_start",
+      "time": 710.2,
+      "actual": "10_order_clock",
+      "pass": true
+    },
+    {
+      "chapter": "10_order_clock",
+      "sample": "first_frame",
+      "time": 710.2,
+      "actual": "10_order_clock",
+      "pass": true
+    },
+    {
+      "chapter": "10_order_clock",
+      "sample": "last_frame",
+      "time": 785.6666666666667,
+      "actual": "10_order_clock",
+      "pass": true
+    },
+    {
+      "chapter": "09_bounds",
+      "sample": "previous_last_frame",
+      "time": 710.1666666666667,
+      "actual": "09_bounds",
+      "pass": true
+    },
+    {
+      "chapter": "11_system",
+      "sample": "exact_start",
+      "time": 785.7,
+      "actual": "11_system",
+      "pass": true
+    },
+    {
+      "chapter": "11_system",
+      "sample": "first_frame",
+      "time": 785.7,
+      "actual": "11_system",
+      "pass": true
+    },
+    {
+      "chapter": "11_system",
+      "sample": "last_frame",
+      "time": 856.1666666666667,
+      "actual": "11_system",
+      "pass": true
+    },
+    {
+      "chapter": "10_order_clock",
+      "sample": "previous_last_frame",
+      "time": 785.6666666666667,
+      "actual": "10_order_clock",
+      "pass": true
+    },
+    {
+      "chapter": "12_next",
+      "sample": "exact_start",
+      "time": 856.2,
+      "actual": "12_next",
+      "pass": true
+    },
+    {
+      "chapter": "12_next",
+      "sample": "first_frame",
+      "time": 856.2,
+      "actual": "12_next",
+      "pass": true
+    },
+    {
+      "chapter": "12_next",
+      "sample": "last_frame",
+      "time": 899.9666666666667,
+      "actual": "12_next",
+      "pass": true
+    },
+    {
+      "chapter": "11_system",
+      "sample": "previous_last_frame",
+      "time": 856.1666666666667,
+      "actual": "11_system",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "castling_deterministic_seek": true,
+  "source_sha256": {
+    "Video Lab\\episode\\episode.css": "949e6f2775fddecf60c4ea3b02c8eb3a37483bc8b86812193881a47b0469402d",
+    "Video Lab\\episode\\episode.js": "47fb379d4ec97e9086edaaed2e33bedc04f22514db77f062eda31fff69419dbf",
+    "Video Lab\\episode\\episode_system.js": "21c0c3ce25fb2fc753515b1236d79b400a9f5dd41b99a1a2c604235f8fb57082",
+    "Video Lab\\episode\\index.html": "482f85b114cdeff63a91db6aa80ddbd138c7e763ee34e118bbd107b828547f7f"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "chapters": [
+    {
+      "chapter": "01_queue",
+      "state": "complete",
+      "token_similarity": 0.9927,
+      "expected_words": 207,
+      "transcribed_words": 206,
+      "differences": [
+        {
+          "kind": "replace",
+          "expected": "e five",
+          "transcribed": "e5"
+        }
+      ],
+      "last_eight_words_match": true,
+      "note": "Independent ASR diagnostic; spelling/numeric formatting differences may be harmless. No human listening is claimed."
+    },
+    {
+      "chapter": "02_score",
+      "state": "complete",
+      "token_similarity": 1.0,
+      "expected_words": 219,
+      "transcribed_words": 219,
+      "differences": [],
+      "last_eight_words_match": true,
+      "note": "Independent ASR diagnostic; spelling/numeric formatting differences may be harmless. No human listening is claimed."
+    },
+    {
+      "chapter": "03_order",
+      "state": "complete",
+      "token_similarity": 1.0,
+      "expected_words": 219,
+      "transcribed_words": 219,
+      "differences": [],
+      "last_eight_words_match": true,
+      "note": "Independent ASR diagnostic; spelling/numeric formatting differences may be harmless. No human listening is claimed."
+    },
+    {
+      "chapter": "04_probe",
+      "state": "complete",
+      "token_similarity": 1.0,
+      "expected_words": 221,
+      "transcribed_words": 221,
+      "differences": [],
+      "last_eight_words_match": true,
+      "note": "Independent ASR diagnostic; spelling/numeric formatting differences may be harmless. No human listening is claimed."
+    },
+    {
+      "chapter": "05_price",
+      "state": "complete",
+      "token_similarity": 0.9722,
+      "expected_words": 234,
+      "transcribed_words": 233,
+      "differences": [
+        {
+          "kind": "replace",
+          "expected": "e five",
+          "transcribed": "e5"
+        },
+        {
+          "kind": "replace",
+          "expected": "a",
+          "transcribed": "one"
+        },
+        {
+          "kind": "replace",
+          "expected": "a",
+          "transcribed": "one"
+        },
+        {
+          "kind": "replace",
+          "expected": "centipawns",
+          "transcribed": "centipons"
+        },
+        {
+          "kind": "replace",
+          "expected": "a",
+          "transcribed": "one"
+        },
+        {
+          "kind": "replace",
+          "expected": "a",
+          "transcribed": "one"
+        }
+      ],
+      "last_eight_words_match": true,
+      "note": "Independent ASR diagnostic; spelling/numeric formatting differences may be harmless. No human listening is claimed."
+    },
+    {
+      "chapter": "06_choice",
+      "state": "complete",
+      "token_similarity": 0.982,
+      "expected_words": 252,
+      "transcribed_words": 249,
+      "differences": [
+        {
+          "kind": "replace",
+          "expected": "f seven",
+          "transcribed": "f7"
+        },
+        {
+          "kind": "replace",
+          "expected": "c three",
+          "transcribed": "c3"
+        },
+        {
+          "kind": "replace",
+          "expected": "d five",
+          "transcribed": "d5"
+        }
+      ],
+      "last_eight_words_match": true,
+      "note": "Independent ASR diagnostic; spelling/numeric formatting differences may be harmless. No human listening is claimed."
+    }
+  ],
+  "note": "ASR checks help find missing words; they do not prove pronunciation or artistic quality."
+}

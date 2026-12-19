@@ -1,0 +1,245 @@
+{
+  "note": "Signal diagnostic only. Fundamental frequency does not establish speaker gender or perceived voice character. No audio has been listened to by this script.",
+  "rows": [
+    {
+      "choice": "M1",
+      "variation": 1,
+      "voiced_frames": 372,
+      "median_hz": 110.0,
+      "q25_hz": 100.0,
+      "q75_hz": 123.3
+    },
+    {
+      "choice": "M1",
+      "variation": 2,
+      "voiced_frames": 368,
+      "median_hz": 111.1,
+      "q25_hz": 99.4,
+      "q75_hz": 124.0
+    },
+    {
+      "choice": "M1",
+      "variation": 3,
+      "voiced_frames": 404,
+      "median_hz": 112.7,
+      "q25_hz": 99.4,
+      "q75_hz": 128.3
+    },
+    {
+      "choice": "M2",
+      "variation": 1,
+      "voiced_frames": 296,
+      "median_hz": 127.5,
+      "q25_hz": 115.9,
+      "q75_hz": 152.4
+    },
+    {
+      "choice": "M2",
+      "variation": 2,
+      "voiced_frames": 287,
+      "median_hz": 115.9,
+      "q25_hz": 107.4,
+      "q75_hz": 136.2
+    },
+    {
+      "choice": "M2",
+      "variation": 3,
+      "voiced_frames": 430,
+      "median_hz": 129.0,
+      "q25_hz": 113.5,
+      "q75_hz": 144.1
+    },
+    {
+      "choice": "M3",
+      "variation": 1,
+      "voiced_frames": 404,
+      "median_hz": 103.6,
+      "q25_hz": 93.6,
+      "q75_hz": 116.2
+    },
+    {
+      "choice": "M3",
+      "variation": 2,
+      "voiced_frames": 345,
+      "median_hz": 106.7,
+      "q25_hz": 97.6,
+      "q75_hz": 116.8
+    },
+    {
+      "choice": "M3",
+      "variation": 3,
+      "voiced_frames": 423,
+      "median_hz": 101.3,
+      "q25_hz": 92.8,
+      "q75_hz": 116.4
+    },
+    {
+      "choice": "M4",
+      "variation": 1,
+      "voiced_frames": 291,
+      "median_hz": 115.9,
+      "q25_hz": 104.6,
+      "q75_hz": 126.0
+    },
+    {
+      "choice": "M4",
+      "variation": 2,
+      "voiced_frames": 304,
+      "median_hz": 109.6,
+      "q25_hz": 101.3,
+      "q75_hz": 122.1
+    },
+    {
+      "choice": "M4",
+      "variation": 3,
+      "voiced_frames": 400,
+      "median_hz": 111.1,
+      "q25_hz": 99.4,
+      "q75_hz": 121.2
+    },
+    {
+      "choice": "M5",
+      "variation": 1,
+      "voiced_frames": 291,
+      "median_hz": 115.1,
+      "q25_hz": 104.9,
+      "q75_hz": 132.2
+    },
+    {
+      "choice": "M5",
+      "variation": 2,
+      "voiced_frames": 288,
+      "median_hz": 116.4,
+      "q25_hz": 103.2,
+      "q75_hz": 129.0
+    },
+    {
+      "choice": "M5",
+      "variation": 3,
+      "voiced_frames": 383,
+      "median_hz": 124.0,
+      "q25_hz": 107.4,
+      "q75_hz": 140.4
+    },
+    {
+      "choice": "F1",
+      "variation": 1,
+      "voiced_frames": 395,
+      "median_hz": 148.1,
+      "q25_hz": 129.0,
+      "q75_hz": 170.2
+    },
+    {
+      "choice": "F1",
+      "variation": 2,
+      "voiced_frames": 529,
+      "median_hz": 160.0,
+      "q25_hz": 145.5,
+      "q75_hz": 183.9
+    },
+    {
+      "choice": "F1",
+      "variation": 3,
+      "voiced_frames": 493,
+      "median_hz": 156.9,
+      "q25_hz": 139.1,
+      "q75_hz": 179.8
+    },
+    {
+      "choice": "F2",
+      "variation": 1,
+      "voiced_frames": 388,
+      "median_hz": 163.3,
+      "q25_hz": 144.1,
+      "q75_hz": 205.1
+    },
+    {
+      "choice": "F2",
+      "variation": 2,
+      "voiced_frames": 423,
+      "median_hz": 156.9,
+      "q25_hz": 142.9,
+      "q75_hz": 182.9
+    },
+    {
+      "choice": "F2",
+      "variation": 3,
+      "voiced_frames": 526,
+      "median_hz": 160.0,
+      "q25_hz": 140.4,
+      "q75_hz": 195.1
+    },
+    {
+      "choice": "F3",
+      "variation": 1,
+      "voiced_frames": 390,
+      "median_hz": 134.5,
+      "q25_hz": 121.2,
+      "q75_hz": 148.1
+    },
+    {
+      "choice": "F3",
+      "variation": 2,
+      "voiced_frames": 382,
+      "median_hz": 128.5,
+      "q25_hz": 118.5,
+      "q75_hz": 141.6
+    },
+    {
+      "choice": "F3",
+      "variation": 3,
+      "voiced_frames": 467,
+      "median_hz": 126.0,
+      "q25_hz": 112.7,
+      "q75_hz": 142.9
+    },
+    {
+      "choice": "F4",
+      "variation": 1,
+      "voiced_frames": 378,
+      "median_hz": 137.3,
+      "q25_hz": 120.3,
+      "q75_hz": 153.8
+    },
+    {
+      "choice": "F4",
+      "variation": 2,
+      "voiced_frames": 399,
+      "median_hz": 129.0,
+      "q25_hz": 121.2,
+      "q75_hz": 141.6
+    },
+    {
+      "choice": "F4",
+      "variation": 3,
+      "voiced_frames": 454,
+      "median_hz": 132.2,
+      "q25_hz": 118.5,
+      "q75_hz": 150.6
+    },
+    {
+      "choice": "F5",
+      "variation": 1,
+      "voiced_frames": 375,
+      "median_hz": 136.8,
+      "q25_hz": 125.0,
+      "q75_hz": 158.4
+    },
+    {
+      "choice": "F5",
+      "variation": 2,
+      "voiced_frames": 395,
+      "median_hz": 139.1,
+      "q25_hz": 127.0,
+      "q75_hz": 150.9
+    },
+    {
+      "choice": "F5",
+      "variation": 3,
+      "voiced_frames": 473,
+      "median_hz": 144.1,
+      "q25_hz": 128.0,
+      "q75_hz": 164.9
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+.venv/
+.tools/
+reference/frames/
+reference/clips/
+reference/audio/
+audio/generated/
+renders/
+reports/private/
+__pycache__/

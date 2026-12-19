@@ -1,0 +1,1161 @@
+{
+  "errors": [],
+  "overflow": [
+    {
+      "frame": "03-beat-02.png",
+      "text": [
+        {
+          "s": "8",
+          "r": {
+            "x": 12.980332374572754,
+            "y": 388.85028076171875,
+            "width": 8.99999713897705,
+            "height": 19,
+            "top": 388.85028076171875,
+            "right": 21.980329513549805,
+            "bottom": 407.85028076171875,
+            "left": 12.980332374572754
+          }
+        },
+        {
+          "s": "7",
+          "r": {
+            "x": 12.980332374572754,
+            "y": 449.3477783203125,
+            "width": 8.99999713897705,
+            "height": 19,
+            "top": 449.3477783203125,
+            "right": 21.980329513549805,
+            "bottom": 468.3477783203125,
+            "left": 12.980332374572754
+          }
+        },
+        {
+          "s": "6",
+          "r": {
+            "x": 12.980332374572754,
+            "y": 509.8452453613281,
+            "width": 8.99999713897705,
+            "height": 19.000030517578125,
+            "top": 509.8452453613281,
+            "right": 21.980329513549805,
+            "bottom": 528.8452758789062,
+            "left": 12.980332374572754
+          }
+        },
+        {
+          "s": "5",
+          "r": {
+            "x": 12.980332374572754,
+            "y": 570.3427124023438,
+            "width": 8.703124046325684,
+            "height": 19,
+            "top": 570.3427124023438,
+            "right": 21.683456420898438,
+            "bottom": 589.3427124023438,
+            "left": 12.980332374572754
+          }
+        },
+        {
+          "s": "4",
+          "r": {
+            "x": 12.980332374572754,
+            "y": 630.8402099609375,
+            "width": 8.99999713897705,
+            "height": 19,
+            "top": 630.8402099609375,
+            "right": 21.980329513549805,
+            "bottom": 649.8402099609375,
+            "left": 12.980332374572754
+          }
+        },
+        {
+          "s": "3",
+          "r": {
+            "x": 12.980332374572754,
+            "y": 691.337646484375,
+            "width": 8.703124046325684,
+            "height": 19,
+            "top": 691.337646484375,
+            "right": 21.683456420898438,
+            "bottom": 710.337646484375,
+            "left": 12.980332374572754
+          }
+        },
+        {
+          "s": "2",
+          "r": {
+            "x": 12.980332374572754,
+            "y": 751.835205078125,
+            "width": 8.99999713897705,
+            "height": 19,
+            "top": 751.835205078125,
+            "right": 21.980329513549805,
+            "bottom": 770.835205078125,
+            "left": 12.980332374572754
+          }
+        },
+        {
+          "s": "1",
+          "r": {
+            "x": 12.980332374572754,
+            "y": 812.3326416015625,
+            "width": 8.99999713897705,
+            "height": 19,
+            "top": 812.3326416015625,
+            "right": 21.980329513549805,
+            "bottom": 831.3326416015625,
+            "left": 12.980332374572754
+          }
+        }
+      ]
+    },
+    {
+      "frame": "04-beat-03.png",
+      "text": [
+        {
+          "s": "8",
+          "r": {
+            "x": 31.184112548828125,
+            "y": 479.6689147949219,
+            "width": 5.21875,
+            "height": 11,
+            "top": 479.6689147949219,
+            "right": 36.402862548828125,
+            "bottom": 490.6689147949219,
+            "left": 31.184112548828125
+          }
+        },
+        {
+          "s": "7",
+          "r": {
+            "x": 31.184112548828125,
+            "y": 512.4847412109375,
+            "width": 5.21875,
+            "height": 11.00006103515625,
+            "top": 512.4847412109375,
+            "right": 36.402862548828125,
+            "bottom": 523.4848022460938,
+            "left": 31.184112548828125
+          }
+        },
+        {
+          "s": "6",
+          "r": {
+            "x": 31.184112548828125,
+            "y": 545.3005981445312,
+            "width": 5.21875,
+            "height": 11.00006103515625,
+            "top": 545.3005981445312,
+            "right": 36.402862548828125,
+            "bottom": 556.3006591796875,
+            "left": 31.184112548828125
+          }
+        },
+        {
+          "s": "5",
+          "r": {
+            "x": 31.184112548828125,
+            "y": 578.116455078125,
+            "width": 5.21875,
+            "height": 11,
+            "top": 578.116455078125,
+            "right": 36.402862548828125,
+            "bottom": 589.116455078125,
+            "left": 31.184112548828125
+          }
+        },
+        {
+          "s": "4",
+          "r": {
+            "x": 30.184112548828125,
+            "y": 610.9323120117188,
+            "width": 6.21875,
+            "height": 10.99993896484375,
+            "top": 610.9323120117188,
+            "right": 36.402862548828125,
+            "bottom": 621.9322509765625,
+            "left": 30.184112548828125
+          }
+        },
+        {
+          "s": "3",
+          "r": {
+            "x": 31.184112548828125,
+            "y": 643.7481079101562,
+            "width": 5.21875,
+            "height": 11,
+            "top": 643.7481079101562,
+            "right": 36.402862548828125,
+            "bottom": 654.7481079101562,
+            "left": 31.184112548828125
+          }
+        },
+        {
+          "s": "2",
+          "r": {
+            "x": 31.184112548828125,
+            "y": 676.56396484375,
+            "width": 5.21875,
+            "height": 11,
+            "top": 676.56396484375,
+            "right": 36.402862548828125,
+            "bottom": 687.56396484375,
+            "left": 31.184112548828125
+          }
+        },
+        {
+          "s": "1",
+          "r": {
+            "x": 31.184112548828125,
+            "y": 709.3798217773438,
+            "width": 5.21875,
+            "height": 10.99993896484375,
+            "top": 709.3798217773438,
+            "right": 36.402862548828125,
+            "bottom": 720.3797607421875,
+            "left": 31.184112548828125
+          }
+        }
+      ]
+    }
+  ],
+  "frames": [
+    {
+      "name": "01-beat-01.png",
+      "state": {
+        "time": 7,
+        "chapterId": "01_decision",
+        "chapterIndex": 0,
+        "beatIndex": 0,
+        "beatProgress": 0.56,
+        "fixture": "hero_knight_capture",
+        "boardState": "parent",
+        "encodedMove": 1837,
+        "hex": "0x072D",
+        "beat": 0
+      }
+    },
+    {
+      "name": "01-beat-02.png",
+      "state": {
+        "time": 19.5,
+        "chapterId": "01_decision",
+        "chapterIndex": 0,
+        "beatIndex": 1,
+        "beatProgress": 0.56,
+        "fixture": "hero_knight_capture",
+        "boardState": "captured",
+        "encodedMove": 1837,
+        "hex": "0x072D",
+        "beat": 1
+      }
+    },
+    {
+      "name": "01-beat-03.png",
+      "state": {
+        "time": 32,
+        "chapterId": "01_decision",
+        "chapterIndex": 0,
+        "beatIndex": 2,
+        "beatProgress": 0.56,
+        "fixture": "hero_knight_capture",
+        "boardState": "black reply",
+        "encodedMove": 1837,
+        "hex": "0x072D",
+        "beat": 2
+      }
+    },
+    {
+      "name": "01-beat-04.png",
+      "state": {
+        "time": 44.5,
+        "chapterId": "01_decision",
+        "chapterIndex": 0,
+        "beatIndex": 3,
+        "beatProgress": 0.56,
+        "fixture": "hero_knight_capture",
+        "boardState": "white defence",
+        "encodedMove": 1837,
+        "hex": "0x072D",
+        "beat": 3
+      }
+    },
+    {
+      "name": "01-beat-05.png",
+      "state": {
+        "time": 57,
+        "chapterId": "01_decision",
+        "chapterIndex": 0,
+        "beatIndex": 4,
+        "beatProgress": 0.56,
+        "fixture": "hero_knight_capture",
+        "boardState": "restoring",
+        "encodedMove": 1837,
+        "hex": "0x072D",
+        "beat": 4
+      }
+    },
+    {
+      "name": "01-beat-06.png",
+      "state": {
+        "time": 69.5,
+        "chapterId": "01_decision",
+        "chapterIndex": 0,
+        "beatIndex": 5,
+        "beatProgress": 0.56,
+        "fixture": "hero_knight_capture",
+        "boardState": "parent",
+        "encodedMove": 1837,
+        "hex": "0x072D",
+        "beat": 5
+      }
+    },
+    {
+      "name": "02-beat-01.png",
+      "state": {
+        "time": 82,
+        "chapterId": "02_growth",
+        "chapterIndex": 1,
+        "beatIndex": 0,
+        "beatProgress": 0.56,
+        "toyBranching": 30,
+        "toyLeafPaths": null,
+        "isBenchmark": false
+      }
+    },
+    {
+      "name": "02-beat-02.png",
+      "state": {
+        "time": 94.5,
+        "chapterId": "02_growth",
+        "chapterIndex": 1,
+        "beatIndex": 1,
+        "beatProgress": 0.56,
+        "toyBranching": 30,
+        "toyLeafPaths": null,
+        "isBenchmark": false
+      }
+    },
+    {
+      "name": "02-beat-03.png",
+      "state": {
+        "time": 107,
+        "chapterId": "02_growth",
+        "chapterIndex": 1,
+        "beatIndex": 2,
+        "beatProgress": 0.56,
+        "toyBranching": 30,
+        "toyLeafPaths": null,
+        "isBenchmark": false
+      }
+    },
+    {
+      "name": "02-beat-04.png",
+      "state": {
+        "time": 119.5,
+        "chapterId": "02_growth",
+        "chapterIndex": 1,
+        "beatIndex": 3,
+        "beatProgress": 0.56,
+        "toyBranching": 30,
+        "toyLeafPaths": 729000000,
+        "isBenchmark": false
+      }
+    },
+    {
+      "name": "02-beat-05.png",
+      "state": {
+        "time": 132,
+        "chapterId": "02_growth",
+        "chapterIndex": 1,
+        "beatIndex": 4,
+        "beatProgress": 0.56,
+        "toyBranching": 30,
+        "toyLeafPaths": null,
+        "isBenchmark": false
+      }
+    },
+    {
+      "name": "02-beat-06.png",
+      "state": {
+        "time": 144.5,
+        "chapterId": "02_growth",
+        "chapterIndex": 1,
+        "beatIndex": 5,
+        "beatProgress": 0.56,
+        "toyBranching": 30,
+        "toyLeafPaths": null,
+        "isBenchmark": false
+      }
+    },
+    {
+      "name": "03-beat-01.png",
+      "state": {
+        "time": 157,
+        "chapterId": "03_position",
+        "chapterIndex": 2,
+        "beatIndex": 0,
+        "beatProgress": 0.56,
+        "mapping": "a8-first",
+        "whiteKnight": 11,
+        "activeBit": 53,
+        "localMaskEmpty": false,
+        "liveMaskUnchanged": true
+      }
+    },
+    {
+      "name": "03-beat-02.png",
+      "state": {
+        "time": 169.5,
+        "chapterId": "03_position",
+        "chapterIndex": 2,
+        "beatIndex": 1,
+        "beatProgress": 0.56,
+        "mapping": "a8-first",
+        "whiteKnight": 11,
+        "activeBit": 53,
+        "localMaskEmpty": false,
+        "liveMaskUnchanged": true
+      }
+    },
+    {
+      "name": "03-beat-03.png",
+      "state": {
+        "time": 182,
+        "chapterId": "03_position",
+        "chapterIndex": 2,
+        "beatIndex": 2,
+        "beatProgress": 0.56,
+        "mapping": "a8-first",
+        "whiteKnight": 11,
+        "activeBit": 53,
+        "localMaskEmpty": false,
+        "liveMaskUnchanged": true
+      }
+    },
+    {
+      "name": "03-beat-04.png",
+      "state": {
+        "time": 194.5,
+        "chapterId": "03_position",
+        "chapterIndex": 2,
+        "beatIndex": 3,
+        "beatProgress": 0.56,
+        "mapping": "a8-first",
+        "whiteKnight": 11,
+        "activeBit": 60,
+        "localMaskEmpty": false,
+        "liveMaskUnchanged": true
+      }
+    },
+    {
+      "name": "03-beat-05.png",
+      "state": {
+        "time": 207,
+        "chapterId": "03_position",
+        "chapterIndex": 2,
+        "beatIndex": 4,
+        "beatProgress": 0.56,
+        "mapping": "a8-first",
+        "whiteKnight": 11,
+        "activeBit": 53,
+        "localMaskEmpty": false,
+        "liveMaskUnchanged": true
+      }
+    },
+    {
+      "name": "03-beat-06.png",
+      "state": {
+        "time": 219.5,
+        "chapterId": "03_position",
+        "chapterIndex": 2,
+        "beatIndex": 5,
+        "beatProgress": 0.56,
+        "mapping": "a8-first",
+        "whiteKnight": 11,
+        "activeBit": 53,
+        "localMaskEmpty": false,
+        "liveMaskUnchanged": true
+      }
+    },
+    {
+      "name": "04-beat-01.png",
+      "state": {
+        "time": 232,
+        "chapterId": "04_move",
+        "chapterIndex": 3,
+        "beatIndex": 0,
+        "beatProgress": 0.56,
+        "encodedMove": 1837,
+        "hex": "0x072D",
+        "binary": "0000011100101101",
+        "fields": [
+          4,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "name": "04-beat-02.png",
+      "state": {
+        "time": 244.5,
+        "chapterId": "04_move",
+        "chapterIndex": 3,
+        "beatIndex": 1,
+        "beatProgress": 0.56,
+        "encodedMove": 1837,
+        "hex": "0x072D",
+        "binary": "0000011100101101",
+        "fields": [
+          4,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "name": "04-beat-03.png",
+      "state": {
+        "time": 257,
+        "chapterId": "04_move",
+        "chapterIndex": 3,
+        "beatIndex": 2,
+        "beatProgress": 0.56,
+        "encodedMove": 1837,
+        "hex": "0x072D",
+        "binary": "0000011100101101",
+        "fields": [
+          4,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "name": "04-beat-04.png",
+      "state": {
+        "time": 269.5,
+        "chapterId": "04_move",
+        "chapterIndex": 3,
+        "beatIndex": 3,
+        "beatProgress": 0.56,
+        "encodedMove": 1837,
+        "hex": "0x072D",
+        "binary": "0000011100101101",
+        "fields": [
+          4,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "name": "04-beat-05.png",
+      "state": {
+        "time": 282,
+        "chapterId": "04_move",
+        "chapterIndex": 3,
+        "beatIndex": 4,
+        "beatProgress": 0.56,
+        "encodedMove": 1837,
+        "hex": "0x072D",
+        "binary": "0000011100101101",
+        "fields": [
+          4,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "name": "04-beat-06.png",
+      "state": {
+        "time": 294.5,
+        "chapterId": "04_move",
+        "chapterIndex": 3,
+        "beatIndex": 5,
+        "beatProgress": 0.56,
+        "encodedMove": 1837,
+        "hex": "0x072D",
+        "binary": "0000011100101101",
+        "fields": [
+          4,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "name": "05-beat-01.png",
+      "state": {
+        "time": 307,
+        "chapterId": "05_tables",
+        "chapterIndex": 4,
+        "beatIndex": 0,
+        "beatProgress": 0.56,
+        "templateGeometry": true,
+        "rayBlocked": false,
+        "captureAndStop": false,
+        "precomputePerWorker": true
+      }
+    },
+    {
+      "name": "05-beat-02.png",
+      "state": {
+        "time": 319.5,
+        "chapterId": "05_tables",
+        "chapterIndex": 4,
+        "beatIndex": 1,
+        "beatProgress": 0.56,
+        "templateGeometry": true,
+        "rayBlocked": false,
+        "captureAndStop": false,
+        "precomputePerWorker": true
+      }
+    },
+    {
+      "name": "05-beat-03.png",
+      "state": {
+        "time": 332,
+        "chapterId": "05_tables",
+        "chapterIndex": 4,
+        "beatIndex": 2,
+        "beatProgress": 0.56,
+        "templateGeometry": true,
+        "rayBlocked": false,
+        "captureAndStop": false,
+        "precomputePerWorker": true
+      }
+    },
+    {
+      "name": "05-beat-04.png",
+      "state": {
+        "time": 344.5,
+        "chapterId": "05_tables",
+        "chapterIndex": 4,
+        "beatIndex": 3,
+        "beatProgress": 0.56,
+        "templateGeometry": true,
+        "rayBlocked": true,
+        "captureAndStop": false,
+        "precomputePerWorker": true
+      }
+    },
+    {
+      "name": "05-beat-05.png",
+      "state": {
+        "time": 357,
+        "chapterId": "05_tables",
+        "chapterIndex": 4,
+        "beatIndex": 4,
+        "beatProgress": 0.56,
+        "templateGeometry": true,
+        "rayBlocked": true,
+        "captureAndStop": true,
+        "precomputePerWorker": true
+      }
+    },
+    {
+      "name": "05-beat-06.png",
+      "state": {
+        "time": 369.5,
+        "chapterId": "05_tables",
+        "chapterIndex": 4,
+        "beatIndex": 5,
+        "beatProgress": 0.56,
+        "templateGeometry": true,
+        "rayBlocked": false,
+        "captureAndStop": false,
+        "precomputePerWorker": true
+      }
+    },
+    {
+      "name": "06-beat-01.png",
+      "state": {
+        "time": 382,
+        "chapterId": "06_restore",
+        "chapterIndex": 5,
+        "beatIndex": 0,
+        "beatProgress": 0.56,
+        "undoProtocol": "caller masks/scores + ReturnChanges cells/counters",
+        "parentRestored": true,
+        "fullBoardCopiedPerChild": false
+      }
+    },
+    {
+      "name": "06-beat-02.png",
+      "state": {
+        "time": 394.5,
+        "chapterId": "06_restore",
+        "chapterIndex": 5,
+        "beatIndex": 1,
+        "beatProgress": 0.56,
+        "undoProtocol": "caller masks/scores + ReturnChanges cells/counters",
+        "parentRestored": false,
+        "fullBoardCopiedPerChild": false
+      }
+    },
+    {
+      "name": "06-beat-03.png",
+      "state": {
+        "time": 407,
+        "chapterId": "06_restore",
+        "chapterIndex": 5,
+        "beatIndex": 2,
+        "beatProgress": 0.56,
+        "undoProtocol": "caller masks/scores + ReturnChanges cells/counters",
+        "parentRestored": false,
+        "fullBoardCopiedPerChild": false
+      }
+    },
+    {
+      "name": "06-beat-04.png",
+      "state": {
+        "time": 419.5,
+        "chapterId": "06_restore",
+        "chapterIndex": 5,
+        "beatIndex": 3,
+        "beatProgress": 0.56,
+        "undoProtocol": "caller masks/scores + ReturnChanges cells/counters",
+        "parentRestored": false,
+        "fullBoardCopiedPerChild": false
+      }
+    },
+    {
+      "name": "06-beat-05.png",
+      "state": {
+        "time": 432,
+        "chapterId": "06_restore",
+        "chapterIndex": 5,
+        "beatIndex": 4,
+        "beatProgress": 0.56,
+        "undoProtocol": "caller masks/scores + ReturnChanges cells/counters",
+        "parentRestored": false,
+        "fullBoardCopiedPerChild": false
+      }
+    },
+    {
+      "name": "06-beat-06.png",
+      "state": {
+        "time": 444.5,
+        "chapterId": "06_restore",
+        "chapterIndex": 5,
+        "beatIndex": 5,
+        "beatProgress": 0.56,
+        "undoProtocol": "caller masks/scores + ReturnChanges cells/counters",
+        "parentRestored": true,
+        "fullBoardCopiedPerChild": false
+      }
+    },
+    {
+      "name": "07-beat-01.png",
+      "state": {
+        "time": 457,
+        "chapterId": "07_score",
+        "chapterIndex": 6,
+        "beatIndex": 0,
+        "beatProgress": 0.56,
+        "engineDelta": 10,
+        "opponentDelta": -125,
+        "scoreDelta": 135,
+        "enginePerspective": true,
+        "isSearchedPositionScore": false
+      }
+    },
+    {
+      "name": "07-beat-02.png",
+      "state": {
+        "time": 469.5,
+        "chapterId": "07_score",
+        "chapterIndex": 6,
+        "beatIndex": 1,
+        "beatProgress": 0.56,
+        "engineDelta": 10,
+        "opponentDelta": -125,
+        "scoreDelta": 135,
+        "enginePerspective": true,
+        "isSearchedPositionScore": false
+      }
+    },
+    {
+      "name": "07-beat-03.png",
+      "state": {
+        "time": 482,
+        "chapterId": "07_score",
+        "chapterIndex": 6,
+        "beatIndex": 2,
+        "beatProgress": 0.56,
+        "engineDelta": 10,
+        "opponentDelta": -125,
+        "scoreDelta": 135,
+        "enginePerspective": true,
+        "isSearchedPositionScore": false
+      }
+    },
+    {
+      "name": "07-beat-04.png",
+      "state": {
+        "time": 494.5,
+        "chapterId": "07_score",
+        "chapterIndex": 6,
+        "beatIndex": 3,
+        "beatProgress": 0.56,
+        "engineDelta": 10,
+        "opponentDelta": -125,
+        "scoreDelta": 135,
+        "enginePerspective": true,
+        "isSearchedPositionScore": false
+      }
+    },
+    {
+      "name": "07-beat-05.png",
+      "state": {
+        "time": 507,
+        "chapterId": "07_score",
+        "chapterIndex": 6,
+        "beatIndex": 4,
+        "beatProgress": 0.56,
+        "engineDelta": 10,
+        "opponentDelta": -125,
+        "scoreDelta": 135,
+        "enginePerspective": true,
+        "isSearchedPositionScore": false
+      }
+    },
+    {
+      "name": "07-beat-06.png",
+      "state": {
+        "time": 519.5,
+        "chapterId": "07_score",
+        "chapterIndex": 6,
+        "beatIndex": 5,
+        "beatProgress": 0.56,
+        "engineDelta": 10,
+        "opponentDelta": -125,
+        "scoreDelta": 135,
+        "enginePerspective": true,
+        "isSearchedPositionScore": false
+      }
+    },
+    {
+      "name": "08-beat-01.png",
+      "state": {
+        "time": 532,
+        "chapterId": "08_recursion",
+        "chapterIndex": 7,
+        "beatIndex": 0,
+        "beatProgress": 0.56,
+        "treeValues": {
+          "A": 3,
+          "B": 4,
+          "C": 2,
+          "root": 4
+        },
+        "toyValues": true,
+        "selectedRootMove": "B"
+      }
+    },
+    {
+      "name": "08-beat-02.png",
+      "state": {
+        "time": 544.5,
+        "chapterId": "08_recursion",
+        "chapterIndex": 7,
+        "beatIndex": 1,
+        "beatProgress": 0.56,
+        "treeValues": {
+          "A": 3,
+          "B": 4,
+          "C": 2,
+          "root": 4
+        },
+        "toyValues": true,
+        "selectedRootMove": "B"
+      }
+    },
+    {
+      "name": "08-beat-03.png",
+      "state": {
+        "time": 557,
+        "chapterId": "08_recursion",
+        "chapterIndex": 7,
+        "beatIndex": 2,
+        "beatProgress": 0.56,
+        "treeValues": {
+          "A": 3,
+          "B": 4,
+          "C": 2,
+          "root": 4
+        },
+        "toyValues": true,
+        "selectedRootMove": "B"
+      }
+    },
+    {
+      "name": "08-beat-04.png",
+      "state": {
+        "time": 569.5,
+        "chapterId": "08_recursion",
+        "chapterIndex": 7,
+        "beatIndex": 3,
+        "beatProgress": 0.56,
+        "treeValues": {
+          "A": 3,
+          "B": 4,
+          "C": 2,
+          "root": 4
+        },
+        "toyValues": true,
+        "selectedRootMove": "B"
+      }
+    },
+    {
+      "name": "08-beat-05.png",
+      "state": {
+        "time": 582,
+        "chapterId": "08_recursion",
+        "chapterIndex": 7,
+        "beatIndex": 4,
+        "beatProgress": 0.56,
+        "treeValues": {
+          "A": 3,
+          "B": 4,
+          "C": 2,
+          "root": 4
+        },
+        "toyValues": true,
+        "selectedRootMove": "B"
+      }
+    },
+    {
+      "name": "08-beat-06.png",
+      "state": {
+        "time": 594.5,
+        "chapterId": "08_recursion",
+        "chapterIndex": 7,
+        "beatIndex": 5,
+        "beatProgress": 0.56,
+        "treeValues": {
+          "A": 3,
+          "B": 4,
+          "C": 2,
+          "root": 4
+        },
+        "toyValues": true,
+        "selectedRootMove": "B"
+      }
+    },
+    {
+      "name": "09-beat-01.png",
+      "state": {
+        "time": 607,
+        "chapterId": "09_bounds",
+        "chapterIndex": 8,
+        "beatIndex": 0,
+        "beatProgress": 0.56,
+        "alpha": 4,
+        "beta": null,
+        "cutoff": false,
+        "condition": "beta <= alpha",
+        "toySearchValues": true,
+        "unsearchedLeafExactValueClaim": false
+      }
+    },
+    {
+      "name": "09-beat-02.png",
+      "state": {
+        "time": 619.5,
+        "chapterId": "09_bounds",
+        "chapterIndex": 8,
+        "beatIndex": 1,
+        "beatProgress": 0.56,
+        "alpha": 4,
+        "beta": null,
+        "cutoff": false,
+        "condition": "beta <= alpha",
+        "toySearchValues": true,
+        "unsearchedLeafExactValueClaim": false
+      }
+    },
+    {
+      "name": "09-beat-03.png",
+      "state": {
+        "time": 632,
+        "chapterId": "09_bounds",
+        "chapterIndex": 8,
+        "beatIndex": 2,
+        "beatProgress": 0.56,
+        "alpha": 4,
+        "beta": 2,
+        "cutoff": false,
+        "condition": "beta <= alpha",
+        "toySearchValues": true,
+        "unsearchedLeafExactValueClaim": false
+      }
+    },
+    {
+      "name": "09-beat-04.png",
+      "state": {
+        "time": 644.5,
+        "chapterId": "09_bounds",
+        "chapterIndex": 8,
+        "beatIndex": 3,
+        "beatProgress": 0.56,
+        "alpha": 4,
+        "beta": 2,
+        "cutoff": false,
+        "condition": "beta <= alpha",
+        "toySearchValues": true,
+        "unsearchedLeafExactValueClaim": false
+      }
+    },
+    {
+      "name": "09-beat-05.png",
+      "state": {
+        "time": 657,
+        "chapterId": "09_bounds",
+        "chapterIndex": 8,
+        "beatIndex": 4,
+        "beatProgress": 0.56,
+        "alpha": 4,
+        "beta": 2,
+        "cutoff": true,
+        "condition": "beta <= alpha",
+        "toySearchValues": true,
+        "unsearchedLeafExactValueClaim": false
+      }
+    },
+    {
+      "name": "09-beat-06.png",
+      "state": {
+        "time": 669.5,
+        "chapterId": "09_bounds",
+        "chapterIndex": 8,
+        "beatIndex": 5,
+        "beatProgress": 0.56,
+        "alpha": 4,
+        "beta": 2,
+        "cutoff": true,
+        "condition": "beta <= alpha",
+        "toySearchValues": true,
+        "unsearchedLeafExactValueClaim": false
+      }
+    },
+    {
+      "name": "10-beat-01.png",
+      "state": {
+        "time": 682,
+        "chapterId": "10_order_clock",
+        "chapterIndex": 9,
+        "beatIndex": 0,
+        "beatProgress": 0.56,
+        "orderingLeafCounts": [
+          6,
+          4
+        ],
+        "sameTreeValue": 4,
+        "hardTopKSafe": false,
+        "lastCompletedDepth": 6
+      }
+    },
+    {
+      "name": "10-beat-02.png",
+      "state": {
+        "time": 694.5,
+        "chapterId": "10_order_clock",
+        "chapterIndex": 9,
+        "beatIndex": 1,
+        "beatProgress": 0.56,
+        "orderingLeafCounts": [
+          6,
+          4
+        ],
+        "sameTreeValue": 4,
+        "hardTopKSafe": false,
+        "lastCompletedDepth": 6
+      }
+    },
+    {
+      "name": "10-beat-03.png",
+      "state": {
+        "time": 707,
+        "chapterId": "10_order_clock",
+        "chapterIndex": 9,
+        "beatIndex": 2,
+        "beatProgress": 0.56,
+        "orderingLeafCounts": [
+          6,
+          4
+        ],
+        "sameTreeValue": 4,
+        "hardTopKSafe": false,
+        "lastCompletedDepth": 6
+      }
+    },
+    {
+      "name": "10-beat-04.png",
+      "state": {
+        "time": 719.5,
+        "chapterId": "10_order_clock",
+        "chapterIndex": 9,
+        "beatIndex": 3,
+        "beatProgress": 0.56,
+        "orderingLeafCounts": [
+          6,
+          4
+        ],
+        "sameTreeValue": 4,
+        "hardTopKSafe": false,
+        "lastCompletedDepth": 6
+      }
+    },
+    {
+      "name": "10-beat-05.png",
+      "state": {
+        "time": 732,
+        "chapterId": "10_order_clock",
+        "chapterIndex": 9,
+        "beatIndex": 4,
+        "beatProgress": 0.56,
+        "orderingLeafCounts": [
+          6,
+          4
+        ],
+        "sameTreeValue": 4,
+        "hardTopKSafe": false,
+        "lastCompletedDepth": 6
+      }
+    },
+    {
+      "name": "10-beat-06.png",
+      "state": {
+        "time": 744.5,
+        "chapterId": "10_order_clock",
+        "chapterIndex": 9,
+        "beatIndex": 5,
+        "beatProgress": 0.56,
+        "orderingLeafCounts": [
+          6,
+          4
+        ],
+        "sameTreeValue": 4,
+        "hardTopKSafe": false,
+        "lastCompletedDepth": 6
+      }
+    }
+  ]
+}

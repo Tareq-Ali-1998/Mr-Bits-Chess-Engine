@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <title>White king</title>
+  <defs>
+    <linearGradient id="wK" x1="0" y1="0" x2="0.93" y2="0.47">
+      <stop stop-color="#fffef8"/>
+      <stop offset=".48" stop-color="#f9f9f4"/>
+      <stop offset="1" stop-color="#dce3e4"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#wK)" stroke="#202831" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M46 26V17H39V10H46V4.5H54V10H61V17H54V26Z" stroke-width="3.3"/>
+    <path d="M32 53H68C67 66 73 69 77 72Q81 75 78 78H22Q19 75 23 72C27 69 33 66 32 53Z"/>
+    <path d="M59 54H66C66 67 72 70 76 73L78 76H65Q62 67 59 54Z" fill="#aab8c1" stroke="none" opacity=".60"/>
+    <path d="M37 56Q37 68 29 72" fill="none" stroke="#ffffff" stroke-width="2.5" opacity=".86"/>
+    <path d="M50 24C41 15 29 22 33 34C21 22 9 32 12 43Q14 51 25 59H75Q86 51 88 43C91 32 79 22 67 34C71 22 59 15 50 24Z"/>
+    <path d="M85 37Q85 55 71 56H58Q80 51 85 37Z" fill="#aab8c1" stroke="none" opacity=".60"/>
+    <path d="M17 40Q18 32 26 34" fill="none" stroke="#ffffff" stroke-width="3" opacity=".86"/>
+    <path d="M38 29Q38 23 45 25" fill="none" stroke="#ffffff" stroke-width="2.4" opacity=".86"/>
+    <path d="M33 34Q42 40 44 51M67 34Q58 40 56 51M50 25V41" fill="none" stroke="#28323b" stroke-width="2.9"/>
+    <path d="M22 53Q50 44 78 53" fill="none" stroke="#28323b" stroke-width="2.9"/>
+    <path d="M27 56.5Q50 53.5 73 56.5C78 56.9 78 64.5 73 64.5Q50 62.3 27 64.5C22 64.5 22 56.9 27 56.5Z" stroke-width="3.25"/>
+    <path d="M28 59.2Q50 56.8 71 59.1" fill="none" stroke="#ffffff" stroke-width="1.8" opacity=".86"/>
+    <path d="M21 77Q50 75 79 77 Q84 77 84 83 L85 88Q85 91 82 91 H18Q15 91 15 88 L16 83 Q16 77 21 77Z"/>
+    <path d="M73 78.5Q81 78.5 82 83L83 89H17L17.5 86H74Q78 86 73 78.5Z" fill="#aab8c1" stroke="none" opacity=".60"/>
+    <path d="M21 83Q21.5 80 25 80L68 80" fill="none" stroke="#ffffff" stroke-width="2.25" opacity=".86"/>
+  </g>
+</svg>

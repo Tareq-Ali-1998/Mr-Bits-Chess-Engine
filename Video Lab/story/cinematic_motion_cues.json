@@ -1,0 +1,20 @@
+{
+  "note": "Sound onsets follow actual scene action completion fractions, not generic paragraph offsets.",
+  "chapters": {
+    "01_decision": {
+      "0": {"sound_effect": "commit", "effect_progress": 0.58},
+      "1": {"sound_effect": "commit", "effect_progress": 0.56},
+      "2": {"sound_effect": "commit", "effect_progress": 0.58}
+    },
+    "06_restore": {
+      "1": {"sound_effect": "commit", "effect_progress": 0.76},
+      "2": {"sound_effect": "commit", "effect_progress": 0.72},
+      "3": {"sound_effect": "restore", "effect_progress": 0.86}
+    },
+    "07_score": {
+      "1": {"sound_effect": "commit", "effect_progress": 0.79},
+      "2": {"sound_effect": "encode", "effect_progress": 0.88},
+      "4": {"sound_effect": "restore", "effect_progress": 0.69}
+    }
+  }
+}

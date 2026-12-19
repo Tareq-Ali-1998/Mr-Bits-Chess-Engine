@@ -1,0 +1,45 @@
+{
+  "revision": "REVISION 2Five refreshed female auditions \u00b7 Male auditions unchanged \u00b7 F1\u2013F5 all included",
+  "cards": 10,
+  "groupCount": 2,
+  "allIDs": [
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5"
+  ],
+  "women": {
+    "ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "maleGroupHidden": true,
+    "femaleGroupVisible": true,
+    "F3Visible": true,
+    "heading": "Women 5 voices"
+  },
+  "maleStarted": true,
+  "switchProof": {
+    "malePaused": true,
+    "F3Playing": true,
+    "F3Time": 0.355964,
+    "F3CurrentSrc": "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/audio/generated/voice-design/F3/usv2/F31.mp3"
+  },
+  "allAmerican": true,
+  "noSelect": true,
+  "noAutoplay": true,
+  "desktopNoOverflow": true,
+  "mobileNoOverflow": true,
+  "status": "passed",
+  "content_gender_listening_audit": false,
+  "scope": "Actual muted playback/link/filter/layout QA; does not establish perceived vocal gender."
+}

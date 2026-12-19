@@ -1,0 +1,80 @@
+{
+  "kind": "silent_visual_pilot",
+  "full_episode_complete": false,
+  "created_utc": "2026-11-30T23:24:41.138759+00:00",
+  "native_audio_generated": false,
+  "viewport": [
+    1920,
+    1080
+  ],
+  "frames": [
+    {
+      "seconds": 3,
+      "file": "renders/pilot/frame-003.0.png",
+      "sha256": "7af2b716d8d5faef584899e9f3d4346c33ee74675f0de881e0ae0db0f0e913d1"
+    },
+    {
+      "seconds": 14,
+      "file": "renders/pilot/frame-014.0.png",
+      "sha256": "bf459ee138375ff5c646a0faeb9943469c4f3f8a0f13628677cf714696f3753f"
+    },
+    {
+      "seconds": 19,
+      "file": "renders/pilot/frame-019.0.png",
+      "sha256": "dfb8c4b3c544aa5d901698f3d319a6e5a48ad4e9cb4354f1317b687bf88ec1cf"
+    },
+    {
+      "seconds": 28,
+      "file": "renders/pilot/frame-028.0.png",
+      "sha256": "2393206b59b4bbe1ca8f39fbbec6e83f867f49dfe8f9a9c92669f692f5144c44"
+    },
+    {
+      "seconds": 33,
+      "file": "renders/pilot/frame-033.0.png",
+      "sha256": "554c20b311817d65c28e4af120b332580a41eb9aeeab2debc9769d4addf4885f"
+    },
+    {
+      "seconds": 38,
+      "file": "renders/pilot/frame-038.0.png",
+      "sha256": "3d5fc4a292d6f4c00d3fabd85ffdb04129147b89c8d17064e76357504356c92e"
+    },
+    {
+      "seconds": 42,
+      "file": "renders/pilot/frame-042.0.png",
+      "sha256": "862667ccd94a58bd30da6a6340db39126676115fece2ba3f29595dd264f9d203"
+    },
+    {
+      "seconds": 47,
+      "file": "renders/pilot/frame-047.0.png",
+      "sha256": "40952cf3c39ecaf491f630af047396155110f377b7e837d2a078b837a0908797"
+    },
+    {
+      "seconds": 50,
+      "file": "renders/pilot/frame-050.0.png",
+      "sha256": "b01664e00068d51004a7978f8e41bb5b9a49ead3d90fb45450e691b2b12ee2a6"
+    },
+    {
+      "seconds": 56,
+      "file": "renders/pilot/frame-056.0.png",
+      "sha256": "a8d82c9fe88c1df351ce86859739c0054bfd5797390f7660ddc5a57ebb2d9b8c"
+    }
+  ],
+  "checks": {
+    "encoded_e2e4": true,
+    "binary_encoding": true,
+    "child_state_changed": true,
+    "parent_restored": true,
+    "pawn_returned_e2": true,
+    "deterministic_seek": true,
+    "in_transit_not_reported_restored": true
+  },
+  "source_sha256": {
+    "scripts\\render_pilot.py": "4883dc2e8d3862d4d239457438d5c89c1419aa25ba3afddd4f76d34476ed0a4e",
+    "preview\\index.html": "47254d0be1f7041dbb7b2a2976bf92b33b1e20054cea29a417cdbeaf700797c4",
+    "preview\\pilot.css": "7d4c7dfa37e78dfd7d2d475d981472c54ca0890a836f86dcec242e66ee8a6d13",
+    "preview\\pilot.js": "cd7b348ea649a97b72ece7cf945df864814e9ee2635e45d156cc38e3fd121c79"
+  },
+  "javascript_errors": [],
+  "seconds": 2.511743500130251,
+  "passed": true
+}

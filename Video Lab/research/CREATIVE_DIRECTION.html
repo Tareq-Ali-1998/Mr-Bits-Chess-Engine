@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="mrbits-source" content="1:78bb15f4a813e69bcda601c1ef1810d3f02e5bdcc8118428021158f96a432c08">
+<title>CREATIVE_DIRECTION.md</title>
+<style>
+
+body{font-family:Segoe UI,Arial,sans-serif;font-size:15px;line-height:1.65;
+  color:#243247;background:white;max-width:1100px;margin:2rem auto;padding:0 26px;
+  overflow-wrap:break-word}
+h1,h2,h3,h4{line-height:1.3}h1,h2{color:#2354a5}
+a{color:#2563eb}table{border-collapse:collapse;max-width:100%;margin:1em 0}
+th,td{border:1px solid #cbd5e1;padding:.45em .65em;text-align:left;vertical-align:top}
+th{background:#edf3fc}blockquote{border-left:4px solid #60a5fa;margin:1em 0;
+  padding:.2em 1em;background:#eff6ff}pre{padding:1em;overflow:auto;background:#f3f5f8;
+  border-radius:6px;line-height:1.45}code{font-family:Consolas,monospace;font-size:.9em}
+img{max-width:100%}pre code{font-size:inherit}.mermaid{background:transparent}
+@media print{body{max-width:none;margin:0;font-size:10.5pt}h1,h2,h3{break-after:avoid}
+  pre,blockquote{break-inside:avoid}a{color:inherit}}
+
+pre { line-height: 125%; }
+td.linenos .normal { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+span.linenos { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+td.linenos .special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+pre .hll { background-color: #ffffcc }
+pre { background: #f8f8f8; }
+pre .c { color: #3D7B7B; font-style: italic } /* Comment */
+pre .err { border: 1px solid #F00 } /* Error */
+pre .k { color: #008000; font-weight: bold } /* Keyword */
+pre .o { color: #666 } /* Operator */
+pre .ch { color: #3D7B7B; font-style: italic } /* Comment.Hashbang */
+pre .cm { color: #3D7B7B; font-style: italic } /* Comment.Multiline */
+pre .cp { color: #9C6500 } /* Comment.Preproc */
+pre .cpf { color: #3D7B7B; font-style: italic } /* Comment.PreprocFile */
+pre .c1 { color: #3D7B7B; font-style: italic } /* Comment.Single */
+pre .cs { color: #3D7B7B; font-style: italic } /* Comment.Special */
+pre .gd { color: #A00000 } /* Generic.Deleted */
+pre .ge { font-style: italic } /* Generic.Emph */
+pre .ges { font-weight: bold; font-style: italic } /* Generic.EmphStrong */
+pre .gr { color: #E40000 } /* Generic.Error */
+pre .gh { color: #000080; font-weight: bold } /* Generic.Heading */
+pre .gi { color: #008400 } /* Generic.Inserted */
+pre .go { color: #717171 } /* Generic.Output */
+pre .gp { color: #000080; font-weight: bold } /* Generic.Prompt */
+pre .gs { font-weight: bold } /* Generic.Strong */
+pre .gu { color: #800080; font-weight: bold } /* Generic.Subheading */
+pre .gt { color: #04D } /* Generic.Traceback */
+pre .kc { color: #008000; font-weight: bold } /* Keyword.Constant */
+pre .kd { color: #008000; font-weight: bold } /* Keyword.Declaration */
+pre .kn { color: #008000; font-weight: bold } /* Keyword.Namespace */
+pre .kp { color: #008000 } /* Keyword.Pseudo */
+pre .kr { color: #008000; font-weight: bold } /* Keyword.Reserved */
+pre .kt { color: #B00040 } /* Keyword.Type */
+pre .m { color: #666 } /* Literal.Number */
+pre .s { color: #BA2121 } /* Literal.String */
+pre .na { color: #687822 } /* Name.Attribute */
+pre .nb { color: #008000 } /* Name.Builtin */
+pre .nc { color: #00F; font-weight: bold } /* Name.Class */
+pre .no { color: #800 } /* Name.Constant */
+pre .nd { color: #A2F } /* Name.Decorator */
+pre .ni { color: #717171; font-weight: bold } /* Name.Entity */
+pre .ne { color: #CB3F38; font-weight: bold } /* Name.Exception */
+pre .nf { color: #00F } /* Name.Function */
+pre .nl { color: #767600 } /* Name.Label */
+pre .nn { color: #00F; font-weight: bold } /* Name.Namespace */
+pre .nt { color: #008000; font-weight: bold } /* Name.Tag */
+pre .nv { color: #19177C } /* Name.Variable */
+pre .ow { color: #A2F; font-weight: bold } /* Operator.Word */
+pre .w { color: #BBB } /* Text.Whitespace */
+pre .mb { color: #666 } /* Literal.Number.Bin */
+pre .mf { color: #666 } /* Literal.Number.Float */
+pre .mh { color: #666 } /* Literal.Number.Hex */
+pre .mi { color: #666 } /* Literal.Number.Integer */
+pre .mo { color: #666 } /* Literal.Number.Oct */
+pre .sa { color: #BA2121 } /* Literal.String.Affix */
+pre .sb { color: #BA2121 } /* Literal.String.Backtick */
+pre .sc { color: #BA2121 } /* Literal.String.Char */
+pre .dl { color: #BA2121 } /* Literal.String.Delimiter */
+pre .sd { color: #BA2121; font-style: italic } /* Literal.String.Doc */
+pre .s2 { color: #BA2121 } /* Literal.String.Double */
+pre .se { color: #AA5D1F; font-weight: bold } /* Literal.String.Escape */
+pre .sh { color: #BA2121 } /* Literal.String.Heredoc */
+pre .si { color: #A45A77; font-weight: bold } /* Literal.String.Interpol */
+pre .sx { color: #008000 } /* Literal.String.Other */
+pre .sr { color: #A45A77 } /* Literal.String.Regex */
+pre .s1 { color: #BA2121 } /* Literal.String.Single */
+pre .ss { color: #19177C } /* Literal.String.Symbol */
+pre .bp { color: #008000 } /* Name.Builtin.Pseudo */
+pre .fm { color: #00F } /* Name.Function.Magic */
+pre .vc { color: #19177C } /* Name.Variable.Class */
+pre .vg { color: #19177C } /* Name.Variable.Global */
+pre .vi { color: #19177C } /* Name.Variable.Instance */
+pre .vm { color: #19177C } /* Name.Variable.Magic */
+pre .il { color: #666 } /* Literal.Number.Integer.Long */
+</style>
+</head>
+<body>
+<h1 id="-mr-bits--creative-direction-for-the-first-15-minutes">♟️ Mr. Bits — creative direction for the first 15 minutes</h1>
+<div style="border-left:5px solid #B77918;background:#FFF3DB;color:#5A411B;padding:12px 16px"><strong>Preserved V1 direction - Ivory Circuit.</strong> This proposal records the earlier ivory direction. The <a href="../story/EPISODE_01_V2_SCRIPT.html">V2 dark motion cut</a> and <a href="../story/EPISODE_01_V3_SCRIPT.html">V3 expanded teaching cut</a> remain alongside it. See the <a href="../WATCH_EPISODE.html">latest film</a>. The proposal below is development history, not current production guidance.</div>
+<div style="border-left:5px solid #2B59FF;background:#EDF1FF;color:#18244A;padding:12px 16px"><strong>Working direction:</strong> make the viewer care about one decision, then let that same decision reveal the engineering beneath it. The board remains our visual anchor while we move between a chess move, its bits, its state changes and its search tree.</div>
+<p><strong>Status:</strong> creative development, 1 December 2026. The creator has chosen <strong>English</strong>, <strong>curious programmers with chess explained as needed</strong>, and <strong>third-person narration focused on Mr. Bits</strong>. The project is a C++ chess engine; the film is not a C++ language tutorial. A bespoke ElevenLabs channel voice is being designed and auditioned separately. The identity remains a direction to review in a pilot. Reference-video observations come from the separate sampling task, not from assumptions in this document.</p>
+<h2 id="the-emotional-promise">The emotional promise</h2>
+<p>The opening question is personal and understandable: <strong>“Can you code a chess engine?”</strong> A friend asked it while the creator was doing competitive programming beside him. The answer grew into years of returning, learning, rewriting and removing repeated work.</p>
+<p>The film's dramatic question should follow naturally: <strong>how can a program explore so many possibilities without spending the same effort again and again?</strong> We answer that question through visible transformations. Each optimization solves a problem the audience has just felt.</p>
+<p>The central image is <strong>one board exploring many futures, returning intact after every attempt</strong>. The make/search/unmake loop is the hero. The creator explicitly identifies this flow as the part he is proudest of; it earns the longest continuous explanation.</p>
+<p>The intended takeaway is specific: “I understand why these small representation choices matter when they repeat throughout a search.” Pride comes from the evidence and the visual explanation, rather than a stream of superlatives.</p>
+<h2 id="three-possible-visual-worlds">Three possible visual worlds</h2>
+<table>
+<thead>
+<tr>
+<th>Route</th>
+<th>Character</th>
+<th>Strength</th>
+<th>Production tradeoff</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>A · Ivory Circuit — recommended</strong></td>
+<td>Warm ivory, graphite chess pieces, cobalt data paths, restrained brass detail</td>
+<td>Personal and welcoming; readable bits and diagrams; a distinctive identity can carry both the story and the mathematics</td>
+<td>Requires careful restraint so it feels crafted rather than like presentation slides</td>
+</tr>
+<tr>
+<td>B · Midnight Workshop</td>
+<td>Deep blue-black, porcelain pieces, copper traces, soft pools of light</td>
+<td>Intimate engineering atmosphere; strong depth and dramatic opening shots</td>
+<td>Dense technical labels need particular attention to contrast and small-screen readability</td>
+</tr>
+<tr>
+<td>C · The Living Notebook</td>
+<td>Cream drawing surface, ink diagrams, hand-drawn annotations that resolve into exact geometry</td>
+<td>Closely connects the competitive-programming story to discovery and iteration</td>
+<td>Handwritten flourishes can reduce precision if they spread into data or code</td>
+</tr>
+</tbody>
+</table>
+<h3 id="recommended-identity-ivory-circuit">Recommended identity: Ivory Circuit</h3>
+<p>Use a light, architectural stage with enough warmth to make the story feel human. Give the engine a recognisable motif: <strong>four fine coordinate lines becoming a 16-cell move ribbon</strong>. Reuse that motif in chapter transitions, lower thirds and the end card.</p>
+<table>
+<thead>
+<tr>
+<th>Meaning</th>
+<th>Color</th>
+<th>Other cue, so meaning survives grayscale</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Background</td>
+<td>Ivory <code>#F5F1E8</code></td>
+<td>Broad, uncluttered negative space</td>
+</tr>
+<tr>
+<td>Pieces, ordinary labels</td>
+<td>Graphite <code>#14202B</code></td>
+<td>Solid silhouette and clear type hierarchy</td>
+</tr>
+<tr>
+<td>Current move / active path</td>
+<td>Cobalt <code>#2B59FF</code></td>
+<td>Continuous line and a moving cursor</td>
+</tr>
+<tr>
+<td>Saved state / restoration</td>
+<td>Teal <code>#0B8F83</code></td>
+<td>Brackets and a returning-arrow symbol</td>
+</tr>
+<tr>
+<td>Bound / reusable knowledge</td>
+<td>Brass <code>#B77918</code></td>
+<td>A horizontal threshold bar and explicit number</td>
+</tr>
+<tr>
+<td>A branch ended by a cutoff</td>
+<td>Muted rose <code>#B84B61</code></td>
+<td>Dashed termination and a small stop mark</td>
+</tr>
+</tbody>
+</table>
+<p>White and Black remain piece identities, not good and bad. Cobalt always means the active exploration path; it must never switch midway to mean “White is winning.” Avoid assigning separate arbitrary colors to every topic.</p>
+<p>Typography should use a calm humanist sans for narration labels and a crisp monospaced face for bit fields, coordinates and scores. Existing Segoe UI/Consolas are suitable prototype fallbacks. Final font files and their redistribution terms belong in the asset manifest before delivery. No license approval or font download is implied by this proposal.</p>
+<h2 id="the-900-second-lesson-arc">The 900-second lesson arc</h2>
+<p>The current draft uses twelve chapters totaling exactly <strong>15:00</strong>, with <strong>1,931 spoken words</strong>. These are editorial targets, not measured voice timings. The detailed third-person narration is in <a href="../story/EPISODE_01_SCRIPT.html">Episode 01 script</a> and its <a href="../story/episode01.storyboard.json">storyboard</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Chapter</th>
+<th>Visual purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>00:00-01:05</td>
+<td>A decision hidden inside a board</td>
+<td>Hold a correctly oriented board; one candidate route opens into possible replies.</td>
+</tr>
+<tr>
+<td>01:05-02:15</td>
+<td>Why another ply changes the problem</td>
+<td>Animate e2e4 and the legal reply c7c5; label alternating levels as plies.</td>
+</tr>
+<tr>
+<td>02:15-03:40</td>
+<td>What is there, and where is it?</td>
+<td>Lift a grid square into a byte tile; highlight type and color fields, then return it to the board.</td>
+</tr>
+<tr>
+<td>03:40-04:55</td>
+<td>A move in sixteen bits</td>
+<td>Pull four coordinate labels from e2e4 into four groups of three cells.</td>
+</tr>
+<tr>
+<td>04:55-06:05</td>
+<td>Prepare geometry once</td>
+<td>Show a knight's fixed jumps from one square; stamp them onto a preparation card.</td>
+</tr>
+<tr>
+<td>06:05-08:10</td>
+<td>Borrow a future, then return it</td>
+<td>Settle on one validated capture position; retain a teal parent bracket throughout.</td>
+</tr>
+<tr>
+<td>08:10-09:25</td>
+<td>Update what changed</td>
+<td>Reveal two running balance panels beside the board: engine and opponent.</td>
+</tr>
+<tr>
+<td>09:25-10:45</td>
+<td>The opponent gets a vote</td>
+<td>Build a small alternating tree using explicit engine/max and opponent/min labels.</td>
+</tr>
+<tr>
+<td>10:45-12:05</td>
+<td>A reason to stop</td>
+<td>Pin the root's known4 to a brass threshold bar; begin the second branch.</td>
+</tr>
+<tr>
+<td>12:05-13:20</td>
+<td>Order the work, respect the clock</td>
+<td>Reorder the same toy leaves and replay the proof; reveal earlier cutoffs without changing leaf values.</td>
+</tr>
+<tr>
+<td>13:20-14:25</td>
+<td>One search unit in a larger system</td>
+<td>Pull outward from the single Kernel to the controller, upstream Lichess adapter and platform.</td>
+</tr>
+<tr>
+<td>14:25-15:00</td>
+<td>The next questions</td>
+<td>Show a compact timeline: original custom engine, then later search/neural/tooling experiments.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="why-this-order-works">Why this order works</h3>
+<p>First establish purpose; then make the cost of search tangible. Representation becomes an answer to that cost. Precomputation leads into avoiding repeated work; reversible state leads into recursion; recursion makes bounds understandable. The architecture appears after the audience knows what work a worker actually performs.</p>
+<p>The first 15 minutes should explain a coherent mechanism. A short architectural overview and threading teaser meet the request to introduce the system without taking time away from the single-thread mental model. Detailed worker scheduling, neural training and code walkthroughs deserve subsequent chapters.</p>
+<h2 id="the-first-90-seconds---engine-first-story-in-context">The first 90 seconds - engine first, story in context</h2>
+<p>The narration now speaks about <strong>Mr. Bits</strong>, never as though the synthetic narrator created the engine. Start with the decision inside the board. The friend's challenge provides a short human origin, then the explanation returns to the engine.</p>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Picture and motion</th>
+<th>Narration intention</th>
+<th>Sound</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>00:00-00:15</td>
+<td>A still board opens into a candidate and its possible replies.</td>
+<td>A quiet position contains many competing futures.</td>
+<td>Restrained piece tap and a sparse theme.</td>
+</tr>
+<tr>
+<td>00:15-00:31</td>
+<td>A coordinate line becomes the compact Mr. Bits motif, while the board stays visible.</td>
+<td>Identify Mr. Bits as a C++ chess engine and introduce representation, exploration and return.</td>
+<td>Music supports the identity without a trailer blast.</td>
+</tr>
+<tr>
+<td>00:31-00:50</td>
+<td>Brief abstract chess/programming split; the friend's challenge appears.</td>
+<td>Third-person origin: a competitive programmer was asked whether he could build a chess engine.</td>
+<td>Give the question a short breathing space.</td>
+</tr>
+<tr>
+<td>00:50-01:05</td>
+<td>Return to one board and several translucent futures; establish the parent-state bracket.</td>
+<td>Introduce the central problem of exploring without retaining a full board for every future.</td>
+<td>Resolve the opening phrase cleanly.</td>
+</tr>
+<tr>
+<td>01:05-01:23</td>
+<td>Animate e2e4 and the legal reply c7c5 with alternating side-to-move labels.</td>
+<td>Explain a ply: one move by one side.</td>
+<td>Quiet action-confirming taps.</td>
+</tr>
+<tr>
+<td>01:23-01:30</td>
+<td>A visibly labelled toy tree begins to expand beyond the frame.</td>
+<td>Lead into the multiplication of possible continuations.</td>
+<td>A forward-moving phrase, then space for explanation.</td>
+</tr>
+</tbody>
+</table>
+<p>These are editorial picture cues. Final animation must follow the measured approved narration. Preserve complete final phonemes, never overlap narration clips, and leave an audible end-of-utterance tail. The full script's audio contract is authoritative.</p>
+<h2 id="the-makesearchunmake-hero-sequence">The make/search/unmake hero sequence</h2>
+<p>Use one legal capture as a continuous shot. The board is never replaced by a decorative transition during this explanation.</p>
+<pre><code class="language-text">Parent position
+  ├─ small saved-state rail: the information needed for restoration
+  ├─ make the candidate move
+  │    └─ descend into a possible future
+  └─ return, restore, verify: parent position recovered
+       └─ try the next candidate
+</code></pre>
+<p>Keep the parent state's teal bracket fixed in space. Make a change in cobalt. As recursion descends, only the current path receives full opacity; waiting siblings become quiet outlines. On return, animate restoration as an explicit state transition, not a movie rewind. This teaches the mechanism: a saved value is restored because the algorithm retained it.</p>
+<p>For each mutation, synchronize the piece movement with the corresponding changed square, occupancy bit and running-score contribution. Introduce one layer at a time. Once the viewer understands an ordinary capture, show compact en-passant, promotion and castling follow-ups to establish that restoration must cover the whole state.</p>
+<p>The exact undo payload must follow the engine version shown. The original Kernel saves and restores information around <code>MakeChanges</code>/<code>ReturnChanges</code>; the later v3.0 position helper uses touched-square guards. Do not silently attribute the later guard implementation to the original code.</p>
+<h2 id="motion-and-clarity-rules">Motion and clarity rules</h2>
+<ul>
+<li><strong>Give every transformation a reason.</strong> A square becomes a bit because it represents that square; a move becomes a ribbon because those bits encode that move. Preserve spatial correspondence.</li>
+<li><strong>Use the board as an orientation anchor.</strong> Keep White at the bottom and <code>a1</code> dark. If the view changes, show an explicit orientation cue. Never mirror chess coordinates for composition.</li>
+<li><strong>Make chess motion legal.</strong> Validate every scripted move with a rules library. Animate castling's two pieces, the en-passant captured square and promotions explicitly. A knight may follow an expressive curve, but lands on its actual legal destination.</li>
+<li><strong>Keep code readable and purposeful.</strong> Introduce a short verified excerpt only after the viewer has understood its visual mechanism. Code can annotate the proof; it should not become background texture pretending to explain it.</li>
+<li><strong>Let the eye finish before the next sentence begins.</strong> After a new bit layout, a restored state or a cutoff, hold the image long enough for the viewer to inspect it. Use narration timing to place these holds.</li>
+<li><strong>Keep the camera steady during reasoning.</strong> Gentle repositioning can introduce a scale change. A settled view should carry the actual explanation. Avoid continuous drifting, unnecessary board spins and text sliding under narration.</li>
+<li><strong>Use shapes and labels with color.</strong> A bound needs a number and a threshold bar. A cutoff needs an explicit branch termination. Color alone is insufficient.</li>
+<li><strong>Design captions as part of the frame.</strong> Reserve a consistent lower safe area, keep equations above it, and provide both timed subtitles and a clean master.</li>
+</ul>
+<p>Motion durations are starting points, not fixed recipes: roughly 0.3–0.5 seconds for a small emphasis, 0.6–1.2 seconds for a meaningful object transformation, and several seconds for an explanatory state. Ease into positions naturally, then stop completely when the viewer needs to read.</p>
+<h2 id="narration-pacing-and-music">Narration, pacing and music</h2>
+<p>The creator wants a <strong>bespoke channel voice</strong> designed through ElevenLabs, rather than an assumed generic stock narrator. Aim for calm confidence, curiosity and affection for the engineering. Use third-person, engine-focused English with clear pauses around new terms. Accent and vocal character should follow the actual auditions. Do not infer them from the creator's location or clone a real person's voice without that person's explicit permission.</p>
+<p>Start the script around <strong>1,800–2,000 words</strong>, then adjust to measured narration and actual visual holds. Fifteen minutes is a duration contract, not a word-count guarantee. Generate and review short sections before committing a full soundtrack. Keep a pronunciation sheet for Mr. Bits, alpha-beta, en passant, minimax, bitmask, UCI, and the creator's name if used.</p>
+<p>Prepare an audition using the same two short passages for each candidate: the personal opening and a technical make/unmake paragraph. Listen for warmth, intelligibility, unnatural stress, number handling and whether the voice can explain a bound without sounding like a trailer.</p>
+<p>Music should carry continuity underneath the explanation and step back for reasoning. A small original or properly licensed theme can recur at the opening, the restored board and the ending. Sound effects should confirm actions sparingly. A 15-minute soundscape of clicks becomes tiring quickly. Keep voice, music and effects on separate stems; final loudness and intelligibility should be measured and auditioned across headphones, laptop speakers and a phone.</p>
+<h2 id="accuracy-that-protects-the-story">Accuracy that protects the story</h2>
+<div style="border-left:5px solid #B77918;background:#FFF6E5;color:#64420B;padding:12px 16px"><strong>Make the accomplishments concrete.</strong> Show compact moves, occupied-bit traversal, reused tables, reversible state and saved repeated work. These are strong engineering ideas without calling the engine memory-free or universally faster than every other engine.</div>
+<p>The bit ribbon can follow the repository's verified four-coordinate layout: twelve coordinate bits and a four-bit move tag. Exact special-move values and bit-to-square mapping should come from the separate source audit before animation is locked.</p>
+<p>The tree may use a toy branching factor to illustrate growth, but label it as a toy assumption. A displayed node counter, elapsed time or speed comparison must come from a recorded run with a stated position, version, hardware and time budget. Do not animate an invented benchmark as though it was measured.</p>
+<p>The user reports roughly 2000-rated play in several Lichess bot time controls. Verify the public profile and capture date before using a rating graphic; do not infer a higher human rating from a bot-pool number. Opening assistance can be described accurately without claiming an unassisted benchmark. The current testing-only endgame handoff need not become a feature in this conceptual intro, and its omission must not turn into a false claim that the displayed integrated run has no assistance.</p>
+<p>Credit the original C++ engine as the creator's own engineering. The current README distinguishes later AI-assisted refactoring, neural infrastructure, tooling and documentation. The architecture scene should likewise credit the upstream Lichess bridge and Stockfish rather than presenting them as custom engine code. The later neural and v3.0 search additions are a distinct historical layer.</p>
+<h2 id="deliverable-direction">Deliverable direction</h2>
+<p>The proposed final frame is <strong>16:9</strong>, with a high-quality master and a smaller review copy. Lock resolution and frame rate only after a short render proves text readability, chess-piece quality, camera movement and render cost. A pilot should be finished enough to judge the actual visual identity and voice; it should use the same production pipeline as the full intro.</p>
+<p>Before a full 15-minute render, review: the opening hook, one difficult reversible-state passage, and one alpha-beta passage. These three samples test emotion, visual mechanics and explanation. Then assemble the complete timed storyboard, generate approved narration, and render the full intro from its scene manifest. A polished opening cannot compensate for eleven unclear minutes in the middle.</p>
+<h3 id="source-basis-for-this-proposal">Source basis for this proposal</h3>
+<ul>
+<li><a href="../../README.html">Project story and original engineering</a>: the friend's challenge, 2022–2023 start, compact moves, occupancy masks, make/unmake, parallel history, and authorship distinction.</li>
+<li><a href="../../lichess-bot-master/engines/Kernels/v3.0/HOW_V3_0_WORKS.html">How v3.0 thinks</a>: legal/Q foundation, actual ordering policy, incremental restoration, neural evaluation, clock behavior and limitations.</li>
+<li>A separate source audit is checking the original Kernel's exact implementation; production facts must follow that audit rather than treating this creative proposal as a technical specification.</li>
+</ul>
+</body>
+</html>

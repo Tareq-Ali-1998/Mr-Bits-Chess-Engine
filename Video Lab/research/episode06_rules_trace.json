@@ -1,0 +1,163 @@
+{
+  "states": {
+    "checkedKing": {
+      "fen": "r2qkbnr/ppp2Bpp/2np4/4N3/4P3/2N5/PPPP1PPP/R1BbK2R b KQkq - 0 6",
+      "turn": "black",
+      "inCheck": true,
+      "checkmate": false,
+      "stalemate": false,
+      "legalMoves": {
+        "e8e7": "Ke7"
+      },
+      "tacticalMoves": [],
+      "mateInOneMoves": []
+    },
+    "afterEscape": {
+      "fen": "r2q1bnr/ppp1kBpp/2np4/4N3/4P3/2N5/PPPP1PPP/R1BbK2R w KQ - 1 7",
+      "turn": "white",
+      "inCheck": false,
+      "checkmate": false,
+      "stalemate": false,
+      "legalMoves": {
+        "a1b1": "Rb1",
+        "a2a3": "a3",
+        "a2a4": "a4",
+        "b2b3": "b3",
+        "b2b4": "b4",
+        "c3a4": "Na4",
+        "c3b1": "Nb1",
+        "c3b5": "Nb5",
+        "c3d1": "Nxd1",
+        "c3d5": "Nd5#",
+        "c3e2": "Ne2",
+        "d2d3": "d3",
+        "d2d4": "d4",
+        "e1d1": "Kxd1",
+        "e1f1": "Kf1",
+        "e1g1": "O-O",
+        "e5c4": "Nc4",
+        "e5c6": "Nxc6+",
+        "e5d3": "Nd3",
+        "e5d7": "Nd7",
+        "e5f3": "Nf3",
+        "e5g4": "Ng4",
+        "e5g6": "Ng6+",
+        "f2f3": "f3",
+        "f2f4": "f4",
+        "f7b3": "Bb3",
+        "f7c4": "Bc4",
+        "f7d5": "Bd5",
+        "f7e6": "Be6",
+        "f7e8": "Be8",
+        "f7g6": "Bg6",
+        "f7g8": "Bxg8",
+        "f7h5": "Bh5",
+        "g2g3": "g3",
+        "g2g4": "g4",
+        "h1f1": "Rf1",
+        "h1g1": "Rg1",
+        "h2h3": "h3",
+        "h2h4": "h4"
+      },
+      "tacticalMoves": [
+        "c3d1",
+        "e1d1",
+        "e5c6",
+        "f7g8"
+      ],
+      "mateInOneMoves": [
+        "c3d5"
+      ]
+    },
+    "mate": {
+      "fen": "r2q1bnr/ppp1kBpp/2np4/3NN3/4P3/8/PPPP1PPP/R1BbK2R b KQ - 2 7",
+      "turn": "black",
+      "inCheck": true,
+      "checkmate": true,
+      "stalemate": false,
+      "legalMoves": {},
+      "tacticalMoves": [],
+      "mateInOneMoves": []
+    },
+    "interposition": {
+      "fen": "R6k/6b1/6K1/8/8/8/8/8 b - - 0 1",
+      "turn": "black",
+      "inCheck": true,
+      "checkmate": false,
+      "stalemate": false,
+      "legalMoves": {
+        "g7f8": "Bf8"
+      },
+      "tacticalMoves": [],
+      "mateInOneMoves": []
+    },
+    "stalemate": {
+      "fen": "7k/5K2/6Q1/8/8/8/8/8 b - - 0 1",
+      "turn": "black",
+      "inCheck": false,
+      "checkmate": false,
+      "stalemate": true,
+      "legalMoves": {},
+      "tacticalMoves": [],
+      "mateInOneMoves": []
+    },
+    "queenMate": {
+      "fen": "7k/5KQ1/8/8/8/8/8/8 b - - 0 1",
+      "turn": "black",
+      "inCheck": true,
+      "checkmate": true,
+      "stalemate": false,
+      "legalMoves": {},
+      "tacticalMoves": [],
+      "mateInOneMoves": []
+    },
+    "afterBlock": {
+      "fen": "R4b1k/8/6K1/8/8/8/8/8 w - - 1 2",
+      "turn": "white",
+      "inCheck": false,
+      "checkmate": false,
+      "stalemate": false,
+      "legalMoves": {
+        "a8a1": "Ra1",
+        "a8a2": "Ra2",
+        "a8a3": "Ra3",
+        "a8a4": "Ra4",
+        "a8a5": "Ra5",
+        "a8a6": "Ra6",
+        "a8a7": "Ra7",
+        "a8b8": "Rb8",
+        "a8c8": "Rc8",
+        "a8d8": "Rd8",
+        "a8e8": "Re8",
+        "a8f8": "Rxf8#",
+        "g6f5": "Kf5",
+        "g6f6": "Kf6",
+        "g6f7": "Kf7",
+        "g6g5": "Kg5",
+        "g6h5": "Kh5"
+      },
+      "tacticalMoves": [
+        "a8f8"
+      ],
+      "mateInOneMoves": [
+        "a8f8"
+      ]
+    },
+    "afterRookCapture": {
+      "fen": "5R1k/8/6K1/8/8/8/8/8 b - - 0 2",
+      "turn": "black",
+      "inCheck": true,
+      "checkmate": true,
+      "stalemate": false,
+      "legalMoves": {},
+      "tacticalMoves": [],
+      "mateInOneMoves": []
+    }
+  },
+  "nativeInputSha256": {
+    "Kernels/v3.0/Kernel-v3.0.cpp": "aa68881ce696ee9a4df2687bb9ae87e426adcc3d47baf15d9b8dc8e2bc7ae7c0",
+    "Kernels/V7 Search.hpp": "e06776e0bf90522acaf8743d1b592777420d0dc7312a632eb5e95a13ac9e5b68",
+    "Kernels/V7 Position.hpp": "9922d209199724983dd5e9e74b394038803e62572fbac742ab82812289ce266d",
+    "Neural Networks/Small/weights.bin": "93e72c41ba0fda1561cbcd3f6bebe32c399388870b2fc8b15135775beb58befd"
+  }
+}

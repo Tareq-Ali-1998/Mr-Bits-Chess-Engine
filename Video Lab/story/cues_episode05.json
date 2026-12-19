@@ -1,0 +1,181 @@
+{
+  "schema": "mrbits.video.narration-cues.v1",
+  "source": "episode05.storyboard.json",
+  "contract": "Each visual beat begins at the corresponding paragraph's recorded opening words.",
+  "chapters": [
+    {
+      "id": "01_queue",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Look at the white knight in the center.",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Trace both routes to the same square, e",
+          "original_character_index": 272,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "Now follow the black bishop's diagonal all the",
+          "original_character_index": 565,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "Our test gives the original C plus plus",
+          "original_character_index": 858,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "02_score",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Pick up the card for the pawn capture.",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "The kernel values a knight at three hundred",
+          "original_character_index": 299,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "There's a second ingredient. The black pawn has",
+          "original_character_index": 613,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "Try the knight capture beside it. A knight",
+          "original_character_index": 927,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "03_order",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Follow the bishop to the queen again. The",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "A move to an empty square gets just",
+          "original_character_index": 336,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "Every card carries two numbers, its priority and",
+          "original_character_index": 644,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "For a list of moves, there's one quick",
+          "original_character_index": 952,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "04_probe",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "This time, let Black actually move. The second",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Black is the engine in this experiment, so",
+          "original_character_index": 310,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "The kernel then puts the pieces, the occupancy",
+          "original_character_index": 589,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "Each move now carries the score of its",
+          "original_character_index": 890,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "05_price",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Let's follow the black knight. Its capture on",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "After the two ply probe, the knight jumps",
+          "original_character_index": 293,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "Give the preview four plies and the knight",
+          "original_character_index": 620,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "Here's the bill for arranging all forty one",
+          "original_character_index": 945,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "06_choice",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Distance from the end of the search changes",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "At four or five plies remaining, the kernel",
+          "original_character_index": 294,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "At six plies remaining, it orders the list",
+          "original_character_index": 586,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "Remember the bishop that takes the queen? All",
+          "original_character_index": 917,
+          "trigger": "phrase_start"
+        }
+      ]
+    }
+  ]
+}

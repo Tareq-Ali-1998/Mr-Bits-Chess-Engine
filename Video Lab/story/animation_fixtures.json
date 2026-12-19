@@ -1,0 +1,742 @@
+{
+  "schema": "mrbits.video.animation-fixtures.v1",
+  "status": "Verified mathematical/editorial fixtures; no engine strength claims.",
+  "source_notes": [
+    "Video Lab/story/episode01.storyboard.json",
+    "lichess-bot-master/engines/Kernel.cpp: original move encoding, bit mapping and piece-square tables"
+  ],
+  "growth": {
+    "branching_factor": 30,
+    "leaf_paths_by_ply": [
+      30,
+      900,
+      27000,
+      810000,
+      24300000,
+      729000000
+    ],
+    "six_ply_leaf_paths": 729000000,
+    "warning": "Fixed-branching illustration, not observed chess/engine node counts."
+  },
+  "move_encoding": {
+    "uci": "e2e4",
+    "from_row": 6,
+    "from_col": 4,
+    "to_row": 4,
+    "to_col": 4,
+    "tag": 0,
+    "value": 2342,
+    "hex": "0x0926",
+    "binary_high_to_low": "0000100100100110",
+    "fields_high_to_low": [
+      {
+        "meaning": "tag",
+        "bits": "0000",
+        "positions": "15..12"
+      },
+      {
+        "meaning": "to_col",
+        "bits": "100",
+        "positions": "11..9"
+      },
+      {
+        "meaning": "to_row",
+        "bits": "100",
+        "positions": "8..6"
+      },
+      {
+        "meaning": "from_col",
+        "bits": "100",
+        "positions": "5..3"
+      },
+      {
+        "meaning": "from_row",
+        "bits": "110",
+        "positions": "2..0"
+      }
+    ]
+  },
+  "board_mapping": {
+    "a8": 0,
+    "h8": 7,
+    "a1": 56,
+    "h1": 63,
+    "equation": "bit = row*8 + col",
+    "piece_codes": {
+      "empty": 0,
+      "black_pawn": 1,
+      "black_knight": 3,
+      "white_knight": 11,
+      "white_pawn": 9
+    }
+  },
+  "occupancy": {
+    "initial": {
+      "white": {
+        "hex": "0xFFFF000000000000",
+        "occupied_squares_msb_first": [
+          "h1",
+          "g1",
+          "f1",
+          "e1",
+          "d1",
+          "c1",
+          "b1",
+          "a1",
+          "h2",
+          "g2",
+          "f2",
+          "e2",
+          "d2",
+          "c2",
+          "b2",
+          "a2"
+        ]
+      },
+      "black": {
+        "hex": "0x000000000000FFFF",
+        "occupied_squares_msb_first": [
+          "h7",
+          "g7",
+          "f7",
+          "e7",
+          "d7",
+          "c7",
+          "b7",
+          "a7",
+          "h8",
+          "g8",
+          "f8",
+          "e8",
+          "d8",
+          "c8",
+          "b8",
+          "a8"
+        ]
+      }
+    },
+    "after_e2e4": {
+      "white": {
+        "hex": "0xFFEF001000000000",
+        "occupied_squares_msb_first": [
+          "h1",
+          "g1",
+          "f1",
+          "e1",
+          "d1",
+          "c1",
+          "b1",
+          "a1",
+          "h2",
+          "g2",
+          "f2",
+          "d2",
+          "c2",
+          "b2",
+          "a2",
+          "e4"
+        ]
+      },
+      "black": {
+        "hex": "0x000000000000FFFF",
+        "occupied_squares_msb_first": [
+          "h7",
+          "g7",
+          "f7",
+          "e7",
+          "d7",
+          "c7",
+          "b7",
+          "a7",
+          "h8",
+          "g8",
+          "f8",
+          "e8",
+          "d8",
+          "c8",
+          "b8",
+          "a8"
+        ]
+      }
+    },
+    "hero_parent": {
+      "white": {
+        "hex": "0xBFE7201000000000",
+        "occupied_squares_msb_first": [
+          "h1",
+          "f1",
+          "e1",
+          "d1",
+          "c1",
+          "b1",
+          "a1",
+          "h2",
+          "g2",
+          "f2",
+          "c2",
+          "b2",
+          "a2",
+          "f3",
+          "e4"
+        ]
+      },
+      "black": {
+        "hex": "0x000000080008F3FF",
+        "occupied_squares_msb_first": [
+          "d4",
+          "d6",
+          "h7",
+          "g7",
+          "f7",
+          "e7",
+          "b7",
+          "a7",
+          "h8",
+          "g8",
+          "f8",
+          "e8",
+          "d8",
+          "c8",
+          "b8",
+          "a8"
+        ]
+      }
+    },
+    "hero_after_f3d4": {
+      "white": {
+        "hex": "0xBFE7001800000000",
+        "occupied_squares_msb_first": [
+          "h1",
+          "f1",
+          "e1",
+          "d1",
+          "c1",
+          "b1",
+          "a1",
+          "h2",
+          "g2",
+          "f2",
+          "c2",
+          "b2",
+          "a2",
+          "e4",
+          "d4"
+        ]
+      },
+      "black": {
+        "hex": "0x000000000008F3FF",
+        "occupied_squares_msb_first": [
+          "d6",
+          "h7",
+          "g7",
+          "f7",
+          "e7",
+          "b7",
+          "a7",
+          "h8",
+          "g8",
+          "f8",
+          "e8",
+          "d8",
+          "c8",
+          "b8",
+          "a8"
+        ]
+      }
+    },
+    "note": "Clear bits only in a local enumeration copy. White and Black masks alone are not complete chess state."
+  },
+  "score_delta": {
+    "fixture": "hero_knight_capture",
+    "engine_colour": "white",
+    "move": "f3d4",
+    "unit": "centipawn bookkeeping contribution, not a searched evaluation",
+    "white_knight_material": 300,
+    "old_white_knight_square_value": 10,
+    "new_white_knight_square_value": 20,
+    "white_total_change": 10,
+    "captured_black_pawn_material": 100,
+    "captured_black_pawn_square_value": 25,
+    "black_total_change": -125,
+    "engine_minus_opponent_change": 135,
+    "undo": "Restore saved engine/opponent totals; do not infer entire undo from board changes alone."
+  },
+  "minimax": {
+    "nodes": {
+      "root": {
+        "turn": "max",
+        "children": [
+          "A",
+          "B",
+          "C"
+        ]
+      },
+      "A": {
+        "turn": "min",
+        "children": [
+          "A3",
+          "A8"
+        ]
+      },
+      "B": {
+        "turn": "min",
+        "children": [
+          "B4",
+          "B6"
+        ]
+      },
+      "C": {
+        "turn": "min",
+        "children": [
+          "C2",
+          "C9"
+        ]
+      },
+      "A3": {
+        "value": 3
+      },
+      "A8": {
+        "value": 8
+      },
+      "B4": {
+        "value": 4
+      },
+      "B6": {
+        "value": 6
+      },
+      "C2": {
+        "value": 2
+      },
+      "C9": {
+        "value": 9
+      }
+    },
+    "exact_backed_up_values": {
+      "A": 3,
+      "B": 4,
+      "C": 2,
+      "root": 4
+    },
+    "selected_root_move": "B",
+    "units": "Illustrative engine-perspective search values; not actual chess-position scores."
+  },
+  "alpha_beta": {
+    "cutoff_condition": "beta <= alpha",
+    "proof": {
+      "known_root_candidate": "B",
+      "known_root_value": 4,
+      "new_min_branch": "C",
+      "first_reply": "C2",
+      "first_reply_value": 2,
+      "new_minimum_upper_bound": 2,
+      "cutoff_sibling": "C9",
+      "explanation": "The remaining minimum is at most 2, so it cannot improve the root choice of 4. A returned cutoff value is an upper bound for this minimizing branch."
+    },
+    "less_helpful_order": {
+      "child_order": {
+        "root": [
+          "A",
+          "B",
+          "C"
+        ],
+        "C": [
+          "C9",
+          "C2"
+        ]
+      },
+      "root_value": 4,
+      "visited_nodes": 10,
+      "evaluated_leaves": 6,
+      "leaf_evaluation_order": [
+        "A3",
+        "A8",
+        "B4",
+        "B6",
+        "C9",
+        "C2"
+      ],
+      "trace": [
+        {
+          "event": "enter",
+          "node": "root",
+          "alpha": "-infinity",
+          "beta": "+infinity"
+        },
+        {
+          "event": "enter",
+          "node": "A",
+          "alpha": "-infinity",
+          "beta": "+infinity"
+        },
+        {
+          "event": "enter",
+          "node": "A3",
+          "alpha": "-infinity",
+          "beta": "+infinity"
+        },
+        {
+          "event": "evaluate",
+          "node": "A3",
+          "value": 3
+        },
+        {
+          "event": "update",
+          "node": "A",
+          "from_child": "A3",
+          "best_so_far": 3,
+          "alpha": "-infinity",
+          "beta": 3
+        },
+        {
+          "event": "enter",
+          "node": "A8",
+          "alpha": "-infinity",
+          "beta": 3
+        },
+        {
+          "event": "evaluate",
+          "node": "A8",
+          "value": 8
+        },
+        {
+          "event": "update",
+          "node": "A",
+          "from_child": "A8",
+          "best_so_far": 3,
+          "alpha": "-infinity",
+          "beta": 3
+        },
+        {
+          "event": "return",
+          "node": "A",
+          "value": 3
+        },
+        {
+          "event": "update",
+          "node": "root",
+          "from_child": "A",
+          "best_so_far": 3,
+          "alpha": 3,
+          "beta": "+infinity"
+        },
+        {
+          "event": "enter",
+          "node": "B",
+          "alpha": 3,
+          "beta": "+infinity"
+        },
+        {
+          "event": "enter",
+          "node": "B4",
+          "alpha": 3,
+          "beta": "+infinity"
+        },
+        {
+          "event": "evaluate",
+          "node": "B4",
+          "value": 4
+        },
+        {
+          "event": "update",
+          "node": "B",
+          "from_child": "B4",
+          "best_so_far": 4,
+          "alpha": 3,
+          "beta": 4
+        },
+        {
+          "event": "enter",
+          "node": "B6",
+          "alpha": 3,
+          "beta": 4
+        },
+        {
+          "event": "evaluate",
+          "node": "B6",
+          "value": 6
+        },
+        {
+          "event": "update",
+          "node": "B",
+          "from_child": "B6",
+          "best_so_far": 4,
+          "alpha": 3,
+          "beta": 4
+        },
+        {
+          "event": "return",
+          "node": "B",
+          "value": 4
+        },
+        {
+          "event": "update",
+          "node": "root",
+          "from_child": "B",
+          "best_so_far": 4,
+          "alpha": 4,
+          "beta": "+infinity"
+        },
+        {
+          "event": "enter",
+          "node": "C",
+          "alpha": 4,
+          "beta": "+infinity"
+        },
+        {
+          "event": "enter",
+          "node": "C9",
+          "alpha": 4,
+          "beta": "+infinity"
+        },
+        {
+          "event": "evaluate",
+          "node": "C9",
+          "value": 9
+        },
+        {
+          "event": "update",
+          "node": "C",
+          "from_child": "C9",
+          "best_so_far": 9,
+          "alpha": 4,
+          "beta": 9
+        },
+        {
+          "event": "enter",
+          "node": "C2",
+          "alpha": 4,
+          "beta": 9
+        },
+        {
+          "event": "evaluate",
+          "node": "C2",
+          "value": 2
+        },
+        {
+          "event": "update",
+          "node": "C",
+          "from_child": "C2",
+          "best_so_far": 2,
+          "alpha": 4,
+          "beta": 2
+        },
+        {
+          "event": "return",
+          "node": "C",
+          "value": 2
+        },
+        {
+          "event": "update",
+          "node": "root",
+          "from_child": "C",
+          "best_so_far": 4,
+          "alpha": 4,
+          "beta": "+infinity"
+        },
+        {
+          "event": "return",
+          "node": "root",
+          "value": 4
+        }
+      ]
+    },
+    "helpful_order": {
+      "child_order": {
+        "root": [
+          "B",
+          "C",
+          "A"
+        ]
+      },
+      "root_value": 4,
+      "visited_nodes": 8,
+      "evaluated_leaves": 4,
+      "leaf_evaluation_order": [
+        "B4",
+        "B6",
+        "C2",
+        "A3"
+      ],
+      "trace": [
+        {
+          "event": "enter",
+          "node": "root",
+          "alpha": "-infinity",
+          "beta": "+infinity"
+        },
+        {
+          "event": "enter",
+          "node": "B",
+          "alpha": "-infinity",
+          "beta": "+infinity"
+        },
+        {
+          "event": "enter",
+          "node": "B4",
+          "alpha": "-infinity",
+          "beta": "+infinity"
+        },
+        {
+          "event": "evaluate",
+          "node": "B4",
+          "value": 4
+        },
+        {
+          "event": "update",
+          "node": "B",
+          "from_child": "B4",
+          "best_so_far": 4,
+          "alpha": "-infinity",
+          "beta": 4
+        },
+        {
+          "event": "enter",
+          "node": "B6",
+          "alpha": "-infinity",
+          "beta": 4
+        },
+        {
+          "event": "evaluate",
+          "node": "B6",
+          "value": 6
+        },
+        {
+          "event": "update",
+          "node": "B",
+          "from_child": "B6",
+          "best_so_far": 4,
+          "alpha": "-infinity",
+          "beta": 4
+        },
+        {
+          "event": "return",
+          "node": "B",
+          "value": 4
+        },
+        {
+          "event": "update",
+          "node": "root",
+          "from_child": "B",
+          "best_so_far": 4,
+          "alpha": 4,
+          "beta": "+infinity"
+        },
+        {
+          "event": "enter",
+          "node": "C",
+          "alpha": 4,
+          "beta": "+infinity"
+        },
+        {
+          "event": "enter",
+          "node": "C2",
+          "alpha": 4,
+          "beta": "+infinity"
+        },
+        {
+          "event": "evaluate",
+          "node": "C2",
+          "value": 2
+        },
+        {
+          "event": "update",
+          "node": "C",
+          "from_child": "C2",
+          "best_so_far": 2,
+          "alpha": 4,
+          "beta": 2
+        },
+        {
+          "event": "cutoff",
+          "node": "C",
+          "unvisited_children": [
+            "C9"
+          ],
+          "alpha": 4,
+          "beta": 2,
+          "returned_bound": "upper"
+        },
+        {
+          "event": "return",
+          "node": "C",
+          "value": 2
+        },
+        {
+          "event": "update",
+          "node": "root",
+          "from_child": "C",
+          "best_so_far": 4,
+          "alpha": 4,
+          "beta": "+infinity"
+        },
+        {
+          "event": "enter",
+          "node": "A",
+          "alpha": 4,
+          "beta": "+infinity"
+        },
+        {
+          "event": "enter",
+          "node": "A3",
+          "alpha": 4,
+          "beta": "+infinity"
+        },
+        {
+          "event": "evaluate",
+          "node": "A3",
+          "value": 3
+        },
+        {
+          "event": "update",
+          "node": "A",
+          "from_child": "A3",
+          "best_so_far": 3,
+          "alpha": 4,
+          "beta": 3
+        },
+        {
+          "event": "cutoff",
+          "node": "A",
+          "unvisited_children": [
+            "A8"
+          ],
+          "alpha": 4,
+          "beta": 3,
+          "returned_bound": "upper"
+        },
+        {
+          "event": "return",
+          "node": "A",
+          "value": 3
+        },
+        {
+          "event": "update",
+          "node": "root",
+          "from_child": "A",
+          "best_so_far": 4,
+          "alpha": 4,
+          "beta": "+infinity"
+        },
+        {
+          "event": "return",
+          "node": "root",
+          "value": 4
+        }
+      ]
+    },
+    "comparison_scope": "Same fixed toy tree and leaf values, different traversal order only. Excludes ordering computation cost; node counts apply only to this fixture."
+  },
+  "verification": {
+    "encoded_move": 2342,
+    "all_assertions_passed": true,
+    "tree_values_same_after_reordering": true,
+    "actual_derived_leaf_counts": [
+      6,
+      4
+    ],
+    "actual_derived_node_counts": [
+      10,
+      8
+    ]
+  }
+}

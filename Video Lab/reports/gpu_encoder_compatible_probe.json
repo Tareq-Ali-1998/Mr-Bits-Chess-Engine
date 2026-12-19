@@ -1,0 +1,7 @@
+{
+  "nvenc_available": true,
+  "ffmpeg": "Video Lab\\.tools\\ffmpeg-nvenc.exe",
+  "test": "1080p60 two-second hardware H.264 encode",
+  "stderr": "",
+  "bytes": 13783
+}

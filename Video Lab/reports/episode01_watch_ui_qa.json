@@ -1,0 +1,130 @@
+{
+  "state": "pass",
+  "browser": "isolated Microsoft Edge, local file, normal file-origin restrictions",
+  "initial": {
+    "duration": 900,
+    "width": 1920,
+    "height": 1080,
+    "paused": true,
+    "readyState": 4,
+    "captions": 218,
+    "captionMode": "showing",
+    "captionSource": "blob:null/8741f8a5-a137-4dec-9054-9c46ba85c72a",
+    "chapters": 12,
+    "overflow": false,
+    "error": false
+  },
+  "all_twelve_chapter_seeks": [
+    {
+      "chapter": 1,
+      "expected": 0,
+      "actual": 0,
+      "paused": true,
+      "active": 0,
+      "progress": 0
+    },
+    {
+      "chapter": 2,
+      "expected": 67.4,
+      "actual": 67.4,
+      "paused": true,
+      "active": 1,
+      "progress": 67.4
+    },
+    {
+      "chapter": 3,
+      "expected": 141.333333,
+      "actual": 141.333333,
+      "paused": true,
+      "active": 2,
+      "progress": 141.333333
+    },
+    {
+      "chapter": 4,
+      "expected": 220.466667,
+      "actual": 220.466667,
+      "paused": true,
+      "active": 3,
+      "progress": 220.466667
+    },
+    {
+      "chapter": 5,
+      "expected": 299.433333,
+      "actual": 299.433333,
+      "paused": true,
+      "active": 4,
+      "progress": 299.433333
+    },
+    {
+      "chapter": 6,
+      "expected": 370.666667,
+      "actual": 370.666667,
+      "paused": true,
+      "active": 5,
+      "progress": 370.666667
+    },
+    {
+      "chapter": 7,
+      "expected": 485.066667,
+      "actual": 485.066667,
+      "paused": true,
+      "active": 6,
+      "progress": 485.066667
+    },
+    {
+      "chapter": 8,
+      "expected": 558.233333,
+      "actual": 558.233333,
+      "paused": true,
+      "active": 7,
+      "progress": 558.233333
+    },
+    {
+      "chapter": 9,
+      "expected": 637.566667,
+      "actual": 637.566667,
+      "paused": true,
+      "active": 8,
+      "progress": 637.566667
+    },
+    {
+      "chapter": 10,
+      "expected": 710.2,
+      "actual": 710.2,
+      "paused": true,
+      "active": 9,
+      "progress": 710.2
+    },
+    {
+      "chapter": 11,
+      "expected": 785.7,
+      "actual": 785.7,
+      "paused": true,
+      "active": 10,
+      "progress": 785.7
+    },
+    {
+      "chapter": 12,
+      "expected": 856.2,
+      "actual": 856.2,
+      "paused": true,
+      "active": 11,
+      "progress": 856.2
+    }
+  ],
+  "playback_state": {
+    "playingAfterChapterJump": true,
+    "time": 370.871234
+  },
+  "mobile": {
+    "overflow": false,
+    "buttons": 12,
+    "videoWidth": 354,
+    "viewport": 390,
+    "paused": true
+  },
+  "screenshots": [
+    "reports\\episode01_watch_desktop.png",
+    "reports\\episode01_watch_mobile.png"
+  ]
+}

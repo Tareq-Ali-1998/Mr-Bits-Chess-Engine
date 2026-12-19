@@ -1,0 +1,73 @@
+{
+  "chapters": [
+    {
+      "chapter": "01_teacher",
+      "state": "complete",
+      "token_similarity": 0.8817,
+      "expected_words": 48,
+      "transcribed_words": 45,
+      "differences": [
+        {
+          "kind": "replace",
+          "expected": "forty six",
+          "transcribed": "46"
+        },
+        {
+          "kind": "replace",
+          "expected": "sixty nine",
+          "transcribed": "69"
+        },
+        {
+          "kind": "replace",
+          "expected": "a hundred centipawns",
+          "transcribed": "100 centipons"
+        }
+      ],
+      "last_eight_words_match": false,
+      "note": "Independent ASR diagnostic; spelling/numeric formatting differences may be harmless. No human listening is claimed."
+    },
+    {
+      "chapter": "02_features",
+      "state": "complete",
+      "token_similarity": 0.9725,
+      "expected_words": 55,
+      "transcribed_words": 54,
+      "differences": [
+        {
+          "kind": "replace",
+          "expected": "sixty four",
+          "transcribed": "64"
+        }
+      ],
+      "last_eight_words_match": true,
+      "note": "Independent ASR diagnostic; spelling/numeric formatting differences may be harmless. No human listening is claimed."
+    },
+    {
+      "chapter": "03_networks",
+      "state": "complete",
+      "token_similarity": 0.9903,
+      "expected_words": 51,
+      "transcribed_words": 52,
+      "differences": [
+        {
+          "kind": "insert",
+          "expected": "",
+          "transcribed": "and"
+        }
+      ],
+      "last_eight_words_match": true,
+      "note": "Independent ASR diagnostic; spelling/numeric formatting differences may be harmless. No human listening is claimed."
+    },
+    {
+      "chapter": "04_ranking",
+      "state": "complete",
+      "token_similarity": 1.0,
+      "expected_words": 51,
+      "transcribed_words": 51,
+      "differences": [],
+      "last_eight_words_match": true,
+      "note": "Independent ASR diagnostic; spelling/numeric formatting differences may be harmless. No human listening is claimed."
+    }
+  ],
+  "note": "ASR checks help find missing words; they do not prove pronunciation or artistic quality."
+}

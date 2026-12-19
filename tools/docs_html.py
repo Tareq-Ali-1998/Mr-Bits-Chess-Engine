@@ -14,6 +14,7 @@ from urllib.parse import unquote, urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_PATHS = (
     "README.md",
+    "Video Lab",
     "ToDo Stuff",
     "lichess-bot-master/README.md",
     "lichess-bot-master/Mr Bits Docs",

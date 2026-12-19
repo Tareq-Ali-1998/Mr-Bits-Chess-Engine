@@ -1,0 +1,22 @@
+{
+  "revision": "episode02-v1",
+  "note": "Physical arrivals and restoration sounds follow measured speech and the final scene motions. Complete narration is retained.",
+  "chapters": {
+    "01_promise": {
+      "2": {"sound_effect": [{"asset": "commit", "effect_progress": 0.30, "gain_db": -3}, {"asset": "commit", "effect_progress": 0.53, "gain_db": -3}]}
+    },
+    "04_commit": {"3": {"effect_progress": 0.33}},
+    "06_reply": {"3": {"effect_progress": 0.25}},
+    "08_undo_reply": {
+      "1": {"sound_effect": [{"asset": "restore", "effect_progress": 0.45, "gain_db": -4}]},
+      "2": {"effect_progress": 0.26}
+    },
+    "09_undo_candidate": {
+      "1": {"sound_effect": [{"asset": "restore", "effect_progress": 0.45, "gain_db": -4}]},
+      "2": {"effect_progress": 0.61}
+    },
+    "10_sibling": {"2": {"effect_progress": 0.72078}, "5": {"effect_progress": 0.31210}},
+    "11_memory": {"0": {"effect_progress": 0.23}},
+    "12_source_loop": {"0": {"effect_progress": 0.10}, "5": {"sound_effect": "whoosh", "effect_progress": 0.12}}
+  }
+}

@@ -1,0 +1,2105 @@
+{
+  "schema": "mrbits.video.v3.chess-fixtures.v1",
+  "validator": "python-chess 1.10.0",
+  "source_kernel_sha256": "79afa02d4216712b5d53327c21c54e0756c4519bd8757be64a158c2e6e1b2a5a",
+  "scope": "Legal educational chess fixtures and exact source-derived bookkeeping. No actual Mr. Bits search/strength benchmark and no historical-game attribution.",
+  "queen_grab_trap": {
+    "setup_san": "1. e4 e5 2. Nf3 d6 3. Bc4 Bg4 4. Nc3 Nc6 5. Nxe5",
+    "history_uci": [
+      "e2e4",
+      "e7e5",
+      "g1f3",
+      "d7d6",
+      "f1c4",
+      "c8g4",
+      "b1c3",
+      "b8c6",
+      "f3e5"
+    ],
+    "parent": {
+      "fen": "r2qkbnr/ppp2ppp/2np4/4N3/2B1P1b1/2N5/PPPP1PPP/R1BQK2R b KQkq - 0 5",
+      "placement": "r2qkbnr/ppp2ppp/2np4/4N3/2B1P1b1/2N5/PPPP1PPP/R1BQK2R",
+      "side_to_move": "black",
+      "valid": true,
+      "in_check": false,
+      "checkmate": false,
+      "legal_move_count": 41,
+      "castling_rights_fen": "KQkq",
+      "en_passant_square": null,
+      "masks_a8_first": {
+        "white": "0x9DEF041410000000",
+        "black": "0x00000040000CE7F9"
+      },
+      "evaluation": {
+        "white_material_cp_excluding_king": 3900,
+        "black_material_cp_excluding_king": 3800,
+        "white_material_minus_black_cp": 100,
+        "white_piece_square_sum_cp": 75,
+        "black_piece_square_sum_cp": 10,
+        "white_original_total": 10003975,
+        "black_original_total": 10003810,
+        "original_static_white_minus_black_cp": 165
+      },
+      "grid_a8_first": [
+        [
+          5,
+          0,
+          0,
+          6,
+          7,
+          4,
+          3,
+          5
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          3,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          11,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          12,
+          0,
+          9,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          11,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          9,
+          9,
+          9,
+          9,
+          0,
+          9,
+          9,
+          9
+        ],
+        [
+          13,
+          0,
+          12,
+          14,
+          15,
+          0,
+          0,
+          13
+        ]
+      ],
+      "movement_counters_a8_first": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "queen_grab_mating_line": [
+      {
+        "uci": "g4d1",
+        "san": "Bxd1",
+        "encoded": {
+          "uci": "g4d1",
+          "source_row": 4,
+          "source_col": 6,
+          "destination_row": 7,
+          "destination_col": 3,
+          "tag": 0,
+          "value": 2036,
+          "hex": "0x07F4",
+          "bits_high_to_low": "0000011111110100",
+          "fields_high_to_low": [
+            {
+              "meaning": "tag",
+              "bits": "0000"
+            },
+            {
+              "meaning": "to_col",
+              "bits": "011"
+            },
+            {
+              "meaning": "to_row",
+              "bits": "111"
+            },
+            {
+              "meaning": "from_col",
+              "bits": "110"
+            },
+            {
+              "meaning": "from_row",
+              "bits": "100"
+            }
+          ]
+        },
+        "before_cells": {
+          "source_piece_code": 4,
+          "destination_piece_code": 14,
+          "source_move_counter": 1,
+          "destination_move_counter": 0
+        },
+        "after": {
+          "fen": "r2qkbnr/ppp2ppp/2np4/4N3/2B1P3/2N5/PPPP1PPP/R1BbK2R w KQkq - 0 6",
+          "placement": "r2qkbnr/ppp2ppp/2np4/4N3/2B1P3/2N5/PPPP1PPP/R1BbK2R",
+          "side_to_move": "white",
+          "valid": true,
+          "in_check": false,
+          "checkmate": false,
+          "legal_move_count": 40,
+          "castling_rights_fen": "KQkq",
+          "en_passant_square": null,
+          "masks_a8_first": {
+            "white": "0x95EF041410000000",
+            "black": "0x08000000000CE7F9"
+          },
+          "evaluation": {
+            "white_material_cp_excluding_king": 3000,
+            "black_material_cp_excluding_king": 3800,
+            "white_material_minus_black_cp": -800,
+            "white_piece_square_sum_cp": 80,
+            "black_piece_square_sum_cp": -5,
+            "white_original_total": 10003080,
+            "black_original_total": 10003795,
+            "original_static_white_minus_black_cp": -715
+          },
+          "grid_a8_first": [
+            [
+              5,
+              0,
+              0,
+              6,
+              7,
+              4,
+              3,
+              5
+            ],
+            [
+              1,
+              1,
+              1,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              11,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              12,
+              0,
+              9,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              11,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              9,
+              9,
+              9,
+              9,
+              0,
+              9,
+              9,
+              9
+            ],
+            [
+              13,
+              0,
+              12,
+              4,
+              15,
+              0,
+              0,
+              13
+            ]
+          ],
+          "movement_counters_a8_first": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "legal_replies_san": [
+          "Nxf7",
+          "Nd7",
+          "Ng6",
+          "Nxc6",
+          "Ng4",
+          "Nf3",
+          "Nd3",
+          "Bxf7+",
+          "Be6",
+          "Ba6",
+          "Bd5",
+          "Bb5",
+          "Bd3",
+          "Bb3",
+          "Be2",
+          "Bf1",
+          "Nd5",
+          "Nb5",
+          "Na4",
+          "Ne2",
+          "Nxd1",
+          "Nb1",
+          "Rg1",
+          "Rf1",
+          "Kf1",
+          "Kxd1",
+          "Rb1",
+          "O-O",
+          "h3",
+          "g3",
+          "f3",
+          "d3",
+          "b3",
+          "a3",
+          "h4",
+          "g4",
+          "f4",
+          "d4",
+          "b4",
+          "a4"
+        ]
+      },
+      {
+        "uci": "c4f7",
+        "san": "Bxf7+",
+        "encoded": {
+          "uci": "c4f7",
+          "source_row": 4,
+          "source_col": 2,
+          "destination_row": 1,
+          "destination_col": 5,
+          "tag": 0,
+          "value": 2644,
+          "hex": "0x0A54",
+          "bits_high_to_low": "0000101001010100",
+          "fields_high_to_low": [
+            {
+              "meaning": "tag",
+              "bits": "0000"
+            },
+            {
+              "meaning": "to_col",
+              "bits": "101"
+            },
+            {
+              "meaning": "to_row",
+              "bits": "001"
+            },
+            {
+              "meaning": "from_col",
+              "bits": "010"
+            },
+            {
+              "meaning": "from_row",
+              "bits": "100"
+            }
+          ]
+        },
+        "before_cells": {
+          "source_piece_code": 12,
+          "destination_piece_code": 1,
+          "source_move_counter": 1,
+          "destination_move_counter": 0
+        },
+        "after": {
+          "fen": "r2qkbnr/ppp2Bpp/2np4/4N3/4P3/2N5/PPPP1PPP/R1BbK2R b KQkq - 0 6",
+          "placement": "r2qkbnr/ppp2Bpp/2np4/4N3/4P3/2N5/PPPP1PPP/R1BbK2R",
+          "side_to_move": "black",
+          "valid": true,
+          "in_check": true,
+          "checkmate": false,
+          "legal_move_count": 1,
+          "castling_rights_fen": "KQkq",
+          "en_passant_square": null,
+          "masks_a8_first": {
+            "white": "0x95EF041010002000",
+            "black": "0x08000000000CC7F9"
+          },
+          "evaluation": {
+            "white_material_cp_excluding_king": 3000,
+            "black_material_cp_excluding_king": 3700,
+            "white_material_minus_black_cp": -700,
+            "white_piece_square_sum_cp": 70,
+            "black_piece_square_sum_cp": -15,
+            "white_original_total": 10003070,
+            "black_original_total": 10003685,
+            "original_static_white_minus_black_cp": -615
+          },
+          "grid_a8_first": [
+            [
+              5,
+              0,
+              0,
+              6,
+              7,
+              4,
+              3,
+              5
+            ],
+            [
+              1,
+              1,
+              1,
+              0,
+              0,
+              12,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              11,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              9,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              11,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              9,
+              9,
+              9,
+              9,
+              0,
+              9,
+              9,
+              9
+            ],
+            [
+              13,
+              0,
+              12,
+              4,
+              15,
+              0,
+              0,
+              13
+            ]
+          ],
+          "movement_counters_a8_first": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "legal_replies_san": [
+          "Ke7"
+        ]
+      },
+      {
+        "uci": "e8e7",
+        "san": "Ke7",
+        "encoded": {
+          "uci": "e8e7",
+          "source_row": 0,
+          "source_col": 4,
+          "destination_row": 1,
+          "destination_col": 4,
+          "tag": 0,
+          "value": 2144,
+          "hex": "0x0860",
+          "bits_high_to_low": "0000100001100000",
+          "fields_high_to_low": [
+            {
+              "meaning": "tag",
+              "bits": "0000"
+            },
+            {
+              "meaning": "to_col",
+              "bits": "100"
+            },
+            {
+              "meaning": "to_row",
+              "bits": "001"
+            },
+            {
+              "meaning": "from_col",
+              "bits": "100"
+            },
+            {
+              "meaning": "from_row",
+              "bits": "000"
+            }
+          ]
+        },
+        "before_cells": {
+          "source_piece_code": 7,
+          "destination_piece_code": 0,
+          "source_move_counter": 0,
+          "destination_move_counter": 0
+        },
+        "after": {
+          "fen": "r2q1bnr/ppp1kBpp/2np4/4N3/4P3/2N5/PPPP1PPP/R1BbK2R w KQ - 1 7",
+          "placement": "r2q1bnr/ppp1kBpp/2np4/4N3/4P3/2N5/PPPP1PPP/R1BbK2R",
+          "side_to_move": "white",
+          "valid": true,
+          "in_check": false,
+          "checkmate": false,
+          "legal_move_count": 39,
+          "castling_rights_fen": "KQ",
+          "en_passant_square": null,
+          "masks_a8_first": {
+            "white": "0x95EF041010002000",
+            "black": "0x08000000000CD7E9"
+          },
+          "evaluation": {
+            "white_material_cp_excluding_king": 3000,
+            "black_material_cp_excluding_king": 3700,
+            "white_material_minus_black_cp": -700,
+            "white_piece_square_sum_cp": 70,
+            "black_piece_square_sum_cp": -15,
+            "white_original_total": 10003070,
+            "black_original_total": 10003685,
+            "original_static_white_minus_black_cp": -615
+          },
+          "grid_a8_first": [
+            [
+              5,
+              0,
+              0,
+              6,
+              0,
+              4,
+              3,
+              5
+            ],
+            [
+              1,
+              1,
+              1,
+              0,
+              7,
+              12,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              11,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              9,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              11,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              9,
+              9,
+              9,
+              9,
+              0,
+              9,
+              9,
+              9
+            ],
+            [
+              13,
+              0,
+              12,
+              4,
+              15,
+              0,
+              0,
+              13
+            ]
+          ],
+          "movement_counters_a8_first": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "legal_replies_san": [
+          "Bxg8",
+          "Be8",
+          "Bg6",
+          "Be6",
+          "Bh5",
+          "Bd5",
+          "Bc4",
+          "Bb3",
+          "Nd7",
+          "Ng6+",
+          "Nxc6+",
+          "Ng4",
+          "Nc4",
+          "Nf3",
+          "Nd3",
+          "Nd5#",
+          "Nb5",
+          "Na4",
+          "Ne2",
+          "Nxd1",
+          "Nb1",
+          "Rg1",
+          "Rf1",
+          "Kf1",
+          "Kxd1",
+          "Rb1",
+          "O-O",
+          "h3",
+          "g3",
+          "f3",
+          "d3",
+          "b3",
+          "a3",
+          "h4",
+          "g4",
+          "f4",
+          "d4",
+          "b4",
+          "a4"
+        ]
+      },
+      {
+        "uci": "c3d5",
+        "san": "Nd5#",
+        "encoded": {
+          "uci": "c3d5",
+          "source_row": 5,
+          "source_col": 2,
+          "destination_row": 3,
+          "destination_col": 3,
+          "tag": 0,
+          "value": 1749,
+          "hex": "0x06D5",
+          "bits_high_to_low": "0000011011010101",
+          "fields_high_to_low": [
+            {
+              "meaning": "tag",
+              "bits": "0000"
+            },
+            {
+              "meaning": "to_col",
+              "bits": "011"
+            },
+            {
+              "meaning": "to_row",
+              "bits": "011"
+            },
+            {
+              "meaning": "from_col",
+              "bits": "010"
+            },
+            {
+              "meaning": "from_row",
+              "bits": "101"
+            }
+          ]
+        },
+        "before_cells": {
+          "source_piece_code": 11,
+          "destination_piece_code": 0,
+          "source_move_counter": 1,
+          "destination_move_counter": 0
+        },
+        "after": {
+          "fen": "r2q1bnr/ppp1kBpp/2np4/3NN3/4P3/8/PPPP1PPP/R1BbK2R b KQ - 2 7",
+          "placement": "r2q1bnr/ppp1kBpp/2np4/3NN3/4P3/8/PPPP1PPP/R1BbK2R",
+          "side_to_move": "black",
+          "valid": true,
+          "in_check": true,
+          "checkmate": true,
+          "legal_move_count": 0,
+          "castling_rights_fen": "KQ",
+          "en_passant_square": null,
+          "masks_a8_first": {
+            "white": "0x95EF001018002000",
+            "black": "0x08000000000CD7E9"
+          },
+          "evaluation": {
+            "white_material_cp_excluding_king": 3000,
+            "black_material_cp_excluding_king": 3700,
+            "white_material_minus_black_cp": -700,
+            "white_piece_square_sum_cp": 80,
+            "black_piece_square_sum_cp": -15,
+            "white_original_total": 10003080,
+            "black_original_total": 10003685,
+            "original_static_white_minus_black_cp": -605
+          },
+          "grid_a8_first": [
+            [
+              5,
+              0,
+              0,
+              6,
+              0,
+              4,
+              3,
+              5
+            ],
+            [
+              1,
+              1,
+              1,
+              0,
+              7,
+              12,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              11,
+              11,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              9,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              9,
+              9,
+              9,
+              9,
+              0,
+              9,
+              9,
+              9
+            ],
+            [
+              13,
+              0,
+              12,
+              4,
+              15,
+              0,
+              0,
+              13
+            ]
+          ],
+          "movement_counters_a8_first": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "legal_replies_san": []
+      }
+    ],
+    "forced_mate_proof": {
+      "white_forced_mate_within_3_plies": true,
+      "white_mate_in_one_available": false,
+      "all_black_replies_after_Bxf7": [
+        "Ke7"
+      ],
+      "final_black_legal_move_count": 0
+    },
+    "alternative": {
+      "uci": "c6e5",
+      "san": "Nxe5",
+      "encoded": {
+        "uci": "c6e5",
+        "source_row": 2,
+        "source_col": 2,
+        "destination_row": 3,
+        "destination_col": 4,
+        "tag": 0,
+        "value": 2258,
+        "hex": "0x08D2",
+        "bits_high_to_low": "0000100011010010",
+        "fields_high_to_low": [
+          {
+            "meaning": "tag",
+            "bits": "0000"
+          },
+          {
+            "meaning": "to_col",
+            "bits": "100"
+          },
+          {
+            "meaning": "to_row",
+            "bits": "011"
+          },
+          {
+            "meaning": "from_col",
+            "bits": "010"
+          },
+          {
+            "meaning": "from_row",
+            "bits": "010"
+          }
+        ]
+      },
+      "before_cells": {
+        "source_piece_code": 3,
+        "destination_piece_code": 11,
+        "source_move_counter": 1,
+        "destination_move_counter": 2
+      },
+      "after": {
+        "fen": "r2qkbnr/ppp2ppp/3p4/4n3/2B1P1b1/2N5/PPPP1PPP/R1BQK2R w KQkq - 0 6",
+        "placement": "r2qkbnr/ppp2ppp/3p4/4n3/2B1P1b1/2N5/PPPP1PPP/R1BQK2R",
+        "side_to_move": "white",
+        "valid": true,
+        "in_check": false,
+        "checkmate": false,
+        "legal_move_count": 33,
+        "castling_rights_fen": "KQkq",
+        "en_passant_square": null,
+        "masks_a8_first": {
+          "white": "0x9DEF041400000000",
+          "black": "0x000000401008E7F9"
+        },
+        "evaluation": {
+          "white_material_cp_excluding_king": 3600,
+          "black_material_cp_excluding_king": 3800,
+          "white_material_minus_black_cp": -200,
+          "white_piece_square_sum_cp": 55,
+          "black_piece_square_sum_cp": 20,
+          "white_original_total": 10003655,
+          "black_original_total": 10003820,
+          "original_static_white_minus_black_cp": -165
+        },
+        "grid_a8_first": [
+          [
+            5,
+            0,
+            0,
+            6,
+            7,
+            4,
+            3,
+            5
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            12,
+            0,
+            9,
+            0,
+            4,
+            0
+          ],
+          [
+            0,
+            0,
+            11,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            9,
+            9,
+            9,
+            9,
+            0,
+            9,
+            9,
+            9
+          ],
+          [
+            13,
+            0,
+            12,
+            14,
+            15,
+            0,
+            0,
+            13
+          ]
+        ],
+        "movement_counters_a8_first": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "purpose": "A legal alternative that avoids this immediate queen-grab mate pattern; not a best-move or long-term-strength claim.",
+      "after_white_Bxf7_check_legal_black_replies_san": [
+        "Kxf7",
+        "Ke7",
+        "Kd7",
+        "Nxf7"
+      ]
+    },
+    "encoded_queen_grab": {
+      "uci": "g4d1",
+      "source_row": 4,
+      "source_col": 6,
+      "destination_row": 7,
+      "destination_col": 3,
+      "tag": 0,
+      "value": 2036,
+      "hex": "0x07F4",
+      "bits_high_to_low": "0000011111110100",
+      "fields_high_to_low": [
+        {
+          "meaning": "tag",
+          "bits": "0000"
+        },
+        {
+          "meaning": "to_col",
+          "bits": "011"
+        },
+        {
+          "meaning": "to_row",
+          "bits": "111"
+        },
+        {
+          "meaning": "from_col",
+          "bits": "110"
+        },
+        {
+          "meaning": "from_row",
+          "bits": "100"
+        }
+      ]
+    },
+    "black_material_lead_after_queen_capture_cp": 800,
+    "black_material_lead_at_mate_cp": 700,
+    "capture_static_deltas": {
+      "black_total_change": -15,
+      "white_total_change": -895,
+      "black_engine_minus_white_opponent_change_cp": 880
+    },
+    "teaching_point": "Winning a queen is a material gain, not the objective of chess. A forcing checkmate can overturn that material story. The queen capture allows White mate in two; the initial Nxe5 is not asserted optimal."
+  },
+  "equal_material_activity": {
+    "rim": {
+      "fen": "n5k1/8/8/8/8/8/8/N5K1 w - - 0 1",
+      "placement": "n5k1/8/8/8/8/8/8/N5K1",
+      "side_to_move": "white",
+      "valid": true,
+      "in_check": false,
+      "checkmate": false,
+      "legal_move_count": 7,
+      "castling_rights_fen": "-",
+      "en_passant_square": null,
+      "masks_a8_first": {
+        "white": "0x4100000000000000",
+        "black": "0x0000000000000041"
+      },
+      "evaluation": {
+        "white_material_cp_excluding_king": 300,
+        "black_material_cp_excluding_king": 300,
+        "white_material_minus_black_cp": 0,
+        "white_piece_square_sum_cp": -20,
+        "black_piece_square_sum_cp": -20,
+        "white_original_total": 10000280,
+        "black_original_total": 10000280,
+        "original_static_white_minus_black_cp": 0
+      },
+      "grid_a8_first": [
+        [
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          11,
+          0,
+          0,
+          0,
+          0,
+          0,
+          15,
+          0
+        ]
+      ]
+    },
+    "central": {
+      "fen": "n5k1/8/8/8/3N4/8/8/6K1 w - - 0 1",
+      "placement": "n5k1/8/8/8/3N4/8/8/6K1",
+      "side_to_move": "white",
+      "valid": true,
+      "in_check": false,
+      "checkmate": false,
+      "legal_move_count": 13,
+      "castling_rights_fen": "-",
+      "en_passant_square": null,
+      "masks_a8_first": {
+        "white": "0x4000000800000000",
+        "black": "0x0000000000000041"
+      },
+      "evaluation": {
+        "white_material_cp_excluding_king": 300,
+        "black_material_cp_excluding_king": 300,
+        "white_material_minus_black_cp": 0,
+        "white_piece_square_sum_cp": 50,
+        "black_piece_square_sum_cp": -20,
+        "white_original_total": 10000350,
+        "black_original_total": 10000280,
+        "original_static_white_minus_black_cp": 70
+      },
+      "grid_a8_first": [
+        [
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          11,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          15,
+          0
+        ]
+      ]
+    },
+    "rim_white_knight_legal_destinations": [
+      "b3",
+      "c2"
+    ],
+    "central_white_knight_legal_destinations": [
+      "b3",
+      "b5",
+      "c2",
+      "c6",
+      "e2",
+      "e6",
+      "f3",
+      "f5"
+    ],
+    "black_rim_knight_legal_destinations": [
+      "b6",
+      "c7"
+    ],
+    "material_same_both_positions_cp_per_side": 300,
+    "white_knight_square_values": {
+      "a1": -50,
+      "d4": 20
+    },
+    "original_static_delta_white_cp": 70,
+    "warning": "These are two arrangements with unchanged material. a1 to d4 is NOT one legal knight move. A positive handcrafted estimate is not a forced-win claim.",
+    "optional_legal_connecting_line": [
+      {
+        "uci": "a1b3",
+        "san": "Nb3"
+      },
+      {
+        "uci": "g8h7",
+        "san": "Kh7"
+      },
+      {
+        "uci": "b3d4",
+        "san": "Nd4"
+      },
+      {
+        "uci": "h7g8",
+        "san": "Kg8"
+      }
+    ]
+  },
+  "source_tables": {
+    "piece_value": [
+      0,
+      100,
+      100,
+      300,
+      300,
+      500,
+      900,
+      10000000
+    ],
+    "white_knight_a8_first": [
+      [
+        -50,
+        -40,
+        -30,
+        -30,
+        -30,
+        -30,
+        -40,
+        -50
+      ],
+      [
+        -40,
+        -20,
+        0,
+        0,
+        0,
+        0,
+        -20,
+        -40
+      ],
+      [
+        -30,
+        0,
+        10,
+        15,
+        15,
+        10,
+        0,
+        -30
+      ],
+      [
+        -30,
+        5,
+        15,
+        20,
+        20,
+        15,
+        5,
+        -30
+      ],
+      [
+        -30,
+        0,
+        15,
+        20,
+        20,
+        15,
+        0,
+        -30
+      ],
+      [
+        -30,
+        5,
+        10,
+        15,
+        15,
+        10,
+        5,
+        -30
+      ],
+      [
+        -40,
+        -20,
+        0,
+        5,
+        5,
+        0,
+        -20,
+        -40
+      ],
+      [
+        -50,
+        -40,
+        -30,
+        -30,
+        -30,
+        -30,
+        -40,
+        -50
+      ]
+    ],
+    "white_bishop_a8_first": [
+      [
+        -20,
+        -10,
+        -10,
+        -10,
+        -10,
+        -10,
+        -10,
+        -20
+      ],
+      [
+        -10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -10
+      ],
+      [
+        -10,
+        0,
+        5,
+        10,
+        10,
+        5,
+        0,
+        -10
+      ],
+      [
+        -10,
+        5,
+        5,
+        10,
+        10,
+        5,
+        5,
+        -10
+      ],
+      [
+        -10,
+        0,
+        10,
+        10,
+        10,
+        10,
+        0,
+        -10
+      ],
+      [
+        -10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        -10
+      ],
+      [
+        -10,
+        5,
+        0,
+        0,
+        0,
+        0,
+        5,
+        -10
+      ],
+      [
+        -20,
+        -10,
+        -10,
+        -10,
+        -10,
+        -10,
+        -10,
+        -20
+      ]
+    ],
+    "white_queen_a8_first": [
+      [
+        -20,
+        -10,
+        -10,
+        -5,
+        -5,
+        -10,
+        -10,
+        -20
+      ],
+      [
+        -10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -10
+      ],
+      [
+        -10,
+        0,
+        5,
+        5,
+        5,
+        5,
+        0,
+        -10
+      ],
+      [
+        -5,
+        0,
+        5,
+        5,
+        5,
+        5,
+        0,
+        -5
+      ],
+      [
+        0,
+        0,
+        5,
+        5,
+        5,
+        5,
+        0,
+        -5
+      ],
+      [
+        -10,
+        5,
+        5,
+        5,
+        5,
+        5,
+        0,
+        -10
+      ],
+      [
+        -10,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        -10
+      ],
+      [
+        -20,
+        -10,
+        -10,
+        -5,
+        -5,
+        -10,
+        -10,
+        -20
+      ]
+    ],
+    "note": "Black piece-square tables reverse White table rows. King source sentinel is not a normal human material value and cancels in these comparisons."
+  },
+  "state_inventory": [
+    {
+      "name": "board grid",
+      "actual": "int8_t board[8][8]",
+      "purpose": "Which piece and color occupies each square.",
+      "payload_bytes": 64,
+      "source_line": 23
+    },
+    {
+      "name": "movement counters",
+      "actual": "int16_t numberOfMovesOfThePieceOnThisSquare[8][8]",
+      "purpose": "Movement history attached to a piece; updated on make and restored on undo, and consulted for special moves.",
+      "payload_bytes": 128,
+      "source_line": 24
+    },
+    {
+      "name": "occupancy masks",
+      "actual": "long long whitePieces, blackPieces",
+      "purpose": "Where each side has a piece; complements the type grid.",
+      "payload_bytes": 16,
+      "source_line": 27
+    },
+    {
+      "name": "running score totals",
+      "actual": "int engineScore, opponentScore",
+      "purpose": "Cached material-plus-piece-square contributions, from the configured engine perspective.",
+      "payload_bytes_on_current_32_bit_int_build": 8,
+      "source_line": 25
+    },
+    {
+      "name": "turn and previous move",
+      "actual": "Magic parameters turn and previousMove",
+      "purpose": "Whose choice is next and the most recent move relevant to en passant; maintained by recursive call context.",
+      "source_line": 2441
+    },
+    {
+      "name": "game-history moves",
+      "actual": "vector<int16_t> previousMoves",
+      "purpose": "Encoded history used around position construction; not a permanent vector of piece locations.",
+      "source_line": 29
+    },
+    {
+      "name": "candidate move vector",
+      "actual": "vector<int16_t> allPossibleMoves (local to Magic)",
+      "purpose": "The moves waiting to be searched at this call; it is not the board or a persistent piece vector.",
+      "source_line": 2457
+    }
+  ],
+  "original_special_state_warning": "Describe castling eligibility and en-passant information as conceptual requirements. The original Kernel uses movement counters, previousMove and board checks rather than an invented standalone castling-rights/EP flag object. A complete game also has draw/history rules handled outside this simplified search snapshot.",
+  "undo_contract": {
+    "before_make": "Save destination piece/counter, both occupancy masks, both running scores.",
+    "make": "Update board cells, movement counters, masks and scores for the encoded move.",
+    "recurse": "Pass currentMove as the child previousMove and switch turn; parent call parameters remain available.",
+    "restore": "Caller restores masks/scores; ReturnChanges restores cells/counters. Returning from recursion recovers the parent turn/previous-move context.",
+    "for_queen_grab": {
+      "source": "g4",
+      "destination": "d1",
+      "source_piece_code": 4,
+      "destination_piece_code": 14,
+      "source_counter_before": 1,
+      "destination_counter_before": 0,
+      "moving_piece_counter_after": 2
+    }
+  },
+  "pedagogical_guardrails": [
+    "Introduce the chess objective and why material can mislead before the data structures.",
+    "Define a position and the meaning of its estimate before showing how it is encoded.",
+    "Keep conceptual rule information distinct from the original code field layout.",
+    "A1-to-D4 activity comparison must not be animated as one legal move.",
+    "Do not invent a permanent piece vector; piece enumeration uses occupancy masks, and move lists are local vectors.",
+    "Show source row/column and destination row/column connecting to their actual three-bit fields; tag width is four.",
+    "The validated chess problem is explanatory, not proof this version of Mr. Bits finds it at a measured depth/time."
+  ]
+}

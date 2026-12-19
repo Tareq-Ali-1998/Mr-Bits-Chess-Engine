@@ -1,0 +1,123 @@
+{
+  "schema": "mrbits.video.narration-cues.v1",
+  "source": "episode06.storyboard.json",
+  "contract": "A new beat begins at the recorded opening words of each paragraph.",
+  "chapters": [
+    {
+      "id": "01_alarm",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Freeze the board here. Black has just",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Let's put a counter beside the board.",
+          "original_character_index": 257,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "The old kernel gave us a reason",
+          "original_character_index": 506,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "This is where version three point zero",
+          "original_character_index": 818,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "02_escape",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Black's king can step one square forward.",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Try a different board. Four pieces, Black",
+          "original_character_index": 286,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "Look at the black bishop. It can",
+          "original_character_index": 572,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "That's why, in check, this kernel keeps",
+          "original_character_index": 816,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "03_horizon",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Return to the first board, just after",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Rewind the knight. Suppose the ordinary search",
+          "original_character_index": 268,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "If it keeps looking from here, the",
+          "original_character_index": 590,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "We ran both calls on that board,",
+          "original_character_index": 915,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "04_quiet",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Why stop at all? Every new move",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Here's a test for the order of",
+          "original_character_index": 337,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "Set up the same test with the",
+          "original_character_index": 620,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "Back on our board, two pieces stepped",
+          "original_character_index": 934,
+          "trigger": "phrase_start"
+        }
+      ]
+    }
+  ]
+}

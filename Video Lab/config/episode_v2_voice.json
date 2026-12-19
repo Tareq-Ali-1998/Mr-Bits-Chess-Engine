@@ -1,0 +1,18 @@
+{
+  "choice": "Bella",
+  "audition_revision": "premade",
+  "provider": "ElevenLabs",
+  "voice_id": "hpp4J3VqNfWAUOO0d1Us",
+  "name": "Bella - Professional, Bright, Warm",
+  "state": "saved",
+  "selection_source": "Creator authorized Bella for the revised film on 2026-12-01; existing account voice verified by read-only API.",
+  "labels": {
+    "descriptive": "professional",
+    "language": "en",
+    "use_case": "informative_educational",
+    "accent": "american",
+    "gender": "female",
+    "age": "middle_aged"
+  },
+  "channel_voice_config_preserved": "config/channel_voice.json"
+}

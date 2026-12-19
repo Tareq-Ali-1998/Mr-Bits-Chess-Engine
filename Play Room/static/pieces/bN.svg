@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <title>Black knight</title>
+  <defs>
+    <linearGradient id="bN" x1="0" y1="0" x2="0.93" y2="0.47">
+      <stop stop-color="#424953"/>
+      <stop offset=".48" stop-color="#292f39"/>
+      <stop offset="1" stop-color="#181e28"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#bN)" stroke="#101720" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 79Q22 70 33 60C37 56 40 51 41 48L30 54C28 57 23 60 19 57L13 52Q10 49 13 43L21 31L23 25L33 18L33 8Q42 11 46 17Q50 12 60 12L57 19C76 25 85 41 82 63L79 79Z"/>
+    <path d="M54 21Q87 34 77 76H65Q74 42 54 21Z" fill="#0e1520" stroke="none" opacity=".66"/>
+    <path d="M42 45Q50 43 53 37C56 47 49 58 41 63Q36 67 34 75H25C28 67 39 62 43 52Z" fill="#0e1520" stroke="none" opacity=".66"/>
+    <path d="M15 47L23 49Q27 44 34 42L40 39L41 46L29 53Q24 58 20 55L14 50Z" fill="#0e1520" stroke="none" opacity=".66"/>
+    <path d="M26 32L36 24Q40 22 44 22" fill="none" stroke="#74808b" stroke-width="2.7" opacity=".77"/>
+    <path d="M40 66Q52 58 54 47" fill="none" stroke="#74808b" stroke-width="2.8" opacity=".77"/>
+    <path d="M42 39Q44 43 41 48" fill="none" stroke="#bbc6d2" stroke-width="3.15"/>
+    <path d="M49 22C61 27 68 38 68 53Q68 65 64 75" fill="none" stroke="#bbc6d2" stroke-width="3.4"/>
+    <path d="M31 32L37 29" fill="none" stroke="#ecf0ef" stroke-width="4"/>
+    <circle cx="32.7" cy="32.2" r="2.5" fill="#ecf0ef" stroke="none"/>
+    <path d="M18 46L20 44" fill="none" stroke="#d9dfe4" stroke-width="2.75"/>
+    <path d="M17 54Q22 54 24 51" fill="none" stroke="#bbc6d2" stroke-width="2.1"/>
+    <path d="M23 77Q50 75 77 77 Q82 77 82 83 L83 88Q83 91 80 91 H20Q17 91 17 88 L18 83 Q18 77 23 77Z"/>
+    <path d="M71 78.5Q79 78.5 80 83L81 89H19L19.5 86H72Q76 86 71 78.5Z" fill="#0e1520" stroke="none" opacity=".66"/>
+    <path d="M23 83Q23.5 80 27 80L68 80" fill="none" stroke="#74808b" stroke-width="2.25" opacity=".77"/>
+  </g>
+</svg>

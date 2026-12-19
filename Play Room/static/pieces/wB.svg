@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <title>White bishop</title>
+  <defs>
+    <linearGradient id="wB" x1="0" y1="0" x2="0.93" y2="0.47">
+      <stop stop-color="#fffef8"/>
+      <stop offset=".48" stop-color="#f9f9f4"/>
+      <stop offset="1" stop-color="#dce3e4"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#wB)" stroke="#202831" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M36 54H64C63 66 68 69 72 72Q76 75 73 78H27Q24 75 28 72C32 69 37 66 36 54Z"/>
+    <path d="M55 55H62C62 67 67 70 71 73L73 76H60Q58 67 55 55Z" fill="#aab8c1" stroke="none" opacity=".60"/>
+    <path d="M41 57Q41 68 34 72" fill="none" stroke="#ffffff" stroke-width="2.5" opacity=".86"/>
+    <circle cx="50" cy="14" r="6.5" stroke-width="3.35"/>
+    <path d="M50 19C44 22 26 34 26 45C26 51 31 55 36 57H64C72 54 76 48 73 40C72 36 69 33 66 30L54 42L49 37L61 25C57 22 52 19 50 19Z"/>
+    <path d="M68 36Q82 51 61 55H54C66 51 68 44 68 36Z" fill="#aab8c1" stroke="none" opacity=".60"/>
+    <path d="M33 44Q34 37 46 28" fill="none" stroke="#ffffff" stroke-width="3.3" opacity=".86"/>
+    <path d="M37 51Q50 47 63 51" fill="none" stroke="#28323b" stroke-width="2.45"/>
+    <path d="M34 56Q50 53 66 56C71 56.4 71 63.25 66 63.25Q50 61.05 34 63.25C29 63.25 29 56.4 34 56Z" stroke-width="3.25"/>
+    <path d="M35 58.7Q50 56.3 64 58.6" fill="none" stroke="#ffffff" stroke-width="1.8" opacity=".86"/>
+    <path d="M25 77Q50 75 75 77 Q80 77 80 83 L81 88Q81 91 78 91 H22Q19 91 19 88 L20 83 Q20 77 25 77Z"/>
+    <path d="M69 78.5Q77 78.5 78 83L79 89H21L21.5 86H70Q74 86 69 78.5Z" fill="#aab8c1" stroke="none" opacity=".60"/>
+    <path d="M25 83Q25.5 80 29 80L68 80" fill="none" stroke="#ffffff" stroke-width="2.25" opacity=".86"/>
+  </g>
+</svg>

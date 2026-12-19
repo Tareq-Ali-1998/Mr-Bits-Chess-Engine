@@ -1,0 +1,502 @@
+{
+  "schema": "mrbits.video.narration-cues.v1",
+  "source": "episode01-v2.storyboard.json",
+  "contract": "Match start_phrase exactly in actual synthesis text; map its first character using returned alignment. Every first beat starts at narration character0. All72 cues use phrase_start. Actuallead/tail replace draft estimates. Never crop completeutterances orpadto900seconds.",
+  "substitutions_supported": [
+    "No cue contains UCI;narration spells U C I directly."
+  ],
+  "chapters": [
+    {
+      "id": "01_decision",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Mr. Bits has a decision: should White's knight",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Watch the reply. Black's knight can jump from",
+          "original_character_index": 170,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "White can develop the other knight to c",
+          "original_character_index": 324,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "Other choices open other lines. Each reply can",
+          "original_character_index": 503,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 4,
+          "start_phrase": "Every future has a cost: find pieces, generate",
+          "original_character_index": 658,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 5,
+          "start_phrase": "Its moves fit into two bytes. Bit masks",
+          "original_character_index": 857,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "02_growth",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Keep the knight capture in view. White chooses,",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Widen the picture. Suppose every position in this",
+          "original_character_index": 165,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "Continue to six plies: seven hundred and twenty-nine",
+          "original_character_index": 356,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "The program does not hold that whole diagram",
+          "original_character_index": 530,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 4,
+          "start_phrase": "There are two questions. How much work happens",
+          "original_character_index": 692,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 5,
+          "start_phrase": "Start with the repeated work. Before asking whether",
+          "original_character_index": 876,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "03_position",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "The board is an eight-by-eight grid of byte-sized",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "That answers what is on a square. Two",
+          "original_character_index": 160,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "Here, a eight is bit zero, and h",
+          "original_character_index": 320,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "The search copies the moving side's mask. It",
+          "original_character_index": 467,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 4,
+          "start_phrase": "The live position stays unchanged during enumeration. The",
+          "original_character_index": 629,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 5,
+          "start_phrase": "These views cooperate. Occupancy cannot distinguish a rook",
+          "original_character_index": 821,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "04_move",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Package the knight capture. It needs a source",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Each coordinate ranges from zero to seven, so",
+          "original_character_index": 167,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "For f three to d four, the source",
+          "original_character_index": 347,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "Pack those fields: hexadecimal zero seven two D,",
+          "original_character_index": 486,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 4,
+          "start_phrase": "Shifts and masks recover the fields. The same",
+          "original_character_index": 654,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 5,
+          "start_phrase": "Other tags handle promotion, en passant and castling.",
+          "original_character_index": 825,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "05_tables",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Remove work that does not depend on the",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Rooks and bishops use directional rays. Queens combine",
+          "original_character_index": 168,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "A friendly piece blocks a ray before its",
+          "original_character_index": 359,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "Pawns need their own direction. Special moves need",
+          "original_character_index": 527,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 4,
+          "start_phrase": "Preparation is a memory trade. The engine keeps",
+          "original_character_index": 725,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 5,
+          "start_phrase": "Each persistent worker prepares its tables once. Fixed",
+          "original_character_index": 911,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "06_restore",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Before committing the capture, the original Kernel remembers",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Make Changes moves the knight from f three",
+          "original_character_index": 178,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "The recursive function is called Magic. It searches",
+          "original_character_index": 346,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "When the child finishes, the caller restores masks",
+          "original_character_index": 516,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 4,
+          "start_phrase": "The next candidate starts from that same parent.",
+          "original_character_index": 703,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 5,
+          "start_phrase": "Ordinary captures touch two squares. En passant touches",
+          "original_character_index": 887,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "07_score",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "The capture also shows why the engine keeps",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Move the knight: its old square contribution leaves",
+          "original_character_index": 198,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "The captured pawn leaves the opponent's total, together",
+          "original_character_index": 384,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "At an ordinary leaf, the original static score",
+          "original_character_index": 587,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 4,
+          "start_phrase": "Undo restores the running scores too. Promotions change",
+          "original_character_index": 764,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 5,
+          "start_phrase": "The score is still an estimate. A fine-looking",
+          "original_character_index": 963,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "08_recursion",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "The engine cannot choose Black's reply for Black.",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Take a candidate whose replies return three and",
+          "original_character_index": 184,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "A second candidate offers four and six. Its",
+          "original_character_index": 352,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "Magic repeats this alternating question: make a candidate,",
+          "original_character_index": 538,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 4,
+          "start_phrase": "A depth limit stops the process somewhere. At",
+          "original_character_index": 708,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 5,
+          "start_phrase": "But every reply need not always be explored.",
+          "original_character_index": 904,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "09_bounds",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Keep the root's existing value of four. Inspect",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "That branch finishes at two or lower. Another",
+          "original_character_index": 180,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "The remaining replies can be skipped. Their exact",
+          "original_character_index": 357,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "Alpha and beta carry this information through the",
+          "original_character_index": 544,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 4,
+          "start_phrase": "Now change which reply is examined first. An",
+          "original_character_index": 728,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 5,
+          "start_phrase": "That makes ordering part of the strategy. It",
+          "original_character_index": 906,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "10_order_clock",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "The original cheap heuristic uses captures, material differences,",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "For m moves, this comparison sort takes order",
+          "original_character_index": 208,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "Another path uses shallow searches to learn an",
+          "original_character_index": 384,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "Some experiments keep only a short list after",
+          "original_character_index": 562,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 4,
+          "start_phrase": "The clock adds another constraint. The original engine",
+          "original_character_index": 750,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 5,
+          "start_phrase": "Representation, ordering, pruning and deadlines share one budget.",
+          "original_character_index": 958,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "11_system",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Until now, one worker has done the thinking.",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Configured Stockfish support has a separate role. A",
+          "original_character_index": 183,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "The current worker architecture uses persistent processes connected",
+          "original_character_index": 403,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "Each worker owns its board and search state.",
+          "original_character_index": 633,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 4,
+          "start_phrase": "The configuration allows up to twenty-eight workers. Actual",
+          "original_character_index": 827,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 5,
+          "start_phrase": "Every worker still finds pieces, carries compact moves,",
+          "original_character_index": 1046,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "12_next",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Return to the knight capture. It is now",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "The grid identifies pieces. Masks locate them. Prepared",
+          "original_character_index": 158,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "Make, search and restore reuse the working position.",
+          "original_character_index": 342,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "The original custom Kernel provides that foundation. Later",
+          "original_character_index": 546,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 4,
+          "start_phrase": "Next comes the larger problem: divide root work,",
+          "original_character_index": 785,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 5,
+          "start_phrase": "For now, the position is restored. The next",
+          "original_character_index": 986,
+          "trigger": "phrase_start"
+        }
+      ]
+    }
+  ]
+}

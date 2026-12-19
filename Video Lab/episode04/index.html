@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mr. Bits · The Branch You Can Stop Searching</title>
+  <link rel="stylesheet" href="episode.css">
+</head>
+<body>
+<main>
+  <svg id="stage" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" role="img" aria-label="Animated search tree illustrating alpha-beta pruning">
+    <defs>
+      <radialGradient id="night-cyan"><stop stop-color="#11496c"/><stop offset="1" stop-color="#081329" stop-opacity="0"/></radialGradient>
+      <radialGradient id="night-violet"><stop stop-color="#392c66"/><stop offset="1" stop-color="#16172d" stop-opacity="0"/></radialGradient>
+      <linearGradient id="panel" x2=".8" y2="1"><stop stop-color="#12253d"/><stop offset="1" stop-color="#0e172c"/></linearGradient>
+      <linearGradient id="gold-backing" x2="1" y2="1"><stop stop-color="#45392a"/><stop offset="1" stop-color="#212239"/></linearGradient>
+      <linearGradient id="decision" x2="1" y2="1"><stop stop-color="#15405a"/><stop offset="1" stop-color="#182744"/></linearGradient>
+      <pattern id="night-dots" width="38" height="38" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#91c8e8" opacity=".13"/></pattern>
+      <pattern id="unsearched" width="11" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(36)"><path d="M0 0 V11" stroke="#a1b1d1" stroke-width="2" opacity=".17"/></pattern>
+      <symbol id="king" viewBox="0 0 60 70"><g stroke-linejoin="round" stroke-width="1.5" stroke="currentColor" fill="currentColor">
+        <path d="M27 3h6v7h7v6h-7v7h-6v-7h-7v-6h7z"/>
+        <path d="M18 27q4-10 12-3 10-7 13 3l-4 10H21z M23 39h14l-2 8 8 9H17l8-9z M16 56q14-4 28 0l4 7H12z"/>
+      </g></symbol>
+      <symbol id="pawn" viewBox="0 0 60 70"><g stroke-linejoin="round" stroke-width="1.5" stroke="currentColor" fill="currentColor">
+        <circle cx="30" cy="17" r="8.5"/><path d="M22 29q8-3 16 0l-1 4-3 2c0 9 4 13 10 20H16c6-6 10-13 10-20l-3-2z M16 56q14-4 28 0l4 7H12z"/>
+      </g></symbol>
+    </defs>
+    <rect width="1920" height="1080" fill="#080e20"/>
+    <ellipse cx="440" cy="672" rx="960" ry="770" fill="url(#night-cyan)" opacity=".67"/>
+    <ellipse cx="1540" cy="270" rx="1060" ry="720" fill="url(#night-violet)" opacity=".68"/>
+    <rect width="1920" height="1080" fill="url(#night-dots)"/>
+    <g id="picture"></g>
+  </svg>
+  <nav id="controls" aria-label="Animation preview">
+    <button id="play" type="button">Play animation</button>
+    <label for="scrub">Position</label><input type="range" id="scrub" min="0" max="1" step=".01" value="0">
+    <output id="time">00:00</output><select id="chapter" aria-label="Chapter"></select>
+  </nav>
+</main>
+<script src="pieces.js"></script><script src="trace.js"></script><script src="drawing.js"></script><script src="panels.js"></script><script src="source.js"></script><script src="episode.js"></script>
+</body>
+</html>

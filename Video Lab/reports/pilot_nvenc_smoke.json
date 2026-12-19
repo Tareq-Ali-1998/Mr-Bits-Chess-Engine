@@ -1,0 +1,43 @@
+{
+  "kind": "silent_visual_pilot",
+  "full_episode_complete": false,
+  "created_utc": "2026-11-30T23:24:44.049054+00:00",
+  "native_audio_generated": false,
+  "viewport": [
+    1920,
+    1080
+  ],
+  "frames": [],
+  "checks": {
+    "encoded_e2e4": true,
+    "binary_encoding": true,
+    "child_state_changed": true,
+    "parent_restored": true,
+    "pawn_returned_e2": true,
+    "deterministic_seek": true,
+    "in_transit_not_reported_restored": true,
+    "encoded_frame_count": true,
+    "encoded_duration": true
+  },
+  "source_sha256": {
+    "scripts\\render_pilot.py": "4883dc2e8d3862d4d239457438d5c89c1419aa25ba3afddd4f76d34476ed0a4e",
+    "preview\\index.html": "47254d0be1f7041dbb7b2a2976bf92b33b1e20054cea29a417cdbeaf700797c4",
+    "preview\\pilot.css": "7d4c7dfa37e78dfd7d2d475d981472c54ca0890a836f86dcec242e66ee8a6d13",
+    "preview\\pilot.js": "cd7b348ea649a97b72ece7cf945df864814e9ee2635e45d156cc38e3fd121c79"
+  },
+  "video": {
+    "file": "renders/pilot/nvenc_smoke.mp4",
+    "fps": 15,
+    "duration_seconds": 1.0,
+    "frame_count": 15,
+    "bytes": 250442,
+    "sha256": "a66e21a8425f27f094f757ede947ef30e76658e2c23fdfcbb83f8d8bb0ae9726",
+    "audio": "none; visual study",
+    "encoder": "h264_nvenc",
+    "decoded_frame_count": 15,
+    "decoded_duration_seconds": 1.0
+  },
+  "javascript_errors": [],
+  "seconds": 3.3524646000005305,
+  "passed": true
+}

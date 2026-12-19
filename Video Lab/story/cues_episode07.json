@@ -1,0 +1,123 @@
+{
+  "schema": "mrbits.video.narration-cues.v1",
+  "source": "episode07.storyboard.json",
+  "contract": "A new beat begins at the recorded opening words of each paragraph.",
+  "chapters": [
+    {
+      "id": "01_clock",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "You're playing Black. A bishop can",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Put the clock beside the board.",
+          "original_character_index": 297,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "Version three point zero starts at",
+          "original_character_index": 583,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "Return to the same board and",
+          "original_character_index": 857,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "02_iteration",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "For this experiment we gave one",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "At depth two, the bishop takes",
+          "original_character_index": 272,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "At depth four, watch the other",
+          "original_character_index": 541,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "The second pass made fifteen thousand",
+          "original_character_index": 852,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "03_forecast",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Suppose the worker has a one",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Eighty divided by twenty gives a",
+          "original_character_index": 240,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "Slide the clock to halfway through",
+          "original_character_index": 535,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "There's another reason to stop. Once",
+          "original_character_index": 839,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "04_answer",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "A forecast can be wrong. A",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "We let depth two finish. At",
+          "original_character_index": 233,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "If an earlier pass finished, its",
+          "original_character_index": 481,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 3,
+          "start_phrase": "Put the two runs side by",
+          "original_character_index": 749,
+          "trigger": "phrase_start"
+        }
+      ]
+    }
+  ]
+}

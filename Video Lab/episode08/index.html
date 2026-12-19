@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Mr. Bits · Many Workers, One Move</title>
+  <link rel="stylesheet" href="episode.css">
+</head>
+<body><main>
+<svg id="stage" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" role="img" aria-label="A recorded game splits thirty-two legal choices among twenty-eight kernel processes and returns one rook move">
+  <defs>
+    <linearGradient id="floor" x2="0.95" y2="1"><stop stop-color="#102738"/><stop offset=".60" stop-color="#0b1425"/><stop offset="1" stop-color="#201a32"/></linearGradient>
+    <linearGradient id="panel" x2="1" y2=".9"><stop stop-color="#182d43"/><stop offset="1" stop-color="#121c31"/></linearGradient>
+    <linearGradient id="ribbon" x2="1" y2=".25"><stop stop-color="#244658"/><stop offset="1" stop-color="#1a2c45"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#1c5565" stop-opacity=".44"/><stop offset="1" stop-color="#142038" stop-opacity="0"/></radialGradient>
+    <pattern id="microgrid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 H 0 V 40" fill="none" stroke="#99cdd5" stroke-opacity=".034" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#floor)"/><ellipse cx="360" cy="520" rx="1070" ry="746" fill="url(#halo)"/>
+  <rect width="1920" height="1080" fill="url(#microgrid)"/>
+  <g id="picture"></g>
+</svg>
+<nav id="controls" aria-label="Animation preview"><button type="button" id="play">Play animation</button><label for="scrub">Position</label><input type="range" id="scrub" min="0" max="1" step=".01" value="0"><output id="time">00:00</output><select id="chapter" aria-label="Chapter"></select></nav>
+</main><script src="pieces.js"></script><script src="draw.js"></script><script src="trace.js"></script><script src="story.js"></script><script src="episode.js"></script></body></html>

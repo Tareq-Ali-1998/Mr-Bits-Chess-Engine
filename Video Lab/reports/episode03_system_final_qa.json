@@ -1,0 +1,9 @@
+{
+  "state": "pass",
+  "runtime_samples": 90,
+  "page_errors": [],
+  "visible_text_overflow": [],
+  "deterministic_metadata_seeks": 18,
+  "proofs": "renders\\episode03-v1\\system-final",
+  "note": "Exact logical state seeking verified; previous raster audit documents at most1RGB-level antialias variation."
+}

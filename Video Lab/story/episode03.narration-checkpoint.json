@@ -1,0 +1,8 @@
+{
+  "chapters": [
+    {
+      "id": "01_route",
+      "narration": "White is choosing here. Black's bishop on g four points along a diagonal toward White's queen on d one. But a direction is not yet permission to reach her.\n\nA White knight occupies f three. Bishops cannot jump over pieces. For this bishop, an opposing piece could be captured on that square, but the ray must stop there.\n\nWhite plays a legal knight capture, from f three to e five. It vacates the diagonal. The route remains g four, f three, e two, d one; its occupants have changed.\n\nNow the route reaches the queen. That is a movement fact, not a recommendation. The introduction followed the dangerous reply after that tempting capture. Finding a route does not decide whether using it is wise.\n\nSearch encounters this separation repeatedly: fixed geometry, changing occupants, and rules that may depend on history or king safety. Reconstructing every route at every position would repeat work that cannot change.\n\nFollow the boundary from prepared geometry to usable moves. Knights, sliding pieces, promotion, en passant and castling will explain why a move is more than a line between two squares."
+    }
+  ]
+}

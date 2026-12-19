@@ -1,0 +1,8 @@
+{
+  "chapters": [
+    {
+      "id": "01_promise",
+      "narration": "Black's knight is about to capture on e five. After exploring White's reply, the search must try another Black candidate from exactly this position. Nothing left by the first attempt may contaminate the second.\n\nReturning a number is only half the job. The program also needs its parent position back: pieces, movement counters, occupancy masks and running scores. A correct result cannot repair a board that was restored incorrectly.\n\nFollow two moves: Black's knight from c six to e five, then White's pawn from d two to d four. We are tracing one selected legal line, not announcing the search's preferred continuation.\n\nPause at each boundary. See what changes, what waits, and what comes back. Then follow a different Black capture from the restored starting position. The comparison will make the return contract visible.\n\nThere is one working board. Ghosted earlier positions help us compare frames, but the recursive path does not keep a complete board for every future. It remembers the information needed to reverse its changes.\n\nThis is the original Kernel's manual loop: remember, make, call the child, restore, continue. Once the motion is clear, a few lines of the actual C plus plus will show exactly where each responsibility lives."
+    }
+  ]
+}

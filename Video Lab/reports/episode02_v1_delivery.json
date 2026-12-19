@@ -1,0 +1,26 @@
+{
+  "state": "complete",
+  "created_utc": "2026-12-01T15:39:00.572085+00:00",
+  "file": "renders/episode02-v1/Mr_Bits_Episode02_The_Search_That_Comes_Back_Bella_1080p.mp4",
+  "bytes": 167700353,
+  "sha256": "aa1d7144b26a6102fdb4da48c7a7a01546d7ea4f494f114764aad825e911af3e",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "decoded_frames": 29014,
+  "decoded_video_seconds": 967.13,
+  "decoded_audio_seconds": 967.1333333333333,
+  "voice_choice": "Bella",
+  "chapters": 12,
+  "caption_blocks": 265,
+  "audio_master_sha256": "540a5fb96a74dc5b80bdf05642793281bcf5291cdb5c8dbf1cea77f968d11183",
+  "silent_video_sha256": "174b6a87e20c6ce3e61b2a7ba0c4011a437a30c38dcab093ad5f0959cbec9225",
+  "checks": {
+    "full_video_decode": true,
+    "full_audio_decode": true,
+    "complete_audio_duration": true,
+    "embedded_chapters": 12,
+    "embedded_captions": 265
+  },
+  "review_note": "First complete review cut. Automated checks and inspected frames do not establish that it surpasses another film or replace a human full listen/watch."
+}

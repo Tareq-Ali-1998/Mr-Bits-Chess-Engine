@@ -1,0 +1,420 @@
+{
+  "afterEscape": {
+    "inCheck": false,
+    "legalMoves": [
+      "h1g1",
+      "h1f1",
+      "e1d1",
+      "e1f1",
+      "e1g1",
+      "a1b1",
+      "h2h3",
+      "h2h4",
+      "g2g3",
+      "g2g4",
+      "f2f3",
+      "f2f4",
+      "d2d3",
+      "d2d4",
+      "b2b3",
+      "b2b4",
+      "a2a3",
+      "a2a4",
+      "c3b5",
+      "c3d5",
+      "c3a4",
+      "c3e2",
+      "c3b1",
+      "c3d1",
+      "e5d7",
+      "e5c6",
+      "e5g6",
+      "e5c4",
+      "e5g4",
+      "e5d3",
+      "e5f3",
+      "f7e8",
+      "f7g8",
+      "f7e6",
+      "f7d5",
+      "f7c4",
+      "f7b3",
+      "f7g6",
+      "f7h5"
+    ],
+    "mateInOneMoves": [
+      "c3d5"
+    ],
+    "qBudget0": {
+      "scoreForBlack": 476,
+      "stats": {
+        "deadlineAborts": 0,
+        "heuristicOrderingCalls": 0,
+        "legalMoveBatches": 1,
+        "mates": 0,
+        "qCapHits": 1,
+        "qCheckCapHits": 0,
+        "qCutoffs": 0,
+        "qNodes": 1,
+        "regularNodes": 0,
+        "smallOrderingCalls": 0,
+        "stalemates": 0,
+        "staticEvaluations": 1
+      }
+    },
+    "qBudget1": {
+      "scoreForBlack": 225,
+      "stats": {
+        "deadlineAborts": 0,
+        "heuristicOrderingCalls": 1,
+        "legalMoveBatches": 5,
+        "mates": 0,
+        "qCapHits": 4,
+        "qCheckCapHits": 1,
+        "qCutoffs": 0,
+        "qNodes": 5,
+        "regularNodes": 0,
+        "smallOrderingCalls": 0,
+        "stalemates": 0,
+        "staticEvaluations": 5
+      }
+    },
+    "search0": {
+      "scoreForBlack": 363,
+      "stats": {
+        "deadlineAborts": 0,
+        "heuristicOrderingCalls": 13,
+        "legalMoveBatches": 38,
+        "mates": 0,
+        "qCapHits": 0,
+        "qCheckCapHits": 0,
+        "qCutoffs": 22,
+        "qNodes": 38,
+        "regularNodes": 0,
+        "smallOrderingCalls": 0,
+        "stalemates": 0,
+        "staticEvaluations": 36
+      }
+    },
+    "search1": {
+      "scoreForBlack": -999999,
+      "stats": {
+        "deadlineAborts": 0,
+        "heuristicOrderingCalls": 15,
+        "legalMoveBatches": 80,
+        "mates": 1,
+        "qCapHits": 0,
+        "qCheckCapHits": 0,
+        "qCutoffs": 61,
+        "qNodes": 79,
+        "regularNodes": 1,
+        "smallOrderingCalls": 0,
+        "stalemates": 0,
+        "staticEvaluations": 75
+      }
+    },
+    "tacticalMoves": [
+      "e1d1",
+      "c3d1",
+      "e5c6",
+      "f7g8"
+    ]
+  },
+  "checkedKing": {
+    "inCheck": true,
+    "legalMoves": [
+      "e8e7"
+    ],
+    "qBudget0": {
+      "scoreForBlack": 534,
+      "stats": {
+        "deadlineAborts": 0,
+        "heuristicOrderingCalls": 0,
+        "legalMoveBatches": 1,
+        "mates": 0,
+        "qCapHits": 1,
+        "qCheckCapHits": 1,
+        "qCutoffs": 0,
+        "qNodes": 1,
+        "regularNodes": 0,
+        "smallOrderingCalls": 0,
+        "stalemates": 0,
+        "staticEvaluations": 1
+      }
+    },
+    "qBudget1": {
+      "scoreForBlack": 476,
+      "stats": {
+        "deadlineAborts": 0,
+        "heuristicOrderingCalls": 0,
+        "legalMoveBatches": 2,
+        "mates": 0,
+        "qCapHits": 1,
+        "qCheckCapHits": 0,
+        "qCutoffs": 0,
+        "qNodes": 2,
+        "regularNodes": 0,
+        "smallOrderingCalls": 0,
+        "stalemates": 0,
+        "staticEvaluations": 1
+      }
+    },
+    "search0": {
+      "scoreForBlack": 363,
+      "stats": {
+        "deadlineAborts": 0,
+        "heuristicOrderingCalls": 13,
+        "legalMoveBatches": 39,
+        "mates": 0,
+        "qCapHits": 3,
+        "qCheckCapHits": 0,
+        "qCutoffs": 20,
+        "qNodes": 39,
+        "regularNodes": 0,
+        "smallOrderingCalls": 0,
+        "stalemates": 0,
+        "staticEvaluations": 36
+      }
+    },
+    "tacticalMoves": []
+  },
+  "historyToCheck": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "d7d6",
+    "f1c4",
+    "c8g4",
+    "b1c3",
+    "b8c6",
+    "f3e5",
+    "g4d1",
+    "c4f7"
+  ],
+  "interposition": {
+    "inCheck": true,
+    "legalMoves": [
+      "g7f8"
+    ],
+    "qBudget0": {
+      "scoreForBlack": -62,
+      "stats": {
+        "deadlineAborts": 0,
+        "heuristicOrderingCalls": 0,
+        "legalMoveBatches": 1,
+        "mates": 0,
+        "qCapHits": 1,
+        "qCheckCapHits": 1,
+        "qCutoffs": 0,
+        "qNodes": 1,
+        "regularNodes": 0,
+        "smallOrderingCalls": 0,
+        "stalemates": 0,
+        "staticEvaluations": 1
+      }
+    },
+    "qBudget1": {
+      "scoreForBlack": -69,
+      "stats": {
+        "deadlineAborts": 0,
+        "heuristicOrderingCalls": 0,
+        "legalMoveBatches": 2,
+        "mates": 0,
+        "qCapHits": 1,
+        "qCheckCapHits": 0,
+        "qCutoffs": 0,
+        "qNodes": 2,
+        "regularNodes": 0,
+        "smallOrderingCalls": 0,
+        "stalemates": 0,
+        "staticEvaluations": 1
+      }
+    },
+    "search0": {
+      "scoreForBlack": -999998,
+      "stats": {
+        "deadlineAborts": 0,
+        "heuristicOrderingCalls": 0,
+        "legalMoveBatches": 3,
+        "mates": 1,
+        "qCapHits": 0,
+        "qCheckCapHits": 0,
+        "qCutoffs": 0,
+        "qNodes": 3,
+        "regularNodes": 0,
+        "smallOrderingCalls": 0,
+        "stalemates": 0,
+        "staticEvaluations": 1
+      }
+    },
+    "tacticalMoves": []
+  },
+  "mate": {
+    "inCheck": true,
+    "legalMoves": [],
+    "qBudget0": {
+      "scoreForBlack": -1000000,
+      "stats": {
+        "deadlineAborts": 0,
+        "heuristicOrderingCalls": 0,
+        "legalMoveBatches": 1,
+        "mates": 1,
+        "qCapHits": 0,
+        "qCheckCapHits": 0,
+        "qCutoffs": 0,
+        "qNodes": 1,
+        "regularNodes": 0,
+        "smallOrderingCalls": 0,
+        "stalemates": 0,
+        "staticEvaluations": 0
+      }
+    },
+    "qBudget1": {
+      "scoreForBlack": -1000000,
+      "stats": {
+        "deadlineAborts": 0,
+        "heuristicOrderingCalls": 0,
+        "legalMoveBatches": 1,
+        "mates": 1,
+        "qCapHits": 0,
+        "qCheckCapHits": 0,
+        "qCutoffs": 0,
+        "qNodes": 1,
+        "regularNodes": 0,
+        "smallOrderingCalls": 0,
+        "stalemates": 0,
+        "staticEvaluations": 0
+      }
+    },
+    "search0": {
+      "scoreForBlack": -1000000,
+      "stats": {
+        "deadlineAborts": 0,
+        "heuristicOrderingCalls": 0,
+        "legalMoveBatches": 1,
+        "mates": 1,
+        "qCapHits": 0,
+        "qCheckCapHits": 0,
+        "qCutoffs": 0,
+        "qNodes": 1,
+        "regularNodes": 0,
+        "smallOrderingCalls": 0,
+        "stalemates": 0,
+        "staticEvaluations": 0
+      }
+    },
+    "tacticalMoves": []
+  },
+  "queenMate": {
+    "inCheck": true,
+    "legalMoves": [],
+    "qBudget0": {
+      "scoreForBlack": -1000000,
+      "stats": {
+        "deadlineAborts": 0,
+        "heuristicOrderingCalls": 0,
+        "legalMoveBatches": 1,
+        "mates": 1,
+        "qCapHits": 0,
+        "qCheckCapHits": 0,
+        "qCutoffs": 0,
+        "qNodes": 1,
+        "regularNodes": 0,
+        "smallOrderingCalls": 0,
+        "stalemates": 0,
+        "staticEvaluations": 0
+      }
+    },
+    "qBudget1": {
+      "scoreForBlack": -1000000,
+      "stats": {
+        "deadlineAborts": 0,
+        "heuristicOrderingCalls": 0,
+        "legalMoveBatches": 1,
+        "mates": 1,
+        "qCapHits": 0,
+        "qCheckCapHits": 0,
+        "qCutoffs": 0,
+        "qNodes": 1,
+        "regularNodes": 0,
+        "smallOrderingCalls": 0,
+        "stalemates": 0,
+        "staticEvaluations": 0
+      }
+    },
+    "search0": {
+      "scoreForBlack": -1000000,
+      "stats": {
+        "deadlineAborts": 0,
+        "heuristicOrderingCalls": 0,
+        "legalMoveBatches": 1,
+        "mates": 1,
+        "qCapHits": 0,
+        "qCheckCapHits": 0,
+        "qCutoffs": 0,
+        "qNodes": 1,
+        "regularNodes": 0,
+        "smallOrderingCalls": 0,
+        "stalemates": 0,
+        "staticEvaluations": 0
+      }
+    },
+    "tacticalMoves": []
+  },
+  "stalemate": {
+    "inCheck": false,
+    "legalMoves": [],
+    "qBudget0": {
+      "scoreForBlack": 0,
+      "stats": {
+        "deadlineAborts": 0,
+        "heuristicOrderingCalls": 0,
+        "legalMoveBatches": 1,
+        "mates": 0,
+        "qCapHits": 0,
+        "qCheckCapHits": 0,
+        "qCutoffs": 0,
+        "qNodes": 1,
+        "regularNodes": 0,
+        "smallOrderingCalls": 0,
+        "stalemates": 1,
+        "staticEvaluations": 0
+      }
+    },
+    "qBudget1": {
+      "scoreForBlack": 0,
+      "stats": {
+        "deadlineAborts": 0,
+        "heuristicOrderingCalls": 0,
+        "legalMoveBatches": 1,
+        "mates": 0,
+        "qCapHits": 0,
+        "qCheckCapHits": 0,
+        "qCutoffs": 0,
+        "qNodes": 1,
+        "regularNodes": 0,
+        "smallOrderingCalls": 0,
+        "stalemates": 1,
+        "staticEvaluations": 0
+      }
+    },
+    "search0": {
+      "scoreForBlack": 0,
+      "stats": {
+        "deadlineAborts": 0,
+        "heuristicOrderingCalls": 0,
+        "legalMoveBatches": 1,
+        "mates": 0,
+        "qCapHits": 0,
+        "qCheckCapHits": 0,
+        "qCutoffs": 0,
+        "qNodes": 1,
+        "regularNodes": 0,
+        "smallOrderingCalls": 0,
+        "stalemates": 1,
+        "staticEvaluations": 0
+      }
+    },
+    "tacticalMoves": []
+  }
+}

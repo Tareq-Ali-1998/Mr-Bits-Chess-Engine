@@ -1,0 +1,174 @@
+{
+  "errors": [],
+  "frames": [
+    {
+      "frame": "03-ply-clear",
+      "state": {
+        "time": 177.1282666666667,
+        "chapterId": "03_tree",
+        "chapterIndex": 2,
+        "beatIndex": 2,
+        "beatProgress": 0.8000000000000012,
+        "selectedBlackCandidates": 3,
+        "shownWhiteRepliesPerCandidate": 2,
+        "leafCount": 6,
+        "totalNodeCount": 10,
+        "allLegalMovesShown": false,
+        "pliesPerFullMove": 2,
+        "toyThirtyModel": false
+      }
+    },
+    {
+      "frame": "03-model-clear",
+      "state": {
+        "time": 202.8518666666667,
+        "chapterId": "03_tree",
+        "chapterIndex": 2,
+        "beatIndex": 4,
+        "beatProgress": 0.8000000000000008,
+        "selectedBlackCandidates": 3,
+        "shownWhiteRepliesPerCandidate": 2,
+        "leafCount": 6,
+        "totalNodeCount": 10,
+        "allLegalMovesShown": false,
+        "pliesPerFullMove": 2,
+        "toyThirtyModel": true
+      }
+    },
+    {
+      "frame": "06-attached-coordinate-pods",
+      "state": {
+        "time": 420.9997333333334,
+        "chapterId": "06_move",
+        "chapterIndex": 5,
+        "beatIndex": 3,
+        "beatProgress": 0.8000000000000014,
+        "sourceRow": 2,
+        "sourceCol": 2,
+        "destinationRow": 3,
+        "destinationCol": 4,
+        "coordinateBits": [
+          "010",
+          "010",
+          "011",
+          "100"
+        ],
+        "fieldOrderHighToLow": [
+          "tag",
+          "to_col",
+          "to_row",
+          "from_col",
+          "from_row"
+        ],
+        "encodedMove": 2258,
+        "hex": "0x08D2",
+        "bits": "0000100011010010",
+        "leadingZerosPreserved": true,
+        "coordinateBitsActuallyTravel": true
+      }
+    },
+    {
+      "frame": "06-bit-copy-in-flight",
+      "state": {
+        "time": 429.20113333333336,
+        "chapterId": "06_move",
+        "chapterIndex": 5,
+        "beatIndex": 4,
+        "beatProgress": 0.3999999999999999,
+        "sourceRow": 2,
+        "sourceCol": 2,
+        "destinationRow": 3,
+        "destinationCol": 4,
+        "coordinateBits": [
+          "010",
+          "010",
+          "011",
+          "100"
+        ],
+        "fieldOrderHighToLow": [
+          "tag",
+          "to_col",
+          "to_row",
+          "from_col",
+          "from_row"
+        ],
+        "encodedMove": 2258,
+        "hex": "0x08D2",
+        "bits": "0000100011010010",
+        "leadingZerosPreserved": true,
+        "coordinateBitsActuallyTravel": true
+      }
+    },
+    {
+      "frame": "06-packed-token",
+      "state": {
+        "time": 436.5079033333334,
+        "chapterId": "06_move",
+        "chapterIndex": 5,
+        "beatIndex": 4,
+        "beatProgress": 0.9100000000000023,
+        "sourceRow": 2,
+        "sourceCol": 2,
+        "destinationRow": 3,
+        "destinationCol": 4,
+        "coordinateBits": [
+          "010",
+          "010",
+          "011",
+          "100"
+        ],
+        "fieldOrderHighToLow": [
+          "tag",
+          "to_col",
+          "to_row",
+          "from_col",
+          "from_row"
+        ],
+        "encodedMove": 2258,
+        "hex": "0x08D2",
+        "bits": "0000100011010010",
+        "leadingZerosPreserved": true,
+        "coordinateBitsActuallyTravel": true
+      }
+    },
+    {
+      "frame": "06-decoded-move",
+      "state": {
+        "time": 451.47986666666674,
+        "chapterId": "06_move",
+        "chapterIndex": 5,
+        "beatIndex": 5,
+        "beatProgress": 0.9500000000000027,
+        "sourceRow": 2,
+        "sourceCol": 2,
+        "destinationRow": 3,
+        "destinationCol": 4,
+        "coordinateBits": [
+          "010",
+          "010",
+          "011",
+          "100"
+        ],
+        "fieldOrderHighToLow": [
+          "tag",
+          "to_col",
+          "to_row",
+          "from_col",
+          "from_row"
+        ],
+        "encodedMove": 2258,
+        "hex": "0x08D2",
+        "bits": "0000100011010010",
+        "leadingZerosPreserved": true,
+        "coordinateBitsActuallyTravel": true
+      }
+    }
+  ],
+  "source_sha256": {
+    "Video Lab\\episode-v3\\episode.css": "f7cf0954e218b3f5254a56623448d4ab3065f4678a8b9aa84937ad1312d9806e",
+    "Video Lab\\episode-v3\\episode.js": "13d25ecfe6ac4b1edc2054b4210caf1312559728fac7bc170a41e33e0304958d",
+    "Video Lab\\episode-v3\\index.html": "a6401175f89e0bc84cd1e885ab0435dc9dc3a1ec9b9daadd1b3916ee65cf383a",
+    "Video Lab\\episode-v3\\state.js": "274145af0b992b11c9664ef5fa0027dc4caa88e2c29ccbceac8f61b7aaf33a82",
+    "Video Lab\\episode-v3\\system.js": "ccaa671f2740696c72bc4f0f57f30f7d43dbee6df417fefef76322863d2395be"
+  }
+}

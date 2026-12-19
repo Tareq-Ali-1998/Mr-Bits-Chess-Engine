@@ -1,0 +1,26 @@
+{
+  "state": "complete",
+  "created_utc": "2026-12-03T01:29:43.946805+00:00",
+  "file": "renders/episode04-v1/Mr_Bits_Episode04_The_Branch_You_Can_Stop_Searching_Bella_1080p.mp4",
+  "bytes": 50684042,
+  "sha256": "e3e41592029178414b131c449f813ef12688f023d54c141bc28248e19622616a",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "decoded_frames": 17499,
+  "decoded_video_seconds": 583.3,
+  "decoded_audio_seconds": 583.3,
+  "voice_choice": "Bella",
+  "chapters": 8,
+  "caption_blocks": 172,
+  "audio_master_sha256": "f9b607f054ad3ca6699c13f3c8880feb3b0630bb651826fc7e91d21be87c9905",
+  "silent_video_sha256": "e677cf9d02b620b6f332fed4f346757670e9ccd3882f0949aed9655c083e42bd",
+  "checks": {
+    "full_video_decode": true,
+    "full_audio_decode": true,
+    "complete_audio_duration": true,
+    "embedded_chapters": 8,
+    "embedded_captions": 172
+  },
+  "review_note": "First complete review cut. Automated checks and inspected frames do not establish that it surpasses another film or replace a human full listen/watch."
+}

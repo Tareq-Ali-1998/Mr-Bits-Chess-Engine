@@ -1,0 +1,999 @@
+{
+  "schema": "mrbits.video.storyboard.v1",
+  "episode": "episode02",
+  "series_episode_number": 2,
+  "revision": "v1",
+  "title": "Mr. Bits - The Search That Comes Back",
+  "status": "Episode02 narration frozen for synthesis; no finishedfilmclaim",
+  "language": "English",
+  "narrative_person": "third person",
+  "audience": "Curious viewers following Episode01; define callframe/localvector/engine-turn when introduced",
+  "voice_status": "Bella retained",
+  "preserve_prior_episodes": true,
+  "target_duration": 913.548,
+  "timing_status": "Naturalestimateat155wpm+0.8lead/1.2tailperchapter; measuredcompleteBellautterancesdeterminetimeline,noforcedholds.",
+  "audio_contract": {
+    "voice_status": "Bellaapproved",
+    "narration_lead_seconds": 0.8,
+    "minimum_tail_seconds": 1.0,
+    "planned_tail_seconds": 1.2,
+    "never_crop_utterances": true,
+    "never_overlap_narration": true
+  },
+  "narration_word_count": 2298,
+  "chapters": [
+    {
+      "id": "01_promise",
+      "title": "The next candidate needs the same parent",
+      "start": 0,
+      "target_duration": 80.581,
+      "pause_budget": 2.0,
+      "narration": "Black's knight is about to capture on e five. After exploring White's reply, the search must try another Black candidate from exactly this position. Nothing left by the first attempt may contaminate the second.\n\nReturning a number is only half the job. The program also needs its parent position back: pieces, movement counters, occupancy masks and running scores. A correct result cannot repair a board that was restored incorrectly.\n\nFollow two moves: Black's knight from c six to e five, then White's pawn from d two to d four. We are tracing one selected legal line, not announcing the search's preferred continuation.\n\nPause at each boundary. See what changes, what waits, and what comes back. Then follow a different Black capture from the restored starting position. The comparison will make the return contract visible.\n\nThere is one working board. Ghosted earlier positions help us compare frames, but the recursive path does not keep a complete board for every future. It remembers the information needed to reverse its changes.\n\nThis is the original Kernel's manual loop: remember, make, call the child, restore, continue. Once the motion is clear, a few lines of the actual C plus plus will show exactly where each responsibility lives.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 13.961,
+          "action": "From rootBlackposition selectNc6xe5,previewWhite d2d4 andsame-parent siblingd6e5 without ranking.",
+          "onscreen": "NEXT CANDIDATE / SAME PARENT",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "Black's knight is about to capture on e"
+        },
+        {
+          "offset": 13.961,
+          "duration": 13.548,
+          "action": "Split returnedscore from recoveredposition contract; showpositionfields recoveredwhileprofiling advances.",
+          "onscreen": "A SCORE AND A RESTORED POSITION",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "Returning a number is only half the job."
+        },
+        {
+          "offset": 27.51,
+          "duration": 12.774,
+          "action": "Trace justengine2258 andWhite1822, persistentSELECTEDLINElabel.",
+          "onscreen": "SELECTED LINE: Nc6xe5 / d2d4",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "Follow two moves: Black's knight from c six",
+          "sound_effect": "whoosh",
+          "effect_progress": 0.4
+        },
+        {
+          "offset": 40.284,
+          "duration": 12.387,
+          "action": "Freeze boundaries root/engine/reply/restoredengine/restoredroot/sibling.",
+          "onscreen": "PAUSE AT EVERY CALL BOUNDARY",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "Pause at each boundary. See what changes, what"
+        },
+        {
+          "offset": 52.671,
+          "duration": 13.161,
+          "action": "Ghostedcompareboards explicitly audiencevisuals, one workingboard inworker.",
+          "onscreen": "ONE WORKING BOARD / RETURN RECORDS",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "There is one working board. Ghosted earlier positions"
+        },
+        {
+          "offset": 65.832,
+          "duration": 14.748,
+          "action": "Move data throughremember/make/call/restore responsibilities; sourceintroducedlater.",
+          "onscreen": "REMEMBER / MAKE / CALL / RESTORE",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "This is the original Kernel's manual loop: remember,"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2603
+        },
+        {
+          "file": "Video Lab/story/episode02_fixtures.json"
+        }
+      ],
+      "source_excerpt_ids": [],
+      "narration_word_count": 203,
+      "estimated_spoken_wpm": 155,
+      "narration_lead_seconds": 0.8,
+      "minimum_tail_seconds": 1.0,
+      "planned_tail_seconds": 1.2
+    },
+    {
+      "id": "02_inventory",
+      "title": "Shared position, separate unfinished work",
+      "start": 80.581,
+      "target_duration": 76.71,
+      "pause_budget": 2.0,
+      "narration": "The working position uses shared global data inside this worker: the board, movement counters, two occupancy masks and two evaluation totals. Each recursive call sees those same objects, currently describing its active position.\n\nThe calls also have their own information. Depth says how many plies remain. Turn identifies the engine's or opponent's choice. Previous move supplies context needed by move generation. Alpha and beta carry search limits.\n\nA call frame holds one invocation's parameters and locals. The parent pauses with its frame alive while the child receives its own context. Both use the shared position.\n\nA searching call builds its own candidate vector: moves waiting to be tried there. The parent keeps its unfinished list while the child builds a different list for the child position.\n\nThe restoration target is the position and its associated context. Search knowledge must progress: returned values, the best result found, bounds, candidate progress and profiling counters need not rewind with the board.\n\nThat distinction is essential. Undo a candidate's effects on the position, while preserving what searching it taught the parent. Otherwise the program would either corrupt its next branch or forget why it searched this one.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 13.574,
+          "action": "Board,counters,White/Black masks,E/Oglobals pointtooneposition.",
+          "onscreen": "SHARED POSITION GLOBALS",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "The working position uses shared global data inside"
+        },
+        {
+          "offset": 13.574,
+          "duration": 13.161,
+          "action": "Callparameters depth/turn/previousMove/alpha/beta separatedfromglobals.",
+          "onscreen": "DEPTH / TURN / PREVIOUS MOVE / BOUNDS",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "The calls also have their own information. Depth"
+        },
+        {
+          "offset": 26.735,
+          "duration": 10.839,
+          "action": "Stackparentframe pausesaschildframeenters, samepositionobject remains.",
+          "onscreen": "ONE FRAME PER ACTIVE INVOCATION",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "A call frame holds one invocation's parameters and"
+        },
+        {
+          "offset": 37.574,
+          "duration": 12.0,
+          "action": "Parentcandidatevectorandchildcandidatevector residein distinctframes withdynamicbuffers.",
+          "onscreen": "LOCAL CANDIDATE VECTORS",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "A searching call builds its own candidate vector:"
+        },
+        {
+          "offset": 49.574,
+          "duration": 12.387,
+          "action": "Returnedvalues/bounds/candidateprogress/statistics advancewhilepositionrestores.",
+          "onscreen": "RESTORE POSITION / RETAIN KNOWLEDGE",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "The restoration target is the position and its"
+        },
+        {
+          "offset": 61.961,
+          "duration": 14.748,
+          "action": "Separatepositionrestorationfromknowledgeprogress, do not rewindprofiling.",
+          "onscreen": "THE PARENT CONTINUES COHERENTLY",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "That distinction is essential. Undo a candidate's effects"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 23
+        },
+        {
+          "file": "Video Lab/story/episode02_fixtures.json"
+        }
+      ],
+      "source_excerpt_ids": [
+        "globals"
+      ],
+      "narration_word_count": 193,
+      "estimated_spoken_wpm": 155,
+      "narration_lead_seconds": 0.8,
+      "minimum_tail_seconds": 1.0,
+      "planned_tail_seconds": 1.2
+    },
+    {
+      "id": "03_save",
+      "title": "Remember what the move will overwrite",
+      "start": 157.291,
+      "target_duration": 72.065,
+      "pause_budget": 2.0,
+      "narration": "At the parent, the selected move token identifies c six as source and e five as destination. The destination contains White's knight. Before overwriting it, the loop reads that piece and its movement counter.\n\nThe ordinary move token does not contain the captured piece. Saving the destination now supplies information that would otherwise disappear when Black's knight replaces White's knight on the shared board.\n\nThe loop also copies both occupancy masks and both running scores into local variables. These are fixed-size values. It does not copy the whole board as part of this per-candidate return record.\n\nWhite's captured knight has moved twice. Black's knight on c six has moved once. The destination will also show two after the move, but those equal numbers belong to different pieces and different moments.\n\nKeep saved destination data separate from the current board. Return Changes needs the old White piece and counter while e five currently contains Black's moved knight.\n\nNow show the destination reads and six saved fields. The parent retains them across the child call, supplying a return path without another complete board.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 13.961,
+          "action": "Decode2258 destinatione5, readWhiteN11 anddestinationcounter2.",
+          "onscreen": "READ DESTINATION PIECE AND COUNTER",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "At the parent, the selected move token identifies"
+        },
+        {
+          "offset": 13.961,
+          "duration": 11.613,
+          "action": "Capturedpiece identityisreadnowbecausemoveonlyencodescoordinates/tag.",
+          "onscreen": "CAPTURED IDENTITY IS NOT IN THE MOVE",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "The ordinary move token does not contain the"
+        },
+        {
+          "offset": 25.574,
+          "duration": 12.387,
+          "action": "Save masksandE/Ototalsalongsidepiece/counter, fixedsixfieldrecord.",
+          "onscreen": "SAVE TWO MASKS AND TWO TOTALS",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "The loop also copies both occupancy masks and",
+          "sound_effect": "encode",
+          "effect_progress": 0.5
+        },
+        {
+          "offset": 37.961,
+          "duration": 13.161,
+          "action": "SourceBlackNcounter1,destWhiteNcounter2; aftercommitdestBlackNcounter2 hasdifferentowner.",
+          "onscreen": "COUNTER 2 WHITE / COUNTER 2 BLACK",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "White's captured knight has moved twice. Black's knight"
+        },
+        {
+          "offset": 51.123,
+          "duration": 10.065,
+          "action": "Keep savedWhiteN11/counter2 separatefromactiveBlackN3/counter2.",
+          "onscreen": "SAVED VALUES ARE NOT CURRENT CELLS",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "Keep saved destination data separate from the current"
+        },
+        {
+          "offset": 61.187,
+          "duration": 10.877,
+          "action": "Show exactsourceexcerpt destinationreads+savedlocals, nofullboardcopy.",
+          "onscreen": "SIX SAVED FIELDS / NO BOARD COPY",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "Now show the destination reads and six saved"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2603
+        },
+        {
+          "file": "Video Lab/story/episode02_fixtures.json"
+        }
+      ],
+      "source_excerpt_ids": [
+        "save_make_call_restore"
+      ],
+      "narration_word_count": 181,
+      "estimated_spoken_wpm": 155,
+      "narration_lead_seconds": 0.8,
+      "minimum_tail_seconds": 1.0,
+      "planned_tail_seconds": 1.2
+    },
+    {
+      "id": "04_commit",
+      "title": "MakeChanges updates the ordinary move",
+      "start": 229.356,
+      "target_duration": 71.677,
+      "pause_budget": 2.0,
+      "narration": "Make Changes decodes the token and selects the ordinary branch. Token two thousand two hundred and fifty-eight describes Black's knight capture from c six to e five.\n\nBlack's occupancy mask clears c six and sets e five. White's mask clears e five because its knight is captured. The operations toggle known bits whose meanings come from the current position.\n\nThe original function adjusts evaluation next. Black's knight changes its square contribution. The captured White knight's material and square contribution leave the opponent's total. The moving knight's material remains counted once.\n\nThen the board cells change. Black's piece code moves into e five, and c six becomes empty. The moving piece's destination counter becomes its old source counter plus one; its source counter becomes zero.\n\nInstructions execute in sequence. A mask may change before its cells change. The views must agree at the boundary when Make Changes returns.\n\nAt that boundary, the board, counters, masks and totals describe the same child position. The saved return data still describes what must be recovered. The search is ready to ask White's next question.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 11.252,
+          "action": "Decode tag0,sr2,sc2,dr3,dc4 from2258.",
+          "onscreen": "DECODE 2258 / 0x08D2",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "Make Changes decodes the token and selects the"
+        },
+        {
+          "offset": 11.252,
+          "duration": 12.387,
+          "action": "ActualBlack ordinarybranch togglesBlackbits18/28 andWhite28 forcapturedknight.",
+          "onscreen": "BLACK18 OFF / BLACK28 ON / WHITE28 OFF",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "Black's occupancy mask clears c six and sets",
+          "sound_effect": "encode",
+          "effect_progress": 0.55
+        },
+        {
+          "offset": 23.639,
+          "duration": 12.0,
+          "action": "ActualscoresBlack3810->3820,White3975->3655, commonkingconstantomitted.",
+          "onscreen": "BLACK TOTAL +10 / WHITE TOTAL -320",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "The original function adjusts evaluation next. Black's knight"
+        },
+        {
+          "offset": 35.639,
+          "duration": 13.161,
+          "action": "Thenwriteboard/counters:BlackNtoe5,c6empty,counter1->2,source0.",
+          "onscreen": "CELLS AND MOVEMENT COUNTERS CHANGE",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "Then the board cells change. Black's piece code",
+          "sound_effect": "commit",
+          "effect_progress": 0.65
+        },
+        {
+          "offset": 48.8,
+          "duration": 8.903,
+          "action": "Microstatesmaytemporarilydisagree; synchronizeallviewsafterMakeChangesreturns.",
+          "onscreen": "SEQUENTIAL INSTRUCTIONS / BOUNDARY AGREEMENT",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "Instructions execute in sequence. A mask may change"
+        },
+        {
+          "offset": 57.703,
+          "duration": 13.974,
+          "action": "EndstateS.engine withrecordrootretained, allrelevantviewsagree.",
+          "onscreen": "THE CHILD POSITION IS READY",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "At that boundary, the board, counters, masks and"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 1529
+        },
+        {
+          "file": "Video Lab/story/episode02_fixtures.json"
+        }
+      ],
+      "source_excerpt_ids": [
+        "decode",
+        "black_mask_and_score",
+        "ordinary_cells"
+      ],
+      "narration_word_count": 180,
+      "estimated_spoken_wpm": 155,
+      "narration_lead_seconds": 0.8,
+      "minimum_tail_seconds": 1.0,
+      "planned_tail_seconds": 1.2
+    },
+    {
+      "id": "05_call",
+      "title": "A child call changes the context",
+      "start": 301.033,
+      "target_duration": 75.548,
+      "pause_budget": 2.0,
+      "narration": "The parent calls Magic with one less depth, the opposite turn, the current move as previous move, and its current alpha and beta. The board is already changed; the call does not receive a new board.\n\nTurn needs careful reading. True means the engine is maximizing its score; false means the opponent is minimizing it. With this engine configured as Black, true belongs to Black's choice, not to White.\n\nOur parent has depth two and engine turn true. Its child has depth one and turn false, so White chooses there. The previous-move argument becomes the Black knight capture that just happened.\n\nThe parent remains suspended with its vector and saved return values available. The child has its own unfinished work; it does not replace the parent frame.\n\nAlpha and beta are passed by value in this signature. The child receives its bounds as local values. It returns a score; the caller will decide how that score changes its own best value and limits.\n\nThe shared board now describes the child's active position. Notice the waiting call frames beside it. Another invocation adds unfinished work, rather than another permanently stored board.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 14.735,
+          "action": "Show actualMagiccallwithdepth-1,!turn,currentMove,bounds, no boardargument.",
+          "onscreen": "Magic(depth-1,!turn,currentMove,alpha,beta)",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "The parent calls Magic with one less depth,"
+        },
+        {
+          "offset": 14.735,
+          "duration": 12.774,
+          "action": "ExplainturntrueengineMAX,falseopponentMIN whileENGINE_COLORBlackfixed.",
+          "onscreen": "TURN TRUE = ENGINE / NOT WHITE",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "Turn needs careful reading. True means the engine"
+        },
+        {
+          "offset": 27.51,
+          "duration": 12.387,
+          "action": "Root(2,true,2285),child(1,false,2258), colorlabelsBlack/White separately.",
+          "onscreen": "BLACK DEPTH2 TRUE -> WHITE DEPTH1 FALSE",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "Our parent has depth two and engine turn",
+          "sound_effect": "whoosh",
+          "effect_progress": 0.5
+        },
+        {
+          "offset": 39.897,
+          "duration": 10.065,
+          "action": "Parentlocalrecordandvectorpausedbutalive; childgetsdistinctframe.",
+          "onscreen": "PARENT FRAME WAITS",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "The parent remains suspended with its vector and"
+        },
+        {
+          "offset": 49.961,
+          "duration": 13.935,
+          "action": "Alpha/beta copiedintochildparameters, callerchangesafterreturn.",
+          "onscreen": "BOUNDS PASSED BY VALUE",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "Alpha and beta are passed by value in"
+        },
+        {
+          "offset": 63.897,
+          "duration": 11.652,
+          "action": "Oneboardservesactivechild,stackholdsdifferentunfinishedcontexts.",
+          "onscreen": "SHARED BOARD / DISTINCT CALL CONTEXTS",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "The shared board now describes the child's active"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2611
+        },
+        {
+          "file": "Video Lab/story/episode02_fixtures.json"
+        }
+      ],
+      "source_excerpt_ids": [
+        "save_make_call_restore"
+      ],
+      "narration_word_count": 190,
+      "estimated_spoken_wpm": 155,
+      "narration_lead_seconds": 0.8,
+      "minimum_tail_seconds": 1.0,
+      "planned_tail_seconds": 1.2
+    },
+    {
+      "id": "06_reply",
+      "title": "White makes a move inside that child",
+      "start": 376.581,
+      "target_duration": 75.548,
+      "pause_budget": 2.0,
+      "narration": "The White call reaches the same candidate-generation machinery. It builds its own list from the position after Black's capture. White's knight on e five is gone; Black's knight now occupies that square.\n\nFollow the pawn from d two to d four. It is one selected move in this frame's local candidate vector; the other moves remain waiting.\n\nBefore making it, this frame saves its own destination data, masks and scores. The destination is empty in this example. A quiet ordinary move still uses the same general remember-and-return structure.\n\nThe pawn leaves d two and arrives on d four. Its counter changes from zero to one. White's occupancy changes at those two squares; no Black piece is captured, so Black's occupancy stays the same.\n\nThe pawn's square contribution changes White's total. The Black knight's earlier capture is still in force. This frame's return target is the position after that capture, not the original Black parent.\n\nWhite calls Magic again: depth zero, turn true, and the pawn move as previous move. A second saved return record is waiting above it. The active board is now two moves away from our starting position.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 13.187,
+          "action": "WhiteframegeneratesmovesfromS.engine,Whitee5Nabsent,BlackNe5present.",
+          "onscreen": "WHITE GENERATES ITS OWN CANDIDATES",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "The White call reaches the same candidate-generation machinery."
+        },
+        {
+          "offset": 13.187,
+          "duration": 9.677,
+          "action": "SelectWhitepawn d2d4 fromexamplecandidates withoutactualorderingclaim.",
+          "onscreen": "SELECTED REPLY d2d4 / 1822",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "Follow the pawn from d two to d"
+        },
+        {
+          "offset": 22.865,
+          "duration": 12.0,
+          "action": "Save emptydestination0/counter0 andS.engine masks/scores inWhiterecord.",
+          "onscreen": "SAVE THE CHILD POSITION RETURN RECORD",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "Before making it, this frame saves its own"
+        },
+        {
+          "offset": 34.865,
+          "duration": 13.548,
+          "action": "Move9pawn d2d4;Whitebits51/35toggle,counter0->1;Blackmaskunchanged.",
+          "onscreen": "PAWN d2 -> d4 / COUNTER 0 -> 1",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "The pawn leaves d two and arrives on",
+          "sound_effect": "commit",
+          "effect_progress": 0.65
+        },
+        {
+          "offset": 48.413,
+          "duration": 12.0,
+          "action": "WhitePST-20->+20,opponenttotal+40;ReturntargetS.engine notroot.",
+          "onscreen": "RETURN TARGET IS AFTER Nc6xe5",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "The pawn's square contribution changes White's total. The"
+        },
+        {
+          "offset": 60.413,
+          "duration": 15.135,
+          "action": "CallBlackleafdepth0,true,1822 withtwoedge-recordsabove.",
+          "onscreen": "Magic(0,true,1822,alpha,beta)",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "White calls Magic again: depth zero, turn true,"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2457
+        },
+        {
+          "file": "Video Lab/story/episode02_fixtures.json"
+        }
+      ],
+      "source_excerpt_ids": [
+        "white_quiet_score",
+        "ordinary_cells"
+      ],
+      "narration_word_count": 190,
+      "estimated_spoken_wpm": 155,
+      "narration_lead_seconds": 0.8,
+      "minimum_tail_seconds": 1.0,
+      "planned_tail_seconds": 1.2
+    },
+    {
+      "id": "07_leaf",
+      "title": "A score returns before another move list",
+      "start": 452.129,
+      "target_duration": 74.0,
+      "pause_budget": 2.0,
+      "narration": "At depth zero, the ordinary leaf returns the maintained engine score minus the opponent score. It does not generate another candidate vector first. This line has reached its chosen horizon.\n\nThe engine is Black, so a positive result favors Black in this static estimate. The source-derived values for our selected position give positive one hundred and twenty-five centipawns: one point two five pawn units.\n\nBefore White's pawn move the estimate was positive one hundred and sixty-five. White improved its own square contribution by forty, so the Black-perspective difference fell by forty. Material did not change during that quiet move.\n\nThe displayed ledgers can omit equal king constants from both totals; the difference stays identical. This is arithmetic from the original evaluation tables, not a claim that the position is won.\n\nThe number returns to White's caller. It is one reply's leaf value. A complete White search would compare its other returned replies unless a valid cutoff or another stopping condition intervenes.\n\nDo not lift the sample leaf straight to the root. First restore the reply's effects, then let the White frame continue comparing its own candidates.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 12.413,
+          "action": "Actualdepth0guardreturnsbeforelocalcandidatevectordeclaration.",
+          "onscreen": "DEPTH ZERO / RETURN BEFORE MOVE VECTOR",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "At depth zero, the ordinary leaf returns the"
+        },
+        {
+          "offset": 12.413,
+          "duration": 13.161,
+          "action": "SourceactualMagic0returns125forS.reply, BlackPOVstaticestimate.",
+          "onscreen": "SELECTED LEAF +125cp / BLACK PERSPECTIVE",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "The engine is Black, so a positive result",
+          "sound_effect": "encode",
+          "effect_progress": 0.5
+        },
+        {
+          "offset": 25.574,
+          "duration": 13.548,
+          "action": "S.engine165->S.reply125 becauseWhitePST+40 andnomaterialchange.",
+          "onscreen": "165 - 40 = 125 / NO MATERIAL CHANGE",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "Before White's pawn move the estimate was positive"
+        },
+        {
+          "offset": 39.123,
+          "duration": 12.0,
+          "action": "NormalizeledgersbyomittingcommonKingconstant;differencesunchanged.",
+          "onscreen": "EQUAL KING CONSTANTS OMITTED",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "The displayed ledgers can omit equal king constants"
+        },
+        {
+          "offset": 51.123,
+          "duration": 12.0,
+          "action": "Markselectedleaf125, notcompleteWhitebranchorrootsearchresult.",
+          "onscreen": "ONE REPLY VALUE / NOT COMPLETE MINIMUM",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "The number returns to White's caller. It is"
+        },
+        {
+          "offset": 63.123,
+          "duration": 10.877,
+          "action": "ScoregoestoWhitecaller; do notjumprootbeforeundo-and-comparison.",
+          "onscreen": "RETURN TO WHITE FRAME FIRST",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "Do not lift the sample leaf straight to"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2452
+        },
+        {
+          "file": "Video Lab/story/episode02_fixtures.json"
+        }
+      ],
+      "source_excerpt_ids": [
+        "magic_entry_leaf"
+      ],
+      "narration_word_count": 186,
+      "estimated_spoken_wpm": 155,
+      "narration_lead_seconds": 0.8,
+      "minimum_tail_seconds": 1.0,
+      "planned_tail_seconds": 1.2
+    },
+    {
+      "id": "08_undo_reply",
+      "title": "Return to the child position",
+      "start": 526.129,
+      "target_duration": 79.419,
+      "pause_budget": 2.0,
+      "narration": "White's frame resumes after its recursive call. Its saved data refers to the position before d two to d four: Black's knight already on e five, not the original root.\n\nThe caller restores both masks and both running scores from its local saved values. This recovers the derived views for that parent position. The board cells and counters still require their separate return step.\n\nReturn Changes moves the White pawn back to d two. It restores the destination's earlier empty cell and its saved counter. The source counter is recovered from the moved piece's counter minus one.\n\nNow compare against this frame's own parent snapshot. The pawn is home, but the captured White knight has not returned. Black's knight remains on e five because undoing White's reply must not undo Black's move too.\n\nOnly after that restoration does the original loop update its current score and bound. Because this is the opponent's turn, it seeks a smaller engine-perspective value. The local candidate list still has its own progress.\n\nThat loop may explore more White replies. Our animation isolates one path to explain the mechanics; it does not substitute that path for the complete minimum returned by searching the White node.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 12.413,
+          "action": "ResumeWhiteframewithits ownS.engine rollbackrecord.",
+          "onscreen": "WHITE FRAME RESUMES",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "White's frame resumes after its recursive call. Its"
+        },
+        {
+          "offset": 12.413,
+          "duration": 13.161,
+          "action": "AssignWhite/Black masksandE/OtotalsfromWhitesavedvalues beforecellundo.",
+          "onscreen": "RESTORE THIS LEVEL MASKS AND TOTALS",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "The caller restores both masks and both running",
+          "sound_effect": "restore",
+          "effect_progress": 0.45
+        },
+        {
+          "offset": 25.574,
+          "duration": 12.774,
+          "action": "ReturnChanges ordinarysourcecounter=destcounter-1,pawnbackd2,d4empty,counter0.",
+          "onscreen": "RETURN PAWN d4 -> d2",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "Return Changes moves the White pawn back to",
+          "sound_effect": "restore",
+          "effect_progress": 0.65
+        },
+        {
+          "offset": 38.348,
+          "duration": 13.935,
+          "action": "CompareS.engine:BlackNe5stillpresent,WhitecapturedNstillabsent,onlyreplyundone.",
+          "onscreen": "BLACK KNIGHT STAYS ON e5",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "Now compare against this frame's own parent snapshot."
+        },
+        {
+          "offset": 52.284,
+          "duration": 13.548,
+          "action": "SourceupdatescurrentScore/beta AFTERpositionrestore;turnfalseMIN.",
+          "onscreen": "RESTORE THEN UPDATE CURRENT SCORE AND BETA",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "Only after that restoration does the original loop"
+        },
+        {
+          "offset": 65.832,
+          "duration": 13.587,
+          "action": "GhostotherWhitecandidates; fullWhitevalue notcomputedbythissingletrace.",
+          "onscreen": "OTHER WHITE REPLIES STILL EXIST",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "That loop may explore more White replies. Our"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2612
+        },
+        {
+          "file": "Video Lab/story/episode02_fixtures.json"
+        }
+      ],
+      "source_excerpt_ids": [
+        "return_changes",
+        "save_make_call_restore"
+      ],
+      "narration_word_count": 200,
+      "estimated_spoken_wpm": 155,
+      "narration_lead_seconds": 0.8,
+      "minimum_tail_seconds": 1.0,
+      "planned_tail_seconds": 1.2
+    },
+    {
+      "id": "09_undo_candidate",
+      "title": "Recover the original Black parent",
+      "start": 605.548,
+      "target_duration": 76.323,
+      "pause_budget": 2.0,
+      "narration": "When the White call eventually returns its result, Black's suspended frame resumes. The appropriate position at that boundary is the child after Black's knight capture, with any explored White reply already undone.\n\nBlack now restores the masks and scores saved before the knight capture. They are different saved values from White's record. The caller must use its own level's data, rather than whichever record was used most recently.\n\nReturn Changes moves Black's knight back from e five to c six. The saved White knight returns to e five with its own counter. Black's source counter returns from two to one.\n\nThe parent position now agrees across cells, counters, masks and evaluation totals. Black's local best result and bound can advance after the returned score is considered. Position restored; knowledge retained.\n\nNotice where the cutoff check appears. The original code restores first, compares the returned value, then checks whether beta is no greater than alpha. A normal cutoff therefore leaves this parent position recovered before breaking.\n\nThe next candidate need not know which descendants were visited. It needs the parent information restored by the return contract, because every sibling depends on that parent.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 13.187,
+          "action": "Whitecall eventuallyreturnsafteritswork,symbolicr/unknowncompletechildresultNOTsampleleaf125;boardatS.engine.",
+          "onscreen": "BLACK FRAME RESUMES AFTER WHITE NODE",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "When the White call eventually returns its result,"
+        },
+        {
+          "offset": 13.187,
+          "duration": 13.935,
+          "action": "UseBlackframesavedS.root globals, notWhiterecordorlast-usedrecord.",
+          "onscreen": "RESTORE THE BLACK FRAME SAVED GLOBALS",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "Black now restores the masks and scores saved",
+          "sound_effect": "restore",
+          "effect_progress": 0.45
+        },
+        {
+          "offset": 27.123,
+          "duration": 12.387,
+          "action": "ReturnBlackN e5c6/counter1 andWhiteN e5/counter2 fromsaveddestination.",
+          "onscreen": "BLACK KNIGHT BACK / WHITE KNIGHT BACK",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "Return Changes moves Black's knight back from e",
+          "sound_effect": "restore",
+          "effect_progress": 0.65
+        },
+        {
+          "offset": 39.51,
+          "duration": 11.613,
+          "action": "Rootstateequal; currentScore/alpha advanceonlyafterreturnedscoreconsidered.",
+          "onscreen": "POSITION RESTORED / KNOWLEDGE RETAINED",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "The parent position now agrees across cells, counters,"
+        },
+        {
+          "offset": 51.123,
+          "duration": 13.548,
+          "action": "Exactsourceorder restoreglobals/ReturnChanges/currentScore-boundupdate/beta<=alphabreak.",
+          "onscreen": "RESTORE -> COMPARE -> CUTOFF CHECK",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "Notice where the cutoff check appears. The original"
+        },
+        {
+          "offset": 64.671,
+          "duration": 11.652,
+          "action": "Nextsiblingseesparentwithoutneedingchildtraversalhistory.",
+          "onscreen": "EVERY SIBLING NEEDS THE SAME PARENT",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "The next candidate need not know which descendants"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2621
+        },
+        {
+          "file": "Video Lab/story/episode02_fixtures.json"
+        }
+      ],
+      "source_excerpt_ids": [
+        "save_make_call_restore",
+        "back_up_and_cutoff"
+      ],
+      "narration_word_count": 192,
+      "estimated_spoken_wpm": 155,
+      "narration_lead_seconds": 0.8,
+      "minimum_tail_seconds": 1.0,
+      "planned_tail_seconds": 1.2
+    },
+    {
+      "id": "10_sibling",
+      "title": "Another move starts from that same parent",
+      "start": 681.871,
+      "target_duration": 77.097,
+      "pause_budget": 2.0,
+      "narration": "Take another legal Black candidate: the pawn on d six captures the White knight on e five. The token differs from the knight capture, but the destination originally contains that same White knight.\n\nThis is a sibling, a different child of the same parent. The Black knight remains on c six. It must not already be on e five, and White's knight must not be missing before this attempt begins.\n\nThe loop saves the destination piece and counter again, together with the current parent masks and scores. Then Make Changes applies the pawn capture. A fresh return record belongs to this particular edge.\n\nThe pawn's square contribution changes differently from the knight's. For this position, the source-derived static estimate after the pawn capture is positive one hundred and seventy-five for Black. That is a position estimate, not the searched candidate's final value.\n\nDescendants must still be searched. Immediate static pictures cannot replace comparison of the opponent's continuations. The same procedure searches either candidate.\n\nWhen this sibling finishes, it too must return the same parent position. Reversible execution is the common rule across candidates; the returned search information is what lets the parent distinguish them.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 13.574,
+          "action": "SelectdifferentBlackmove d6e5 token2266;WhiteNinitiallystillate5.",
+          "onscreen": "SIBLING d6xe5 / 2266 / 0x08DA",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "Take another legal Black candidate: the pawn on"
+        },
+        {
+          "offset": 13.574,
+          "duration": 14.323,
+          "action": "Compareparentinvariants:BlackNc6,WhiteNe5,Blackpawnd6; nopreviouscandidateleftovers.",
+          "onscreen": "SAME PARENT / DIFFERENT CHILD",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "This is a sibling, a different child of"
+        },
+        {
+          "offset": 27.897,
+          "duration": 12.774,
+          "action": "Savefreshparentrecordthencommitpawncapture, do not reuseoverwrittenWhiterecord.",
+          "onscreen": "FRESH RETURN RECORD FOR THIS EDGE",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "The loop saves the destination piece and counter",
+          "sound_effect": "commit",
+          "effect_progress": 0.65
+        },
+        {
+          "offset": 40.671,
+          "duration": 15.097,
+          "action": "S.siblingstatic175fromauditedsource; movingpawnplacementdiffersfromknight.",
+          "onscreen": "STATIC SIBLING ESTIMATE +175cp",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "The pawn's square contribution changes differently from the"
+        },
+        {
+          "offset": 55.768,
+          "duration": 8.129,
+          "action": "Shownewsubtreewaiting, nofinalsearchwinnerfromstatic175vs165.",
+          "onscreen": "DESCENDANTS MUST STILL BE SEARCHED",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "Descendants must still be searched. Immediate static pictures"
+        },
+        {
+          "offset": 63.897,
+          "duration": 13.2,
+          "action": "UndosiblingbacktoS.root, preservecollectedsearchinformation.",
+          "onscreen": "RESTORE THE SAME PARENT AGAIN",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "When this sibling finishes, it too must return",
+          "sound_effect": "restore",
+          "effect_progress": 0.65
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2603
+        },
+        {
+          "file": "Video Lab/story/episode02_fixtures.json"
+        }
+      ],
+      "source_excerpt_ids": [
+        "save_make_call_restore"
+      ],
+      "narration_word_count": 194,
+      "estimated_spoken_wpm": 155,
+      "narration_lead_seconds": 0.8,
+      "minimum_tail_seconds": 1.0,
+      "planned_tail_seconds": 1.2
+    },
+    {
+      "id": "11_memory",
+      "title": "Keep the active path and its unfinished lists",
+      "start": 758.968,
+      "target_duration": 71.677,
+      "pause_budget": 2.0,
+      "narration": "The picture may show many visited positions, but the working board holds the current one. The active chain of calls retains return information and unfinished candidate lists for the route back.\n\nCall frames hold local variables and vector objects. A vector normally owns a separate dynamically allocated buffer for its move elements. Do not imagine every candidate token packed directly inside the call stack.\n\nAt a simplified level, live move-list memory depends on depth times the largest live candidate list, plus fixed position data and tables. It does not require a complete stored board for every visited node.\n\nThat saving is a trade. The manual protocol must restore all required position fields correctly. A quiet move, capture, cutoff and ordinary return cannot quietly disagree about what their caller will find.\n\nThe deadline guard may return zero early; the caller still restores its move. That zero is not automatically a draw. Outer time control handles incomplete iterations.\n\nProfiling counters, elapsed time and search knowledge continue forward. Not every byte rewinds. Each caller recovers the position and context needed to continue coherently.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 12.8,
+          "action": "Activecallsreturnrailpluspendingvectorsbesideoneboard, visitedghostsfade.",
+          "onscreen": "ONE WORKING BOARD / ACTIVE CALL CHAIN",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "The picture may show many visited positions, but",
+          "sound_effect": "whoosh",
+          "effect_progress": 0.45
+        },
+        {
+          "offset": 12.8,
+          "duration": 12.774,
+          "action": "Frameholds vectorobject; moveelementbuffer depictedseparate dynamicallocation.",
+          "onscreen": "VECTOR OBJECTS AND DYNAMIC MOVE BUFFERS",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "Call frames hold local variables and vector objects."
+        },
+        {
+          "offset": 25.574,
+          "duration": 13.161,
+          "action": "ConceptualmemoryO(depth*maxlivecandidatecount)+fixedstate/tables, notvisitedboardcount.",
+          "onscreen": "LIVE LISTS DEPEND ON DEPTH AND LIST SIZE",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "At a simplified level, live move-list memory depends"
+        },
+        {
+          "offset": 38.735,
+          "duration": 12.387,
+          "action": "Tradeoffmanualcorrectness; onlyordinarytwosquarecaseprovedinthistrace.",
+          "onscreen": "SAVING COPIES REQUIRES PRECISE UNDO",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "That saving is a trade. The manual protocol"
+        },
+        {
+          "offset": 51.123,
+          "duration": 10.065,
+          "action": "Sourceearlytimeoutreturn0 followedbycallerrestore; incompleteiterationshandledouterpolicy.",
+          "onscreen": "EARLY RETURN STILL MEETS CALLER RESTORE",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "The deadline guard may return zero early; the"
+        },
+        {
+          "offset": 61.187,
+          "duration": 10.49,
+          "action": "Metrics/time/knowledgeadvance, position/contextrecover; notallprogrambytesrestored.",
+          "onscreen": "POSITION REWINDS / SEARCH PROGRESS DOES NOT",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "Profiling counters, elapsed time and search knowledge continue"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2445
+        },
+        {
+          "file": "Video Lab/story/episode02_fixtures.json"
+        }
+      ],
+      "source_excerpt_ids": [
+        "magic_entry_leaf"
+      ],
+      "narration_word_count": 180,
+      "estimated_spoken_wpm": 155,
+      "narration_lead_seconds": 0.8,
+      "minimum_tail_seconds": 1.0,
+      "planned_tail_seconds": 1.2
+    },
+    {
+      "id": "12_source_loop",
+      "title": "Let the source catch up with the motion",
+      "start": 830.645,
+      "target_duration": 82.903,
+      "pause_budget": 2.0,
+      "narration": "Here is the actual source beside the completed animation. Make Changes commits the move. Magic explores the child. Four assignments restore the masks and scores; Return Changes then recovers the board cells and counters.\n\nWatch the matching source lines follow the motion. Their long names identify which caller saved each value. Beside the board, they make restoration responsibilities explicit: the caller restores global views, and Return Changes restores cells.\n\nFor the ordinary two-square moves in this episode, commitment and return perform bounded work. The full search also pays for generation, vectors, ordering and recursion. A compact update does not make the entire search constant time.\n\nThe original depth-zero leaf and bound updates belong to this implementation. Its selected-depth top-four reduction is a separate selective policy. Later legal-search and neural versions must not be silently substituted into this source trace.\n\nEn passant, castling and promotion impose additional restoration constraints. Their special cases deserve their own close inspection. The later RAII guard is another implementation with different safeguards, rather than the manual routine we just followed.\n\nThe board is back. The caller keeps what it learned. The next sibling can begin. This is the search that comes back: a returned score, a recovered parent, and one controlled path through many futures.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 13.961,
+          "action": "Use exact7lineMake/Magic/fourglobalrestores/ReturnChangesexcerpt, progressivelyhighlightoneaction.",
+          "onscreen": "ACTUAL SOURCE BESIDE THE MOTION",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "Here is the actual source beside the completed",
+          "sound_effect": "encode",
+          "effect_progress": 0.5
+        },
+        {
+          "offset": 13.961,
+          "duration": 13.548,
+          "action": "Keep originalC++names/lineprovenance, nofakealiaspresentedasactualsource.",
+          "onscreen": "ONE ACTION / ITS EXACT SOURCE LINES",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "Watch the matching source lines follow the motion."
+        },
+        {
+          "offset": 27.51,
+          "duration": 13.935,
+          "action": "Ordinaryboundedupdates vsfullsearchgeneration/vector/sort/recursioncost.",
+          "onscreen": "BOUNDED UPDATE IS NOT CONSTANT-TIME SEARCH",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "For the ordinary two-square moves in this episode,"
+        },
+        {
+          "offset": 41.445,
+          "duration": 13.161,
+          "action": "Fixeddepthstaticleafandboundsoriginal;depth6+topfourisselectivepolicy,notboundproof.",
+          "onscreen": "ORIGINAL LEAF / BOUNDS / SELECTIVE TOP FOUR",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "The original depth-zero leaf and bound updates belong"
+        },
+        {
+          "offset": 54.606,
+          "duration": 13.548,
+          "action": "SpecialEP/castle/promotionconstraintsandlaterRAIIguardidentifiedasseparatelessons.",
+          "onscreen": "SPECIAL CASES AND LATER RAII ARE SEPARATE",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "En passant, castling and promotion impose additional restoration"
+        },
+        {
+          "offset": 68.155,
+          "duration": 14.748,
+          "action": "Finalrootpositionrestored,nextsiblingready,score/knowledgecontinuesupward.",
+          "onscreen": "SCORE UPWARD / PARENT RECOVERED / NEXT SIBLING",
+          "notes": "Source-derived selected ordinary trace.125isoneleaf,notfullMagic2result415orcompletechildminimum. ENGINE_COLORBlack;turntrueengineMAX/falseopponentMIN. Originalmanualrestoration,notlaterRAII.",
+          "cue_phrase": "The board is back. The caller keeps what",
+          "sound_effect": "restore",
+          "effect_progress": 0.4
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Kernel.cpp",
+          "line": 2609
+        },
+        {
+          "file": "Video Lab/story/episode02_fixtures.json"
+        }
+      ],
+      "source_excerpt_ids": [
+        "save_make_call_restore",
+        "back_up_and_cutoff"
+      ],
+      "narration_word_count": 209,
+      "estimated_spoken_wpm": 155,
+      "narration_lead_seconds": 0.8,
+      "minimum_tail_seconds": 1.0,
+      "planned_tail_seconds": 1.2
+    }
+  ],
+  "trace_fixture_file": "story/episode02_fixtures.json",
+  "native_proof_file": "research/episode02_native_trace.json",
+  "source_excerpts_file": "story/episode02_fixtures.json",
+  "chess_fixtures": {
+    "selected_line": {
+      "moves": [
+        "c6e5",
+        "d2d4"
+      ],
+      "undo_order": [
+        "d2d4",
+        "c6e5"
+      ],
+      "sibling": "d6e5",
+      "engine_colour": "Black",
+      "turn_sequence": [
+        true,
+        false,
+        true
+      ],
+      "depth_sequence": [
+        2,
+        1,
+        0
+      ],
+      "static_sequence": [
+        -165,
+        165,
+        125
+      ],
+      "sibling_static": 175,
+      "selected_leaf125_is_full_search_result": false,
+      "full_depth2_harness_result": 415,
+      "source_file": "story/episode02_fixtures.json"
+    }
+  },
+  "code_display_contract": "Exactoriginalsourceexcerptsprogressiveaftermechanism; no inventedaliasespassedoffasoriginal; showonlylinesforcurrentvisualaction."
+}

@@ -1,0 +1,99 @@
+{
+  "schema": "mrbits.video.narration-cues.v1",
+  "source": "episode08.storyboard.json",
+  "contract": "New beats begin at the recorded opening words of each paragraph.",
+  "chapters": [
+    {
+      "id": "01_root",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "White has thirty-two legal moves.",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Engine U C I shuffles",
+          "original_character_index": 96,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "Four workers get a second",
+          "original_character_index": 179,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "02_pipes",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Each kernel is a separate",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "Down one pipe go the",
+          "original_character_index": 107,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "The answer travels back on",
+          "original_character_index": 220,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "03_clock",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "Worker five searched two moves",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "They ran together. The whole",
+          "original_character_index": 107,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "Each reply carries its request",
+          "original_character_index": 218,
+          "trigger": "phrase_start"
+        }
+      ]
+    },
+    {
+      "id": "04_choice",
+      "beats": [
+        {
+          "beat_index": 0,
+          "start_phrase": "The knight gets plus thirty-seven.",
+          "original_character_index": 0,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 1,
+          "start_phrase": "One move goes back to",
+          "original_character_index": 96,
+          "trigger": "phrase_start"
+        },
+        {
+          "beat_index": 2,
+          "start_phrase": "Where do those scores begin?",
+          "original_character_index": 154,
+          "trigger": "phrase_start"
+        }
+      ]
+    }
+  ]
+}

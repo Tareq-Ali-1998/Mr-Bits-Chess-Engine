@@ -1,0 +1,8 @@
+{
+  "chapters": [
+    {
+      "id": "01_decision",
+      "narration": "Mr. Bits is a chess engine: a program that chooses moves. Here it is choosing for Black. Black's bishop has a clear diagonal to White's queen. Should it take her?\n\nThe bishop takes the queen. That looks attractive: a queen is a powerful piece, usually valued at nine pawns. Black is now far ahead if only the captured material is counted.\n\nBut White has a reply. Its bishop captures the pawn on f seven and attacks Black's king. An attack on the king is called check. Black must answer that threat.\n\nThe king has only one legal answer: move to e seven. Then White's knight jumps from c three to d five. The king is attacked again, with no legal way to escape.\n\nThat is checkmate. The game ends; the king is not actually captured. Black still has much more material, but loses. A move cannot be judged by the piece it wins alone.\n\nRestore the position. Another candidate is Black's knight capturing White's knight on e five. It removes an attacker from that trap. Now the question is how this C plus plus engine compares such continuations."
+    }
+  ]
+}

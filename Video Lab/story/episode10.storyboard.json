@@ -1,0 +1,250 @@
+{
+  "schema": "mrbits.video.storyboard.v1",
+  "episode": "episode10",
+  "series_episode_number": 10,
+  "revision": "v1",
+  "title": "Mr. Bits - One Game, End to End",
+  "status": "Frozen for Bella narration",
+  "language": "English",
+  "narrative_person": "Third person, with direct board questions",
+  "audience": "Curious chess viewers and programmers",
+  "voice_status": "Bella retained",
+  "preserve_prior_episodes": true,
+  "target_duration": 93.92,
+  "timing_status": "Final timing follows recorded chapter audio.",
+  "audio_contract": {
+    "narration_lead_seconds": 0.45,
+    "minimum_tail_seconds": 0.35,
+    "planned_tail_seconds": 1.5,
+    "never_crop_utterances": true,
+    "never_overlap_narration": true
+  },
+  "chapters": [
+    {
+      "id": "01_game",
+      "title": "The black king returns",
+      "start": 0,
+      "target_duration": 23.28,
+      "pause_budget": 1.5,
+      "narration": "The black king steps back. Can White finish the game in one move?\n\nMr. Bits has White against Mochi Bot. Its bishop has chased the king to the edge.\n\nThe engine gets the starting position and fifty-eight half moves.\n\nThen the clock arrives. White has less than a second and a half.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 5.82,
+          "action": "Revisit the king's last step and identify the three white attackers.",
+          "onscreen": "Find the last move",
+          "cue_phrase": "The black king steps back."
+        },
+        {
+          "offset": 5.82,
+          "duration": 7.04,
+          "action": "Replay plies 55 through 58 from the recorded move history.",
+          "onscreen": "Two bishop checks",
+          "cue_phrase": "Mr. Bits has White against",
+          "sound_effect": "move",
+          "effect_progress": 0.62
+        },
+        {
+          "offset": 12.86,
+          "duration": 4.6,
+          "action": "Build the recorded move stream into the board before ply 59.",
+          "onscreen": "Fifty-eight moves lead here",
+          "cue_phrase": "The engine gets the starting"
+        },
+        {
+          "offset": 17.46,
+          "duration": 5.82,
+          "action": "Show the recorded go clocks and hold on the legal choices.",
+          "onscreen": "White has 1.42 seconds",
+          "cue_phrase": "Then the clock arrives. White"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Engine UCI.cpp",
+          "line": 505
+        },
+        {
+          "file": "lichess-bot-master/database/dashboard/server.py",
+          "line": 217
+        }
+      ],
+      "narration_word_count": 52,
+      "estimated_spoken_wpm": 148,
+      "narration_lead_seconds": 0.45,
+      "minimum_tail_seconds": 0.35,
+      "planned_tail_seconds": 1.5
+    },
+    {
+      "id": "02_split",
+      "title": "Fifty-one ways to move",
+      "start": 23.28,
+      "target_duration": 21.24,
+      "pause_budget": 1.5,
+      "narration": "White has fifty one legal moves. How do you search them all?\n\nTwenty eight workers share the moves. Each gets one or two.\n\nWorker nine compares two bishop moves. One lands on an empty square.\n\nTry that square. Black can take the bishop with the corner rook.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 5.41,
+          "action": "Animate the full set of legal roots as 51 individual tokens.",
+          "onscreen": "Fifty-one legal choices",
+          "cue_phrase": "White has fifty one legal"
+        },
+        {
+          "offset": 5.41,
+          "duration": 5.01,
+          "action": "Organize the actual assignments into a 28-worker grid.",
+          "onscreen": "A job for every root",
+          "cue_phrase": "Twenty eight workers share the",
+          "sound_effect": "encode",
+          "effect_progress": 0.66
+        },
+        {
+          "offset": 10.42,
+          "duration": 5.41,
+          "action": "Draw d6-b8 and d6-e7, matching worker nine's recorded assignment.",
+          "onscreen": "Inside worker nine",
+          "cue_phrase": "Worker nine compares two bishop"
+        },
+        {
+          "offset": 15.83,
+          "duration": 5.41,
+          "action": "Reconstruct the legal alternative 30.Bb8 Rxb8.",
+          "onscreen": "Try the empty square",
+          "cue_phrase": "Try that square. Black can"
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Engine UCI.cpp",
+          "line": 505
+        },
+        {
+          "file": "lichess-bot-master/database/dashboard/server.py",
+          "line": 217
+        }
+      ],
+      "narration_word_count": 47,
+      "estimated_spoken_wpm": 148,
+      "narration_lead_seconds": 0.45,
+      "minimum_tail_seconds": 0.35,
+      "planned_tail_seconds": 1.5
+    },
+    {
+      "id": "03_answer",
+      "title": "The answer comes back",
+      "start": 44.519999999999996,
+      "target_duration": 24.09,
+      "pause_budget": 1.5,
+      "narration": "Go back. Take the other rook instead. Now the bishop gives check.\n\nCan the king capture it? The white rook guards it from far below.\n\nThe queen covers the other four exits. Worker nine finds mate at depth two.\n\nFour deeper passes agree. In about one second, the engine sends the move. White wins.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 5.41,
+          "action": "Animate 30.Bxe7 and the adjacent checking diagonal.",
+          "onscreen": "One diagonal step",
+          "cue_phrase": "Go back. Take the other",
+          "sound_effect": "move",
+          "effect_progress": 0.32
+        },
+        {
+          "offset": 5.41,
+          "duration": 5.82,
+          "action": "Trace the protecting rook and queen's four covered squares.",
+          "onscreen": "Count the escapes",
+          "cue_phrase": "Can the king capture it?"
+        },
+        {
+          "offset": 11.23,
+          "duration": 6.23,
+          "action": "Show five completed depth rows and the returned move at each depth.",
+          "onscreen": "Five passes agree",
+          "cue_phrase": "The queen covers the other"
+        },
+        {
+          "offset": 17.46,
+          "duration": 6.63,
+          "action": "Follow the logged UCI reply and successful game submission to the result.",
+          "onscreen": "One answer on the wire",
+          "cue_phrase": "Four deeper passes agree. In",
+          "sound_effect": "transition",
+          "effect_progress": 0.86
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Engine UCI.cpp",
+          "line": 505
+        },
+        {
+          "file": "lichess-bot-master/database/dashboard/server.py",
+          "line": 217
+        }
+      ],
+      "narration_word_count": 54,
+      "estimated_spoken_wpm": 148,
+      "narration_lead_seconds": 0.45,
+      "minimum_tail_seconds": 0.35,
+      "planned_tail_seconds": 1.5
+    },
+    {
+      "id": "04_receipt",
+      "title": "Read the receipt",
+      "start": 68.61,
+      "target_duration": 25.31,
+      "pause_budget": 1.5,
+      "narration": "Open this game in the dashboard. Select ply fifty nine.\n\nOpen worker nine. Its two assigned moves and its winning score are there.\n\nThe database kept the search. The game log kept the moves and the result.\n\nWatch it once more. The queen closes the exits. The rook guards the bishop. One step by the bishop ends the game.",
+      "visual_beats": [
+        {
+          "offset": 0,
+          "duration": 4.6,
+          "action": "Translate game and ply identity into the actual move inspector fields.",
+          "onscreen": "Open the move inspector",
+          "cue_phrase": "Open this game in the"
+        },
+        {
+          "offset": 4.6,
+          "duration": 5.01,
+          "action": "Reveal the assigned roots, five depths and two candidate rows.",
+          "onscreen": "Follow the database rows",
+          "cue_phrase": "Open worker nine. Its two"
+        },
+        {
+          "offset": 9.61,
+          "duration": 6.23,
+          "action": "Connect the engine telemetry and game log by game ID and chosen move.",
+          "onscreen": "Two records, one game",
+          "cue_phrase": "The database kept the search."
+        },
+        {
+          "offset": 15.84,
+          "duration": 9.47,
+          "action": "Stage the final position by the three pieces' distinct contributions, then hold on mate.",
+          "onscreen": "The move that ends the game",
+          "cue_phrase": "Watch it once more. The",
+          "sound_effect": "move",
+          "effect_progress": 0.75
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "lichess-bot-master/engines/Engine UCI.cpp",
+          "line": 505
+        },
+        {
+          "file": "lichess-bot-master/database/dashboard/server.py",
+          "line": 217
+        }
+      ],
+      "narration_word_count": 59,
+      "estimated_spoken_wpm": 148,
+      "narration_lead_seconds": 0.45,
+      "minimum_tail_seconds": 0.35,
+      "planned_tail_seconds": 1.5
+    }
+  ],
+  "audit": "research/EPISODE_10_ENGINE_AUDIT.md",
+  "native_trace": "research/episode10_game_trace.json",
+  "narration_word_count": 212,
+  "narration_characters": 1154
+}

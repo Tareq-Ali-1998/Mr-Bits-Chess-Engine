@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="mrbits-source" content="1:a202ae3727c95077d8c63c56ab528c33bd7fc58d591fdc72f18890b53a87669f">
+<title>EPISODE_08_ENGINE_AUDIT.md</title>
+<style>
+
+body{font-family:Segoe UI,Arial,sans-serif;font-size:15px;line-height:1.65;
+  color:#243247;background:white;max-width:1100px;margin:2rem auto;padding:0 26px;
+  overflow-wrap:break-word}
+h1,h2,h3,h4{line-height:1.3}h1,h2{color:#2354a5}
+a{color:#2563eb}table{border-collapse:collapse;max-width:100%;margin:1em 0}
+th,td{border:1px solid #cbd5e1;padding:.45em .65em;text-align:left;vertical-align:top}
+th{background:#edf3fc}blockquote{border-left:4px solid #60a5fa;margin:1em 0;
+  padding:.2em 1em;background:#eff6ff}pre{padding:1em;overflow:auto;background:#f3f5f8;
+  border-radius:6px;line-height:1.45}code{font-family:Consolas,monospace;font-size:.9em}
+img{max-width:100%}pre code{font-size:inherit}.mermaid{background:transparent}
+@media print{body{max-width:none;margin:0;font-size:10.5pt}h1,h2,h3{break-after:avoid}
+  pre,blockquote{break-inside:avoid}a{color:inherit}}
+
+pre { line-height: 125%; }
+td.linenos .normal { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+span.linenos { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+td.linenos .special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+pre .hll { background-color: #ffffcc }
+pre { background: #f8f8f8; }
+pre .c { color: #3D7B7B; font-style: italic } /* Comment */
+pre .err { border: 1px solid #F00 } /* Error */
+pre .k { color: #008000; font-weight: bold } /* Keyword */
+pre .o { color: #666 } /* Operator */
+pre .ch { color: #3D7B7B; font-style: italic } /* Comment.Hashbang */
+pre .cm { color: #3D7B7B; font-style: italic } /* Comment.Multiline */
+pre .cp { color: #9C6500 } /* Comment.Preproc */
+pre .cpf { color: #3D7B7B; font-style: italic } /* Comment.PreprocFile */
+pre .c1 { color: #3D7B7B; font-style: italic } /* Comment.Single */
+pre .cs { color: #3D7B7B; font-style: italic } /* Comment.Special */
+pre .gd { color: #A00000 } /* Generic.Deleted */
+pre .ge { font-style: italic } /* Generic.Emph */
+pre .ges { font-weight: bold; font-style: italic } /* Generic.EmphStrong */
+pre .gr { color: #E40000 } /* Generic.Error */
+pre .gh { color: #000080; font-weight: bold } /* Generic.Heading */
+pre .gi { color: #008400 } /* Generic.Inserted */
+pre .go { color: #717171 } /* Generic.Output */
+pre .gp { color: #000080; font-weight: bold } /* Generic.Prompt */
+pre .gs { font-weight: bold } /* Generic.Strong */
+pre .gu { color: #800080; font-weight: bold } /* Generic.Subheading */
+pre .gt { color: #04D } /* Generic.Traceback */
+pre .kc { color: #008000; font-weight: bold } /* Keyword.Constant */
+pre .kd { color: #008000; font-weight: bold } /* Keyword.Declaration */
+pre .kn { color: #008000; font-weight: bold } /* Keyword.Namespace */
+pre .kp { color: #008000 } /* Keyword.Pseudo */
+pre .kr { color: #008000; font-weight: bold } /* Keyword.Reserved */
+pre .kt { color: #B00040 } /* Keyword.Type */
+pre .m { color: #666 } /* Literal.Number */
+pre .s { color: #BA2121 } /* Literal.String */
+pre .na { color: #687822 } /* Name.Attribute */
+pre .nb { color: #008000 } /* Name.Builtin */
+pre .nc { color: #00F; font-weight: bold } /* Name.Class */
+pre .no { color: #800 } /* Name.Constant */
+pre .nd { color: #A2F } /* Name.Decorator */
+pre .ni { color: #717171; font-weight: bold } /* Name.Entity */
+pre .ne { color: #CB3F38; font-weight: bold } /* Name.Exception */
+pre .nf { color: #00F } /* Name.Function */
+pre .nl { color: #767600 } /* Name.Label */
+pre .nn { color: #00F; font-weight: bold } /* Name.Namespace */
+pre .nt { color: #008000; font-weight: bold } /* Name.Tag */
+pre .nv { color: #19177C } /* Name.Variable */
+pre .ow { color: #A2F; font-weight: bold } /* Operator.Word */
+pre .w { color: #BBB } /* Text.Whitespace */
+pre .mb { color: #666 } /* Literal.Number.Bin */
+pre .mf { color: #666 } /* Literal.Number.Float */
+pre .mh { color: #666 } /* Literal.Number.Hex */
+pre .mi { color: #666 } /* Literal.Number.Integer */
+pre .mo { color: #666 } /* Literal.Number.Oct */
+pre .sa { color: #BA2121 } /* Literal.String.Affix */
+pre .sb { color: #BA2121 } /* Literal.String.Backtick */
+pre .sc { color: #BA2121 } /* Literal.String.Char */
+pre .dl { color: #BA2121 } /* Literal.String.Delimiter */
+pre .sd { color: #BA2121; font-style: italic } /* Literal.String.Doc */
+pre .s2 { color: #BA2121 } /* Literal.String.Double */
+pre .se { color: #AA5D1F; font-weight: bold } /* Literal.String.Escape */
+pre .sh { color: #BA2121 } /* Literal.String.Heredoc */
+pre .si { color: #A45A77; font-weight: bold } /* Literal.String.Interpol */
+pre .sx { color: #008000 } /* Literal.String.Other */
+pre .sr { color: #A45A77 } /* Literal.String.Regex */
+pre .s1 { color: #BA2121 } /* Literal.String.Single */
+pre .ss { color: #19177C } /* Literal.String.Symbol */
+pre .bp { color: #008000 } /* Name.Builtin.Pseudo */
+pre .fm { color: #00F } /* Name.Function.Magic */
+pre .vc { color: #19177C } /* Name.Variable.Class */
+pre .vg { color: #19177C } /* Name.Variable.Global */
+pre .vi { color: #19177C } /* Name.Variable.Instance */
+pre .vm { color: #19177C } /* Name.Variable.Magic */
+pre .il { color: #666 } /* Literal.Number.Integer.Long */
+</style>
+</head>
+<body>
+<h1 id="-episode-8--a-worker-decision-you-can-replay">♜ Episode 8 · A worker decision you can replay</h1>
+<p><strong>Game KxiWm83F, White’s ninth move, kernel v3.0.</strong> The archived coordinator sent <code>bestmove f1e1</code>. Its database records 32 legal candidates, 28 worker replies and a peak score of +43 centipawns. The film reconstructs this decision from the move history and the recorded assignments. <a href="../WATCH_EPISODE_08.html">Watch Episode 8</a> · <a href="episode08_worker_trace.json">Read the full recorded fixture</a></p>
+<h2 id="-rebuild-the-board">♟️ Rebuild the board</h2>
+<p>Play <strong>1. e4 e5 2. Nf3 Nf6 3. Nxe5 Qe7 4. d4 d6 5. Nf3 Qxe4+ 6. Be2 Bf5 7. Na3 Nc6 8. O-O O-O-O</strong>. Both sides have castled. The white rook on f1 can slide to e1, placing it on the same file as Black’s queen on e4. White’s bishop on e2 still stands between them. The bishop has a route to b5 along d3 and c4. <a href="episode08_worker_trace.json">Game history and starting diagram</a></p>
+<pre><code class="language-text">2kr1b1r/ppp2ppp/2np1n2/5b2/3Pq3/N4N2/PPP1BPPP/R1BQ1RK1 w - - 6 9
+</code></pre>
+<p>The local UCI log contains the first 16 plies in one <code>position startpos moves</code> line. Two lines later comes the reply. The read-only verifier replays those plies with python-chess, checks the side to move and checks the union of every worker’s assignment against every legal move on the resulting board. Every candidate occurs once. <a href="../scripts/verify_episode08_workers.py">Verification script</a></p>
+<h2 id="-how-engine-uci-assigns-the-work">🟦 How Engine UCI assigns the work</h2>
+<p>The current coordinator configures <strong>28</strong> workers. On the kernel path it asks the persistent Stockfish helper for the legal moves with <code>go perft 1</code>. For a position requiring search, it limits the worker count by the configured maximum, available workers and legal moves. It shuffles the candidates and assigns one per slot cyclically. The counter starts at one, so when all 28 slots are available the first card goes to worker 02. In this game, workers <strong>02 through 05</strong> each received two moves. The other 24 each received one. <a href="../../lichess-bot-master/engines/Engine%20UCI.cpp">Coordinator</a> · <a href="../../lichess-bot-master/engines/Chess%20State.hpp">Assignment and score selection</a> · <a href="../../lichess-bot-master/engines/Stockfish%20Handler.hpp">Legal-move query</a></p>
+<p>The input pipe takes a newline-delimited JSON search request. Each worker gets the game history, engine colour, time allowance, its own candidate list and a request identifier. A persistent kernel rebuilds the board for each search and checks its supplied roots against the legal roots after replay. Each child has a separate output pipe. A dedicated thread in Engine UCI reads that child’s messages. The arrows in the film show the actual directions of travel. <a href="../../lichess-bot-master/engines/Kernel%20Workers.hpp">Worker process and reader thread</a> · <a href="../../lichess-bot-master/engines/Kernels/v3.0/Kernel-v3.0.cpp">v3.0 replay and result contract</a></p>
+<h2 id="-read-the-clocks-and-scores">🟨 Read the clocks and scores</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align:right">Worker</th>
+<th>Assigned roots</th>
+<th>Reported move</th>
+<th style="text-align:right">Final depth</th>
+<th style="text-align:right">Search time</th>
+<th style="text-align:right">Score for White</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">05</td>
+<td>Bb5, Re1</td>
+<td>Re1</td>
+<td style="text-align:right">6</td>
+<td style="text-align:right">6.425 s</td>
+<td style="text-align:right">+43 cp</td>
+</tr>
+<tr>
+<td style="text-align:right">22</td>
+<td>Ng5</td>
+<td>Ng5</td>
+<td style="text-align:right">6</td>
+<td style="text-align:right">4.424 s</td>
+<td style="text-align:right">+37 cp</td>
+</tr>
+<tr>
+<td style="text-align:right">03</td>
+<td>Ne5, h3</td>
+<td>h3</td>
+<td style="text-align:right">6</td>
+<td style="text-align:right">5.833 s</td>
+<td style="text-align:right">+33 cp</td>
+</tr>
+<tr>
+<td style="text-align:right">16</td>
+<td>Bd3</td>
+<td>Bd3</td>
+<td style="text-align:right">8</td>
+<td style="text-align:right">22.090 s</td>
+<td style="text-align:right">+27 cp</td>
+</tr>
+<tr>
+<td style="text-align:right">01</td>
+<td>Bh6</td>
+<td>Bh6</td>
+<td style="text-align:right">8</td>
+<td style="text-align:right">56.116 s</td>
+<td style="text-align:right">−177 cp</td>
+</tr>
+</tbody>
+</table>
+<p>The first four rows are the highest-scoring worker answers. Worker 01 illustrates the longest search in this pool. Each worker had a <strong>92-second allowance</strong>. The engine measured <strong>56.1163331 seconds</strong> around the worker-pool call and <strong>56.1191113 seconds</strong> from the UCI search command until just before sending the result. The common baseline on the bar chart makes the individual durations comparable. SQLite records elapsed search times there. It does not supply their exact wall-clock start instants. <a href="episode08_worker_trace.json">All 28 worker records and coordinator clocks</a></p>
+<p>The pool matches each result or error to an outstanding request ID. The coordinator accepts a successful result when the move is in that worker’s own list and the score is an integer. It sorts accepted <code>(score, move)</code> pairs in descending order. Equal scores therefore use the descending coordinate string as a tiebreaker. All 28 answers passed in this example. With no usable answer, the current code requests a depth-14 Stockfish fallback. The stale reply in the diagram is a teaching example with illustrative IDs 41 and 42. <a href="../../lichess-bot-master/engines/Kernel%20Workers.hpp">Pool response handling</a> · <a href="../../lichess-bot-master/engines/Chess%20State.hpp">Decision rule and fallback</a></p>
+<p>The <strong>+43</strong> is the worker’s completed search score. The board-to-network sketch at the end introduces the next episode. Reproducing the recorded number would also require the search, its evaluation policy and the historical build. The log establishes which move the engine actually sent. <a href="episode08_worker_trace.json">Recorded build identifier and winner</a></p>
+<h2 id="-check-the-fixture-locally">🔎 Check the fixture locally</h2>
+<p>From the workspace root, use a Python environment containing python-chess and a checkout with the archived log and game database.</p>
+<pre><code class="language-powershell"><span class="n">python</span> <span class="s2">&quot;Video Lab/scripts/verify_episode08_workers.py&quot;</span>
+</code></pre>
+<p>This checks both the reader’s JSON and the animation’s compact copy against the same evidence. The public-facing fixture contains the moves, statistics and engine build identifier needed for this one decision. <a href="../episode08/trace.js">Frozen animation data</a></p>
+</body>
+</html>

@@ -1,0 +1,49 @@
+{
+  "state": "pass",
+  "completed_episodes": 2,
+  "desktop": {
+    "cards": 2,
+    "images": [
+      {
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "overflow": false,
+    "links": [
+      "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE.html",
+      "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE.html",
+      "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE.html",
+      "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode01-v3/Mr_Bits_What_Makes_A_Move_Good_Bella_V3_1080p.mp4",
+      "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_02.html",
+      "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_02.html",
+      "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_02.html",
+      "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/renders/episode02-v1/Mr_Bits_Episode02_The_Search_That_Comes_Back_Bella_1080p.mp4",
+      "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_V1.html",
+      "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_V2.html",
+      "file:///C:/Users/tareq/Desktop/Mr_Bits/Video%20Lab/WATCH_EPISODE_V3.html"
+    ]
+  },
+  "mobile": {
+    "overflow": false,
+    "cards": 2
+  },
+  "resolved_local_links": [
+    "WATCH_EPISODE.html",
+    "WATCH_EPISODE.html",
+    "WATCH_EPISODE.html",
+    "renders\\episode01-v3\\Mr_Bits_What_Makes_A_Move_Good_Bella_V3_1080p.mp4",
+    "WATCH_EPISODE_02.html",
+    "WATCH_EPISODE_02.html",
+    "WATCH_EPISODE_02.html",
+    "renders\\episode02-v1\\Mr_Bits_Episode02_The_Search_That_Comes_Back_Bella_1080p.mp4",
+    "WATCH_EPISODE_V1.html",
+    "WATCH_EPISODE_V2.html",
+    "WATCH_EPISODE_V3.html"
+  ],
+  "intro_preserved": true
+}

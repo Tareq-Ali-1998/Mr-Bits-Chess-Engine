@@ -1,0 +1,29 @@
+{
+  "revision": "episode03-v1",
+  "note": "Physical arrivals and inspection effects follow measured narration and source-verified scene motions. Complete narration is retained.",
+  "chapters": {
+    "01_route": {"2": {"effect_progress": 0.435}},
+    "04_rays": {
+      "2": {"sound_effect": "commit", "effect_progress": 0.46},
+      "4": {"sound_effect": "commit", "effect_progress": 0.46}
+    },
+    "06_promotion": {
+      "0": {"sound_effect": "commit", "effect_progress": 0.59},
+      "2": {"effect_progress": 0.59},
+      "4": {"effect_progress": 0.46}
+    },
+    "07_enpassant": {"2": {"effect_progress": 0.31}, "4": {"effect_progress": 0.30}},
+    "08_ep_safety": {
+      "2": {"sound_effect": [{"asset": "commit", "effect_progress": 0.28, "gain_db": -4}]},
+      "4": {"effect_progress": 0.15}
+    },
+    "09_castling": {"1": {"effect_progress": 0.34}, "4": {"effect_progress": 0.34}},
+    "10_castle_safety": {
+      "2": {"effect_progress": 0.15},
+      "4": {"sound_effect": [{"asset": "commit", "effect_progress": 0.67, "gain_db": -2}]}
+    },
+    "11_legality": {"2": {"effect_progress": 0.84}},
+    "12_restore": {"2": {"effect_progress": 0.50}, "3": {"effect_progress": 0.34}},
+    "13_source": {"5": {"effect_progress": 0.12}}
+  }
+}

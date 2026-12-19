@@ -1,0 +1,22 @@
+{
+  "id": "episode01-v2",
+  "storyboard": "story/episode01-v2.narration-checkpoint.json",
+  "cues": "story/narration_cues_v2.json",
+  "voice": "config/episode_v2_voice.json",
+  "narration_root": "audio/generated/episode01/Bella-v2",
+  "output_root": "renders/episode01-v2",
+  "scene": "episode-v2/index.html",
+  "output_stem": "Mr_Bits_One_Capture_Many_Futures_Bella_V2_1080p",
+  "model": "eleven_multilingual_v2",
+  "voice_settings": {
+    "stability": 0.58,
+    "similarity_boost": 0.85,
+    "style": 0.2,
+    "use_speaker_boost": true,
+    "speed": 1.0
+  },
+  "pad_to_target": false,
+  "lead_seconds": 0.45,
+  "end_card_hold_seconds": 5,
+  "reports_prefix": "episode01_v2"
+}

@@ -1,0 +1,112 @@
+{
+  "episodes": [
+    {
+      "number": 1,
+      "profile": "config/episode_v3.json",
+      "title": "What Makes a Move Good?",
+      "nav_title": "Introduction",
+      "watch_page": "WATCH_EPISODE.html",
+      "reader_script": "story/EPISODE_01_V3_SCRIPT.html",
+      "reader_audit": "research/ENGINE_FACTS.html",
+      "summary": "The introduction: a chess decision becomes compact data, reversible work and cooperating searches."
+    },
+    {
+      "number": 2,
+      "profile": "config/episode02_v1.json",
+      "title": "The Search That Comes Back",
+      "nav_title": "The Search That Comes Back",
+      "watch_page": "WATCH_EPISODE_02.html",
+      "reader_script": "story/EPISODE_02_SCRIPT.html",
+      "reader_audit": "research/EPISODE_02_ENGINE_AUDIT.html",
+      "summary": "Follow one selected line through the original C++: saved fields, recursive calls, exact restoration and the next sibling."
+    },
+    {
+      "number": 3,
+      "profile": "config/episode03_v1.json",
+      "title": "The Rules Behind Every Move",
+      "nav_title": "The Rules Behind Every Move",
+      "watch_page": "WATCH_EPISODE_03.html",
+      "reader_script": "story/EPISODE_03_SCRIPT.html",
+      "reader_audit": "research/EPISODE_03_ENGINE_AUDIT.html",
+      "summary": "Trace prepared geometry through blockers, history, promotion, en passant, castling and king safety.",
+      "pending_until_delivered": true
+    },
+    {
+      "number": 4,
+      "profile": "config/episode04_v1.json",
+      "title": "The Branch You Can Stop Searching",
+      "nav_title": "The Branch You Can Stop Searching",
+      "watch_page": "WATCH_EPISODE_04.html",
+      "reader_script": "story/EPISODE_04_SCRIPT.html",
+      "reader_audit": "research/EPISODE_04_ENGINE_AUDIT.html",
+      "summary": "Try the six-leaf puzzle, then watch the original C++ kernel find the same move in 43 leaf evaluations instead of 109.",
+      "pending_until_delivered": true
+    },
+    {
+      "number": 5,
+      "profile": "config/episode05_v1.json",
+      "title": "Which Move Goes First?",
+      "nav_title": "Which Move Goes First?",
+      "watch_page": "WATCH_EPISODE_05.html",
+      "reader_script": "story/EPISODE_05_SCRIPT.html",
+      "reader_audit": "research/EPISODE_05_ENGINE_AUDIT.html",
+      "summary": "Black has two ways to take a knight. Follow the capture that climbs from eighth to second, then count what the preview cost.",
+      "pending_until_delivered": true
+    },
+    {
+      "number": 6,
+      "profile": "config/episode06_v1.json",
+      "title": "The Only Legal Reply",
+      "nav_title": "The Only Legal Reply",
+      "watch_page": "WATCH_EPISODE_06.html",
+      "reader_script": "story/EPISODE_06_SCRIPT.html",
+      "reader_audit": "research/EPISODE_06_ENGINE_AUDIT.html",
+      "summary": "Find the escape from check at the edge of the search, then see why one more ordinary ply changes what kernel v3.0 can see.",
+      "pending_until_delivered": true
+    },
+    {
+      "number": 7,
+      "profile": "config/episode07_v1.json",
+      "title": "One More Depth?",
+      "nav_title": "One More Depth?",
+      "watch_page": "WATCH_EPISODE_07.html",
+      "reader_script": "story/EPISODE_07_SCRIPT.html",
+      "reader_audit": "research/EPISODE_07_ENGINE_AUDIT.html",
+      "summary": "Make the clock decision yourself. Follow a v3.0 worker through successive depths and see which move survives an interrupted search.",
+      "pending_until_delivered": true
+    },
+    {
+      "number": 8,
+      "profile": "config/episode08_v1.json",
+      "title": "Many Workers, One Move",
+      "nav_title": "Many Workers, One Move",
+      "watch_page": "WATCH_EPISODE_08.html",
+      "reader_script": "story/EPISODE_08_SCRIPT.html",
+      "reader_audit": "research/EPISODE_08_ENGINE_AUDIT.html",
+      "summary": "Follow 32 legal moves into 28 workers. Two roots cost one worker six seconds, while a single root keeps another busy for 56.",
+      "pending_until_delivered": true
+    },
+    {
+      "number": 9,
+      "profile": "config/episode09_v1.json",
+      "title": "What a Position Is Worth",
+      "nav_title": "What a Position Is Worth",
+      "watch_page": "WATCH_EPISODE_09.html",
+      "reader_script": "story/EPISODE_09_SCRIPT.html",
+      "reader_audit": "research/EPISODE_09_ENGINE_AUDIT.html",
+      "summary": "Play the king move and the rook move on the same board. Compare each network?s score with the depth-46 search, then see what hard pruning would discard.",
+      "pending_until_delivered": true
+    },
+    {
+      "number": 10,
+      "profile": "config/episode10_v1.json",
+      "title": "One Game, End to End",
+      "nav_title": "One Game, End to End",
+      "watch_page": "WATCH_EPISODE_10.html",
+      "reader_script": "story/EPISODE_10_SCRIPT.html",
+      "reader_audit": "research/EPISODE_10_ENGINE_AUDIT.html",
+      "summary": "White has 1.42 seconds on its clock. Try worker nine?s two bishop moves in a recorded bullet game, then follow the winning move through the engine and into the result.",
+      "pending_until_delivered": true
+    }
+  ]
+}

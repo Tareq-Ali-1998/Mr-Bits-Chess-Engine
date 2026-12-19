@@ -1,0 +1,64 @@
+{
+  "state": "pass",
+  "assets_decode_checks": [
+    {
+      "asset": "commit",
+      "decoded_seconds": 0.8,
+      "trimmed_seconds": 0.684,
+      "original_samples": 38400,
+      "original_onset_seconds": 0.121,
+      "leading_samples_trimmed": 5568,
+      "onset_after_trim_seconds": 0.005,
+      "onset_detection": "1 ms RMS; three consecutive windows above relative/absolute threshold",
+      "note": "Objective onset estimate, not a human listening assessment of a transient's perceived impact."
+    },
+    {
+      "asset": "transition",
+      "decoded_seconds": 0.88,
+      "trimmed_seconds": 0.798,
+      "original_samples": 42240,
+      "original_onset_seconds": 0.087,
+      "leading_samples_trimmed": 3936,
+      "onset_after_trim_seconds": 0.005,
+      "onset_detection": "1 ms RMS; three consecutive windows above relative/absolute threshold",
+      "note": "Objective onset estimate, not a human listening assessment of a transient's perceived impact."
+    },
+    {
+      "asset": "encode",
+      "decoded_seconds": 1.0,
+      "trimmed_seconds": 1.0,
+      "original_samples": 48000,
+      "original_onset_seconds": 0.0,
+      "leading_samples_trimmed": 0,
+      "onset_after_trim_seconds": 0.0,
+      "onset_detection": "1 ms RMS; three consecutive windows above relative/absolute threshold",
+      "note": "Objective onset estimate, not a human listening assessment of a transient's perceived impact."
+    },
+    {
+      "asset": "restore",
+      "decoded_seconds": 1.0,
+      "trimmed_seconds": 0.694,
+      "original_samples": 48000,
+      "original_onset_seconds": 0.311,
+      "leading_samples_trimmed": 14688,
+      "onset_after_trim_seconds": 0.005,
+      "onset_detection": "1 ms RMS; three consecutive windows above relative/absolute threshold",
+      "note": "Objective onset estimate, not a human listening assessment of a transient's perceived impact."
+    },
+    {
+      "asset": "cutoff",
+      "decoded_seconds": 0.6,
+      "trimmed_seconds": 0.6,
+      "original_samples": 28800,
+      "original_onset_seconds": 0.0,
+      "leading_samples_trimmed": 0,
+      "onset_after_trim_seconds": 0.0,
+      "onset_detection": "1 ms RMS; three consecutive windows above relative/absolute threshold",
+      "note": "Objective onset estimate, not a human listening assessment of a transient's perceived impact."
+    }
+  ],
+  "music_decoded_seconds": 90.024,
+  "music_rms": 0.12527625561559932,
+  "cue_precedence_and_alias_pass": true,
+  "api_requests": 0
+}

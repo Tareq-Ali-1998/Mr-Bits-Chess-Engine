@@ -1,0 +1,73 @@
+{
+  "chapters": [
+    {
+      "chapter": "01_game",
+      "state": "complete",
+      "token_similarity": 0.9423,
+      "expected_words": 53,
+      "transcribed_words": 51,
+      "differences": [
+        {
+          "kind": "replace",
+          "expected": "mochi bot",
+          "transcribed": "mochibot"
+        },
+        {
+          "kind": "replace",
+          "expected": "fifty eight",
+          "transcribed": "58"
+        }
+      ],
+      "last_eight_words_match": true,
+      "note": "Independent ASR diagnostic; spelling/numeric formatting differences may be harmless. No human listening is claimed."
+    },
+    {
+      "chapter": "02_split",
+      "state": "complete",
+      "token_similarity": 0.9348,
+      "expected_words": 47,
+      "transcribed_words": 45,
+      "differences": [
+        {
+          "kind": "replace",
+          "expected": "fifty one",
+          "transcribed": "51"
+        },
+        {
+          "kind": "replace",
+          "expected": "twenty eight",
+          "transcribed": "28"
+        }
+      ],
+      "last_eight_words_match": true,
+      "note": "Independent ASR diagnostic; spelling/numeric formatting differences may be harmless. No human listening is claimed."
+    },
+    {
+      "chapter": "03_answer",
+      "state": "complete",
+      "token_similarity": 1.0,
+      "expected_words": 54,
+      "transcribed_words": 54,
+      "differences": [],
+      "last_eight_words_match": true,
+      "note": "Independent ASR diagnostic; spelling/numeric formatting differences may be harmless. No human listening is claimed."
+    },
+    {
+      "chapter": "04_receipt",
+      "state": "complete",
+      "token_similarity": 0.9744,
+      "expected_words": 59,
+      "transcribed_words": 58,
+      "differences": [
+        {
+          "kind": "replace",
+          "expected": "fifty nine",
+          "transcribed": "59"
+        }
+      ],
+      "last_eight_words_match": true,
+      "note": "Independent ASR diagnostic; spelling/numeric formatting differences may be harmless. No human listening is claimed."
+    }
+  ],
+  "note": "ASR checks help find missing words; they do not prove pronunciation or artistic quality."
+}
