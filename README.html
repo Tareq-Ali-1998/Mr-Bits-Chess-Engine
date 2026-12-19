@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="mrbits-source" content="1:702d60a2e5d1616895c848584757fb7b50029997be744b6a4bb6ca8a93086d76">
+<meta name="mrbits-source" content="1:fb68fa11f2081c9f0198a37ede19bc70f2c4b8830d7f52bbdd65721b1c67d05b">
 <title>README.md</title>
 <style>
 
@@ -101,7 +101,7 @@ pre .il { color: #666 } /* Literal.Number.Integer.Long */
 <h1 id="-mr-bits">♟️ Mr. Bits</h1>
 <p><strong>A personal C++ chess engine that started with a friend's challenge.</strong></p>
 <p>🟦 C++17 · 🟩 Classical search · 🟨 Bit manipulation · 🟪 Parallel workers · ♟️ Lichess</p>
-<p><a href="#the-story">The story</a> · <a href="#inside-the-kernel">Inside the Kernel</a> · <a href="#run-it-locally">Run it</a> · <a href="#where-to-start-reading">Reading guide</a></p>
+<p><a href="#the-story">The story</a> · <a href="#inside-the-kernel">Inside the Kernel</a> · <a href="#play-room">Play a game</a> · <a href="#run-it-locally">Run the bot</a> · <a href="#where-to-start-reading">Reading guide</a></p>
 <p><a id="the-story"></a></p>
 <h2 id="-can-you-code-a-chess-engine">🟨 “Can you code a chess engine?”</h2>
 <p>Around <strong>2022–2023</strong>, one of my friends started playing chess. I was usually sitting next to him doing competitive programming. One day, he asked me:</p>
@@ -163,7 +163,18 @@ pre .il { color: #666 } /* Literal.Number.Integer.Long */
 <p>Neural networks came later, after the classical engine and its optimizations. Separate Kernel versions now let me experiment with learned evaluation and ordering while keeping the original baseline.</p>
 <p>Small has <strong>216,961 parameters</strong>; Large has <strong>17,858,049</strong>. Both use native C++ inference with a sparse first projection. The <a href="lichess-bot-master/engines/Neural%20Networks/TIME_COMPLEXITY_README.html">complexity guide</a> and <a href="lichess-bot-master/Mr%20Bits%20Docs/ChatGPT%20Neural%20Network%20Lab/docs/TRAINED_NETWORKS_AND_CPP_GUIDE.html">training/inference report</a> explain their costs. Playing strength and best-move retention still need tactical and equal-time game testing.</p>
 <p><strong>I wrote the original engine myself.</strong> Later refactoring, neural experiment infrastructure, tooling, and documentation include AI assistance. The recent Git history reflects publishing and organizing a project that began years earlier. The Lichess bridge, Stockfish, and supporting libraries belong to their respective authors; my from-scratch work is the custom engine.</p>
+<p><a id="play-room"></a></p>
+<h2 id="-play-against-mr-bits">♟️ Play against Mr. Bits</h2>
+<p>This project started with a friend asking if I could code a chess engine. Now we can sit down at the same computer and play against it. My favorite part comes when a clock hits zero and we both want to know how the position would have played out.</p>
+<p>On Windows, open <a href="Play%20Room/README.html">Play Room</a> and double-click <strong>Launch Play Room.bat</strong>. Choose <strong>New game</strong>, pick a side and set the clocks. You can play locally without a Lichess account. The default <strong>v3.0</strong> uses the Small neural weights. On a fresh checkout without the weights, select <strong>original</strong>.</p>
+<ul>
+<li><strong>Play a match.</strong> Hide evaluations until the game ends, then use <strong>Swap &amp; play</strong> to switch colors for a second game.</li>
+<li><strong>Test a position.</strong> Change kernels during play. Select <strong>Depth</strong> once to keep that depth until you switch back to <strong>Time</strong>. Use <strong>Play from here</strong> to compare another line.</li>
+<li><strong>Finish a game after the flag falls.</strong> Choose <strong>Continue playing</strong> to keep the position and turn with both clocks off. History keeps the timed result. The extra moves stay in that game as unscored practice.</li>
+</ul>
+<p>Open <strong>History</strong> inside Play Room for local results by player or kernel. The <a href="Play%20Room/README.html">Play Room guide</a> covers setup, controls, timeouts and PGN export.</p>
 <h2 id="run-it-locally">Run it locally</h2>
+<p>The steps below set up the <strong>Lichess bot</strong> and its separate game dashboard. For a local human game, use <a href="#play-room">Play Room</a> above.</p>
 <h3 id="requirements">Requirements</h3>
 <p>The integrated engine currently targets <strong>Windows x64</strong>, using Win32 process and pipe APIs. The training lab has a separate Linux/GPU workflow.</p>
 <ul>
@@ -299,6 +310,10 @@ pre .il { color: #666 } /* Literal.Number.Integer.Long */
 </tr>
 </thead>
 <tbody>
+<tr>
+<td><a href="Play%20Room/README.html">Play Room</a></td>
+<td>Local games against friends, kernel comparisons and untimed practice</td>
+</tr>
 <tr>
 <td><a href="lichess-bot-master/Mr%20Bits%20Docs/START_HERE_KERNELS_AND_DASHBOARD.html">Start here</a></td>
 <td>Version selection, launching, and viewing games</td>

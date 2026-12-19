@@ -12,7 +12,7 @@ import chess
 import chess.pgn
 
 from engines import MAX_WORKERS, Cancelled, Engines, versions
-from storage import played_by
+from storage import played_by, scored_game
 
 
 DEFAULTS = dict(human_name="You", human_color="white", kernel="v3.0",
@@ -69,6 +69,8 @@ def finished(board):
 
 
 def pgn(game):
+    full_moves = game["moves"]
+    game = scored_game(game)
     record = chess.pgn.Game()
     cfg = game["settings"]
     stamp = datetime.fromisoformat(game["name"])
@@ -124,6 +126,13 @@ def pgn(game):
             node.comment = " | ".join(details)
         if item["clocks"][item["color"]] is not None:
             node.set_clock(item["clocks"][item["color"]])
+    if len(full_moves) > len(game["moves"]):
+        extra = []
+        for index in range(len(game["moves"]), len(full_moves)):
+            if index % 2 == 0 or index == len(game["moves"]):
+                extra.append(str(index // 2 + 1) + ("..." if index % 2 else "."))
+            extra.append(full_moves[index]["san"])
+        node.comment = (node.comment + " Unscored continuation after timeout " + " ".join(extra)).strip()
     return str(record) + "\n"
 
 
@@ -148,7 +157,7 @@ class Room:
         self.game = store.load()
         if self.game is None:
             self.game = store.create(DEFAULTS.copy())
-        elif self.game["result"] == "*" and (self.game["moves"] or self.game["settings"]["human_color"] == "black"):
+        elif self.line["result"] == "*" and (self.game["moves"] or self.game["settings"]["human_color"] == "black"):
             self.game["paused"] = True
             self.db.save(self.game)
         self.board = replay(self.game["moves"])
@@ -167,8 +176,13 @@ class Room:
         return "white" if self.board.turn else "black"
 
     @property
+    def line(self):
+        """Only the unscored line can finish again after a timeout."""
+        return self.game.get("continuation", self.game)
+
+    @property
     def live(self):
-        return self.game["result"] == "*" and not self.game["paused"]
+        return self.line["result"] == "*" and not self.game["paused"]
 
     @property
     def engine_turn(self):
@@ -361,9 +375,9 @@ class Room:
         self.game["moves"].append(data)
         outcome = self.board.outcome()
         if outcome:
-            self.game.update(result=outcome.result(), reason=outcome.termination.name.replace("_", " ").capitalize())
+            self.line.update(result=outcome.result(), reason=outcome.termination.name.replace("_", " ").capitalize())
         elif self.board.is_repetition(3) or self.board.is_fifty_moves():
-            self.game.update(result="1/2-1/2", reason="Fifty-move rule" if self.board.is_fifty_moves() else "Threefold repetition")
+            self.line.update(result="1/2-1/2", reason="Fifty-move rule" if self.board.is_fifty_moves() else "Threefold repetition")
         elif self.engine_turn and self.cfg["manual"]:
             self.game["paused"] = True
         self._refresh()
@@ -380,7 +394,10 @@ class Room:
         self._clear_timed_override()
         self.game["clocks"] = (self.game["moves"][-1]["clocks"].copy()
                                if self.game["moves"] else starting_clocks(self.cfg))
-        self.game.update(result="*", reason="", paused=self.engine_turn)
+        if "continuation" in self.game:
+            self.game["clocks"] = {"white": None, "black": None}
+        self.line.update(result="*", reason="")
+        self.game["paused"] = self.engine_turn
 
     def action(self, body):
         with self.changed:
@@ -388,7 +405,7 @@ class Room:
             if self.closed or body.get("token") != self.token:
                 raise StalePosition("The board changed. Please try again.")
             op = body.get("action")
-            if self.game["result"] != "*" and op not in ("new", "load", "fork", "undo"):
+            if self.line["result"] != "*" and op not in ("new", "load", "fork", "undo", "continue_untimed"):
                 raise ValueError("The game has ended.")
             self.error = ""
             evaluate = False
@@ -409,12 +426,17 @@ class Room:
                 self.board = chess.Board()
                 self.since = monotonic()
                 evaluate = True
-            elif op in ("load", "fork"):
+            elif op in ("load", "fork", "continue_untimed"):
                 game = self.db.load(integer(body.get("id"), 1, 2**63 - 1))
                 if game is None:
                     raise ValueError("Game not found.")
-                if op == "load" and game["result"] != "*":
+                if op == "load" and game.get("continuation", game)["result"] != "*":
                     raise ValueError("Play from an earlier position to continue this game.")
+                if op == "continue_untimed":
+                    if "continuation" in game or not game["reason"].startswith("Time expired"):
+                        raise ValueError("Only a timed-out game can continue without clocks.")
+                    if finished(replay(game["moves"])):
+                        raise ValueError("This position has no further play.")
                 if op == "fork":
                     ply = integer(body.get("ply"), 0, len(game["moves"]))
                     moves = game["moves"][:ply]
@@ -431,12 +453,23 @@ class Room:
                 else:
                     self.game = game
                     self.board = replay(game["moves"])
-                    self.game["paused"] = True
+                    self.game["paused"] = op == "load"
+                    if op == "continue_untimed":
+                        game["continuation"] = {
+                            "ply": len(game["moves"]), "result": "*", "reason": "",
+                            "official": {"settings": game["settings"].copy(), "clocks": game["clocks"].copy(),
+                                         "takebacks": game.get("takebacks", 0),
+                                         "changed_search": game.get("changed_search", False)},
+                        }
+                        game["clocks"] = {"white": None, "black": None}
                     self.since = monotonic()
                 evaluate = True
             elif op == "undo":
                 if not self.game["moves"]:
                     raise ValueError("There are no moves to undo.")
+                if (self.game["reason"].startswith("Time expired") and
+                        len(self.game["moves"]) <= self.line.get("ply", len(self.game["moves"]))):
+                    raise ValueError("The timed result is saved. Use Play from here to try an earlier position.")
                 self.game["moves"].pop()
                 self.game["takebacks"] = self.game.get("takebacks", 0) + 1
                 self._restore()
@@ -450,7 +483,7 @@ class Room:
                 self.game["paused"] = False
             elif op == "resign":
                 self._freeze()
-                self.game.update(result="0-1" if self.cfg["human_color"] == "white" else "1-0", reason="Resignation")
+                self.line.update(result="0-1" if self.cfg["human_color"] == "white" else "1-0", reason="Resignation")
             elif op == "settings":
                 updates = body.get("settings", {})
                 if not isinstance(updates, dict) or updates.keys() & {"human_color", "human_time", "engine_time", "increment"}:

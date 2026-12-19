@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="mrbits-source" content="1:b9e4d03c99d5c1eb4ca6bdf6d6a659d5a0cc6a884189b4cb996f64ba3b715833">
+<meta name="mrbits-source" content="1:df91ca74767315f7f562a6638322500d18a3fcd0ddff31d592de94cef1823ceb">
 <title>START_HERE_KERNELS_AND_DASHBOARD.md</title>
 <style>
 
@@ -99,7 +99,8 @@ pre .il { color: #666 } /* Literal.Number.Integer.Long */
 </head>
 <body>
 <h1 id="-start-here-choose-your-kernel-and-watch-the-games">♟️ Start here: choose your Kernel and watch the games</h1>
-<h2 id="1-start-the-application-and-choose-a-version">1. Start the application and choose a version</h2>
+<p><strong>Playing a friend on this PC?</strong> Open <a href="../../Play%20Room/README.html">Play Room</a> at the repository root and double-click <strong>Launch Play Room.bat</strong>. You can change kernels during a local game. After a timeout, <a href="../../Play%20Room/README.html#after-timeout">continue without clocks</a> and keep the scored result in Play Room's <strong>History</strong>.</p>
+<h2 id="1-start-the-lichess-bot-and-choose-a-version">1. Start the Lichess bot and choose a version</h2>
 <p>In <code>lichess-bot-master</code>, double-click <strong><a href="../Launch%20Server.bat"><code>Launch Server.bat</code></a></strong>.</p>
 <p>It lists <strong>original</strong>, <strong>v1.0-v1.2</strong>, <strong>v2.0-v2.2</strong>, and <strong>v3.0-v3.4</strong> and <strong>v3.6-v3.9</strong>. Enter the full version name, such as <strong><code>v3.6</code></strong>, or its displayed menu number. These are family/revision labels: <code>v3.10</code> follows <code>v3.6</code>; do not treat them as decimal numbers. Press Enter to keep the current selection. The temporary <strong><code>v7</code></strong> entry has been retired; <strong><code>v3.0</code></strong> is the selected replacement for that same baseline. <a href="../engines/Kernels/VERSION_FAMILIES.html">Complete mapping</a>.</p>
 <p>The launcher checks the source/shared-header hashes, builds the selected Kernel and Engine UCI when needed, checks Kernel startup, saves <code>engines/kernel-selection.json</code>, then starts the same existing bot application. The first build can take a little time; the console shows which build is running. Later launches reuse unchanged binaries. No files, models or packages are downloaded.</p>

@@ -1,6 +1,8 @@
 # ♟️ Start here: choose your Kernel and watch the games
 
-## 1. Start the application and choose a version
+**Playing a friend on this PC?** Open [Play Room](../../Play%20Room/README.md) at the repository root and double-click **Launch Play Room.bat**. You can change kernels during a local game. After a timeout, [continue without clocks](../../Play%20Room/README.md#after-timeout) and keep the scored result in Play Room's **History**.
+
+## 1. Start the Lichess bot and choose a version
 
 In `lichess-bot-master`, double-click **[`Launch Server.bat`](../Launch%20Server.bat)**.
 

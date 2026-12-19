@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="mrbits-source" content="1:9c587f0ec8185b74143f1c629e0a425be52e8989585c645ecc834b9091954589">
+<meta name="mrbits-source" content="1:4aaa3aa708e37f5ad3eb6b3d321ff5ad44781a14507f5c1d96f7a141fedb0f7a">
 <title>README.md</title>
 <style>
 
@@ -99,7 +99,9 @@ pre .il { color: #666 } /* Literal.Number.Integer.Long */
 </head>
 <body>
 <h1 id="mr-bits--play-room">Mr. Bits · Play Room</h1>
-<p><strong>Play a friend on this PC, then give the same position to a different kernel.</strong> The board, both engines and game history stay on the machine. You can leave the Lichess bot running independently.</p>
+<p><strong>Take either side against Mr. Bits, then give the same position to a different kernel.</strong> The board, both engines and game history stay on this PC. You can leave the Lichess bot running independently.</p>
+<p><a href="#first-game">First game</a> · <a href="#after-timeout">Continue after a timeout</a> · <a href="#search-controls">Search controls</a> · <a href="#history-and-pgn">History and PGN</a></p>
+<p><a id="first-game"></a></p>
 <h2 id="-your-first-game">♞ Your first game</h2>
 <ol>
 <li>Double-click <strong>Launch Play Room.bat</strong> in this folder. Leave its console open while you play. The board opens in an Edge app window, with the default browser as a fallback.</li>
@@ -108,9 +110,23 @@ pre .il { color: #666 } /* Literal.Number.Integer.Long */
 <li>Click a piece and its destination, or drag it. Move the king two squares to castle. At promotion, choose the new piece. The palette changes the square colors, coordinates, legal targets and last-move highlight. The speaker toggles move sounds.</li>
 </ol>
 <p>The clock starts with the first human move or when the engine begins as White. The room automatically declares a draw on threefold repetition or the fifty-move rule. For a break, press <strong>Pause</strong>. To close, exit the board window. The normal launcher stops the local service after about 75 seconds without a connected board.</p>
+<p>On a fresh checkout, choose <strong>original</strong> if you don't have the trained weights. The default <strong>v3.0</strong> requires the Small model. See the <a href="../lichess-bot-master/engines/Neural%20Networks/README.html">neural deployment guide</a> for the export steps.</p>
 <h3 id="-a-two-game-match-with-a-friend">🏁 A two-game match with a friend</h3>
 <p>Turn on <strong>Hide evaluations until the game ends</strong>, play one game and choose <strong>Swap &amp; play</strong> on the result screen. The second game switches colors and keeps the player's name, time controls and engine settings. The two games each get their own timestamp. For a fair comparison, play with equal clocks and keep the same engine settings throughout.</p>
 <p>Hiding the scores covers the board panel, move tooltips and review chart during play. The previews still run so you can review the game afterward. This is a courtesy setting for local matches. Anyone at the computer can switch it off.</p>
+<p><a id="after-timeout"></a></p>
+<h2 id="-continue-after-a-timeout">⏱️ Continue after a timeout</h2>
+<p><strong>The result is saved when the clock hits zero.</strong> If either side runs out of time, the opponent wins unless they have insufficient mating material, in which case the game is drawn.</p>
+<ol>
+<li>Select <strong>Continue playing</strong> on the result screen. To come back later, open the timed-out game in <strong>History</strong> and select <strong>Continue playing</strong> there.</li>
+<li>The board resumes from the exact position with the same side to move. Both clocks show <strong>∞</strong>. The engine still uses your chosen seconds per move or fixed depth.</li>
+<li>Play to the end or pause and resume later. <strong>Undo</strong> works back to the timeout position. To explore an earlier move, select it in review and choose <strong>Play from here</strong> to create a separate branch.</li>
+</ol>
+<blockquote>
+<p><strong>White wins on time, then Black finds mate.</strong> History still records one White win. You can replay Black's mating line in the same game. The PGN keeps the scored moves and result, with the practice moves in a comment.</p>
+</blockquote>
+<p>The <strong>Continued after timeout</strong> label identifies these games in History. Changing kernels or player details during practice leaves the original statistics intact.</p>
+<p><a id="search-controls"></a></p>
 <h2 id="-try-another-search">🎛 Try another search</h2>
 <table>
 <thead>
@@ -167,7 +183,7 @@ pre .il { color: #666 } /* Literal.Number.Integer.Long */
 </tr>
 <tr>
 <td><strong>Ctrl + Z</strong></td>
-<td>Undo one half-move, even during a search. Undo twice to take back a pair.</td>
+<td>Undo one half-move, even during a search. During untimed practice, undo stops at the timeout position.</td>
 </tr>
 <tr>
 <td><strong>Tab</strong> into the board, then <strong>arrows</strong></td>
@@ -187,6 +203,7 @@ pre .il { color: #666 } /* Literal.Number.Integer.Long */
 </tr>
 </tbody>
 </table>
+<p><a id="history-and-pgn"></a></p>
 <h2 id="-read-a-game">📊 Read a game</h2>
 <p>The evaluation bars always use <strong>White's perspective</strong>, even when the board is flipped. +1.00 means about a pawn in White's favor. A negative number favors Black. <strong>M</strong> denotes forced mate. Captures and the material lead sit beside the players. A material advantage can coexist with a losing position.</p>
 <p>Each bar has its own lightweight search. Mr. Bits previews two half-moves with one worker. Stockfish gets about 150 ms on one thread. These run separately from the playing workers. Click the information icon for details. A slow or interrupted preview may be unavailable. Use the move list to inspect the actual search that picked a reply.</p>

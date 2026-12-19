@@ -71,7 +71,7 @@ export function historyPanel(openGame, fail) {
     const engineWhite = g.settings.human_color === 'black';
     const won = g.result === (engineWhite?'1-0':'0-1');
     const status = g.result==='*'?'In progress':g.result==='1/2-1/2'?'Draw':won?'Engine win':'Human win';
-    const tags = [g.branch && 'Branch · ply '+g.branch.ply, g.takebacks && g.takebacks+(g.takebacks===1?' takeback':' takebacks'),
+    const tags = [g.continued && 'Continued after timeout', g.branch && 'Branch · ply '+g.branch.ply, g.takebacks && g.takebacks+(g.takebacks===1?' takeback':' takebacks'),
                   g.changed_search && 'Adjusted'].filter(Boolean).join(' · ');
     const moves = Math.ceil(g.plies/2);
     return `<button class="result-row" data-id="${g.id}">

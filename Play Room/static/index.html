@@ -36,6 +36,7 @@
           <h2><i data-icon="cpu"></i>Engine controls</h2>
           <button id="moreSettings" class="icon" title="Search settings" aria-label="Search settings"><i data-icon="sliders"></i></button>
         </div>
+        <div id="untimedNote" hidden></div>
         <div class="parameters">
           <label>Kernel<span class="select-control"><select id="kernel"></select><i data-icon="down"></i></span></label>
           <div class="field"><label for="coreValue">Cores</label><span class="stepper" id="cores"></span></div>
@@ -56,6 +57,7 @@
       <section id="outcome" class="card" hidden>
         <div id="outcomeDetail"></div>
         <h2 id="outcomeTitle"></h2>
+        <button class="primary" id="continueUntimed" hidden title="Keep the result and play on without clocks"><i data-icon="resume"></i>Continue playing</button>
         <div class="reviewActions">
           <button class="secondary" id="reviewGame"><i data-icon="history"></i>Review game</button>
           <button class="primary" id="rematch" title="Same settings, opposite colors"><i data-icon="flip"></i>Swap &amp; play</button>

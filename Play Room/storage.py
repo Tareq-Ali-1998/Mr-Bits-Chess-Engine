@@ -101,7 +101,17 @@ def _upgrade_history(db):
         db.execute("CREATE INDEX IF NOT EXISTS games_by_category ON games(category, started_us DESC, id DESC)")
 
 
+def scored_game(game):
+    """A timeout fixes the result, players and search settings at that ply."""
+    line = game.get("continuation")
+    if not line:
+        return game
+    return {**game, **line["official"], "moves": game["moves"][:line["ply"]]}
+
+
 def _summary(game):
+    header = {k: v for k, v in game.items() if k not in ("id", "name", "moves")}
+    game = scored_game(game)
     settings = game["settings"]
     moves = game["moves"]
     result = game["result"]
@@ -121,10 +131,9 @@ def _summary(game):
     else:
         kernel = "stockfish" if settings.get("stockfish") or settings.get("opening") else settings.get("kernel", "")
     search = " ".join([game["name"], settings.get("human_name", ""), kernel, *sorted(used)])
-    header = {k: v for k, v in game.items() if k not in ("id", "name", "moves")}
     last_san = moves[-1].get("san", "") if moves else ""
     return (_encode(header), len(moves), last_san, kernel, outcome, search.casefold(),
-            *_history_fields(header, kernel, bool(used)))
+            *_history_fields(game, kernel, bool(used)))
 
 
 class Store:
@@ -252,6 +261,9 @@ class Store:
             for row in rows:
                 item = dict(row)
                 header = json.loads(item.pop("header"))
+                if "continuation" in header:
+                    item["continued"] = True
+                    header.update(header["continuation"]["official"])
                 item.update({key: header[key] for key in ("settings", "result", "reason", "paused")})
                 item.update(branch=header.get("branch"), takebacks=header.get("takebacks", 0),
                             changed_search=header.get("changed_search", False))

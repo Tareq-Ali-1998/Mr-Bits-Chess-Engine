@@ -1,6 +1,10 @@
 # Mr. Bits · Play Room
 
-**Play a friend on this PC, then give the same position to a different kernel.** The board, both engines and game history stay on the machine. You can leave the Lichess bot running independently.
+**Take either side against Mr. Bits, then give the same position to a different kernel.** The board, both engines and game history stay on this PC. You can leave the Lichess bot running independently.
+
+[First game](#first-game) · [Continue after a timeout](#after-timeout) · [Search controls](#search-controls) · [History and PGN](#history-and-pgn)
+
+<a id="first-game"></a>
 
 ## ♞ Your first game
 
@@ -11,11 +15,29 @@
 
 The clock starts with the first human move or when the engine begins as White. The room automatically declares a draw on threefold repetition or the fifty-move rule. For a break, press **Pause**. To close, exit the board window. The normal launcher stops the local service after about 75 seconds without a connected board.
 
+On a fresh checkout, choose **original** if you don't have the trained weights. The default **v3.0** requires the Small model. See the [neural deployment guide](../lichess-bot-master/engines/Neural%20Networks/README.md) for the export steps.
+
 ### 🏁 A two-game match with a friend
 
 Turn on **Hide evaluations until the game ends**, play one game and choose **Swap & play** on the result screen. The second game switches colors and keeps the player's name, time controls and engine settings. The two games each get their own timestamp. For a fair comparison, play with equal clocks and keep the same engine settings throughout.
 
 Hiding the scores covers the board panel, move tooltips and review chart during play. The previews still run so you can review the game afterward. This is a courtesy setting for local matches. Anyone at the computer can switch it off.
+
+<a id="after-timeout"></a>
+
+## ⏱️ Continue after a timeout
+
+**The result is saved when the clock hits zero.** If either side runs out of time, the opponent wins unless they have insufficient mating material, in which case the game is drawn.
+
+1. Select **Continue playing** on the result screen. To come back later, open the timed-out game in **History** and select **Continue playing** there.
+2. The board resumes from the exact position with the same side to move. Both clocks show **∞**. The engine still uses your chosen seconds per move or fixed depth.
+3. Play to the end or pause and resume later. **Undo** works back to the timeout position. To explore an earlier move, select it in review and choose **Play from here** to create a separate branch.
+
+> **White wins on time, then Black finds mate.** History still records one White win. You can replay Black's mating line in the same game. The PGN keeps the scored moves and result, with the practice moves in a comment.
+
+The **Continued after timeout** label identifies these games in History. Changing kernels or player details during practice leaves the original statistics intact.
+
+<a id="search-controls"></a>
 
 ## 🎛 Try another search
 
@@ -38,11 +60,13 @@ In time mode, the room reserves a little time for the reply to reach the board. 
 | Shortcut | Action |
 | --- | --- |
 | **F** | Flip the view without changing sides |
-| **Ctrl + Z** | Undo one half-move, even during a search. Undo twice to take back a pair. |
+| **Ctrl + Z** | Undo one half-move, even during a search. During untimed practice, undo stops at the timeout position. |
 | **Tab** into the board, then **arrows** | Navigate the squares in the current orientation. **Space** or **Enter** chooses the piece and destination. |
 | **Home / End** on the board | Reach either end of a rank. Hold **Ctrl** for the first or last visible corner. |
 | **← / →** and **Home / End** outside the board | Inspect a move, the start or the latest position |
 | **Esc** | Clear the selected piece on the board or leave review outside the board. Resume if the clock is paused. |
+
+<a id="history-and-pgn"></a>
 
 ## 📊 Read a game
 

@@ -4,7 +4,7 @@
 
 🟦 C++17 · 🟩 Classical search · 🟨 Bit manipulation · 🟪 Parallel workers · ♟️ Lichess
 
-[The story](#the-story) · [Inside the Kernel](#inside-the-kernel) · [Run it](#run-it-locally) · [Reading guide](#where-to-start-reading)
+[The story](#the-story) · [Inside the Kernel](#inside-the-kernel) · [Play a game](#play-room) · [Run the bot](#run-it-locally) · [Reading guide](#where-to-start-reading)
 
 <a id="the-story"></a>
 
@@ -106,7 +106,23 @@ Small has **216,961 parameters**; Large has **17,858,049**. Both use native C++ 
 
 **I wrote the original engine myself.** Later refactoring, neural experiment infrastructure, tooling, and documentation include AI assistance. The recent Git history reflects publishing and organizing a project that began years earlier. The Lichess bridge, Stockfish, and supporting libraries belong to their respective authors; my from-scratch work is the custom engine.
 
+<a id="play-room"></a>
+
+## ♟️ Play against Mr. Bits
+
+This project started with a friend asking if I could code a chess engine. Now we can sit down at the same computer and play against it. My favorite part comes when a clock hits zero and we both want to know how the position would have played out.
+
+On Windows, open [Play Room](Play%20Room/README.md) and double-click **Launch Play Room.bat**. Choose **New game**, pick a side and set the clocks. You can play locally without a Lichess account. The default **v3.0** uses the Small neural weights. On a fresh checkout without the weights, select **original**.
+
+- **Play a match.** Hide evaluations until the game ends, then use **Swap & play** to switch colors for a second game.
+- **Test a position.** Change kernels during play. Select **Depth** once to keep that depth until you switch back to **Time**. Use **Play from here** to compare another line.
+- **Finish a game after the flag falls.** Choose **Continue playing** to keep the position and turn with both clocks off. History keeps the timed result. The extra moves stay in that game as unscored practice.
+
+Open **History** inside Play Room for local results by player or kernel. The [Play Room guide](Play%20Room/README.md) covers setup, controls, timeouts and PGN export.
+
 ## Run it locally
+
+The steps below set up the **Lichess bot** and its separate game dashboard. For a local human game, use [Play Room](#play-room) above.
 
 ### Requirements
 
@@ -216,6 +232,7 @@ For the engine itself, start with [Kernel.cpp](lichess-bot-master/engines/Kernel
 
 | Guide | What it explains |
 |---|---|
+| [Play Room](Play%20Room/README.md) | Local games against friends, kernel comparisons and untimed practice |
 | [Start here](lichess-bot-master/Mr%20Bits%20Docs/START_HERE_KERNELS_AND_DASHBOARD.md) | Version selection, launching, and viewing games |
 | [Documentation index](lichess-bot-master/Mr%20Bits%20Docs/README.md) | Reviews, design notes, and the project's reading map |
 | [Neural training lab](lichess-bot-master/Mr%20Bits%20Docs/ChatGPT%20Neural%20Network%20Lab/README.md) | Data preparation, training, evaluation, and reproducible experiments |

@@ -1,6 +1,8 @@
 # Mr. Bits documentation
 
-**Start here: [choose a Kernel and open the live database viewer](START_HERE_KERNELS_AND_DASHBOARD.md).**
+**Play locally** with the [Play Room guide](../../Play%20Room/README.md). It covers clocks, fixed depth, [continuing after a timeout](../../Play%20Room/README.md#after-timeout) and local results by player or kernel.
+
+**Run the Lichess bot** with the [kernel selection and live dashboard guide](START_HERE_KERNELS_AND_DASHBOARD.md).
 
 - [ChatGPT Docs](ChatGPT%20Docs/): engineering review and neural-network research.
 - [ChatGPT Neural Network Lab](ChatGPT%20Neural%20Network%20Lab/README.md): training tools, data, results, and experiments.

@@ -9,6 +9,11 @@ let connectionLost = false, toastTimer, retry = 0, displayedError = '', valueMod
 let previewTimer, previewSerial = 0;
 let queuedSettings;
 const game = () => archive || state.game;
+const line = g => g.continuation || g;
+const playing = g => line(g).result === '*';
+const timedOut = g => g.reason?.startsWith('Time expired');
+const canContinue = g => timedOut(g) && !g.continuation;
+const timeVerdict = g => g.result==='1/2-1/2'?'Draw on time':(g.result==='1-0'?'White':'Black')+' won on time';
 const hiddenScores = g => g.settings.hide_evals && g.result === '*';
 const reviewing = () => Boolean(archive) || cursor != null;
 const opposite = side => side === 'white' ? 'black' : 'white';
@@ -66,7 +71,7 @@ function send(action, fields={}) {
     if (previous) {
       await previous;
       if (before.id !== state.game.id || before.moves.length !== state.game.moves.length ||
-          before.result !== state.game.result) throw new Error('The position changed. Please try again.');
+          line(before).result !== line(state.game).result) throw new Error('The position changed. Please try again.');
     }
     if (['move','resume'].includes(action)) {
       const invalid = $('controls').querySelector('input[type=number]:invalid');
@@ -93,13 +98,13 @@ async function submit(action, fields) {
       method:'POST',headers:{'Content-Type':'application/json','X-Play-Room':session},
       body:JSON.stringify({action,token:state.token,...fields}),
     });
-    if (['new','load','fork','undo'].includes(action)) {
+    if (['new','load','fork','undo','continue_untimed'].includes(action)) {
       archive = null;
       cursor = null;
       showTable();
     }
     accept(next);
-    if (['new','load','fork','undo'].includes(action)) paint();
+    if (['new','load','fork','undo','continue_untimed'].includes(action)) paint();
   } finally {
     pending = false;
   }
@@ -131,7 +136,7 @@ async function poll() {
 
 function renderPlayers(g, ply, fen) {
   const live = !reviewing();
-  const over = g.result !== '*' && ply === g.moves.length;
+  const over = !playing(g) && ply === g.moves.length;
   const active = fen.split(' ')[1] === 'w' ? 'white' : 'black';
   const delta = balance(fen);
   for (const side of ['white','black']) {
@@ -144,10 +149,10 @@ function renderPlayers(g, ply, fen) {
     const player = engineAt(g,ply,!live || over);
     const name = robot ? player.name : g.settings.human_name;
     let badge = robot ? `<span class="chip">${escape(player.label)}</span>` : '';
-    const winningSide = g.result === '1-0'?'white':'black';
+    const winningSide = line(g).result === '1-0'?'white':'black';
     if (over) {
-      if (g.result === '1/2-1/2') badge += '<span class="turn">Draw</span>';
-      else if (winningSide === side) badge += '<span class="turn">Winner</span>';
+      if (line(g).result === '1/2-1/2') badge += '<span class="turn">Draw</span>';
+      else if (winningSide === side) badge += '<span class="turn">'+(g.continuation?'Won in practice':'Winner')+'</span>';
     } else if (mine) {
       let message = live ? robot?'Thinking':'Your turn' : 'To move';
       if (live && g.paused) message = 'Paused';
@@ -164,7 +169,9 @@ function renderPlayers(g, ply, fen) {
 function tick() {
   if (!state || !$('history').hidden) return;
   const atEnd = currentPly() === game().moves.length;
-  const values = reviewing() ? (atEnd ? game().clocks : currentPly() ? at(currentPly()).clocks : null) : state.clocks;
+  const atFlag = game().continuation?.ply === currentPly();
+  const values = !reviewing() ? state.clocks : atFlag ? game().continuation.official.clocks :
+    atEnd ? game().clocks : currentPly() ? at(currentPly()).clocks : null;
   const elapsed = (performance.now()-sampleTime)/1000;
   for (const el of document.querySelectorAll('[data-clock]')) {
     const side = el.dataset.clock;
@@ -190,7 +197,7 @@ function positionEvaluations(ply) {
     const isBot = key==='kernel';
     const title = isBot?'Mr. Bits':'Stockfish';
     let text = scoreText(score);
-    if (!score && !reviewing() && game().result === '*') text = '…';
+    if (!score && !reviewing() && playing(game())) text = '…';
     const cp = score?.mate ? 1000*Math.sign(score.mate) : score?.cp || 0;
     const percent = (50 + 49 * Math.tanh(cp/500)).toFixed(2);
     const hint = score?.error || (score?.depth ? `${title} · depth ${score.depth} · ${score.ms} ms · White perspective` :
@@ -239,7 +246,7 @@ function paintLimits() {
   }
   if (document.activeElement !== $('limitValue')) updateLimit(budget?.[mode] ?? cfg.seconds);
   $('resetLimit').hidden = !budget?.seconds;
-  const over = state.game.result !== '*';
+  const over = !playing(state.game);
   for (const field of $('controls').querySelectorAll('button,input,select')) {
     if (!field.closest('.stepper') || field.tagName === 'INPUT') field.disabled = over;
   }
@@ -268,23 +275,28 @@ function renderMoves(g,ply) {
     if (current) list.scrollTop = current.offsetTop - list.clientHeight/2 + 15;
     else list.scrollTop = 0;
   } else list.scrollTop = previousTop;
-  $('undo').disabled = !g.moves.length || reviewing();
+  const locked = timedOut(g) && (!g.continuation || ply <= g.continuation.ply);
+  $('undo').disabled = !g.moves.length || reviewing() || locked;
   $('first').disabled = $('previous').disabled = !ply;
   $('last').disabled = $('next').disabled = ply >= g.moves.length;
   $('pgn').href = '/api/pgn?id='+g.id;
 }
 function renderStatus(g) {
-  if (reviewing() || !g.paused || g.result !== '*') $('gameStatus')?.remove();
+  if (reviewing() || !g.paused || !playing(g)) $('gameStatus')?.remove();
   $('outcome').hidden = true;
+  $('continueUntimed').hidden = !canContinue(g);
+  $('untimedNote').hidden = !g.continuation;
+  if (g.continuation) $('untimedNote').textContent = timeVerdict(g) + ' · Untimed practice';
   if (reviewing()) return;
-  if (g.result !== '*') {
+  if (!playing(g)) {
     const won = g.result === (g.settings.human_color==='white'?'1-0':'0-1');
     const engine = engineAt(g,g.moves.length,true).name;
     const label = g.result === '1/2-1/2'?'Draw':won?g.settings.human_name+' won':engine+' won';
     $('controls').hidden = true;
     $('outcome').hidden = false;
-    $('outcomeTitle').textContent = label;
-    $('outcomeDetail').textContent = g.reason + ' · ' + g.result;
+    $('outcomeTitle').textContent = g.continuation ? timeVerdict(g) : label;
+    $('outcomeDetail').textContent = g.continuation ?
+      'Practice · ' + line(g).reason + ' · ' + line(g).result : g.reason + ' · ' + g.result;
   } else if (g.paused) {
     if ($('gameStatus')?.dataset.turn === state.turn) {
       $('gameStatus').title = state.error || '';
@@ -305,7 +317,7 @@ function paint(animate=false) {
   const fen = at(ply).fen || start;
   $('controls').hidden = past;
   $('review').hidden = !past;
-  const over = state.game.result !== '*';
+  const over = !playing(state.game);
   const canMove = !past && !over && !g.paused && !robotTurn();
   drawBoard({fen, moves:g.moves.slice(0,ply), flip, options:canMove?state.legal:[],
     key:past?'review-'+g.id+'-'+ply:state.token, animate, onMove:choices=>{
@@ -329,9 +341,9 @@ function paint(animate=false) {
     const result = g.result !== '*' ? ` · ${escape(g.result)} · ${escape(g.reason)}` : '';
     const branch = g.branch ? `<span class="branch-note">Branch at ply ${g.branch.ply} · ${escape(g.branch.name.slice(0,19))}</span>` : '';
     $('reviewInfo').innerHTML = `<strong>${escape(g.name.slice(0,19))}${result}</strong>${branch}<span>${detail}</span>${metrics}`;
-    $('continueGame').hidden = g.result !== '*';
-    $('continueGame').textContent = archive?'Resume game':'Return to game';
-    $('fork').disabled = ply === g.moves.length && g.result !== '*' && /mate|repetition|material|move rule/i.test(g.reason);
+    $('continueGame').hidden = !playing(g) && !canContinue(g);
+    $('continueGame').textContent = canContinue(g)?'Continue playing':archive?'Resume game':'Return to game';
+    $('fork').disabled = ply === g.moves.length && !playing(g) && /mate|repetition|material|move rule/i.test(line(g).reason);
     gameChart(g,ply,seek);
   }
   $('resign').disabled = over || past;
@@ -343,7 +355,7 @@ function paint(animate=false) {
 }
 
 async function pauseForReview() {
-  if (!state.game.paused && state.game.result === '*' && (state.game.moves.length || state.thinking)) await send('pause');
+  if (!state.game.paused && playing(state.game) && (state.game.moves.length || state.thinking)) await send('pause');
 }
 async function seek(ply) {
   if (pending) return;
@@ -393,8 +405,10 @@ function init() {
   $('undo').onclick = () => act('undo');
   $('pause').onclick = () => act(state.game.paused?'resume':'pause');
   $('flip').onclick = () => {flip = !flip; paint();};
-  $('resign').onclick = () => openDialog('Resign this game?',
-    '<p>The engine will win by resignation. You can still review the game in History.</p><button class="primary full">Resign game</button>',()=>send('resign'));
+  $('resign').onclick = () => state.game.continuation ?
+    openDialog('End practice?', '<p>The saved result on time stays the same.</p><button class="primary full">Resign practice game</button>',()=>send('resign')) :
+    openDialog('Resign this game?', '<p>The engine will win by resignation. You can still review the game in History.</p><button class="primary full">Resign game</button>',()=>send('resign'));
+  $('continueUntimed').onclick = () => act('continue_untimed', {id:game().id});
   $('first').onclick = () => seek(0);
   $('reviewGame').onclick = () => seek(game().moves.length);
   $('rematch').onclick = () => {
@@ -410,6 +424,7 @@ function init() {
   };
   $('exitReview').onclick = $('playTab').onclick = exitReview;
   $('continueGame').onclick = async () => {
+    if (canContinue(game())) return act('continue_untimed',{id:game().id});
     if (archive) await act('load',{id:archive.id});
     else exitReview();
     if (!archive && state.game.paused) await act('resume');
@@ -443,7 +458,7 @@ function init() {
     const rows = ['kernel','stockfish'].map(key=>{
       const score = scores[key];
       const name = key==='stockfish'?'Stockfish':'Mr. Bits '+escape(score?.kernel || game().settings.kernel);
-      const suggestion = score?.move && game().result !== '*' ? ` · ${escape(score.move)}` : '';
+      const suggestion = score?.move && !playing(game()) ? ` · ${escape(score.move)}` : '';
       const detail = score?.error ? escape(score.error) : score?.depth ?
         `${scoreText(score)} · depth ${score.depth} · ${score.ms} ms${suggestion}` :
         score?.terminal?'Final position':'Preview unavailable for this position.';

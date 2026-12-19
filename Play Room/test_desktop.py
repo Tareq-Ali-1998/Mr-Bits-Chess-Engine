@@ -22,6 +22,7 @@ class DesktopTests(unittest.TestCase):
         server = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
         self.addCleanup(server.server_close)
         server.room = Room(Store(Path(folder.name) / "room.sqlite3"))
+        self.room = server.room
         self.addCleanup(server.room.close)
         server.last_visit = monotonic()
         server.key = token_urlsafe()
@@ -169,6 +170,46 @@ class DesktopTests(unittest.TestCase):
         p.click("#gameStatus button")
         p.wait_for_selector('.move[data-ply="5"]')
         self.assertEqual(self.game()["moves"][-1]["budget"], {"seconds": 1})
+        self.assertEqual(self.errors, [])
+
+    def test_continue_after_timeout_preserves_the_scored_win(self):
+        p = self.page
+        p.click("#newGame")
+        p.check('[name="manual"]')
+        p.fill('[name="seconds"]', '1')
+        p.click("#form .primary")
+        p.click("[data-square=e2]")
+        p.click("[data-square=e4]")
+        p.click("#gameStatus button")
+        p.wait_for_selector('.move[data-ply="2"]')
+        original = self.game()
+        self.assertEqual(original["moves"][-1]["kernel"], "v3.0")
+        # Advance White's clock without waiting for the full game limit.
+        with self.room.changed:
+            self.assertEqual(self.room.turn, "white")
+            self.room.since -= 601
+            self.assertTrue(self.room._flag())
+        p.wait_for_selector("#continueUntimed")
+        self.assertEqual(self.game()["result"], "0-1")
+        self.shot("time-expired")
+        p.click("#continueUntimed")
+        p.wait_for_selector("#outcome", state="hidden")
+        game = self.game()
+        self.assertEqual(game["id"], original["id"])
+        self.assertEqual(game["clocks"], {"white": None, "black": None})
+        self.assertEqual(game["continuation"]["ply"], 2)
+        self.assertEqual(game["continuation"]["result"], "*")
+        self.shot("untimed-play")
+        p.click("[data-square=g1]")
+        p.click("[data-square=f3]")
+        p.wait_for_selector('.move[data-ply="3"]')
+        continued = self.game()
+        self.assertEqual(continued["moves"][-1]["uci"], "g1f3")
+        self.assertEqual(continued["result"], "0-1")
+        p.click("#historyTab")
+        p.wait_for_selector(f'.result-row[data-id="{original["id"]}"]')
+        self.assertEqual(p.locator(".result-row[data-id]").count(), 1)
+        self.assertIn("Engine win", p.inner_text("#results"))
         self.assertEqual(self.errors, [])
 
     def test_typed_time_drag_and_clean_game(self):

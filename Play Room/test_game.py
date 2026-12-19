@@ -169,6 +169,75 @@ class GameTests(unittest.TestCase):
         self.assertEqual(restored["game"]["takebacks"], 1)
         self.assertEqual(self.room.db.history(scope="clean")["total"], 0)
 
+    def test_flagged_engine_can_mate_in_practice_without_changing_winner(self):
+        def reply(board, **options):
+            self.engine.started.put(options)
+            if board.ply() == 3 and options["clock_deadline"] is not None:
+                self.engine.release.wait(3)
+            return dict(move="e7e5" if board.ply() == 1 else "d8h4", depth=2, ms=10,
+                        source="kernel", kernel=options["kernel"])
+
+        def wait_for_ply(ply):
+            with self.room.changed:
+                self.assertTrue(self.room.changed.wait_for(lambda: self.room.board.ply() == ply, timeout=2))
+
+        self.engine.search = reply
+        self.act("move", uci="f2f3")
+        self.engine.started.get(timeout=2)
+        wait_for_ply(2)
+        self.act("move", uci="g2g4")
+        timed = self.engine.started.get(timeout=2)
+        with self.room.changed:
+            self.room.since -= 601
+            self.assertTrue(self.room._flag())
+        self.assertTrue(timed["cancel"].is_set())
+        saved = self.room.db.load()
+        self.assertEqual(saved["result"], "1-0")
+        self.assertEqual(saved["clocks"]["black"], 0)
+        self.act("new", settings={})
+        self.act("continue_untimed", id=saved["id"])
+        practice = self.engine.started.get(timeout=2)
+        self.assertIsNone(practice["clock_deadline"])
+        self.engine.release.set()
+        wait_for_ply(4)
+        played = self.room.db.load()
+        self.assertEqual(played["id"], saved["id"])
+        self.assertEqual(played["result"], "1-0")
+        self.assertEqual(played["continuation"]["result"], "0-1")
+        self.assertEqual(played["continuation"]["reason"], "Checkmate")
+        self.assertEqual(played["moves"][-1]["san"], "Qh4#")
+        export = chess.pgn.read_game(StringIO(pgn(played)))
+        self.assertEqual(export.headers["Result"], "1-0")
+        self.assertEqual(export.headers["Termination"], "time forfeit")
+        self.assertEqual(len(list(export.mainline_moves())), 3)
+        self.assertIn("Qh4#", export.end().comment)
+        self.assertEqual(self.room.db.history()["stats"]["losses"], 1)
+        self.assertEqual(self.room.db.history()["total"], 1)
+        with self.assertRaises(ValueError):
+            self.act("continue_untimed", id=saved["id"])
+        self.assertEqual(self.act("undo")["clocks"], {"white": None, "black": None})
+        with self.assertRaises(ValueError):
+            self.act("undo")
+        self.act("settings", settings={"kernel": "v3.2", "human_name": "Practice"})
+        self.room.close()
+        self.room = Room(Store(self.path), self.engine)
+        self.assertTrue(self.room.game["paused"])
+        self.assertEqual(self.room.line["result"], "*")
+        self.act("resume")
+        wait_for_ply(4)
+        history = self.room.db.history(scope="clean")
+        self.assertEqual(history["total"], 1)
+        self.assertEqual(history["games"][0]["settings"]["human_name"], "You")
+        self.assertEqual(history["games"][0]["kernel"], "v3.0")
+
+    def test_continue_untimed_is_only_available_on_timeout(self):
+        game_id = self.room.game["id"]
+        with self.assertRaises(ValueError):
+            self.act("continue_untimed", id=game_id)
+        self.act("resign")
+        with self.assertRaises(ValueError):
+            self.act("continue_untimed", id=game_id)
+
 
 if __name__ == "__main__":
     unittest.main()
